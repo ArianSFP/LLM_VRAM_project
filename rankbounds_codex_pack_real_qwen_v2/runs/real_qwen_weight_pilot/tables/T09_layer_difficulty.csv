@@ -1,0 +1,1 @@
+layer,projection_metric,rank4_u,rank8_u,rank16_u,rank32_u,first_seal_rank_p50,first_seal_rank_p90,metadata_bytes_per_occurrence,fallback_bytes_per_occurrence,total_bytes_per_occurrence,complete_vector_seal_fraction,mean_radius_ulps,p90_radius_ulps

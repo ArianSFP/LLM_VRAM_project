@@ -1,0 +1,13 @@
+check,projection,codec,method,rank,precision,cases,failures,worst_violation,status,notes
+q8_reconstruction,gate_up_down_real_subset,high2_trunc,exhaustive_code_domain_plus_real_q8_experts,0,source_q8_0,100663552,0,0.0,pass,All 256 signed code values plus configured real expert matrices; applies exact source binary16 scales.
+q8_reconstruction,gate_up_down_real_subset,high2_centered,exhaustive_code_domain_plus_real_q8_experts,0,source_q8_0,100663552,0,0.0,pass,All 256 signed code values plus configured real expert matrices; applies exact source binary16 scales.
+q8_reconstruction,gate_up_down_real_subset,four_level_exact_residual,exhaustive_code_domain_plus_real_q8_experts,0,source_q8_0,100663552,0,0.0,pass,All 256 signed code values plus configured real expert matrices; applies exact source binary16 scales.
+interval_contains_reference,controlled_synthetic_unit,not_applicable,float64_mathematical_reference,0_4_8_12,8,672,0,0.0,pass,Correctness-only deterministic synthetic audit; not Qwen science.
+sealed_value_equals_reference,controlled_synthetic_unit,not_applicable,float64_mathematical_reference,0_4_8_12,8,40,0,0.0,pass,Correctness-only deterministic synthetic audit; not Qwen science.
+fallback_equals_reference,controlled_synthetic_unit,not_applicable,float64_mathematical_reference,0_4_8_12,8,672,0,0.0,pass,Correctness-only deterministic synthetic audit; not Qwen science.
+orthogonality,controlled_synthetic_unit,not_applicable,float64_mathematical_reference,0_4_8_12,8,3456,0,0.0,pass,Correctness-only deterministic synthetic audit; not Qwen science.
+nonfinite_values,controlled_synthetic_unit,not_applicable,float64_mathematical_reference,0_4_8_12,8,2688,0,0.0,pass,Correctness-only deterministic synthetic audit; not Qwen science.
+aggregate_interval_contains_reference,controlled_synthetic_unit,not_applicable,routed_weighted_interval,not_applicable,float64,352,0,0.0,pass,Correctness-only deterministic synthetic audit; not Qwen science.
+rounding_midpoint_cases,controlled_synthetic_unit,not_applicable,ieee_rne_cell_boundaries,not_applicable,float16_float32,20,0,0.0,pass,Explicit ties-to-even open/closed midpoint checks.
+nontrivial_true_seal,controlled_synthetic_unit,not_applicable,full_rank_nonzero_residual_correction,8,32,8,0,0.0,pass,Positive true-seal cases with nonzero rank correction and exactly representable metadata.
+fallback_mixed_mask,controlled_synthetic_unit,not_applicable,sealed_plus_unresolved_row_merge,0,8,2,0,0.0,pass,One sealed row plus one exact residual-row fallback; checks merge semantics and no correction double-count.

@@ -1,0 +1,2 @@
+stage,projection,cumulative_rank,coefficient_precision,macs,scalar_ops,bytes_read_vram,bytes_read_host,kernel_or_call_count,cpu_ms_measured,gpu_ms_measured,h2d_ms_measured,sync_ms_measured,samples,timing_status
+real_q8_decomposition_validation,gate_up_down_subset,0,0,0,301989888,0,106954752,96,21025.59680000013,,,,96,measured_cpu_weight_validation_not_inference

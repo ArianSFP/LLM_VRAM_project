@@ -1,0 +1,39 @@
+{
+  "arithmetic_contract": "q8_0_binary16_scale_int8_codes_float64_matvec",
+  "codecs": [
+    "high2_trunc",
+    "high2_centered",
+    "four_level_exact_residual"
+  ],
+  "experts": [
+    0,
+    1,
+    31,
+    63,
+    127,
+    191,
+    254,
+    255
+  ],
+  "layers": [
+    0,
+    13,
+    26,
+    39
+  ],
+  "model_hash_verification": "verified_full_sha256",
+  "model_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "primary_codec_from_t02": "high2_centered",
+  "project_root": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2",
+  "projections": [
+    "gate",
+    "up",
+    "down"
+  ],
+  "run_id": "real_qwen_weight_20260729T115924Z",
+  "scientific_stage": "blocked_before_activation_dependent_evaluation",
+  "seed": 20260729,
+  "target_rounding_dtype": "float32",
+  "trace_manifest": null
+}

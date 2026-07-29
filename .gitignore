@@ -1,0 +1,22 @@
+# Local model weights are too large for a normal GitHub repository.
+*.gguf
+
+# Python-generated files.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environments and build artifacts.
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Editor and operating-system metadata.
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

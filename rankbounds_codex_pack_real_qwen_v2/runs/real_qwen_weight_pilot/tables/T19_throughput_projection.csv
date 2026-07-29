@@ -1,0 +1,1 @@
+scenario,compute_ms,rank_eval_ms,selector_ms,h2d_total_ms,h2d_blocking_ms,exact_row_compute_ms,other_ms,total_ms,projected_tokens_per_second,pcie_gbps,overlap_policy,relative_to_cpu_repair,relative_to_hypothetical_all_resident_q8,measured_or_modeled

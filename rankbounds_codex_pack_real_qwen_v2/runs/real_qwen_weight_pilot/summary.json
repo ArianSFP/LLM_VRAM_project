@@ -1,0 +1,29 @@
+{
+  "blocker": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\runs\\real_qwen_weight_pilot\\BLOCKED_REAL_QWEN.md",
+  "blocking_failures": 0,
+  "completed_tables": [
+    "T00",
+    "T01",
+    "T02"
+  ],
+  "gguf_version": 3,
+  "inventory_rows": 30720,
+  "model_hash_verification": "verified_full_sha256",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "partial_tables": [
+    "T16",
+    "T18",
+    "T20"
+  ],
+  "primary_codec_from_weight_residual_rms": "high2_centered",
+  "q8_reconstruction_mismatches": 0,
+  "report": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\runs\\real_qwen_weight_pilot\\REPORT.md",
+  "routed_tensors": 120,
+  "run_id": "real_qwen_weight_20260729T115924Z",
+  "soundness_violations": 0,
+  "status": "blocked_real_activation_trace",
+  "t02_real_matrices": 96,
+  "t02_real_weights_per_codec": 100663296,
+  "t02_rows": 288,
+  "tensors": 733
+}

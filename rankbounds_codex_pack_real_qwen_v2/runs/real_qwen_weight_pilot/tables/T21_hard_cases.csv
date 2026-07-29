@@ -1,0 +1,1 @@
+sample_id,sequence_id,token_position,layer,expert,projection,codec,tree_path,rank,precision,activation_norm,x_perp_norm,rho,centre,radius,radius_ulps,rounding_clearance,coeff_error,tail_error,arithmetic_error,selected_fallback_rows,fallback_bytes,reference_value_summary

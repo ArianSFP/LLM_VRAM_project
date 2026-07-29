@@ -1,0 +1,55 @@
+{
+  "captured_at_utc": "2026-07-29T11:59:47.431874+00:00",
+  "environment": {
+    "arithmetic_contract": "q8_0_binary16_scale_int8_codes_float64_matvec",
+    "cpu": "AMD64 Family 23 Model 8 Stepping 2, AuthenticAMD",
+    "cuda": "driver_api_12.6;toolkit_unavailable",
+    "driver": "560.94",
+    "gguf_version": 3,
+    "git_commit": "unversioned",
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "gpu_vram_bytes": 12884901888,
+    "llama_cpp_commit": "unavailable",
+    "measured_h2d_gbps": "",
+    "model_bytes": 36903140320,
+    "model_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+    "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "numpy": "2.3.5",
+    "os": "Windows-11-10.0.26200-SP0",
+    "pcie_link_generation": "3",
+    "pcie_link_width": "16",
+    "python": "3.12.13",
+    "ram_bytes": 34300231680,
+    "run_id": "real_qwen_weight_20260729T115924Z",
+    "seed": 20260729,
+    "target_rounding_dtype": "float32",
+    "torch": "unavailable"
+  },
+  "gguf": {
+    "alignment": 32,
+    "architecture": "qwen35moe",
+    "data_offset": 10990048,
+    "metadata_count": 54,
+    "name": "Qwen3.6-35B-A3B",
+    "quantization_types": {
+      "F32": {
+        "elements": 22213248,
+        "encoded_bytes": 88852992,
+        "tensors": 301
+      },
+      "Q8_0": {
+        "elements": 34638397440,
+        "encoded_bytes": 36803297280,
+        "tensors": 432
+      }
+    },
+    "tensor_count": 733,
+    "version": 3
+  },
+  "model_hash_verification": "verified_full_sha256",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "torch": "unavailable"
+  }
+}

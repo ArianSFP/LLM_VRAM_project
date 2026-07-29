@@ -1,0 +1,5 @@
+location,component,bytes,mib,gib,resident_or_streamed,scales_with_layers,scales_with_experts,scales_with_context,notes
+candidate_accelerator,Q8FP2 routed base (high2_centered),10066329600,9600.0,9.375,resident,True,True,False,Derived exact packed 2-bit prefixes plus original Q8_0 scales.
+host_or_storage,exact routed residual payload (high2_centered),24159191040,23040.0,22.5,streamed,True,True,False,Derived packed low-six-bit symbols; per-row transfers depend on traces.
+host_mmap,authoritative routed Q8_0 tensors,34225520640,32640.0,31.875,resident_or_mapped,True,True,False,Measured from GGUF tensor descriptors.
+storage,complete authoritative GGUF,36903140320,35193.57711791992,34.368727654218674,resident_or_mapped,True,True,False,Measured file size including non-expert backbone and metadata.
