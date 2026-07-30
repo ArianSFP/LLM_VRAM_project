@@ -1,0 +1,1 @@
+run_id,model_sha256,trace_sha256,split,evidence_grade,candidate_source,suffix_depth,approximation_scope,codec,basis,rank,coefficient_precision,competitor_k,target_dtype,tokens_evaluated,ever_certified_count,rank_value,token_count,token_fraction,rank_p50,rank_p90,rank_p95,rank_p99,uncertified_count,ci_lower_95,ci_upper_95

@@ -1,0 +1,67 @@
+{
+  "schema": "rankbounds-token-certification-corpus-v1",
+  "corpus_file": "teacher_forced_sequences.jsonl",
+  "corpus_sha256": "7fcdda0cb659f73850b367f17ff76aabdf09834f34e9315344e4c130f6165f40",
+  "hash_contract": "SHA-256 over the exact UTF-8 file bytes; sequence list hashes use the exact UTF-8 list-file bytes",
+  "sequence_count": 16,
+  "requested_committed_positions_per_sequence": 8,
+  "requested_committed_positions_total": 128,
+  "activation_status": "text_ready_no_target_activation_capture_implied",
+  "source_kind": "project-authored genuine teacher-forced language/code/data records; never random activations",
+  "splits": {
+    "train": {
+      "file": "train_sequences.txt",
+      "sha256": "01a1d9a10f6853ebb76fc889634282211e5a1dda92a8df001ca1f15618148710",
+      "sequence_count": 8,
+      "sequence_ids": [
+        "prose_train_01",
+        "code_train_01",
+        "math_train_01",
+        "technical_train_01",
+        "dialogue_train_01",
+        "instruction_train_01",
+        "structured_train_01",
+        "long_context_train_01"
+      ]
+    },
+    "validation": {
+      "file": "validation_sequences.txt",
+      "sha256": "0cc8cc32b971a07ab2a81bffb0630f63c43a5e730ade92f6cd4e6d3c928c7943",
+      "sequence_count": 4,
+      "sequence_ids": [
+        "prose_val_01",
+        "math_val_01",
+        "instruction_val_01",
+        "structured_val_01"
+      ]
+    },
+    "test": {
+      "file": "test_sequences.txt",
+      "sha256": "f63f3479587de6554127479a800070979d0aec582702fe098aa7a85f0a453a34",
+      "sequence_count": 4,
+      "sequence_ids": [
+        "code_test_01",
+        "technical_test_01",
+        "dialogue_test_01",
+        "long_context_test_01"
+      ]
+    }
+  },
+  "domain_counts": {
+    "natural_prose": 2,
+    "code": 2,
+    "mathematical_reasoning": 2,
+    "technical_explanation": 2,
+    "dialogue": 2,
+    "instruction_following": 2,
+    "structured_data": 2,
+    "long_context_continuation": 2
+  },
+  "isolation_contract": {
+    "split_unit": "whole sequence",
+    "sequence_ids_unique": true,
+    "cross_split_sequence_overlap": 0,
+    "tokens_from_one_sequence_may_not_cross_splits": true,
+    "test_split_opening_policy": "freeze validation-selected configuration before certification analysis"
+  }
+}

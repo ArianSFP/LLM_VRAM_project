@@ -1,0 +1,28 @@
+{
+  "backend_contract": null,
+  "basis_method": "activation_pca",
+  "chunk_rows": 1024,
+  "codec": "high2_centered",
+  "coefficient_precision": 16,
+  "command": "final-down",
+  "competitor_k": 32,
+  "eval_trace": [
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\smoke_level0_prose_train_01_20260730"
+  ],
+  "model": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "output": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\runs\\final_down_smoke_progressive_apca_20260730",
+  "ranks": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "run_id": "final_down_smoke_progressive_apca_20260730",
+  "seed": 20260730,
+  "split": "smoke",
+  "train_trace": [
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\calibration_4pos_technical_train_01_20260730"
+  ],
+  "verification": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\provenance\\model_verification.json"
+}

@@ -1,0 +1,13 @@
+{
+  "agreement_rate": 0.0,
+  "blocked_tokens": 0,
+  "candidate_correct": 0,
+  "certificate_claim": false,
+  "evidence_grade": "empirical_shadow_agreement",
+  "finished_utc": "2026-07-30T13:42:38.705927+00:00",
+  "records": 7,
+  "run_id": "empirical_smoke_progressive_apca_repaired_20260730",
+  "sequences": 1,
+  "status": "complete",
+  "tokens": 1
+}

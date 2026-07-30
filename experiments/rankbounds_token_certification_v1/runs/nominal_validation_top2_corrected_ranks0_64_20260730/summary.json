@@ -1,0 +1,10 @@
+{
+  "authoritative_backend_vjp": false,
+  "blocked_tokens": 0,
+  "certificate_claim": false,
+  "evidence_grade": "nominal_vjp_oracle",
+  "nominal_local_error_definition": "matched_shadow_local_delta_v2",
+  "records": 448,
+  "status": "complete",
+  "vjp_target_contract": "continuous_float64_rmsnorm_plus_dequantized_q8_real_unembedding_surrogate"
+}

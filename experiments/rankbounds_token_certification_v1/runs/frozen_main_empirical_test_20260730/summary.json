@@ -1,0 +1,13 @@
+{
+  "agreement_rate": 1.0,
+  "blocked_tokens": 0,
+  "candidate_correct": 224,
+  "certificate_claim": false,
+  "evidence_grade": "empirical_shadow_agreement",
+  "finished_utc": "2026-07-30T15:46:28.326274+00:00",
+  "records": 224,
+  "run_id": "frozen_main_empirical_test_20260730",
+  "sequences": 4,
+  "status": "complete",
+  "tokens": 32
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "rankbounds-token-certification-trace-backend-reuse-v1",
+  "source_experiment": "experiments/rankbounds_nvme_sealing_v1",
+  "copy_policy": "ordinary files copied byte-for-byte; no symlinks, junctions, or writes into the source experiment",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "source_run_id": "stage_a_enumeration_prose_train_01_1tok",
+  "evidence_grade": "correctness_only",
+  "trace_schema": "llama-ranktrace-raw-v1",
+  "sequence_split": "source enumeration was train; copied graph metadata is correctness-only and is not a language sample",
+  "files": [
+    {"source":"experiments/rankbounds_nvme_sealing_v1/build/llama-ranktrace/bin/llama-ranktrace.exe","destination":"experiments/rankbounds_token_certification_v1/build/llama-ranktrace/bin/llama-ranktrace.exe","bytes":9297787,"sha256":"1f6469095d1295b8d5e230cc673214188cf9800a8f2018bcee8e8eae2dc84093","use":"capture executable; correctness only until callback equivalence passes"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/src/llama_ranktrace/CMakeLists.txt","destination":"experiments/rankbounds_token_certification_v1/src/llama_ranktrace/CMakeLists.txt","bytes":622,"sha256":"401c905b492d282eefb6b978dc253458cfb850e59ba960ad743b5a179a2d7bbb","use":"source provenance"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/src/llama_ranktrace/README.md","destination":"experiments/rankbounds_token_certification_v1/src/llama_ranktrace/README.md","bytes":4657,"sha256":"0118af0d2e36f387e49043bf9f173bc84cacdd2b54fdddac4365be4072a02980","use":"source provenance"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/src/llama_ranktrace/llama-ranktrace.cpp","destination":"experiments/rankbounds_token_certification_v1/src/llama_ranktrace/llama-ranktrace.cpp","bytes":64949,"sha256":"26c0de18d7097089b378c9e705cd7d1e2175ac890300374ef883fc1314fbfa42","use":"source provenance"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/src/llama_ranktrace/sha256.cpp","destination":"experiments/rankbounds_token_certification_v1/src/llama_ranktrace/sha256.cpp","bytes":6677,"sha256":"d70ed3a7f827a76326666aeeb147d538eb2c98e7c8f19c4a4949f9bd1310d997","use":"source provenance"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/src/llama_ranktrace/sha256.h","destination":"experiments/rankbounds_token_certification_v1/src/llama_ranktrace/sha256.h","bytes":610,"sha256":"8b62c74eeb9ad5419fcd564adbc834d9835c2fade1dc15a1fd4782ef1fbc6ec9","use":"source provenance"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/src/llama_ranktrace/trace-writer.cpp","destination":"experiments/rankbounds_token_certification_v1/src/llama_ranktrace/trace-writer.cpp","bytes":14000,"sha256":"438979bc594a211ddf1ccd74100f1ede1d31a947463a823346e9d925df6771ef","use":"source provenance"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/src/llama_ranktrace/trace-writer.h","destination":"experiments/rankbounds_token_certification_v1/src/llama_ranktrace/trace-writer.h","bytes":3577,"sha256":"1177f149657b116ad209e45aecc5cce48024462d70bbd32d579e4aec72600273","use":"source provenance"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/patches/llama_ranktrace.patch","destination":"experiments/rankbounds_token_certification_v1/patches/trace_backend/llama_ranktrace.patch","bytes":865,"sha256":"ae3a5ace8dea71d23dff4a38d5a76b921edc44b761358f8b28e295eb3a98cc68","use":"instrumentation patch provenance"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/config/graph_semantic_approval.json","destination":"experiments/rankbounds_token_certification_v1/provenance/authenticated_graph/graph_semantic_approval.json","bytes":172708,"sha256":"5e80dd4ee821406335f032c6b229fd2fa8a16b0e479bb5af7702efe297901b0e","use":"reviewed routed-MoE semantics"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/config/capture_map_calibration_full.json","destination":"experiments/rankbounds_token_certification_v1/provenance/authenticated_graph/capture_map_calibration_full.json","bytes":26997,"sha256":"ad5a290a3b6d983dfb5ed40058cdd2f7682529af0703443adfa567e1986053a3","use":"prior calibration coverage reference"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/config/capture_map_compact.json","destination":"experiments/rankbounds_token_certification_v1/provenance/authenticated_graph/capture_map_compact.json","bytes":14068,"sha256":"bd3c9383ef901a16406a453a75da35084844890e6433a7fc6fda61841f588738","use":"prior compact coverage reference"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/traces/stage_a_enumeration_prose_train_01_1tok/manifest.json","destination":"experiments/rankbounds_token_certification_v1/provenance/authenticated_graph/manifest.json","bytes":5058,"sha256":"b5bb8ffb1ce3f95e0953a3a1a3f136ba73404a7851443bd446169efd033beac0","use":"authenticated enumeration manifest; correctness only"},
+    {"source":"experiments/rankbounds_nvme_sealing_v1/traces/stage_a_enumeration_prose_train_01_1tok/graph.jsonl","destination":"experiments/rankbounds_token_certification_v1/provenance/authenticated_graph/graph.jsonl","bytes":2470353,"sha256":"2f9ca94133c1908ae7dc738be23d2f2a2875dde7ab8edc8c7cdeb5433185c852","use":"exact graph tensor-name authentication; correctness only"}
+  ],
+  "destination_hashes_match": true,
+  "backend_self_test": {
+    "command": "build/llama-ranktrace/bin/llama-ranktrace.exe --self-test",
+    "result": "PASS",
+    "model_opened": false
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "certificate_claim": false,
+  "certification_rate": {
+    "reason": "The progressive stop rule forbids deeper suffix propagation before a useful and sound final-down whole-token certificate exists. Attention, normalization, routing, and state operations at deeper boundaries are therefore not silently replaced by nominal VJPs.",
+    "status": "unavailable"
+  },
+  "evidence_grade": null,
+  "false_certificate_count": {
+    "reason": "the blocked stage issued no certificate decisions",
+    "status": "unavailable"
+  },
+  "preceding_unproved_operations": [
+    "analytical contract for routed per-slot binary32 multiplication and aggregation order",
+    "analytical contract for routed-plus-shared and FFN-plus-residual binary32 additions"
+  ],
+  "first_known_unsupported_final_head_operation": "final RMSNorm binary32 square before double accumulation",
+  "first_unsupported_operation": "preceding final-MoE aggregate/add arithmetic contracts are unproved",
+  "requested_scopes": [
+    "final_1_block",
+    "final_2_blocks",
+    "final_4_blocks",
+    "final_8_blocks"
+  ],
+  "result_rows": 0,
+  "run_id": "20260730T140100Z_suffix_depth_blocked",
+  "schema": "rankbounds-token-certification-blocked-stage-summary-v1",
+  "stage": "suffix-depth",
+  "status": "scientifically_blocked"
+}

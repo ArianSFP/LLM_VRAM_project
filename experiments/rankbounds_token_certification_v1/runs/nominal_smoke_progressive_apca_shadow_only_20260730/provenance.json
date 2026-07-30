@@ -1,0 +1,22 @@
+{
+  "native_root_artifacts_before_layout_metadata": {
+    "basis_training.json": {
+      "bytes": 959826,
+      "sha256": "530457281a1dc1e94d0e2675af1a414177e3a76eb1889f9cf1b83a9ad71ef676"
+    },
+    "blocked_records.csv": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "nominal_vjp_oracle.csv": {
+      "bytes": 8501,
+      "sha256": "038cc5e61a2f4d95c73ef97cf5c10d129163be927e3ba03ba2c83c3a7340838d"
+    },
+    "unembedding_row_norms.f64.npy": {
+      "bytes": 1986688,
+      "sha256": "a550af09150f29145fd14f424037b6cf6211b6fe9595ba93d8cd50fd57131b54"
+    }
+  },
+  "run_id": "nominal_smoke_progressive_apca_shadow_only_20260730",
+  "schema": "rankbounds-token-certification-layout-provenance-v1"
+}

@@ -1,0 +1,103 @@
+{
+  "schema": "rankbounds-token-certification-q8-contract-trace-handoff-v1",
+  "status": "complete",
+  "evidence_grade": "empirical_capture_backend_certificate",
+  "certification_claim": "none_level0_trace_capture_and_backend_equivalence_only",
+  "model": {
+    "sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "access": "read_only_file_backed_mmap"
+  },
+  "backend": {
+    "contract_id": "llama.cpp-0e4a036-q8_0xq8_0-avx2-fma-rne-single-thread-v1",
+    "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+    "executable_sha256": "27218c497631d0db9c9cb40b1137a5689f6c0330182bcdc340cd8ce31065e978",
+    "threads": 1,
+    "required_argument": "--enforce-q8-avx2-contract",
+    "build_provenance": {
+      "path": "provenance/backend_q8_contract_build.json",
+      "sha256": "a7546b947fce3528abc49f8e2feaf9db3fcf51257a70bad6101e1e0e8361bd5c"
+    }
+  },
+  "implementation": {
+    "capture_wrapper": {
+      "path": "scripts/capture_token_certificate_trace_q8_contract.ps1",
+      "sha256": "33ad9fd6a9fea772b9d9716c405eee8c82b69870ec3e8d165c9c1a7fdfa13296"
+    },
+    "validator": {
+      "path": "scripts/trace_capture_validation.py",
+      "sha256": "4c3015dd189cca8773bce9f4002e538e0ac05758a764cf3dc83729d8480509e3"
+    },
+    "capture_map": {
+      "path": "config/token_certificate_final_block_capture_map_q8_contract_v1.json",
+      "sha256": "2eb969a5e5079bc89dc6bb23c15d81e01b47fcf68d788e686ef23161dd1d5b06",
+      "exact_graph_capture_count": 28
+    },
+    "input_transport": "content_addressed_bom_free_utf8_prompt_and_teacher_files"
+  },
+  "callback_equivalence": {
+    "status": "pass",
+    "path": "traces/callback_equivalence_q8_contract_prose_train_01_20260730/callback_equivalence.json",
+    "sha256": "0d1142d2247734c7c0635c6624a76eb61625831dfa2cbf85e47e3cbf0ec7e640",
+    "values_compared": 248320,
+    "exact_byte_match": true,
+    "maximum_ulp": 0,
+    "max_abs_difference": 0.0,
+    "wall_seconds": 465.4
+  },
+  "legacy_vs_q8_contract_equivalence": {
+    "status": "pass",
+    "path": "artifacts/legacy_vs_q8_contract_equivalence_20260730/legacy_vs_q8_contract_equivalence.json",
+    "sha256": "cc03c85e0f6d5af43ff3a73652f1b1cc94fa0b405fd698b9d79ce26daeff532b",
+    "values_compared": 248320,
+    "exact_byte_match": true,
+    "maximum_ulp": 0,
+    "legacy_manifest_sha256": "b2cb965b6b474ceadf231d12540f0dbd3cb4f814e9e2988b9784f8d523cb3618",
+    "q8_contract_manifest_sha256": "37da6c6bddb6b4c186ba3f95459f88f62932ae6e2a00d42a8debab09739dce76"
+  },
+  "genuine_corpus": {
+    "status": "complete",
+    "capture_set_path": "traces/pilot_128_q8_contract_20260730/capture_set.json",
+    "capture_set_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+    "sequence_count": 16,
+    "committed_positions": 128,
+    "positions_per_sequence": 8,
+    "split_sequence_counts": {
+      "train": 8,
+      "validation": 4,
+      "test": 4
+    },
+    "prompt_domain_count": 8,
+    "part_manifest_hashes_verified": 16,
+    "part_level0_validation_hashes_verified": 16,
+    "part_digest_mismatches": 0,
+    "part_contract_failures": 0,
+    "initial_attempt_wall_seconds": 1543.0,
+    "resume_wall_seconds": 2567.7,
+    "total_attempt_wall_seconds": 4110.7,
+    "timing_label": "low_memory_nvme_experiment_timing"
+  },
+  "resume_event": {
+    "status": "resolved",
+    "checkpoint_positions_before_resume": 48,
+    "cause": "Windows PowerShell native argv split embedded JSON quotes in structured_train_01, producing backend error: unknown argument: event",
+    "failed_shard_committed": false,
+    "remediation": "pass exact corpus text through content-addressed BOM-free UTF-8 --prompt-file and --teacher-file inputs",
+    "completed_parts_overwritten": 0
+  },
+  "tests": {
+    "level0_command": "python -m pytest -q tests/test_trace_capture_level0.py",
+    "level0_passed": 9,
+    "full_command": "PYTHONPATH=src python -m pytest -q tests",
+    "passed": 465,
+    "failed": 0,
+    "skipped": 6,
+    "subtests_passed": 153
+  },
+  "soundness_failures": 0,
+  "false_certificate_count": null,
+  "notes": [
+    "This handoff authenticates genuine Level-0 traces and empirical backend equivalence; it is not a token certificate.",
+    "Every capture-set immutable part records its manifest SHA-256 and Level-0 validation SHA-256.",
+    "Each raw manifest authenticates the complete raw-file set, and the validator authenticates every tensor and full-logit payload."
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schema": "rankbounds-token-certification-q8-backend-build-v1",
+  "created_at_local": "2026-07-30T14:26:29.8861098+01:00",
+  "scope": "projection-local dynamic Q8_0 activation and Q8_0 x Q8_0 AVX2/FMA arithmetic",
+  "base_copy": {
+    "source": "experiments/rankbounds_nvme_sealing_v1/src/llama_ranktrace",
+    "destination": "experiments/rankbounds_token_certification_v1/src/llama_ranktrace",
+    "destination_hashes_match_source": true,
+    "cmake_sha256": "401c905b492d282eefb6b978dc253458cfb850e59ba960ad743b5a179a2d7bbb",
+    "cpp_sha256": "26c0de18d7097089b378c9e705cd7d1e2175ac890300374ef883fc1314fbfa42",
+    "note": "The byte-identical reuse copy was restored after moving all new instrumentation into the derivative source directory."
+  },
+  "instrumented_derivative": {
+    "path": "experiments/rankbounds_token_certification_v1/src/llama_ranktrace_q8_contract",
+    "base_cpp_sha256": "26c0de18d7097089b378c9e705cd7d1e2175ac890300374ef883fc1314fbfa42",
+    "derivative_cpp_sha256": "5362e59091b399d3dc548ab3231a2c46a93c33ae5fc333965638c830bf01fc01",
+    "base_cmake_sha256": "401c905b492d282eefb6b978dc253458cfb850e59ba960ad743b5a179a2d7bbb",
+    "derivative_cmake_sha256": "39a5afbdb21cd44b6c3a6a41dd9f596b2da52fb2d989fbe26259924f346fd7df",
+    "changes": [
+      "add --enforce-q8-avx2-contract",
+      "require --threads 1 and a verified model hash for that mode",
+      "force FE_TONEAREST and clear MXCSR rounding-control, FTZ, and DAZ bits",
+      "verify the floating-point environment before model work and after capture",
+      "require pinned source commit, AVX2, FMA, and GGML_CPU_REPACK=OFF",
+      "record the projection-local contract in each manifest",
+      "extend the no-model self-test with floating-point-environment checks"
+    ]
+  },
+  "vendor": {
+    "path": "experiments/rankbounds_nvme_sealing_v1/vendor/llama.cpp",
+    "commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+    "read_only_for_this_build": true,
+    "status_before_and_after": " M examples/CMakeLists.txt",
+    "status_note": "This was a pre-existing integration edit; this task did not change it.",
+    "audited_source_sha256": {
+      "ggml/src/ggml-cpu/arch/x86/quants.c": "99a98747c1ac84ec40e2d1a31227b947aeb0a05bf1d8e79ec630a6d783b89f86",
+      "ggml/src/ggml-cpu/ggml-cpu.c": "b5e41ad21600eab8c56dfbc871df9c9e0ba23821b8ff35533ac1ec5dc42a21f5",
+      "ggml/src/ggml-cpu/repack.cpp": "b7224202009d1d41c653232a42f8e46359193fdda83b4d0dca54d0c4723aa09e",
+      "ggml/src/ggml-cpu/ops.cpp": "379e5b35903ab4be482898aa2ff1ef55749aee2e3e6c0c259579dbc773127881",
+      "ggml/src/ggml-cpu/binary-ops.cpp": "b0616d13f04bcabcf62975a94a34071ed933662aa3c943238ec5833c3e6ecfbf",
+      "ggml/src/ggml-cpu/vec.h": "8817801355b20079de39fd4c67c7453ca2033cdb69fc5bd1f71bb66f12f57318",
+      "src/llama-graph.cpp": "287a7a897dbebc58389ef0e22d7ceaea1394597249b2cc744451aeaaefe113e",
+      "src/models/qwen35moe.cpp": "4f00933ef390886e9eed060b77468397847c2fe235c92bae5d41b1c07c615dbf"
+    }
+  },
+  "build": {
+    "directory": "experiments/rankbounds_token_certification_v1/build/llama-ranktrace-q8-contract",
+    "source_directory": "experiments/rankbounds_token_certification_v1/src/llama_ranktrace_q8_contract",
+    "generator": "Ninja",
+    "compiler": "w64devkit GCC/G++ 16.1.0",
+    "configuration": "Release",
+    "cmake_cache_sha256": "03ceedf9fb52c624529269985dd31bb65190beb1f5b8df78cbef72c7dda4966f",
+    "build_ninja_sha256": "706b217f1aa6ed36fe3796b608d5b9dbba9fadce22795a275c84a92023dd354c",
+    "required_cache_values": {
+      "BUILD_SHARED_LIBS": "OFF",
+      "GGML_AVX2": "ON",
+      "GGML_FMA": "ON",
+      "GGML_NATIVE": "OFF",
+      "GGML_CPU_REPACK": "OFF",
+      "GGML_OPENMP": "ON",
+      "LLAMA_BUILD_COMMIT": "0e4a0362239713ea95a6864a17a8de4b0ad90d62"
+    },
+    "configure_policy": [
+      "CPU backend only",
+      "SSE4.2, AVX, AVX2, BMI2, FMA, and F16C enabled",
+      "AVX-VNNI and every AVX-512 variant disabled",
+      "BLAS, CUDA, HIP, MUSA, Vulkan, WebGPU, SYCL, OpenCL, RPC, Metal, backend dynamic loading, and ccache disabled"
+    ],
+    "build_command": "cmake --build experiments/rankbounds_token_certification_v1/build/llama-ranktrace-q8-contract --target llama-ranktrace --parallel 4",
+    "executable": {
+      "path": "experiments/rankbounds_token_certification_v1/build/llama-ranktrace-q8-contract/bin/llama-ranktrace.exe",
+      "bytes": 9308149,
+      "sha256": "27218c497631d0db9c9cb40b1137a5689f6c0330182bcdc340cd8ce31065e978"
+    }
+  },
+  "no_model_tests": {
+    "model_opened": false,
+    "self_test": {
+      "command": "llama-ranktrace.exe --self-test",
+      "exit_code": 0,
+      "stdout": "llama-ranktrace self-test: PASS"
+    },
+    "version": {
+      "command": "llama-ranktrace.exe --version",
+      "exit_code": 0,
+      "stdout": [
+        "llama-ranktrace 1.0",
+        "llama.cpp 0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+        "build pinned-0e4a0362239713ea95a6864a17a8de4b0ad90d62"
+      ]
+    },
+    "thread_guard": {
+      "command": "llama-ranktrace.exe --threads 2 --enforce-q8-avx2-contract ...",
+      "exit_code": 1,
+      "expected_error_observed": "--enforce-q8-avx2-contract requires --threads 1 because MXCSR is thread-local"
+    },
+    "help_lists_contract_flag": true
+  },
+  "evidence_scope": {
+    "contract_id": "llama.cpp-0e4a036-q8_0xq8_0-avx2-fma-rne-single-thread-v1",
+    "projection_arithmetic_grade_c_ready_after_new_authenticated_capture": true,
+    "whole_suffix_grade_c_ready": false,
+    "first_unsupported_backend_operation": "final RMSNorm binary32 x[i] * x[i] before conversion to the serial double accumulator",
+    "reason": "Final RMSNorm arithmetic, gamma multiplication, normalized-state dynamic Q8_0 quantization, and the output-head Q8_0 arithmetic have not yet been composed into a complete analytical suffix envelope."
+  }
+}

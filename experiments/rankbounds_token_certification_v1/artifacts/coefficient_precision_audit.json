@@ -1,0 +1,19 @@
+{
+  "schema": "rankbounds-token-certification-coefficient-precision-audit-v1",
+  "audited_implementation": "src/rankbounds_nvme/bounds.py::quantize_coefficients",
+  "mapping": {
+    "64": "float64",
+    "32": "float32",
+    "16": "int16_row_scaled",
+    "8": "int8_row_scaled",
+    "4": "int4_row_scaled"
+  },
+  "scale_contract_for_integer_codecs": "one float32 scale per output row",
+  "true_ieee_float16_implemented": false,
+  "true_ieee_float16_evaluated": false,
+  "certificate_claim": false,
+  "notes": [
+    "Historical run-directory names ending in _f16 are names only; their resolved configuration value 16 selects int16_row_scaled.",
+    "No result from those directories may be labelled IEEE float16."
+  ]
+}

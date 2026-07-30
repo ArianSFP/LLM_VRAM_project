@@ -1,0 +1,42 @@
+{
+  "callback_result_output_matches_exported_logits": true,
+  "capture_map_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\config\\token_certificate_final_block_capture_map.json",
+  "capture_map_sha256": "a09e2fd974b41b042fef7505ae8ccfe934c7fa2d50ba52c19a09d59a398190b7",
+  "capture_names": 28,
+  "certification_claim": "none_level0_trace_validation_only",
+  "committed_tokens": 4,
+  "evidence_grade": "empirical_capture_backend_certificate",
+  "exact_top_logit_tie_positions": 0,
+  "full_logits_records": 4,
+  "greedy_tie_convention": "pinned llama.cpp CPU greedy scan in vocabulary/token-ID order; replace selected index only on strict greater-than; exact ties therefore select the lowest token ID",
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "payload_checksums_verified": 116,
+  "prompt_domain": "technical_explanation",
+  "raw_file_checksums_verified": {
+    "final_logits.f32": "364eb98b68a2ca94d5af638b2c4dcfeb9d1efaaed44872cec8a39fee3681fa8c",
+    "final_logits.jsonl": "c39b9e1441c75623654a43bdf236e1c30be4ff90acd7c34e29b6ce512c5242c6",
+    "tensors.bin": "f4582ad03448ce533a1fb4593e51ec11e7d27bb2a12cea4bfd4054f3e1b9b469",
+    "tensors.jsonl": "d065d54a4acf0559ce68209fa176a8beccbae1e16a0ebd8e200761a16a5eb774"
+  },
+  "role_record_counts": {
+    "aggregate_reference": 4,
+    "diagnostic": 76,
+    "down_reference": 4,
+    "final_logits": 4,
+    "gate_reference": 4,
+    "routing_weights": 4,
+    "selected_experts": 4,
+    "up_reference": 4,
+    "x_down": 4,
+    "x_gu": 4
+  },
+  "schema": "rankbounds-token-certification-level0-validation-v1",
+  "sequence_id": "technical_train_01",
+  "soundness_failures": 0,
+  "status": "pass",
+  "tensor_records": 112,
+  "trace_directory": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\calibration_4pos_technical_train_01_20260730",
+  "trace_manifest_sha256": "199d6023ee31de6819a0c443dfb0e6bfffc5d56380f777a5dbd0e8bebb63dec4",
+  "vocabulary_size": 248320
+}

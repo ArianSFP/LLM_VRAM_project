@@ -1,0 +1,1346 @@
+{
+  "assembly_manifest": {
+    "grade_b_source_paths": [
+      "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv"
+    ],
+    "input_counts": {
+      "backend_equivalence": 2,
+      "grade_a_candidates": 2,
+      "grade_b_nominal": 1,
+      "level0_trace": 16,
+      "resource_manifest": 16
+    },
+    "sha256": "82798d9fd4a1e519768b679e48baac2f015abbaf5132e503cef8377f05ac0583"
+  },
+  "candidate_results": {
+    "test": {
+      "curves": {
+        "0": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 0,
+          "mean_rank_compute_seconds": 4.027319174999775,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        },
+        "16": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 655360,
+          "mean_rank_compute_seconds": 7.0987545843745465,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        },
+        "2": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 139264,
+          "mean_rank_compute_seconds": 6.85551943749806,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        },
+        "32": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 1245184,
+          "mean_rank_compute_seconds": 7.224715740624561,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        },
+        "4": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 212992,
+          "mean_rank_compute_seconds": 6.9158139093765385,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        },
+        "64": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 2424832,
+          "mean_rank_compute_seconds": 7.801214396874002,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        },
+        "8": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 360448,
+          "mean_rank_compute_seconds": 7.064216881249195,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        }
+      },
+      "domain_agreement_at_rank64": {
+        "code": {
+          "agreement": 1,
+          "correct": 8,
+          "tokens": 8
+        },
+        "dialogue": {
+          "agreement": 1,
+          "correct": 8,
+          "tokens": 8
+        },
+        "long_context_continuation": {
+          "agreement": 1,
+          "correct": 8,
+          "tokens": 8
+        },
+        "technical_explanation": {
+          "agreement": 1,
+          "correct": 8,
+          "tokens": 8
+        }
+      },
+      "exact_margin_distribution": {
+        "count": 32,
+        "p10": 0.5294431686401367,
+        "p50": 0.9136619567871094,
+        "p90": 3.197687149047851
+      },
+      "rows": 224,
+      "sequence_count": 4,
+      "sha256": "eef09273acff979a77b8a6dda2d887b4ad2f845f75c5d5049e3ae7d7136e90ae",
+      "split": "test",
+      "token_count": 32,
+      "wrong_candidates_at_rank64": []
+    },
+    "validation": {
+      "curves": {
+        "0": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 0,
+          "mean_rank_compute_seconds": 4.117138999999952,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        },
+        "16": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 655360,
+          "mean_rank_compute_seconds": 7.1357454687508834,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        },
+        "2": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 139264,
+          "mean_rank_compute_seconds": 6.959333812499608,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        },
+        "32": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 1245184,
+          "mean_rank_compute_seconds": 7.370217831248283,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        },
+        "4": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 212992,
+          "mean_rank_compute_seconds": 6.995566221876743,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        },
+        "64": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 2424832,
+          "mean_rank_compute_seconds": 7.923783624999487,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        },
+        "8": {
+          "candidate_correct_count": 32,
+          "mean_rank_bytes": 360448,
+          "mean_rank_compute_seconds": 7.040940409373434,
+          "tokens_evaluated": 32,
+          "top_token_agreement": 1
+        }
+      },
+      "domain_agreement_at_rank64": {
+        "instruction_following": {
+          "agreement": 1,
+          "correct": 8,
+          "tokens": 8
+        },
+        "mathematical_reasoning": {
+          "agreement": 1,
+          "correct": 8,
+          "tokens": 8
+        },
+        "natural_prose": {
+          "agreement": 1,
+          "correct": 8,
+          "tokens": 8
+        },
+        "structured_data": {
+          "agreement": 1,
+          "correct": 8,
+          "tokens": 8
+        }
+      },
+      "exact_margin_distribution": {
+        "count": 32,
+        "p10": 0.559001350402832,
+        "p50": 2.638169288635254,
+        "p90": 7.142431831359863
+      },
+      "rows": 224,
+      "sequence_count": 4,
+      "sha256": "01ec3f1aeaa9935c2edd9b47b087bbf314415835d2217d33ada4cff8a5fcb65d",
+      "split": "validation",
+      "token_count": 32,
+      "wrong_candidates_at_rank64": []
+    }
+  },
+  "cpu_relay": {
+    "avoided_or_hidden": {
+      "answer": "Unavailable: no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "evidence_grade": null,
+      "reason": "no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "status": "unavailable",
+      "value": null
+    },
+    "before_cpu_fraction": {
+      "answer": "Unavailable: no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "evidence_grade": null,
+      "reason": "no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "status": "unavailable",
+      "value": null
+    },
+    "bytes_cpu_before_certificate": {
+      "answer": "Unavailable: no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "evidence_grade": null,
+      "reason": "no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "status": "unavailable",
+      "value": null
+    },
+    "state_catch_up": {
+      "answer": "Unavailable: no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "evidence_grade": null,
+      "reason": "no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "status": "unavailable",
+      "value": null
+    }
+  },
+  "dataset": {
+    "sequence_count": 16,
+    "sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+    "split_sequence_counts": {
+      "test": 4,
+      "train": 8,
+      "validation": 4
+    },
+    "split_token_counts": {
+      "test": 32,
+      "train": 64,
+      "validation": 32
+    },
+    "token_count": 128,
+    "tokens_per_sequence": 8,
+    "whole_sequence_split_isolation": true
+  },
+  "evidence_inventory": {
+    "candidate_aggregate_rows": 14,
+    "evidence_grade_row_counts": {
+      "empirical_capture_backend_certificate": 278,
+      "empirical_shadow_agreement": 578,
+      "nominal_vjp_oracle": 448
+    },
+    "grade_c_certificate_row_count": 0,
+    "table_inventory": {
+      "approximation_scope_results": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "backend_equivalence": {
+        "evidence_grade_row_counts": {
+          "empirical_capture_backend_certificate": 101
+        },
+        "row_count": 101,
+        "status": "available"
+      },
+      "basis_comparison": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "bound_tightness": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "candidate_agreement": {
+        "evidence_grade_row_counts": {
+          "empirical_shadow_agreement": 16
+        },
+        "row_count": 16,
+        "status": "available"
+      },
+      "certificate_slack": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "coefficient_precision": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "conditional_certification": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "confidence_intervals": {
+        "evidence_grade_row_counts": {
+          "empirical_shadow_agreement": 142
+        },
+        "row_count": 142,
+        "status": "available"
+      },
+      "cpu_repair_relay": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "domain_generalisation": {
+        "evidence_grade_row_counts": {
+          "empirical_shadow_agreement": 56
+        },
+        "row_count": 56,
+        "status": "available"
+      },
+      "error_budget": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "exact_margin_distribution": {
+        "evidence_grade_row_counts": {
+          "empirical_shadow_agreement": 14
+        },
+        "row_count": 14,
+        "status": "available"
+      },
+      "exact_repair_actions": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "failure_reproductions": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "first_certification_rank": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "hard_layers": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "hard_routes": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "hard_tokens": {
+        "evidence_grade_row_counts": {
+          "empirical_shadow_agreement": 56
+        },
+        "row_count": 56,
+        "status": "available"
+      },
+      "margin_deciles": {
+        "evidence_grade_row_counts": {
+          "empirical_shadow_agreement": 280
+        },
+        "row_count": 280,
+        "status": "available"
+      },
+      "memory_footprint": {
+        "evidence_grade_row_counts": {
+          "empirical_capture_backend_certificate": 16
+        },
+        "row_count": 16,
+        "status": "available"
+      },
+      "nominal_oracle_vs_rigorous": {
+        "evidence_grade_row_counts": {
+          "nominal_vjp_oracle": 448
+        },
+        "row_count": 448,
+        "status": "available_nominal_only"
+      },
+      "nvme_io": {
+        "evidence_grade_row_counts": {
+          "empirical_capture_backend_certificate": 16
+        },
+        "row_count": 16,
+        "status": "available"
+      },
+      "oracle_action_regret": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "rank_gain_per_byte": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "resource_usage": {
+        "evidence_grade_row_counts": {
+          "empirical_capture_backend_certificate": 16
+        },
+        "row_count": 16,
+        "status": "available"
+      },
+      "router_certification": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "shadow_margin_distribution": {
+        "evidence_grade_row_counts": {
+          "empirical_shadow_agreement": 14
+        },
+        "row_count": 14,
+        "status": "available"
+      },
+      "soundness_audit": {
+        "evidence_grade_row_counts": {
+          "empirical_capture_backend_certificate": 1
+        },
+        "row_count": 1,
+        "status": "available"
+      },
+      "speculative_depth": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "suffix_depth_results": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "token_certification_by_rank": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "trace_coverage": {
+        "evidence_grade_row_counts": {
+          "empirical_capture_backend_certificate": 128
+        },
+        "row_count": 128,
+        "status": "available"
+      },
+      "unconditional_certification": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "vocabulary_competitors": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      },
+      "vocabulary_tail": {
+        "evidence_grade_row_counts": {},
+        "row_count": 0,
+        "status": "unavailable"
+      }
+    },
+    "trace_coverage_rows": 128
+  },
+  "frozen_operating_point": {
+    "approximation_scope": "final_selected_expert_down_only",
+    "basis": "activation_pca",
+    "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+    "codec": "high2_centered",
+    "coefficient_precision_bits": 16,
+    "coefficient_precision_kind": "int16_row_scaled",
+    "competitor_k": 32,
+    "rank_schedule": [
+      0,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "rigorous_blocker": "routed aggregation/residual-add ordering lacks an analytical Grade-C contract; the first known unsupported final-head operation is pinned F32 RMSNorm, followed by uncertain normalized-state dynamic-Q8 output-head composition",
+    "rigorous_whole_token_execution_enabled": false,
+    "sha256": "53b4f2483d42850bf08bc2558bffa0859be9657a311c1de304595399d0de50d1",
+    "stop_rule_decision": "retain Level-A held-out agreement and Level-B nominal diagnostics; do not expand to a codebook or deeper suffix",
+    "target_dtype": "authoritative_q8_backend_f32_output"
+  },
+  "frozen_runs": {
+    "same_basis_file_and_internal_basis": true,
+    "test": {
+      "basis_sha256": "270c2791e7160af35c9e2102374e8989db8580cc8aed74096efd3e540aa6d143",
+      "basis_training_samples": 512,
+      "basis_training_sequences": [
+        "code_train_01",
+        "dialogue_train_01",
+        "instruction_train_01",
+        "long_context_train_01",
+        "math_train_01",
+        "prose_train_01",
+        "structured_train_01",
+        "technical_train_01"
+      ],
+      "basis_training_sha256": "dc36c048c31ab90e019ad706f882c08b0a975796974cd3a9a550578f927fe32c",
+      "run_id": "frozen_main_empirical_test_20260730",
+      "selection_provenance_path": "runs/frozen_main_empirical_test_20260730/frozen_selection_provenance.json",
+      "selection_provenance_sha256": "e5606750825e8bf7bd3d0cda2bb588b3bd96d88c19885f6c2d43f73baa13ba43",
+      "split": "test"
+    },
+    "validation": {
+      "basis_sha256": "270c2791e7160af35c9e2102374e8989db8580cc8aed74096efd3e540aa6d143",
+      "basis_training_samples": 512,
+      "basis_training_sequences": [
+        "code_train_01",
+        "dialogue_train_01",
+        "instruction_train_01",
+        "long_context_train_01",
+        "math_train_01",
+        "prose_train_01",
+        "structured_train_01",
+        "technical_train_01"
+      ],
+      "basis_training_sha256": "dc36c048c31ab90e019ad706f882c08b0a975796974cd3a9a550578f927fe32c",
+      "run_id": "frozen_main_empirical_validation_20260730",
+      "selection_provenance_path": "runs/frozen_main_empirical_validation_20260730/frozen_selection_provenance.json",
+      "selection_provenance_sha256": "8336bd23e92d04effa711433150fc40f8c4ffed17aaa07336508c961cbebc250",
+      "split": "validation"
+    }
+  },
+  "generated_utc": "2026-07-30T17:00:46.585709+00:00",
+  "implementation_freeze": {
+    "code_tree_sha256": "cb3369a7aa4c6a87605dc9e4e0d565e4a1a5d6b3347fa79fb66d98d4ebe29e37",
+    "numpy_tree_sha256": "26730282169ce1a70f263004cce90fbe7c0cbecfc47ad8251de8b5f804bfb1c5",
+    "numpy_version": "2.5.1",
+    "python_executable_sha256": "5912d0884b23c0343983a864c6064242391e2265536f50b88624857e353882c9",
+    "sha256": "902f5e65a01fb36fd7e3070c83f4cfb6ba4e5dce70d4de5e328b1e5c89d9386c"
+  },
+  "model": {
+    "access_mode": "read_only_file_backed_mmap",
+    "geometry": {
+      "expert_intermediate_width": 512,
+      "experts": 256,
+      "layers": 40,
+      "residual_width": 2048,
+      "selected_experts": 8
+    },
+    "projection_shapes": {
+      "down": [
+        2048,
+        512
+      ],
+      "gate": [
+        512,
+        2048
+      ],
+      "up": [
+        512,
+        2048
+      ]
+    },
+    "sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "status": "verified"
+  },
+  "nominal_diagnostics": {
+    "attestation_status": "pass",
+    "authoritative_backend_vjp": false,
+    "competitor_k": 2,
+    "dominant_nominal_component": "nominal_tail_bound",
+    "evidence_grade": "nominal_vjp_oracle",
+    "frozen_full_k32_operating_point": false,
+    "mean_nominal_components": {
+      "arithmetic_contribution": 1.6469944367811926e-10,
+      "backend_contribution": 0.00005884249764249293,
+      "coefficient_contribution": 0.000157492262823911,
+      "nominal_tail_bound": 7.059005579031405
+    },
+    "mean_nominal_over_actual_linearized_ratio": 150.8069410994381,
+    "nominal_positive_rate": 0.13169642857142858,
+    "progressive_rank64_token_gain": 0,
+    "rank_metrics": {
+      "0": {
+        "all_competitors_clear_token_count": 3,
+        "all_competitors_clear_token_rate": 0.09375,
+        "mean_nominal_bound": 7.435872786117359,
+        "mean_nominal_tail_share": 0.9999921492009852,
+        "mean_shadow_margin": 3.926804719348913,
+        "median_nominal_over_actual_linearized_ratio": 76.43891288798486,
+        "pair_clear_count": 7,
+        "pair_clear_rate": 0.109375,
+        "row_count": 64,
+        "token_count": 32
+      },
+      "16": {
+        "all_competitors_clear_token_count": 2,
+        "all_competitors_clear_token_rate": 0.0625,
+        "mean_nominal_bound": 7.153648160665582,
+        "mean_nominal_tail_share": 0.9999738541966402,
+        "mean_shadow_margin": 3.924959235026109,
+        "median_nominal_over_actual_linearized_ratio": 73.97824330067962,
+        "pair_clear_count": 7,
+        "pair_clear_rate": 0.109375,
+        "row_count": 64,
+        "token_count": 32
+      },
+      "2": {
+        "all_competitors_clear_token_count": 3,
+        "all_competitors_clear_token_rate": 0.09375,
+        "mean_nominal_bound": 7.39413453010271,
+        "mean_nominal_tail_share": 0.9999916890373495,
+        "mean_shadow_margin": 3.9264888849030974,
+        "median_nominal_over_actual_linearized_ratio": 73.4734890564408,
+        "pair_clear_count": 8,
+        "pair_clear_rate": 0.125,
+        "row_count": 64,
+        "token_count": 32
+      },
+      "32": {
+        "all_competitors_clear_token_count": 3,
+        "all_competitors_clear_token_rate": 0.09375,
+        "mean_nominal_bound": 6.69810508265149,
+        "mean_nominal_tail_share": 0.9999459974041981,
+        "mean_shadow_margin": 3.9187783709569173,
+        "median_nominal_over_actual_linearized_ratio": 69.43815703394898,
+        "pair_clear_count": 10,
+        "pair_clear_rate": 0.15625,
+        "row_count": 64,
+        "token_count": 32
+      },
+      "4": {
+        "all_competitors_clear_token_count": 3,
+        "all_competitors_clear_token_rate": 0.09375,
+        "mean_nominal_bound": 7.367112966187491,
+        "mean_nominal_tail_share": 0.9999902531057797,
+        "mean_shadow_margin": 3.924772626005249,
+        "median_nominal_over_actual_linearized_ratio": 76.62786344073112,
+        "pair_clear_count": 8,
+        "pair_clear_rate": 0.125,
+        "row_count": 64,
+        "token_count": 32
+      },
+      "64": {
+        "all_competitors_clear_token_count": 3,
+        "all_competitors_clear_token_rate": 0.09375,
+        "mean_nominal_bound": 6.119176215231819,
+        "mean_nominal_tail_share": 0.9998858770706067,
+        "mean_shadow_margin": 3.916823964768807,
+        "median_nominal_over_actual_linearized_ratio": 62.33394408391897,
+        "pair_clear_count": 11,
+        "pair_clear_rate": 0.171875,
+        "row_count": 64,
+        "token_count": 32
+      },
+      "8": {
+        "all_competitors_clear_token_count": 3,
+        "all_competitors_clear_token_rate": 0.09375,
+        "mean_nominal_bound": 7.246503656739572,
+        "mean_nominal_tail_share": 0.9999856270074453,
+        "mean_shadow_margin": 3.9257594936099602,
+        "median_nominal_over_actual_linearized_ratio": 73.56518326810945,
+        "pair_clear_count": 8,
+        "pair_clear_rate": 0.125,
+        "row_count": 64,
+        "token_count": 32
+      }
+    },
+    "rank_schedule": [
+      0,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "rigorous_comparison_available": false,
+    "row_count": 448,
+    "screening_only": true,
+    "sequence_count": 4,
+    "source_csv": "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv",
+    "source_csv_sha256": "ca2a5002b935f1972ffb095f3e54dd25f84750c87ad9916756d2f1d3b95de483",
+    "status": "available_screening_nominal_only",
+    "token_count": 32,
+    "vjp_target_contract": "continuous_float64_rmsnorm_plus_dequantized_q8_real_unembedding_surrogate",
+    "warning": "Post-test top-2 genuine validation screen only. The continuous float64 surrogate VJP is not the authoritative Q8 backend VJP, not the frozen full-K=32 operating point, and not a certificate."
+  },
+  "primary_verdict": "SCIENTIFICALLY BLOCKED",
+  "primary_verdict_reason": "No Grade-C rigorous suffix-certificate rows are available.",
+  "report_questions": [
+    {
+      "answer": "Grade-A target-token agreement is reported for validation and untouched test sequences at every requested rank. This is a final-selected-expert-down-only shadow result, not a whole-shadow or token-certificate result.",
+      "evidence_grade": "empirical_shadow_agreement",
+      "number": 1,
+      "question": "At ranks 0, 2, 4, 8, 16, 32, and 64, what is target-token agreement?",
+      "status": "available",
+      "value": {
+        "scope": "final_selected_expert_down_only",
+        "test": {
+          "0": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 0,
+            "mean_rank_compute_seconds": 4.027319174999775,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          },
+          "16": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 655360,
+            "mean_rank_compute_seconds": 7.0987545843745465,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          },
+          "2": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 139264,
+            "mean_rank_compute_seconds": 6.85551943749806,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          },
+          "32": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 1245184,
+            "mean_rank_compute_seconds": 7.224715740624561,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          },
+          "4": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 212992,
+            "mean_rank_compute_seconds": 6.9158139093765385,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          },
+          "64": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 2424832,
+            "mean_rank_compute_seconds": 7.801214396874002,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          },
+          "8": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 360448,
+            "mean_rank_compute_seconds": 7.064216881249195,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          }
+        },
+        "validation": {
+          "0": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 0,
+            "mean_rank_compute_seconds": 4.117138999999952,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          },
+          "16": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 655360,
+            "mean_rank_compute_seconds": 7.1357454687508834,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          },
+          "2": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 139264,
+            "mean_rank_compute_seconds": 6.959333812499608,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          },
+          "32": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 1245184,
+            "mean_rank_compute_seconds": 7.370217831248283,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          },
+          "4": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 212992,
+            "mean_rank_compute_seconds": 6.995566221876743,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          },
+          "64": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 2424832,
+            "mean_rank_compute_seconds": 7.923783624999487,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          },
+          "8": {
+            "candidate_correct_count": 32,
+            "mean_rank_bytes": 360448,
+            "mean_rank_compute_seconds": 7.040940409373434,
+            "tokens_evaluated": 32,
+            "top_token_agreement": 1
+          }
+        }
+      }
+    },
+    {
+      "answer": "Unavailable: no held-out Grade-C rigorous_suffix_certificate rows were assembled; a Grade-A candidate match is not a token certificate",
+      "evidence_grade": null,
+      "number": 2,
+      "question": "At those ranks, what is the unconditional rigorous certification rate?",
+      "reason": "no held-out Grade-C rigorous_suffix_certificate rows were assembled; a Grade-A candidate match is not a token certificate",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: conditional certification requires issued Grade-C certificates; only Grade-A candidate correctness was measured",
+      "evidence_grade": null,
+      "number": 3,
+      "question": "What is the conditional certification rate given a correct candidate?",
+      "reason": "conditional certification requires issued Grade-C certificates; only Grade-A candidate correctness was measured",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: zero certificates were issued, so a genuine-run false-certificate count/rate was not measured; bookkeeping false_issued=0 is not a soundness rate",
+      "evidence_grade": null,
+      "number": 4,
+      "question": "Were there any false certificates?",
+      "reason": "zero certificates were issued, so a genuine-run false-certificate count/rate was not measured; bookkeeping false_issued=0 is not a soundness rate",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: no held-out Grade-C rigorous_suffix_certificate rows were assembled; a Grade-A candidate match is not a token certificate",
+      "evidence_grade": null,
+      "number": 5,
+      "question": "What fraction certifies at rank 0, 8, 16, 32, and 64?",
+      "reason": "no held-out Grade-C rigorous_suffix_certificate rows were assembled; a Grade-A candidate match is not a token certificate",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: no token certified at any evaluated rank because no Grade-C certificate procedure was executed",
+      "evidence_grade": null,
+      "number": 6,
+      "question": "What are the p50, p90, and p99 first-certification ranks?",
+      "reason": "no token certified at any evaluated rank because no Grade-C certificate procedure was executed",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: strict certificate slack was not computed without a complete Grade-C full-vocabulary bound",
+      "evidence_grade": null,
+      "number": 7,
+      "question": "What are the p10, p50, and p90 certificate slacks?",
+      "reason": "strict certificate slack was not computed without a complete Grade-C full-vocabulary bound",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "The screening Grade-B mean nominal-bound/local-linearized-error ratio is 150.807x. At rank 64 the median ratio is 62.334x; the mean bound is 6.119 versus mean shadow margin 3.917; 3/32 tokens clear both K=2 inequalities and 11/64 pairs clear, with 0 token-level gain over rank 0. Rigorous Grade-C bound tightness is unavailable.",
+      "evidence_grade": "nominal_vjp_oracle",
+      "number": 8,
+      "question": "How tight are the bounds relative to actual margin error?",
+      "status": "partially_available",
+      "unavailable_components": [
+        "rigorous Grade-C bound tightness"
+      ],
+      "value": {
+        "mean_nominal_over_actual_linearized_ratio": 150.8069410994381,
+        "progressive_rank64_token_gain": 0,
+        "rank64": {
+          "all_competitors_clear_token_count": 3,
+          "all_competitors_clear_token_rate": 0.09375,
+          "mean_nominal_bound": 6.119176215231819,
+          "mean_nominal_tail_share": 0.9998858770706067,
+          "mean_shadow_margin": 3.916823964768807,
+          "median_nominal_over_actual_linearized_ratio": 62.33394408391897,
+          "pair_clear_count": 11,
+          "pair_clear_rate": 0.171875,
+          "row_count": 64,
+          "token_count": 32
+        },
+        "rigorous_bound_tightness": null
+      }
+    },
+    {
+      "answer": "A post-test top-2 screening-only Grade-B nominal diagnostic is available, but the nominal-versus-rigorous gap is unavailable without matching Grade-C bounds.",
+      "evidence_grade": "nominal_vjp_oracle",
+      "number": 9,
+      "question": "How much better is the nominal directional oracle than the rigorous bound?",
+      "status": "partially_available",
+      "unavailable_components": [
+        "rigorous bound",
+        "rigorous-versus-nominal gap"
+      ],
+      "value": {
+        "nominal_positive_rate": 0.13169642857142858,
+        "nominal_row_count": 448,
+        "rigorous_comparison": null
+      }
+    },
+    {
+      "answer": "The omitted residual tail dominates the attested Grade-B nominal screen; at rank 64 its mean share of the nominal bound is 99.9886%. A complete Grade-C error budget for nonlinear, router, vocabulary-tail, and authoritative-backend uncertainty is unavailable.",
+      "evidence_grade": "nominal_vjp_oracle",
+      "number": 10,
+      "question": "Which error term dominates?",
+      "status": "partially_available",
+      "unavailable_components": [
+        "complete Grade-C error budget"
+      ],
+      "value": {
+        "dominant_nominal_component": "nominal_tail_bound",
+        "mean_nominal_components": {
+          "arithmetic_contribution": 1.6469944367811926e-10,
+          "backend_contribution": 0.00005884249764249293,
+          "coefficient_contribution": 0.000157492262823911,
+          "nominal_tail_bound": 7.059005579031405
+        },
+        "rank64_mean_nominal_tail_share": 0.9998858770706067,
+        "rigorous_error_budget": null
+      }
+    },
+    {
+      "answer": "Unavailable: the held-out main run used only activation PCA; no matched primal-dual, residual-SVD, joint-greedy, dual-PCA, random, or certificate-greedy Grade-B or Grade-C comparison exists",
+      "evidence_grade": null,
+      "number": 11,
+      "question": "Does token-directed primal-dual basis learning outperform activation PCA, residual SVD, and the previous joint basis?",
+      "reason": "the held-out main run used only activation PCA; no matched primal-dual, residual-SVD, joint-greedy, dual-PCA, random, or certificate-greedy Grade-B or Grade-C comparison exists",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: no full-vocabulary Grade-C certificate measured the number of tight competitors required",
+      "evidence_grade": null,
+      "number": 12,
+      "question": "How many tight competitors are normally required?",
+      "reason": "no full-vocabulary Grade-C certificate measured the number of tight competitors required",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: no Grade-C full-vocabulary tail elimination was executed",
+      "evidence_grade": null,
+      "number": 13,
+      "question": "How often does the vocabulary tail block certification?",
+      "reason": "no Grade-C full-vocabulary tail elimination was executed",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: the final-down-only Grade-A scope held the authoritative route exact; it did not measure or certify an uncertain router",
+      "evidence_grade": null,
+      "number": 14,
+      "question": "How often does router uncertainty block certification?",
+      "reason": "the final-down-only Grade-A scope held the authoritative route exact; it did not measure or certify an uncertain router",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "There were no Grade-A rank-64 candidate disagreements on the untouched test split; domain-specific agreement rates are available. Hard certificate layers are unavailable because no rigorous suffix was certified.",
+      "evidence_grade": "empirical_shadow_agreement",
+      "number": 15,
+      "question": "Which tokens, domains, and layers are hardest?",
+      "status": "partially_available",
+      "unavailable_components": [
+        "hard certificate layers",
+        "hard router boundaries",
+        "certificate ambiguity concentration"
+      ],
+      "value": {
+        "hard_certificate_layers": null,
+        "test_domain_agreement_at_rank64": {
+          "code": {
+            "agreement": 1,
+            "correct": 8,
+            "tokens": 8
+          },
+          "dialogue": {
+            "agreement": 1,
+            "correct": 8,
+            "tokens": 8
+          },
+          "long_context_continuation": {
+            "agreement": 1,
+            "correct": 8,
+            "tokens": 8
+          },
+          "technical_explanation": {
+            "agreement": 1,
+            "correct": 8,
+            "tokens": 8
+          }
+        },
+        "test_wrong_candidates_at_rank64": []
+      }
+    },
+    {
+      "answer": "Unavailable: only final-selected-expert-down approximation was evaluated; no matched gate/up/down Grade-C run exists",
+      "evidence_grade": null,
+      "number": 16,
+      "question": "Does final-down-only approximation certify substantially more easily than approximating gate/up/down together?",
+      "reason": "only final-selected-expert-down approximation was evaluated; no matched gate/up/down Grade-C run exists",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: no Grade-C certified suffix-depth sweep was executed",
+      "evidence_grade": null,
+      "number": 17,
+      "question": "How quickly does certification degrade as certified suffix depth grows?",
+      "reason": "no Grade-C certified suffix-depth sweep was executed",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: no rigorous accumulated-state or speculative-depth certificate was executed",
+      "evidence_grade": null,
+      "number": 18,
+      "question": "How quickly does it degrade with speculative token depth?",
+      "reason": "no rigorous accumulated-state or speculative-depth certificate was executed",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "evidence_grade": null,
+      "number": 19,
+      "question": "How many bytes and CPU operations are consumed before certification?",
+      "reason": "no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "evidence_grade": null,
+      "number": 20,
+      "question": "What fraction certifies before the CPU authoritative verifier completes?",
+      "reason": "no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "evidence_grade": null,
+      "number": 21,
+      "question": "Does certification avoid CPU work, or merely hide its latency?",
+      "reason": "no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "evidence_grade": null,
+      "number": 22,
+      "question": "How long until the authoritative state checkpoint is restored?",
+      "reason": "no CPU repair-relay measurements were assembled; capture resource counters do not measure certification-before-CPU or state catch-up",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "Unavailable: the tested activation-PCA, final-down-only, K=2 Grade-B screen cleared both inequalities for only 3/32 tokens at rank 64, with 0 token-level gain over rank 0; the stop rule therefore precluded a codebook, so no codebook cost comparison exists",
+      "evidence_grade": "nominal_vjp_oracle",
+      "number": 23,
+      "question": "Does a codebook improve certificate cost after all metadata is counted?",
+      "reason": "the tested activation-PCA, final-down-only, K=2 Grade-B screen cleared both inequalities for only 3/32 tokens at rank 64, with 0 token-level gain over rank 0; the stop rule therefore precluded a codebook, so no codebook cost comparison exists",
+      "status": "unavailable",
+      "value": null
+    },
+    {
+      "answer": "A post-upgrade recertification is scientifically useful, but the present experiment does not establish that the method is worth deploying or economically pursuing.",
+      "evidence_grade": [
+        "empirical_shadow_agreement",
+        "empirical_capture_backend_certificate"
+      ],
+      "number": 24,
+      "question": "Is the method worth pursuing after the machine upgrade?",
+      "status": "available",
+      "value": {
+        "current_primary_verdict": "SCIENTIFICALLY BLOCKED",
+        "recommendation": "Re-run after the upgrade only to close the analytical/backend contract and obtain genuine Grade-C and CPU-relay evidence. Current evidence cannot establish economic value."
+      }
+    }
+  ],
+  "rigorous_certification": {
+    "basis_comparison": {
+      "answer": "Unavailable: the held-out main run used only activation PCA; no matched primal-dual, residual-SVD, joint-greedy, dual-PCA, random, or certificate-greedy Grade-B or Grade-C comparison exists",
+      "evidence_grade": null,
+      "reason": "the held-out main run used only activation PCA; no matched primal-dual, residual-SVD, joint-greedy, dual-PCA, random, or certificate-greedy Grade-B or Grade-C comparison exists",
+      "status": "unavailable",
+      "value": null
+    },
+    "bound_tightness": {
+      "answer": "Unavailable: no rigorous margin bound was produced for comparison with actual margin error",
+      "evidence_grade": null,
+      "reason": "no rigorous margin bound was produced for comparison with actual margin error",
+      "status": "unavailable",
+      "value": null
+    },
+    "by_rank": {
+      "answer": "Unavailable: no held-out Grade-C rigorous_suffix_certificate rows were assembled; a Grade-A candidate match is not a token certificate",
+      "evidence_grade": null,
+      "reason": "no held-out Grade-C rigorous_suffix_certificate rows were assembled; a Grade-A candidate match is not a token certificate",
+      "status": "unavailable",
+      "value": null
+    },
+    "codebook": {
+      "answer": "Unavailable: no codebook cost experiment was run",
+      "evidence_grade": null,
+      "reason": "no codebook cost experiment was run",
+      "status": "unavailable",
+      "value": null
+    },
+    "conditional_by_rank": {
+      "answer": "Unavailable: conditional certification requires issued Grade-C certificates; only Grade-A candidate correctness was measured",
+      "evidence_grade": null,
+      "reason": "conditional certification requires issued Grade-C certificates; only Grade-A candidate correctness was measured",
+      "status": "unavailable",
+      "value": null
+    },
+    "dominant_error": {
+      "answer": "Unavailable: no Grade-C error budget separated rank tail, nonlinear, router, vocabulary-tail, coefficient, arithmetic, and backend terms",
+      "evidence_grade": null,
+      "reason": "no Grade-C error budget separated rank tail, nonlinear, router, vocabulary-tail, coefficient, arithmetic, and backend terms",
+      "status": "unavailable",
+      "value": null
+    },
+    "false_certificates": {
+      "answer": "Unavailable: zero certificates were issued, so a genuine-run false-certificate count/rate was not measured; bookkeeping false_issued=0 is not a soundness rate",
+      "evidence_grade": null,
+      "reason": "zero certificates were issued, so a genuine-run false-certificate count/rate was not measured; bookkeeping false_issued=0 is not a soundness rate",
+      "status": "unavailable",
+      "value": null
+    },
+    "first_rank": {
+      "answer": "Unavailable: no token certified at any evaluated rank because no Grade-C certificate procedure was executed",
+      "evidence_grade": null,
+      "reason": "no token certified at any evaluated rank because no Grade-C certificate procedure was executed",
+      "status": "unavailable",
+      "value": null
+    },
+    "router": {
+      "answer": "Unavailable: the final-down-only Grade-A scope held the authoritative route exact; it did not measure or certify an uncertain router",
+      "evidence_grade": null,
+      "reason": "the final-down-only Grade-A scope held the authoritative route exact; it did not measure or certify an uncertain router",
+      "status": "unavailable",
+      "value": null
+    },
+    "scope_comparison": {
+      "answer": "Unavailable: only final-selected-expert-down approximation was evaluated; no matched gate/up/down Grade-C run exists",
+      "evidence_grade": null,
+      "reason": "only final-selected-expert-down approximation was evaluated; no matched gate/up/down Grade-C run exists",
+      "status": "unavailable",
+      "value": null
+    },
+    "slack": {
+      "answer": "Unavailable: strict certificate slack was not computed without a complete Grade-C full-vocabulary bound",
+      "evidence_grade": null,
+      "reason": "strict certificate slack was not computed without a complete Grade-C full-vocabulary bound",
+      "status": "unavailable",
+      "value": null
+    },
+    "speculative_depth": {
+      "answer": "Unavailable: no rigorous accumulated-state or speculative-depth certificate was executed",
+      "evidence_grade": null,
+      "reason": "no rigorous accumulated-state or speculative-depth certificate was executed",
+      "status": "unavailable",
+      "value": null
+    },
+    "suffix_depth": {
+      "answer": "Unavailable: no Grade-C certified suffix-depth sweep was executed",
+      "evidence_grade": null,
+      "reason": "no Grade-C certified suffix-depth sweep was executed",
+      "status": "unavailable",
+      "value": null
+    },
+    "tight_competitors": {
+      "answer": "Unavailable: no full-vocabulary Grade-C certificate measured the number of tight competitors required",
+      "evidence_grade": null,
+      "reason": "no full-vocabulary Grade-C certificate measured the number of tight competitors required",
+      "status": "unavailable",
+      "value": null
+    },
+    "vocabulary_tail": {
+      "answer": "Unavailable: no Grade-C full-vocabulary tail elimination was executed",
+      "evidence_grade": null,
+      "reason": "no Grade-C full-vocabulary tail elimination was executed",
+      "status": "unavailable",
+      "value": null
+    }
+  },
+  "run_id": "20260730T124800Z_token_certification_pilot",
+  "schema": "rankbounds-token-certification-final-report-v1",
+  "scope_contract": {
+    "approximation_scope": "final_selected_expert_down_only",
+    "candidate_label": "final-selected-expert-down-only",
+    "certificate_claim_from_grade_a": false,
+    "coefficient_precision_bits": 16,
+    "coefficient_precision_kind": "int16_row_scaled",
+    "ieee_float16": false,
+    "raw_test_tensor_or_logit_files_opened_by_reporting_builder": false,
+    "router_mode": "authoritative_exact_route_held_fixed_by_scope",
+    "whole_shadow_result": false
+  },
+  "separate_verdicts": {
+    "candidate_quality": "STRONG",
+    "cpu_relay_systems_value": "NOT MEASURED",
+    "rigorous_certification": "BLOCKED",
+    "token_directed_rank_geometry": "INEFFECTIVE"
+  },
+  "soundness_bookkeeping": {
+    "certificates_issued": 0,
+    "false_certificate_count": null,
+    "false_certificate_rate": null,
+    "false_issued": 0,
+    "interpretation": "bookkeeping_only_not_a_rigorous_success_or_soundness_rate",
+    "row_created_by_builder": false,
+    "row_present": true
+  },
+  "source_evidence": {
+    "hash_contract": "SHA-256 of every reporting source before and after output write",
+    "source_count": 107,
+    "source_evidence_preserved": true,
+    "source_sha256": {
+      "POST_UPGRADE_RECERTIFICATION.md": "6df9d16f80b5d6b9c1056672a5305d804779d384080830cf4da78cc6e521f418",
+      "config/evaluation_implementation_freeze.json": "902f5e65a01fb36fd7e3070c83f4cfb6ba4e5dce70d4de5e328b1e5c89d9386c",
+      "config/frozen_operating_point.json": "53b4f2483d42850bf08bc2558bffa0859be9657a311c1de304595399d0de50d1",
+      "config/main_result_assembly_inputs.json": "82798d9fd4a1e519768b679e48baac2f015abbaf5132e503cef8377f05ac0583",
+      "provenance/model_verification.json": "aaa4819cea05e8e14f654540ab36eaad29b6cf9a6ec4109dabc9889152f16673",
+      "provenance/upstream_after.json": "228fe0b0b369e6deffa4ec5795d63cfc902d769805008780991eba229e931810",
+      "provenance/upstream_before.json": "45a886f4e06b59c23a6abd95226645783bc0c82f3a42d8a1d2d4f030bf4e8250",
+      "runs/20260730T124800Z_token_certification_pilot/tables/approximation_scope_results.csv": "29005889be963eb50de60eee4e189da0a60a1defb56ae898248709d11da56f93",
+      "runs/20260730T124800Z_token_certification_pilot/tables/backend_equivalence.csv": "ef6c407923ca61fb3ddc7a0b4b94c4b6cf5bb21c31e254e91c75f1e796e59dbb",
+      "runs/20260730T124800Z_token_certification_pilot/tables/basis_comparison.csv": "966151bf22cce89f94061f39ffb5a9f62dd74c1051f1c22c0dfefa80f9abef3e",
+      "runs/20260730T124800Z_token_certification_pilot/tables/bound_tightness.csv": "7fb947a9291396abecc110f72e432bc9abe57b3f5fe805a85f6fead73dac8ac8",
+      "runs/20260730T124800Z_token_certification_pilot/tables/candidate_agreement.csv": "20ae2761820d66351a7c904372e102a1fd6c75f3672f9804b33e9d677ec4718f",
+      "runs/20260730T124800Z_token_certification_pilot/tables/certificate_slack.csv": "632fa6f93f53d776c54e5d5b81e5796df34ee7e698498be4a16274d632c4b6fd",
+      "runs/20260730T124800Z_token_certification_pilot/tables/coefficient_precision.csv": "091051a463f6cb4a6e9f66e5abf47cbcc154e2554b8fc581363a922e5aca416b",
+      "runs/20260730T124800Z_token_certification_pilot/tables/conditional_certification.csv": "0804773a3e6178b024157c04d02535f0de5f699d989c5e9629c736f5a0e0aae7",
+      "runs/20260730T124800Z_token_certification_pilot/tables/confidence_intervals.csv": "9a86e7f6f0e0236d88668fef64d5e58d04f1ed58049b15961382aafc05bcd4cb",
+      "runs/20260730T124800Z_token_certification_pilot/tables/cpu_repair_relay.csv": "30b3c2d0182e3762073ae1cab050704ac168842fa316f45e1880c57a6ad2a3ca",
+      "runs/20260730T124800Z_token_certification_pilot/tables/domain_generalisation.csv": "e1507bdd7f1f3f6c5cfaaf018f899037d160f771acf7633725f2048793d4de9e",
+      "runs/20260730T124800Z_token_certification_pilot/tables/error_budget.csv": "b20d8814f8b9d002214eb4db601e36f666462e5503f57f2c70a95b96c1ed0fb4",
+      "runs/20260730T124800Z_token_certification_pilot/tables/exact_margin_distribution.csv": "d97777a715064fcb988a5be58837ed59c5a54e8b6bd0fe23f49aadc803b0e144",
+      "runs/20260730T124800Z_token_certification_pilot/tables/exact_repair_actions.csv": "02b39854c0cce1598e9545751e0d49255eceee3734834f52dd70341f2b882538",
+      "runs/20260730T124800Z_token_certification_pilot/tables/failure_reproductions.csv": "b3661ee8afe67876ade67cc1f540eddd3e1c7f0422c946a33f47b574ea67da86",
+      "runs/20260730T124800Z_token_certification_pilot/tables/first_certification_rank.csv": "9a597e882d76d505a9cf635a2d438c33ebb2b81d82e6cd2396d774757e6f23c5",
+      "runs/20260730T124800Z_token_certification_pilot/tables/hard_layers.csv": "4d603a1ce3f2b7d6d842faec9f014877f0152ab54ebede66b3ba59d485bc6f0c",
+      "runs/20260730T124800Z_token_certification_pilot/tables/hard_routes.csv": "6e82124f13ae9bc6c34c9b7eae80b17924744fcf95b02932201c7696ffa04e4a",
+      "runs/20260730T124800Z_token_certification_pilot/tables/hard_tokens.csv": "b53fa91888cb987956831248575618d4255b89eb9917e1246ef76fe349386c58",
+      "runs/20260730T124800Z_token_certification_pilot/tables/margin_deciles.csv": "166ee198c72c02a92d0e4eb52f13059f27029beae6b7a0057a656f36230168e8",
+      "runs/20260730T124800Z_token_certification_pilot/tables/memory_footprint.csv": "934b5644ff41b28a9ca14f6f577305c3138d5731797cf44abeb549a0dbe508a1",
+      "runs/20260730T124800Z_token_certification_pilot/tables/nominal_oracle_vs_rigorous.csv": "1cfda45e7b43d83c818fb47688f1ef2b35e579b67103e30364bf8c687e70206e",
+      "runs/20260730T124800Z_token_certification_pilot/tables/nvme_io.csv": "c2c0c61acd3612fa9f8b899261c1d74c6a284cf1f65c36a8d18949c75bef12c1",
+      "runs/20260730T124800Z_token_certification_pilot/tables/oracle_action_regret.csv": "225816b01fb6eea82d006c5c211b28e4c9f78da2eed27021aff5924b3246cf89",
+      "runs/20260730T124800Z_token_certification_pilot/tables/rank_gain_per_byte.csv": "a38608a95d113b6f2810bb78fd42e1fc5ba85c53d9e1e1a051071848adea5316",
+      "runs/20260730T124800Z_token_certification_pilot/tables/resource_usage.csv": "14fbcdce72d718ef81817cbb6c09dec80d2e661a41daed77b1046d70b067f0a0",
+      "runs/20260730T124800Z_token_certification_pilot/tables/router_certification.csv": "ba73958a51ab0fa74b5aa62a1685fe760574a995e464721c02c5ad49e8b0fbc3",
+      "runs/20260730T124800Z_token_certification_pilot/tables/shadow_margin_distribution.csv": "92ff3b7551bca9e6198de0544755b83e8c94384d347227b77575f20e7a3ac42a",
+      "runs/20260730T124800Z_token_certification_pilot/tables/soundness_audit.csv": "291320d283ec26c4ca90b10230927297bd567b3e3e19527c4393e6d08fac28d8",
+      "runs/20260730T124800Z_token_certification_pilot/tables/speculative_depth.csv": "e9966ddc4f76c04b1b7638237bb01afbeddac61d73d21ac64f2fe1328519b0aa",
+      "runs/20260730T124800Z_token_certification_pilot/tables/suffix_depth_results.csv": "38e1c4e4d119de60659a8f559afff94acaa445386c9d3d9d2f606402255803e0",
+      "runs/20260730T124800Z_token_certification_pilot/tables/token_certification_by_rank.csv": "7682774ebecc2b19a05d82fc987e2e50a50830d0e010405d818b051d4133c0aa",
+      "runs/20260730T124800Z_token_certification_pilot/tables/trace_coverage.csv": "e62375dd313d108c975150d2015ca866a0211bde644f378ae6a28b409db4a9bb",
+      "runs/20260730T124800Z_token_certification_pilot/tables/unconditional_certification.csv": "c97b9673f453541f58be22ea5b8a5e20f45b92553f9236c7b9d780d01c1bab7a",
+      "runs/20260730T124800Z_token_certification_pilot/tables/vocabulary_competitors.csv": "6ca319f6f5f9f605ad9e70910bdf75cb54d87a7f4d61cab17617d4a975048df4",
+      "runs/20260730T124800Z_token_certification_pilot/tables/vocabulary_tail.csv": "a7175cd7a280a193ed2c536084efdb310c89ad3b36a3f9a5db1ca8ea259deff7",
+      "runs/frozen_main_empirical_test_20260730/basis_training.json": "dc36c048c31ab90e019ad706f882c08b0a975796974cd3a9a550578f927fe32c",
+      "runs/frozen_main_empirical_test_20260730/candidate_agreement.csv": "eef09273acff979a77b8a6dda2d887b4ad2f845f75c5d5049e3ae7d7136e90ae",
+      "runs/frozen_main_empirical_test_20260730/frozen_selection_provenance.json": "e5606750825e8bf7bd3d0cda2bb588b3bd96d88c19885f6c2d43f73baa13ba43",
+      "runs/frozen_main_empirical_test_20260730/resolved_config.json": "aff4281453d137e5e12e8a565128a703d1122a4885f7130f271822bf4e7f7165",
+      "runs/frozen_main_empirical_test_20260730/summary.json": "dc858922502b298bec913c07c50427c500e31839461a5da06c7c23e7d8e536ad",
+      "runs/frozen_main_empirical_validation_20260730/basis_training.json": "dc36c048c31ab90e019ad706f882c08b0a975796974cd3a9a550578f927fe32c",
+      "runs/frozen_main_empirical_validation_20260730/candidate_agreement.csv": "01ec3f1aeaa9935c2edd9b47b087bbf314415835d2217d33ada4cff8a5fcb65d",
+      "runs/frozen_main_empirical_validation_20260730/frozen_selection_provenance.json": "8336bd23e92d04effa711433150fc40f8c4ffed17aaa07336508c961cbebc250",
+      "runs/frozen_main_empirical_validation_20260730/resolved_config.json": "bd0b5fe6227074afc3a11917e4bf20c2f39dd55012cb32972d78e946011fd68e",
+      "runs/frozen_main_empirical_validation_20260730/summary.json": "7a937f8a3bc06c8604e09f85f23cd37ddf62130766be434b827ca579c3cd631d",
+      "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_run_attestation.json": "9ddd7e14ca79e378e81527bd17e3f5fd1ec4ffc4e0bb4ddffadf1aa5ea473fb5",
+      "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_run_attestation.precommit.json": "10d106f2bc1f5e93a52b465fb2f9b18957bc25cb828457e212371e92a487be88",
+      "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv": "ca2a5002b935f1972ffb095f3e54dd25f84750c87ad9916756d2f1d3b95de483",
+      "runs/nominal_validation_top2_corrected_ranks0_64_20260730/resolved_config.json": "caef30b3a74a54efa34ca85174da4db739572ea9495097efcf85257783dddf1a",
+      "runs/nominal_validation_top2_corrected_ranks0_64_20260730/summary.json": "fdff7dc6971d89278a4c2f61469e44caf47f20da7e0281d4f7c5d8941d2c6a6e",
+      "traces/pilot_128_q8_contract_20260730/capture_set.json": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+      "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/level0_validation.json": "81d64b48f60b1fde4b6b51ca6092439bf5e4e77465d38f5d0f130d33b59206fe",
+      "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/manifest.json": "a75fa01bdab27ad71b1be45f2c9f445132955cf45a127de025ec30f6378259d3",
+      "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/level0_validation.json": "d4aae4ac14beb6968c71cee16a7ea5c10c6ad1041acad2edd0828ab7fca9cbc9",
+      "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/manifest.json": "2b566cbb0717b7c834982460e8922031ae1f3435f240f848567a0eb43875708b",
+      "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/level0_validation.json": "12d44044e41f206aaff79e12b97045458aa9e8661cbf67d40ab52aefe2d618a3",
+      "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/manifest.json": "17f849b874bf403ee4463a3a53b3b9b313379a4876f1a90a9e129b50084d8e9d",
+      "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/level0_validation.json": "51412a84a8e0b30a0ccb8c076a063bcd36d6f25c87eaecf60e234806f7de088b",
+      "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/manifest.json": "e5d46aa7731dfa94f8a1b3058a5aeeb98a18789f89648be69b81fe4e9117043f",
+      "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/level0_validation.json": "0e450ce0a49a5c5c622b337d6e9519b346394265cc0acc441b704cfe74168bfa",
+      "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/manifest.json": "17c9572877a6252021ec09ef9119d754727cf2af5bc3b4279a70f8adc462f1e4",
+      "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/level0_validation.json": "21c115106a7c2f61ea11333fa46de56c4184967150398522b5c69c34a07b1667",
+      "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/manifest.json": "4062eeaad80eba104cb8c8482d194fd78de7237e28c616be9b6526cee8910844",
+      "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/level0_validation.json": "aaed40e678e3913889988c097755733ffc78b0d484eaf69a77d45f397bbc7758",
+      "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/manifest.json": "c7f18b82cf103d3cfe6b9eb76a358c4ad5c5f7045926662e3cf2b369212788b8",
+      "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/level0_validation.json": "9cd936a04c58d384255fb7069a9ace7e3eff2ba8fe7de4ed70143f65b30c9d6c",
+      "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/manifest.json": "dd261cd66a73a5deb0be6cf44457072b19ef3277440e410a06c10905792724b2",
+      "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/level0_validation.json": "101eff5d484e286c007947a3c609db46192b6a9f5d601b6a4d857be35b92b7f2",
+      "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/manifest.json": "c313a8605699f52bacf441495b7436ebda8e77183371d55e5ed0af001089cbde",
+      "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/level0_validation.json": "e97c91b454a0dca368ca7d3991d49a445786dc589279fda34b489124de1fb443",
+      "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/manifest.json": "46a3fb5979c4e628e1934b9209ade21c04ceb7073c021c34f1da29f902c3bb9f",
+      "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/level0_validation.json": "76af6096875fd5146e168efe8f3610a4f62e600fae474139377fa332f2e8c7a2",
+      "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/manifest.json": "58c62578b9843a6817df9e08929cb8b3ef985ba7cc008f299efa361ca312992b",
+      "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/level0_validation.json": "101759f3ec24c33ec4806d10fbadc328ecc005d8093f7b817f435fd55afb8196",
+      "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/manifest.json": "b0b63ca877fb89d525325783dce94442d760d6d6fa9ef33d2a01fcbe69c6c35f",
+      "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/level0_validation.json": "b27ab07348ab8210918f2bf4eff81ac2d16d8a5160bd93cb827e6f0d359d1509",
+      "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/manifest.json": "e3135d22fc109cd4ccfda2d1814c5fffc4a9de4947b6e6d121b040fb7994ea00",
+      "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/level0_validation.json": "ae827678ae22f92befb23c68c77871026e3bea9528ac727f6f929df93419facc",
+      "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/manifest.json": "d1413b7d023b18003fe068d50f7d998546d31bba9834fe72ad8058aab9af7807",
+      "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/level0_validation.json": "6592ae0d2031ef1e62a5992249887e4358a36e39baafd3e86eef190afad12ca1",
+      "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/manifest.json": "2d890957554698e20eaa9cc87c8b1609b7b0072ff60e371f76216a03b060b337",
+      "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/level0_validation.json": "5b29edd2ca69d7b91ca8eafd058171cda80dcccf084b3e2b06dd36bfa565e0e0",
+      "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/manifest.json": "91160989c5dc8ae03e119e889a54412a61fd6d39e7191edc79287dc497667d70",
+      "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/trace_coverage.csv": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6"
+    }
+  },
+  "status": "report_complete",
+  "supplemental_grade_b_screen": {
+    "row_count": 448,
+    "source_csv": "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv",
+    "status": "available_screening_only"
+  },
+  "upstream_isolation": {
+    "after_sha256": "228fe0b0b369e6deffa4ec5795d63cfc902d769805008780991eba229e931810",
+    "before_sha256": "45a886f4e06b59c23a6abd95226645783bc0c82f3a42d8a1d2d4f030bf4e8250",
+    "reason": null,
+    "status": "verified_unchanged",
+    "tree_count": 2,
+    "unchanged": true
+  },
+  "verdict_scope_notes": {
+    "token_directed_rank_geometry": "applies only to the tested activation-PCA, final-down-only, validation K=2 continuous-float64 surrogate screen; it is not a verdict on every token-directed basis or a certificate"
+  },
+  "warnings": [
+    "Unavailable measurements are JSON null and never inferred as zero.",
+    "Grade A is empirical candidate agreement, not a certificate.",
+    "Grade B is a nominal local diagnostic, not a certificate.",
+    "Grade D is an empirical backend/capture envelope, not universal Grade C.",
+    "A token certificate would not certify hidden, KV, recurrent, or router state.",
+    "Capture timings are low_memory_nvme_experiment_timing, not production throughput."
+  ]
+}

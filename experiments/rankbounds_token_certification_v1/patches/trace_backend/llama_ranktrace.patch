@@ -1,0 +1,21 @@
+diff --git a/examples/CMakeLists.txt b/examples/CMakeLists.txt
+index 39f802d2..d5250668 100644
+--- a/examples/CMakeLists.txt
++++ b/examples/CMakeLists.txt
+@@ -34,6 +34,16 @@ else()
+     add_subdirectory(gen-docs)
+     add_subdirectory(training)
+     add_subdirectory(diffusion)
++
++    # Experiment-local trace backend. The implementation remains outside this
++    # third-party checkout and is opted in only by the isolated build script.
++    if(DEFINED LLAMA_RANKTRACE_SOURCE_DIR AND NOT "${LLAMA_RANKTRACE_SOURCE_DIR}" STREQUAL "")
++        add_subdirectory(
++            "${LLAMA_RANKTRACE_SOURCE_DIR}"
++            "${CMAKE_CURRENT_BINARY_DIR}/llama-ranktrace"
++        )
++    endif()
++
+     if (NOT GGML_BACKEND_DL)
+         add_subdirectory(convert-llama2c-to-ggml)
+         # these examples use the backends directly and cannot be built with dynamic loading

@@ -1,0 +1,26 @@
+{
+  "native_root_artifacts_before_layout_metadata": {
+    "basis_training.json": {
+      "bytes": 4936,
+      "sha256": "701d4fd4c492ddb2f9fd7237a4412d3d01f0b614b2727636b0b644644ef45b35"
+    },
+    "failure_reproductions.csv": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "soundness_audit.csv": {
+      "bytes": 1427,
+      "sha256": "0523b3793b785bda93f756e29f533f3843122db061860794b042817d50c161df"
+    },
+    "token_certification_by_rank.csv": {
+      "bytes": 1427,
+      "sha256": "0523b3793b785bda93f756e29f533f3843122db061860794b042817d50c161df"
+    },
+    "unembedding_row_norms.f64.npy": {
+      "bytes": 1986688,
+      "sha256": "a550af09150f29145fd14f424037b6cf6211b6fe9595ba93d8cd50fd57131b54"
+    }
+  },
+  "run_id": "final_down_smoke_rank0_repaired_fail_closed_20260730",
+  "schema": "rankbounds-token-certification-layout-provenance-v1"
+}

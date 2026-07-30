@@ -1,0 +1,39 @@
+{
+    "schema":  "rankbounds_token_certification_isolation_audit_v1",
+    "generated_utc":  "2026-07-30T16:43:25.3130988Z",
+    "work_dir":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1",
+    "upstream_unchanged":  true,
+    "repository_outside_workdir_unchanged":  true,
+    "passed":  true,
+    "upstream_tree_comparisons":  [
+                                      {
+                                          "root":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1",
+                                          "status":  "unchanged",
+                                          "unchanged":  true,
+                                          "before_file_count":  23629,
+                                          "after_file_count":  23629,
+                                          "before_total_bytes":  5461699771,
+                                          "after_total_bytes":  5461699771,
+                                          "before_tree_sha256":  "b42d7f062e665512b4de15e629d75b41e80dac0aff01f0a3e046ae9683249ed6",
+                                          "after_tree_sha256":  "b42d7f062e665512b4de15e629d75b41e80dac0aff01f0a3e046ae9683249ed6"
+                                      },
+                                      {
+                                          "root":  "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2",
+                                          "status":  "unchanged",
+                                          "unchanged":  true,
+                                          "before_file_count":  7030,
+                                          "after_file_count":  7030,
+                                          "before_total_bytes":  154823864,
+                                          "after_total_bytes":  154823864,
+                                          "before_tree_sha256":  "7b38241c03600f3a0eb831acee4b9d6cc6223ceaa1b8e1d43dd5c03fee4f3f9f",
+                                          "after_tree_sha256":  "7b38241c03600f3a0eb831acee4b9d6cc6223ceaa1b8e1d43dd5c03fee4f3f9f"
+                                      }
+                                  ],
+    "repository_comparison":  {
+                                  "status":  "unchanged",
+                                  "before_status_line_count":  8475,
+                                  "after_status_line_count":  8475,
+                                  "before_canonical_status_sha256":  "2cfa51f6fe4c3165cd7837e6f4244d90c202b1b31c0372cae050a0df3ca9c759",
+                                  "after_canonical_status_sha256":  "2cfa51f6fe4c3165cd7837e6f4244d90c202b1b31c0372cae050a0df3ca9c759"
+                              }
+}

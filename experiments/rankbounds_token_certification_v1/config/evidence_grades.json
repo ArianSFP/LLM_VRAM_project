@@ -1,0 +1,28 @@
+{
+  "schema": "rankbounds_token_certification_evidence_grades_v1",
+  "grades": {
+    "empirical_shadow_agreement": {
+      "label": "A",
+      "may_issue_certificate": false
+    },
+    "nominal_vjp_oracle": {
+      "label": "B",
+      "may_issue_certificate": false
+    },
+    "rigorous_suffix_certificate": {
+      "label": "C",
+      "may_issue_certificate": true
+    },
+    "empirical_capture_backend_certificate": {
+      "label": "D",
+      "may_issue_certificate": true,
+      "backend_envelope_universal": false
+    },
+    "production_backend_validated": {
+      "label": "E",
+      "may_issue_certificate": true,
+      "reserved": true
+    }
+  },
+  "reporting_rule": "Every result row carries exactly one grade; A and B cannot certify."
+}

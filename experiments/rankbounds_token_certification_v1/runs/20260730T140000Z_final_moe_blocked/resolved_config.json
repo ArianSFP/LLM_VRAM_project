@@ -1,0 +1,16 @@
+{
+  "full_vocabulary_required": true,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "requested_scopes": [
+    "down_only",
+    "gate_only",
+    "up_only",
+    "gate_up_exact_down",
+    "gate_up_down"
+  ],
+  "run_id": "20260730T140000Z_final_moe_blocked",
+  "schema": "rankbounds-token-certification-blocked-stage-config-v1",
+  "stage": "final-moe",
+  "stop_at_first_unsupported_operation": true,
+  "strict_certificate_slack": true
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "rankbounds_token_certification_config_v1",
+  "run_id": "20260730T124800Z_token_certification_pilot",
+  "model": {
+    "path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+    "sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "authoritative_target": "pinned_llama_cpp_cpu_q8_0_backend",
+    "greedy_tie_breaking": "lowest_token_id_among_exact_float32_maxima"
+  },
+  "low_memory": {
+    "mmap": true,
+    "mlock": false,
+    "warmup": false,
+    "batch": 1,
+    "ubatch": 1,
+    "teacher_forced": true,
+    "bounded_trace_queue_bytes": 268435456,
+    "minimum_system_available_bytes": 6442450944,
+    "timing_label": "low_memory_nvme_experiment_timing"
+  },
+  "ranks": [0, 2, 4, 8, 16, 32, 64],
+  "optional_ranks": [12, 24, 48],
+  "coefficient_precisions": [
+    "exact_float64_oracle",
+    "float32",
+    "float16",
+    "int8",
+    "int4"
+  ],
+  "competitor_k": [2, 4, 8, 16, 32, 64, 128],
+  "suffix_depths": [1, 2, 4, 8],
+  "speculative_depths": [1, 2, 4, 8],
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 20260730,
+    "cluster": "whole_sequence"
+  },
+  "stop_rules": {
+    "false_certificates": 0,
+    "strict_certificate_slack": true,
+    "full_vocabulary_required": true,
+    "do_not_cross_unsupported_suffix_operation": true,
+    "do_not_expand_codebook_without_flat_gain": true
+  }
+}
+

@@ -1,0 +1,8 @@
+{
+  "certificate_claim": false,
+  "measurement_availability": "unavailable_without_native_summary",
+  "note": "This run is retained for provenance only.",
+  "run_id": "final_down_smoke_progressive_apca_20260730",
+  "schema": "rankbounds-token-certification-layout-summary-v1",
+  "status": "superseded"
+}
