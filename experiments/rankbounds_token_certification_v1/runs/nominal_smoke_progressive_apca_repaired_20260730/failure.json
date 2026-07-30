@@ -1,0 +1,17 @@
+{
+  "schema": "rankbounds-token-certification-execution-failure-v1",
+  "status": "failed_low_memory",
+  "evidence_grade": null,
+  "certificate_claim": false,
+  "failure_type": "numpy_array_memory_error",
+  "requested_allocation_bytes": 67108864,
+  "requested_shape": [
+    4096,
+    2048
+  ],
+  "requested_dtype": "float64",
+  "first_failing_operation": "full-vocabulary pairwise row norm inside a nominal-only diagnostic",
+  "concurrent_activity": "authenticated resumable Corpus128 target capture",
+  "scientific_interpretation": "no result; missing evidence is unavailable, not zero",
+  "remediation": "remove unnecessary vocabulary certificate construction from nominal_final_down_vjp and retry with a new immutable run ID"
+}

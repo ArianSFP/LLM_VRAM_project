@@ -1,0 +1,21 @@
+{
+  "schema": "rankbounds_token_certification_environment_v1",
+  "captured_utc": "2026-07-30T12:47:10.5686942Z",
+  "cpu": "AMD Ryzen 5 2600 Six-Core Processor",
+  "logical_processors": 12,
+  "ram_bytes": 34300231680,
+  "available_ram_bytes_at_capture": 27597377536,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3060",
+    "memory_mib": 12288,
+    "driver_version": "560.94"
+  },
+  "os": "Microsoft Windows NT 10.0.26200.0",
+  "timezone": "GMT Standard Time",
+  "timing_label": "low_memory_nvme_experiment_timing",
+  "physical_nvme_bytes_measured": false,
+  "notes": [
+    "Process transfer counters and logical file bytes are not asserted to be physical NVMe traffic.",
+    "This experiment is a low-memory scientific screening run, not a production throughput benchmark."
+  ]
+}

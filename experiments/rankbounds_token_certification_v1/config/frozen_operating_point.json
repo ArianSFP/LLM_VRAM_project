@@ -1,0 +1,80 @@
+{
+  "schema": "rankbounds-token-certification-frozen-operating-point-v1",
+  "frozen_at_utc": "2026-07-30T13:58:31.4512038Z",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "selection_status": "frozen_screening_configuration",
+  "selection_sequences": {
+    "training": [
+      "technical_train_01"
+    ],
+    "validation": [
+      "math_val_01"
+    ],
+    "test": []
+  },
+  "selection_evidence": [
+    {
+      "path": "runs/empirical_shadow_math_val_ranks0_32_apca_f16_20260730/candidate_agreement.csv",
+      "sha256": "bd986937c17a0d1be7e4b054357f2caca80994417572d87292206fb64a737839",
+      "resolved_config_path": "runs/empirical_shadow_math_val_ranks0_32_apca_f16_20260730/resolved_config.json",
+      "resolved_config_sha256": "9817a5c3ad85f2953ffef121fed4b10d669e3fd0a6554a989cdcc5a968ab54d0",
+      "basis_training_path": "runs/empirical_shadow_math_val_ranks0_32_apca_f16_20260730/basis_training.json",
+      "basis_training_sha256": "072a327a35195297bd39f5619a0342f94426ef568920e81c15f1033f8dc72d01",
+      "basis_sha256": "9cd948f9db9e5f2f8e67c7b2341365ab9def51b1de062c10019b4b149cb3a39c",
+      "training_trace_manifest_sha256": "199d6023ee31de6819a0c443dfb0e6bfffc5d56380f777a5dbd0e8bebb63dec4",
+      "evaluation_trace_manifest_sha256": "947a772cf0573670369620f1ad2c2117b0c477b2b85fcf463f5d9eadab62a469",
+      "training_level0_validation_sha256": "b098deac6cd2dc30741fea06a101e08015390a731e3819b180c4c7af93356a5e",
+      "evaluation_level0_validation_sha256": "c920f22faf82dd0ad01784b3296378a98e2f95651ef581a0095cf2aa40362715",
+      "evidence_grade": "empirical_shadow_agreement",
+      "certificate_claim": false
+    },
+    {
+      "path": "runs/nominal_math_val_ranks0_32_apca_f16_20260730/nominal_vjp_oracle.csv",
+      "sha256": "590be3c73850bc99a7c45996df1b06515b3a0d5f9ad894eb0592491347731381",
+      "resolved_config_path": "runs/nominal_math_val_ranks0_32_apca_f16_20260730/resolved_config.json",
+      "resolved_config_sha256": "53cd284b6a2e3b48258eaf1a5768e6d3cbdc1038e7e4ca25017123fe09174eb7",
+      "basis_training_path": "runs/nominal_math_val_ranks0_32_apca_f16_20260730/basis_training.json",
+      "basis_training_sha256": "072a327a35195297bd39f5619a0342f94426ef568920e81c15f1033f8dc72d01",
+      "basis_sha256": "9cd948f9db9e5f2f8e67c7b2341365ab9def51b1de062c10019b4b149cb3a39c",
+      "training_trace_manifest_sha256": "199d6023ee31de6819a0c443dfb0e6bfffc5d56380f777a5dbd0e8bebb63dec4",
+      "evaluation_trace_manifest_sha256": "947a772cf0573670369620f1ad2c2117b0c477b2b85fcf463f5d9eadab62a469",
+      "training_level0_validation_sha256": "b098deac6cd2dc30741fea06a101e08015390a731e3819b180c4c7af93356a5e",
+      "evaluation_level0_validation_sha256": "c920f22faf82dd0ad01784b3296378a98e2f95651ef581a0095cf2aa40362715",
+      "evidence_grade": "nominal_vjp_oracle",
+      "certificate_claim": false
+    }
+  ],
+  "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+  "suffix_depth": 1,
+  "approximation_scope": "final_selected_expert_down_only",
+  "codec": "high2_centered",
+  "basis_method": "activation_pca",
+  "basis_training_split": "all_main_corpus_training_sequences_only",
+  "rank_schedule": [
+    0,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "coefficient_precision_bits": 16,
+  "coefficient_precision_kind": "int16_row_scaled",
+  "competitor_k": 32,
+  "target_dtype": "authoritative_q8_backend_f32_output",
+  "test_policy": "configuration immutable before any test-result analysis",
+  "rigorous_whole_token_execution_enabled": false,
+  "rigorous_blocker": "routed aggregation/residual-add ordering lacks an analytical Grade-C contract; the first known unsupported final-head operation is pinned F32 RMSNorm, followed by uncertain normalized-state dynamic-Q8 output-head composition",
+  "stop_rule_decision": "retain Level-A held-out agreement and Level-B nominal diagnostics; do not expand to a codebook or deeper suffix",
+  "selection_notes": [
+    "The single-sequence validation screen had 4/4 correct shadow candidates at ranks 0 through 32.",
+    "No validation token cleared both examined nominal competitor bounds through rank 32.",
+    "Activation PCA is the only basis with a genuine held-out run at freeze time; this file does not claim it won a complete basis comparison.",
+    "The selected 16-bit coefficient codec is signed int16 with a per-output-row float32 scale; it is not IEEE float16.",
+    "A true IEEE-float16 coefficient operating point was not implemented or evaluated before this freeze.",
+    "The historical selection CSV trace_sha field binds tensors.bin only; the explicit trace-manifest and Level-0 hashes above bind tensors, full logits, labels, and validation records.",
+    "The exact-target oracle is not a deployable candidate and was not used to choose an action.",
+    "No test token or test label was read by an analysis or selector before this freeze."
+  ]
+}

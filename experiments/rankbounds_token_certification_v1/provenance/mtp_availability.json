@@ -1,0 +1,10 @@
+{
+  "schema": "rankbounds-token-certification-mtp-availability-v1",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "inspection_method": "read-only GGUF v3 index parse; tensor and metadata names searched case-insensitively for nextn, mtp, and shared_head",
+  "model_tensor_count_matching": 0,
+  "model_metadata_key_count_matching": 0,
+  "native_contextualised_depth1_mtp_available": false,
+  "decision": "MTP candidate source omitted rather than reconstructed or simulated",
+  "certificate_claim": false
+}

@@ -1,0 +1,329 @@
+{
+  "data_availability": "partial_or_complete_measurements",
+  "primary_metrics": {
+    "candidate_agreement_by_rank": {
+      "aggregation": "none",
+      "rows": [
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "0",
+          "split": "validation",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "16",
+          "split": "validation",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "2",
+          "split": "validation",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "32",
+          "split": "validation",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "4",
+          "split": "validation",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "64",
+          "split": "validation",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "8",
+          "split": "validation",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "exact_target_oracle_control",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "0",
+          "split": "validation",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "0",
+          "split": "test",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "16",
+          "split": "test",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "2",
+          "split": "test",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "32",
+          "split": "test",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "4",
+          "split": "test",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "64",
+          "split": "test",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "q8fp2_progressive_rank_dequantized_q8_real_head_shadow",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "8",
+          "split": "test",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        },
+        {
+          "candidate_correct_count": "32",
+          "candidate_source": "exact_target_oracle_control",
+          "evidence_grade": "empirical_shadow_agreement",
+          "rank": "0",
+          "split": "test",
+          "tokens_evaluated": "32",
+          "top_token_agreement": "1"
+        }
+      ],
+      "status": "available_as_reported_rows"
+    },
+    "certificate_slack": {
+      "reason": "source table has no measurement rows",
+      "status": "unavailable"
+    },
+    "cpu_repair_relay": {
+      "reason": "source table has no measurement rows",
+      "status": "unavailable"
+    },
+    "empirical_backend_certification_by_rank": {
+      "reason": "source table has no measurement rows",
+      "status": "unavailable"
+    },
+    "false_certificate_count": {
+      "reason": "requires exactly one passing run-scope false_token_certificate audit row",
+      "status": "unavailable"
+    },
+    "first_certification_rank": {
+      "reason": "source table has no measurement rows",
+      "status": "unavailable"
+    },
+    "rigorous_certification_by_rank": {
+      "reason": "source table has no measurement rows",
+      "status": "unavailable"
+    }
+  },
+  "run_id": "20260730T124800Z_token_certification_pilot",
+  "schema_version": "token-certification-reporting-v1",
+  "status": "measurements_present",
+  "table_inventory": {
+    "approximation_scope_results": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "backend_equivalence": {
+      "row_count": 101,
+      "status": "available"
+    },
+    "basis_comparison": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "bound_tightness": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "candidate_agreement": {
+      "row_count": 16,
+      "status": "available"
+    },
+    "certificate_slack": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "coefficient_precision": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "conditional_certification": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "confidence_intervals": {
+      "row_count": 142,
+      "status": "available"
+    },
+    "cpu_repair_relay": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "domain_generalisation": {
+      "row_count": 56,
+      "status": "available"
+    },
+    "error_budget": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "exact_margin_distribution": {
+      "row_count": 14,
+      "status": "available"
+    },
+    "exact_repair_actions": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "failure_reproductions": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "first_certification_rank": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "hard_layers": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "hard_routes": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "hard_tokens": {
+      "row_count": 56,
+      "status": "available"
+    },
+    "margin_deciles": {
+      "row_count": 280,
+      "status": "available"
+    },
+    "memory_footprint": {
+      "row_count": 16,
+      "status": "available"
+    },
+    "nominal_oracle_vs_rigorous": {
+      "row_count": 448,
+      "status": "available"
+    },
+    "nvme_io": {
+      "row_count": 16,
+      "status": "available"
+    },
+    "oracle_action_regret": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "rank_gain_per_byte": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "resource_usage": {
+      "row_count": 16,
+      "status": "available"
+    },
+    "router_certification": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "shadow_margin_distribution": {
+      "row_count": 14,
+      "status": "available"
+    },
+    "soundness_audit": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "speculative_depth": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "suffix_depth_results": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "token_certification_by_rank": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "trace_coverage": {
+      "row_count": 128,
+      "status": "available"
+    },
+    "unconditional_certification": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "vocabulary_competitors": {
+      "row_count": 0,
+      "status": "unavailable"
+    },
+    "vocabulary_tail": {
+      "row_count": 0,
+      "status": "unavailable"
+    }
+  },
+  "warning": "No absent measurement is converted to zero. Reported-row arrays are not pooled across configurations."
+}

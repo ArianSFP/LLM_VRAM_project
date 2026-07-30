@@ -1,0 +1,60 @@
+# All experiment-local generated or model-derived data stays here and is ignored.
+artifacts/**
+traces/**
+runs/**
+tmp/**
+build/**
+.venv/**
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.pyd
+*.dll
+*.exe
+*.obj
+*.lib
+*.bin
+*.npy
+*.npz
+*.gguf
+*.safetensors
+*.trace
+*.tmp.*
+
+# Keep directory anchors and small, reviewable summaries.
+!artifacts/.gitkeep
+!traces/.gitkeep
+!runs/.gitkeep
+!tmp/.gitkeep
+!build/.gitkeep
+!runs/**/summary.json
+!runs/**/resolved_config.json
+!runs/**/provenance.json
+!runs/**/STATUS.md
+!runs/**/REPORT.md
+!runs/**/tables/*.csv
+!runs/**/failures/*.json
+
+# Publish all reviewable research results while retaining the deliberate
+# exclusion of raw tensor/logit binaries, NumPy payloads, builds, and temp data.
+!artifacts/**/
+!artifacts/**/*.json
+!artifacts/**/*.csv
+!artifacts/**/*.md
+!artifacts/**/*.svg
+!runs/**/
+!runs/**/*.json
+!runs/**/*.csv
+!runs/**/*.md
+!runs/**/*.svg
+!runs/**/*.log
+!traces/**/
+!traces/**/*.json
+!traces/**/*.jsonl
+!traces/**/*.csv
+
+# Raw experiment evidence is useful for independent efficacy assessment and is
+# published through Git LFS. The authoritative GGUF remains excluded.
+!traces/**/*.bin
+!traces/**/*.f32
+!runs/**/*.npy

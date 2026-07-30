@@ -1,0 +1,26 @@
+{
+  "native_root_artifacts_before_layout_metadata": {
+    "basis_training.json": {
+      "bytes": 959981,
+      "sha256": "dc36c048c31ab90e019ad706f882c08b0a975796974cd3a9a550578f927fe32c"
+    },
+    "blocked_records.csv": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "nominal_run_attestation.json": {
+      "bytes": 14743,
+      "sha256": "9ddd7e14ca79e378e81527bd17e3f5fd1ec4ffc4e0bb4ddffadf1aa5ea473fb5"
+    },
+    "nominal_run_attestation.precommit.json": {
+      "bytes": 12997,
+      "sha256": "10d106f2bc1f5e93a52b465fb2f9b18957bc25cb828457e212371e92a487be88"
+    },
+    "nominal_vjp_oracle.csv": {
+      "bytes": 311351,
+      "sha256": "ca2a5002b935f1972ffb095f3e54dd25f84750c87ad9916756d2f1d3b95de483"
+    }
+  },
+  "run_id": "nominal_validation_top2_corrected_ranks0_64_20260730",
+  "schema": "rankbounds-token-certification-layout-provenance-v1"
+}

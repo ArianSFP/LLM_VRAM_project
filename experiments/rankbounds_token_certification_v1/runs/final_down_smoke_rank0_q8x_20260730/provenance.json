@@ -1,0 +1,38 @@
+{
+  "native_root_artifacts_before_layout_metadata": {
+    "SUPERSEDED.md": {
+      "bytes": 760,
+      "sha256": "e597f6c6cfab446aaaa2a5042e6cbc8b8604a8c5f6c80352ad0f0d9136844abd"
+    },
+    "basis_training.json": {
+      "bytes": 4936,
+      "sha256": "701d4fd4c492ddb2f9fd7237a4412d3d01f0b614b2727636b0b644644ef45b35"
+    },
+    "failure_reproductions.csv": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "soundness_audit.csv": {
+      "bytes": 1219,
+      "sha256": "829c29b737c0ae218185eb1fdcdf55d7af2ed4e72b702e416de1114d0229c820"
+    },
+    "stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "token_certification_by_rank.csv": {
+      "bytes": 1219,
+      "sha256": "829c29b737c0ae218185eb1fdcdf55d7af2ed4e72b702e416de1114d0229c820"
+    },
+    "unembedding_row_norms.f64.npy": {
+      "bytes": 1986688,
+      "sha256": "a550af09150f29145fd14f424037b6cf6211b6fe9595ba93d8cd50fd57131b54"
+    }
+  },
+  "run_id": "final_down_smoke_rank0_q8x_20260730",
+  "schema": "rankbounds-token-certification-layout-provenance-v1"
+}

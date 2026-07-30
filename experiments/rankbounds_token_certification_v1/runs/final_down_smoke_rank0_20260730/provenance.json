@@ -1,0 +1,18 @@
+{
+  "native_root_artifacts_before_layout_metadata": {
+    "FAILED_ATTEMPT.md": {
+      "bytes": 794,
+      "sha256": "038e4419e4ad8d70c592158e745e2bb6f8f0c4a3598de599de37983deeb0469e"
+    },
+    "basis_training.json": {
+      "bytes": 4936,
+      "sha256": "701d4fd4c492ddb2f9fd7237a4412d3d01f0b614b2727636b0b644644ef45b35"
+    },
+    "unembedding_row_norms.f64.npy": {
+      "bytes": 1986688,
+      "sha256": "f3369012eaedcedeac4dbeaa56ab409944b3984c988b6aa2ffe8f124ae1115fd"
+    }
+  },
+  "run_id": "final_down_smoke_rank0_20260730",
+  "schema": "rankbounds-token-certification-layout-provenance-v1"
+}

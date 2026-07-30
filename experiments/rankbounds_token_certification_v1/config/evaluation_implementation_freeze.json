@@ -1,0 +1,298 @@
+{
+  "code_file_count": 54,
+  "code_files": [
+    {
+      "bytes": 16892,
+      "path": "scripts/run_frozen_main_evaluation.ps1",
+      "sha256": "8c3bf640b816ad11569144d9ec5b391440051e73426d46f5a1e2c7eab5d8f874"
+    },
+    {
+      "bytes": 67894,
+      "path": "src/backend_contract.py",
+      "sha256": "6b728712c29ff2ab6bca34460dbdbd5a04ec514a665f29242582e7366b1b501d"
+    },
+    {
+      "bytes": 45467,
+      "path": "src/capture_set_integrity.py",
+      "sha256": "e8f449621061a4d46435e4f3bb09f04b1aead3145cb09907ea3a1f3011555098"
+    },
+    {
+      "bytes": 12076,
+      "path": "src/implementation_freeze.py",
+      "sha256": "d498b7a281cf081c9af5c42f8e28237edd693c4ab3a0a3f90e3174116d48c104"
+    },
+    {
+      "bytes": 167,
+      "path": "src/rankbounds_nvme/__init__.py",
+      "sha256": "9b06c71b6eede3b9dae760a75bde82e1b9945c4469a6a3ddc6a9ee71a208f7f1"
+    },
+    {
+      "bytes": 49,
+      "path": "src/rankbounds_nvme/__main__.py",
+      "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7"
+    },
+    {
+      "bytes": 18482,
+      "path": "src/rankbounds_nvme/accounting.py",
+      "sha256": "cc5abb8eedb4fae28b221c4b9d21452aed2feec344f3e483068fe0cde919e98a"
+    },
+    {
+      "bytes": 15982,
+      "path": "src/rankbounds_nvme/backend_compare.py",
+      "sha256": "614ee77e142fc67cc08d7b44e54aa80c977bb64bc83025213a5dbbcaa3d2b96a"
+    },
+    {
+      "bytes": 43247,
+      "path": "src/rankbounds_nvme/backend_reference.py",
+      "sha256": "61bd691a0a4ebbb86ea2713314527822165ed1e675a9f4927c7f6407710779e2"
+    },
+    {
+      "bytes": 5297,
+      "path": "src/rankbounds_nvme/bases.py",
+      "sha256": "d3ca56b6a5e5c6d788406b853b8849c91118e990e62a0a037ef0314613e2f24d"
+    },
+    {
+      "bytes": 24780,
+      "path": "src/rankbounds_nvme/bounds.py",
+      "sha256": "8f3d6deb1c808c48dbd4d1a293fb5b7d97515fed163b59cc9e8b7879ad7db2ea"
+    },
+    {
+      "bytes": 14211,
+      "path": "src/rankbounds_nvme/cli.py",
+      "sha256": "f9a3d19c6e1325a9f6bf12b2ac97843a6c01d338896887465905f2eb6a6fd855"
+    },
+    {
+      "bytes": 6499,
+      "path": "src/rankbounds_nvme/codecs.py",
+      "sha256": "39d2699badc280aadd865c370de5f4d1a87682ef0e71083e0cd75f4e52b0ef4b"
+    },
+    {
+      "bytes": 5188,
+      "path": "src/rankbounds_nvme/corpus.py",
+      "sha256": "d2d066962f25c971d84773d34bd52109de8f655dbe8f673c3e8dfa12883e5a77"
+    },
+    {
+      "bytes": 21949,
+      "path": "src/rankbounds_nvme/diagnostics.py",
+      "sha256": "d12bfead7322a830a29d8334a7b463142d132fe64d935db20347746d0b2f1d32"
+    },
+    {
+      "bytes": 50040,
+      "path": "src/rankbounds_nvme/down_aggregate_screen.py",
+      "sha256": "78e43ee01d6bbb7dbf66da2ce5e438ddc7c077dfc473ec60a59f225793253a87"
+    },
+    {
+      "bytes": 11612,
+      "path": "src/rankbounds_nvme/evaluation.py",
+      "sha256": "6d32fa552ce4c48711d74e59552e494508ec176ad634360c5cb71d990fc7de7f"
+    },
+    {
+      "bytes": 113206,
+      "path": "src/rankbounds_nvme/final_report_builder.py",
+      "sha256": "6bbceadea8e92ee7611cda511a492831c20396a5f210ba954a1a0c0fc99af05a"
+    },
+    {
+      "bytes": 86437,
+      "path": "src/rankbounds_nvme/finalize_report_tables.py",
+      "sha256": "5b8000b3ecf8fc4d18b04c0df4a2eebb58fdd9a2c9e5eda5319ff0501058433e"
+    },
+    {
+      "bytes": 10345,
+      "path": "src/rankbounds_nvme/full_rank_down_check.py",
+      "sha256": "ebae151c3d6ef8f40492e40952d86a94240b16ba62ba2bd17ee747201dccf80e"
+    },
+    {
+      "bytes": 29671,
+      "path": "src/rankbounds_nvme/gguf.py",
+      "sha256": "3abb76dc25d8a1a94a2baf326691d3df86a3bfe28096dae4ae948b543062325f"
+    },
+    {
+      "bytes": 11698,
+      "path": "src/rankbounds_nvme/graph_semantics.py",
+      "sha256": "623aa41e4a460e67533096c0da6b5040960480898d50bf52fbf86ecde2a11a1a"
+    },
+    {
+      "bytes": 42466,
+      "path": "src/rankbounds_nvme/out_of_core.py",
+      "sha256": "91774aee6321363684b805612ea1e653a1f6e67f9e9aace4c63f7f49477be585"
+    },
+    {
+      "bytes": 131499,
+      "path": "src/rankbounds_nvme/pilot.py",
+      "sha256": "2236abd0af430df9019a2466ccd125547029795f85c72a5a9520d37b5a890512"
+    },
+    {
+      "bytes": 44124,
+      "path": "src/rankbounds_nvme/plotting.py",
+      "sha256": "2fdbc3dac21e35d83d210e2a134154f6881d74f9633dcebc4d1ead8185de61a7"
+    },
+    {
+      "bytes": 80203,
+      "path": "src/rankbounds_nvme/postprocess_screening.py",
+      "sha256": "106ab9a1c07012f88981f3138c1432087e715bf27bc44af2794bbce26f17f001"
+    },
+    {
+      "bytes": 214419,
+      "path": "src/rankbounds_nvme/postprocess_supplemental.py",
+      "sha256": "fe7b97bc994bcc8b47654dee427a5d34b088116a440be411df93f27511047a5e"
+    },
+    {
+      "bytes": 28586,
+      "path": "src/rankbounds_nvme/prepared_bounds.py",
+      "sha256": "3e48e1130cd35c0cae8fdf457dff9174eb0f4e00434b1fc7a7cc0d45a25f409d"
+    },
+    {
+      "bytes": 8795,
+      "path": "src/rankbounds_nvme/provenance.py",
+      "sha256": "0485175e39438958fa5344cb6bcca029c3cc0d99e084a7f8412dd7e48fd66bfd"
+    },
+    {
+      "bytes": 12447,
+      "path": "src/rankbounds_nvme/q8_store.py",
+      "sha256": "83147a47ce980ead1c5d8f574763fdb55b32d27e7a5eacdb1fb71baeb76d02cc"
+    },
+    {
+      "bytes": 19842,
+      "path": "src/rankbounds_nvme/raw_capture.py",
+      "sha256": "0fd3280c0ef9d2066de924a7e18298f195e28564748cdf92cbe53af506697fad"
+    },
+    {
+      "bytes": 7975,
+      "path": "src/rankbounds_nvme/report.py",
+      "sha256": "ceb3e679e00d9f4b8436ee7c65333ab9a4c5f3ed3ac582f207663a1be6129d17"
+    },
+    {
+      "bytes": 18166,
+      "path": "src/rankbounds_nvme/rounding.py",
+      "sha256": "70325d1b643bdee65d13f258ba00a5ed51e26260458397ad7ace4931dc56c14e"
+    },
+    {
+      "bytes": 80801,
+      "path": "src/rankbounds_nvme/screening_plots.py",
+      "sha256": "bd89e7af2d83de4cc8ebc753a8e344385e8877491c9e4c4db89559552b6c2506"
+    },
+    {
+      "bytes": 36902,
+      "path": "src/rankbounds_nvme/statistics.py",
+      "sha256": "03ad22a8212b7325b55621e01dd430a71e8740e69440b1c6e5cf385c4c6bf013"
+    },
+    {
+      "bytes": 32108,
+      "path": "src/rankbounds_nvme/stream_seal_deficit.py",
+      "sha256": "a9b74f307344eae2940f3701d1a164fda671a5ad2134431e2777841c1b0278db"
+    },
+    {
+      "bytes": 18146,
+      "path": "src/rankbounds_nvme/streaming_basis.py",
+      "sha256": "874e49e7649fc2a07cdf3530e9a3b1afd334c6e1e86805a01397b86a286ccf75"
+    },
+    {
+      "bytes": 11677,
+      "path": "src/rankbounds_nvme/study_tables.py",
+      "sha256": "3082b099184fbdc8b79615641e5e9ca20b3c8ad3fdd6b9afddd5155c1033709b"
+    },
+    {
+      "bytes": 27154,
+      "path": "src/rankbounds_nvme/tables.py",
+      "sha256": "b15f726193c6472191842b211d14c170dc90b59aa9c11c06fdf8b393f10f9664"
+    },
+    {
+      "bytes": 4800,
+      "path": "src/rankbounds_nvme/trace_merge.py",
+      "sha256": "408ed94b40a38b0b64b5465a48ce6166bb748caf6cd2f0203bb10cc631afcdf8"
+    },
+    {
+      "bytes": 48511,
+      "path": "src/rankbounds_nvme/trace_v2.py",
+      "sha256": "b39f93c274e30e28e152b56748c759cca7f7d4a37fed0aa7752f0252c99153fe"
+    },
+    {
+      "bytes": 17171,
+      "path": "src/rankbounds_nvme/traces.py",
+      "sha256": "2c29c62404345932224e05a4baf2aa7a227f5eaad6955e2143c33ca02103418b"
+    },
+    {
+      "bytes": 52230,
+      "path": "src/rankbounds_nvme/training.py",
+      "sha256": "b12a564a2807961087d3dcb5565abc53476675c2995b6cb2a30635aec88bd220"
+    },
+    {
+      "bytes": 2976,
+      "path": "src/rankbounds_nvme/verdict.py",
+      "sha256": "debf4119029ace3cc839133846dc671e59d71cac43bb15757e17f62f345d83b3"
+    },
+    {
+      "bytes": 12434,
+      "path": "src/rankbounds_nvme/workflow.py",
+      "sha256": "48423fb37e54508ed5e9d3f8671e5b3aa80ed18ba88aed2a3c706a718f5e509b"
+    },
+    {
+      "bytes": 1095,
+      "path": "src/token_certification/__init__.py",
+      "sha256": "706e7056be01fa0d102410d8f176ead7dc99abc7018fbd4395806d8b95cf94eb"
+    },
+    {
+      "bytes": 48,
+      "path": "src/token_certification/__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "bytes": 13747,
+      "path": "src/token_certification/basis.py",
+      "sha256": "5fa9e4cabd9350db0813b1507d08cbcf39818fb59cb19e7d86c2dd118e67103f"
+    },
+    {
+      "bytes": 35421,
+      "path": "src/token_certification/cli.py",
+      "sha256": "d4bbb425c4a711a1ea1575567819e825f3e1566be4fd1d095bcb213d449fdbe0"
+    },
+    {
+      "bytes": 45460,
+      "path": "src/token_certification/final_down.py",
+      "sha256": "58e014867f45c4193f7dbffeb5d05c65c6b6e62f0b7c2877d9d45cfe9f70e5ae"
+    },
+    {
+      "bytes": 22567,
+      "path": "src/token_certification/intervals.py",
+      "sha256": "b1e7c7ddd38735f789e036ab50bd4eab5cf450483a4aa7242a14539f08f279d7"
+    },
+    {
+      "bytes": 11181,
+      "path": "src/token_certification/model_io.py",
+      "sha256": "03eb036730ae56f72d02a57680c7f1c208ec077d6bfd096a472cd8334d4c0276"
+    },
+    {
+      "bytes": 3718,
+      "path": "src/token_certification/projection_backend.py",
+      "sha256": "274ac45e7bbdebf7c8e10fea2d089d47fd7bd67afaa2cba3aa551e70d7e5e9b5"
+    },
+    {
+      "bytes": 16741,
+      "path": "src/token_certification/traces.py",
+      "sha256": "d64306e24abb9051e703e8d389c44d12fbf36ac2b217820dc5b88a294e3987ad"
+    }
+  ],
+  "code_total_bytes": 1714599,
+  "code_tree_sha256": "cb3369a7aa4c6a87605dc9e4e0d565e4a1a5d6b3347fa79fb66d98d4ebe29e37",
+  "created_utc": "2026-07-30T14:50:18.389775+00:00",
+  "numpy": {
+    "file_count": 923,
+    "hash_contract": "SHA-256 over sorted relative_path NUL bytes NUL file_sha256 LF; __pycache__, .pyc and .pyo excluded",
+    "init_sha256": "a6958cb364663b7acce81ccfd58eeb65a2b34d5376157f924777b97211a73be4",
+    "package_root": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Lib\\site-packages\\numpy",
+    "total_bytes": 20429552,
+    "tree_sha256": "26730282169ce1a70f263004cce90fbe7c0cbecfc47ad8251de8b5f804bfb1c5",
+    "version": "2.5.1"
+  },
+  "python": {
+    "cache_tag": "cpython-312",
+    "executable": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+    "executable_bytes": 262144,
+    "executable_sha256": "5912d0884b23c0343983a864c6064242391e2265536f50b88624857e353882c9",
+    "implementation": "CPython",
+    "version": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "schema": "rankbounds-token-certification-implementation-freeze-v1",
+  "test_result_analysis_contract": "created before any test tensor/logit decoding; verify before and after evaluation; any code, Python, or NumPy identity change invalidates the frozen run",
+  "work_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1"
+}

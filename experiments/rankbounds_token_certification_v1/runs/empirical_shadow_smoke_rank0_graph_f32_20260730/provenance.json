@@ -1,0 +1,18 @@
+{
+  "native_root_artifacts_before_layout_metadata": {
+    "basis_training.json": {
+      "bytes": 4934,
+      "sha256": "1d0dea033f3d817c5c19769002d78f9ef73eee87289ac61c4830ed813b5829b2"
+    },
+    "blocked_records.csv": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "candidate_agreement.csv": {
+      "bytes": 1242,
+      "sha256": "c65cb6a6af96003fc7631d9022c7e24e63a6bf1a00472fcd735f1a96e8b73d32"
+    }
+  },
+  "run_id": "empirical_shadow_smoke_rank0_graph_f32_20260730",
+  "schema": "rankbounds-token-certification-layout-provenance-v1"
+}

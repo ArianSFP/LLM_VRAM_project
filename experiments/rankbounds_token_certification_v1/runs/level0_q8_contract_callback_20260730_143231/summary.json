@@ -1,0 +1,8 @@
+{
+  "certificate_claim": false,
+  "measurement_availability": "unavailable_without_native_summary",
+  "note": "See native stage files; missing metrics remain unavailable.",
+  "run_id": "level0_q8_contract_callback_20260730_143231",
+  "schema": "rankbounds-token-certification-layout-summary-v1",
+  "status": "native_stage_artifacts_present"
+}

@@ -1,0 +1,219 @@
+{
+  "coverage": [
+    {
+      "arrays_missing": [
+        "exact_residual_stream_input",
+        "exact_residual_stream_output",
+        "exact_router_logits",
+        "exact_final_residual_state",
+        "exact_final_normalised_state",
+        "shadow_logits_by_rank",
+        "shadow_router_selections_by_rank",
+        "rank_coefficients"
+      ],
+      "arrays_present": [
+        "aggregate_reference",
+        "down_reference",
+        "final_logits",
+        "gate_reference",
+        "routing_weights",
+        "selected_experts",
+        "up_reference",
+        "x_down",
+        "x_gu"
+      ],
+      "backend": {
+        "cpu_description": "AMD Ryzen 5 2600 Six-Core Processor            ",
+        "cpu_name": "CPU",
+        "cpu_only": true,
+        "flash_attention": "disabled",
+        "gpu_backend": null,
+        "n_gpu_layers": 0,
+        "offload_kqv": false,
+        "op_offload": false
+      },
+      "committed_tokens": 2,
+      "execution": {
+        "free_generation": false,
+        "n_batch": 1,
+        "n_ctx": 256,
+        "n_ubatch": 1,
+        "teacher_forced": true,
+        "threads": 6,
+        "warmup": false
+      },
+      "manifest": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\traces\\stage_c_calibration_prose_train_01_2tok\\manifest.json",
+      "manifest_sha256": "3bf02787785f2ca4013e6afc65368b0231bca9954da7bceb2aad2d04ae40bf78",
+      "prompt_domain": "natural_prose",
+      "sequence_id": "prose_train_01",
+      "split": "training"
+    },
+    {
+      "arrays_missing": [
+        "exact_residual_stream_input",
+        "exact_residual_stream_output",
+        "exact_router_logits",
+        "exact_final_residual_state",
+        "exact_final_normalised_state",
+        "shadow_logits_by_rank",
+        "shadow_router_selections_by_rank",
+        "rank_coefficients"
+      ],
+      "arrays_present": [
+        "aggregate_reference",
+        "down_reference",
+        "final_logits",
+        "gate_reference",
+        "routing_weights",
+        "selected_experts",
+        "up_reference",
+        "x_down",
+        "x_gu"
+      ],
+      "backend": {
+        "cpu_description": "AMD Ryzen 5 2600 Six-Core Processor            ",
+        "cpu_name": "CPU",
+        "cpu_only": true,
+        "flash_attention": "disabled",
+        "gpu_backend": null,
+        "n_gpu_layers": 0,
+        "offload_kqv": false,
+        "op_offload": false
+      },
+      "committed_tokens": 2,
+      "execution": {
+        "free_generation": false,
+        "n_batch": 1,
+        "n_ctx": 256,
+        "n_ubatch": 1,
+        "teacher_forced": true,
+        "threads": 6,
+        "warmup": false
+      },
+      "manifest": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\traces\\stage_c_calibration_structured_val_01_2tok\\manifest.json",
+      "manifest_sha256": "894f94e89f184541023d5f09773d0392e203cbc4f4a03263011e20dab9361da6",
+      "prompt_domain": "structured_data",
+      "sequence_id": "structured_val_01",
+      "split": "validation"
+    }
+  ],
+  "evidence_grade": "empirical_capture_backend_certificate",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "notes": [
+    "This artifact validates exact target logits and margins only.",
+    "It makes no shadow-agreement, nominal-oracle, or rigorous-certificate claim.",
+    "Four positions and two sequences are insufficient for efficacy inference."
+  ],
+  "schema": "rankbounds_existing_calibration_exact_margin_v1",
+  "sequences": 2,
+  "status": "level0_trace_validation_complete",
+  "target_tie_breaking": "lowest_token_id_among_exact_float32_maxima",
+  "token_records": [
+    {
+      "absolute_position": 30,
+      "exact_input_token_id": 23705,
+      "exact_target_token_id": 557,
+      "logits_sha256": "301e622d11519b87efb8d42fbcfc04024d8eb06833b5e5d7600e68aac111049a",
+      "prompt_domain": "natural_prose",
+      "sequence_id": "prose_train_01",
+      "split": "training",
+      "target_tie_breaking": "lowest_token_id_among_exact_float32_maxima",
+      "target_tie_count": 1,
+      "token_position": 0,
+      "top1_logit": 18.88107681274414,
+      "top1_top2_margin": 0.1846027374267578,
+      "top2_token_id": 998,
+      "top_k_margins": {
+        "128": 9.733510971069336,
+        "16": 6.053736686706543,
+        "2": 0.1846027374267578,
+        "32": 7.5496978759765625,
+        "4": 0.7665157318115234,
+        "64": 8.56998062133789,
+        "8": 2.3984298706054688
+      },
+      "trace_manifest_sha256": "3bf02787785f2ca4013e6afc65368b0231bca9954da7bceb2aad2d04ae40bf78"
+    },
+    {
+      "absolute_position": 31,
+      "exact_input_token_id": 557,
+      "exact_target_token_id": 264,
+      "logits_sha256": "40b624dcfac8bca4e35c304a0a73d428b12cdd932643d5dc8b67324fa2dbe2c5",
+      "prompt_domain": "natural_prose",
+      "sequence_id": "prose_train_01",
+      "split": "training",
+      "target_tie_breaking": "lowest_token_id_among_exact_float32_maxima",
+      "target_tie_count": 1,
+      "token_position": 1,
+      "top1_logit": 18.961788177490234,
+      "top1_top2_margin": 3.0710506439208984,
+      "top2_token_id": 449,
+      "top_k_margins": {
+        "128": 10.467771530151367,
+        "16": 8.076787948608398,
+        "2": 3.0710506439208984,
+        "32": 8.766738891601562,
+        "4": 5.880887985229492,
+        "64": 9.648457527160645,
+        "8": 7.139935493469238
+      },
+      "trace_manifest_sha256": "3bf02787785f2ca4013e6afc65368b0231bca9954da7bceb2aad2d04ae40bf78"
+    },
+    {
+      "absolute_position": 42,
+      "exact_input_token_id": 760,
+      "exact_target_token_id": 2614,
+      "logits_sha256": "698aa466d51212ee656ebe4d69085b2e08b0c234a0e1e9cf828f60a23ade9c18",
+      "prompt_domain": "structured_data",
+      "sequence_id": "structured_val_01",
+      "split": "validation",
+      "target_tie_breaking": "lowest_token_id_among_exact_float32_maxima",
+      "target_tie_count": 1,
+      "token_position": 0,
+      "top1_logit": 15.344239234924316,
+      "top1_top2_margin": 0.27555179595947266,
+      "top2_token_id": 3150,
+      "top_k_margins": {
+        "128": 4.9440507888793945,
+        "16": 2.4240894317626953,
+        "2": 0.27555179595947266,
+        "32": 3.181370735168457,
+        "4": 1.413130760192871,
+        "64": 4.0935468673706055,
+        "8": 1.6742095947265625
+      },
+      "trace_manifest_sha256": "894f94e89f184541023d5f09773d0392e203cbc4f4a03263011e20dab9361da6"
+    },
+    {
+      "absolute_position": 43,
+      "exact_input_token_id": 1558,
+      "exact_target_token_id": 682,
+      "logits_sha256": "8f69899a19dbfc7ec5b048a609e16d1e69a2598d3b86ea5d0a36907d3469cefa",
+      "prompt_domain": "structured_data",
+      "sequence_id": "structured_val_01",
+      "split": "validation",
+      "target_tie_breaking": "lowest_token_id_among_exact_float32_maxima",
+      "target_tie_count": 1,
+      "token_position": 1,
+      "top1_logit": 17.99356460571289,
+      "top1_top2_margin": 0.8386001586914062,
+      "top2_token_id": 369,
+      "top_k_margins": {
+        "128": 6.735285758972168,
+        "16": 3.9130706787109375,
+        "2": 0.8386001586914062,
+        "32": 4.761423110961914,
+        "4": 1.5443248748779297,
+        "64": 5.576276779174805,
+        "8": 2.5723705291748047
+      },
+      "trace_manifest_sha256": "894f94e89f184541023d5f09773d0392e203cbc4f4a03263011e20dab9361da6"
+    }
+  ],
+  "tokens": 4,
+  "train_validation_test_sequence_counts": {
+    "test": 0,
+    "training": 1,
+    "validation": 1
+  }
+}

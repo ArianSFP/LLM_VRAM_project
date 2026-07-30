@@ -1,0 +1,1 @@
+run_id,model_sha256,trace_sha256,split,evidence_grade,candidate_source,suffix_depth,approximation_scope,codec,basis,rank,coefficient_precision,competitor_k,target_dtype,sequence_id,token_position,candidate_token_id,competitor_token_id,shadow_rank,shadow_margin,pairwise_bound,lower_bounded_margin,treated_tightly,eliminated,worst_competitor

@@ -1,0 +1,13 @@
+{
+  "agreement_rate": 1.0,
+  "blocked_tokens": 0,
+  "candidate_correct": 24,
+  "certificate_claim": false,
+  "evidence_grade": "empirical_shadow_agreement",
+  "finished_utc": "2026-07-30T13:45:32.575374+00:00",
+  "records": 24,
+  "run_id": "empirical_shadow_math_val_ranks0_32_apca_f16_20260730",
+  "sequences": 1,
+  "status": "complete",
+  "tokens": 4
+}

@@ -1,0 +1,8 @@
+{
+  "certificate_claim": false,
+  "measurement_availability": "unavailable_without_native_summary",
+  "note": "This run produced no accepted measurement result.",
+  "run_id": "final_down_smoke_rank0_20260730",
+  "schema": "rankbounds-token-certification-layout-summary-v1",
+  "status": "failed"
+}

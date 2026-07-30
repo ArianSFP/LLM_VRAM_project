@@ -1,0 +1,14 @@
+{
+  "native_root_artifacts_before_layout_metadata": {
+    "stderr.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "run_id": "level0_q8_contract_callback_20260730_143231",
+  "schema": "rankbounds-token-certification-layout-provenance-v1"
+}

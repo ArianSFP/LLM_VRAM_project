@@ -1,0 +1,11 @@
+{
+  "deterministic": true,
+  "evidence_grade": "empirical_capture_backend_certificate",
+  "expected_model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "final_layer": 39,
+  "model_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "row_chunk_size": 128,
+  "run_id": "20260730T144000Z_backend_shared_q8_contract_v2",
+  "trace_manifest": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\traces\\v2_stage_c_calibration_2seq_4tok\\manifest.json",
+  "trace_manifest_sha256": "347800abc318a27558a191fed2f4e6f967ee9a67d86312dce575238a4b8bdeed"
+}

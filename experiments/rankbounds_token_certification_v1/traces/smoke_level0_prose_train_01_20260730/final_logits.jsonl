@@ -1,0 +1,1 @@
+{"sample_id":"level0-prose_train_01-offset0","sequence_id":"prose_train_01","token_position":0,"absolute_position":39,"token_id":2838,"dtype":"F32","shape":[248320],"byte_strides":[4],"payload_file":"final_logits.f32","payload_offset":0,"payload_length":993280,"payload_sha256":"e4a78304c18e5fd64a324486b8659b93b6eee6b045e3ef58c77a7e8d0de0650a"}

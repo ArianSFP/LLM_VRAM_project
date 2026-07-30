@@ -1,0 +1,121 @@
+{
+    "schema":  "rankbounds-token-certification-frozen-selection-link-v1",
+    "run_id":  "frozen_main_empirical_test_20260730",
+    "split":  "test",
+    "mode":  "empirical",
+    "frozen_operating_point_path":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\config\\frozen_operating_point.json",
+    "frozen_operating_point_sha256":  "53b4f2483d42850bf08bc2558bffa0859be9657a311c1de304595399d0de50d1",
+    "capture_set_manifest_path":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\capture_set.json",
+    "capture_set_manifest_sha256":  "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+    "capture_set_integrity_schema":  "rankbounds-token-certification-capture-set-integrity-v1",
+    "authenticated_manifest_chain_sha256":  "57dfcafc68583fcdb1ed6a4d438ebe48cecff23dc3f513d7fff758461403302c",
+    "authenticated_label_files_per_part":  [
+                                               "final_logits.f32",
+                                               "final_logits.jsonl",
+                                               "tensors.bin",
+                                               "tensors.jsonl"
+                                           ],
+    "frozen_selection_evidence_integrity":  {
+                                                "frozen_operating_point_sha256":  "53b4f2483d42850bf08bc2558bffa0859be9657a311c1de304595399d0de50d1",
+                                                "selection_evidence":  [
+                                                                           {
+                                                                               "basis_sha256":  "9cd948f9db9e5f2f8e67c7b2341365ab9def51b1de062c10019b4b149cb3a39c",
+                                                                               "basis_training_sha256":  "072a327a35195297bd39f5619a0342f94426ef568920e81c15f1033f8dc72d01",
+                                                                               "evaluation_level0_validation_sha256":  "c920f22faf82dd0ad01784b3296378a98e2f95651ef581a0095cf2aa40362715",
+                                                                               "evaluation_trace_manifest_sha256":  "947a772cf0573670369620f1ad2c2117b0c477b2b85fcf463f5d9eadab62a469",
+                                                                               "evidence_grade":  "empirical_shadow_agreement",
+                                                                               "resolved_config_sha256":  "9817a5c3ad85f2953ffef121fed4b10d669e3fd0a6554a989cdcc5a968ab54d0",
+                                                                               "result_path":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\runs\\empirical_shadow_math_val_ranks0_32_apca_f16_20260730\\candidate_agreement.csv",
+                                                                               "result_sha256":  "bd986937c17a0d1be7e4b054357f2caca80994417572d87292206fb64a737839",
+                                                                               "selection_csv_ranks":  [
+                                                                                                           0,
+                                                                                                           2,
+                                                                                                           4,
+                                                                                                           8,
+                                                                                                           16,
+                                                                                                           32
+                                                                                                       ],
+                                                                               "selection_csv_sequence_ids":  [
+                                                                                                                  "math_val_01"
+                                                                                                              ],
+                                                                               "selection_csv_trace_identity_kind":  "legacy_tensors_payload_disclosed_not_label_binding",
+                                                                               "training_level0_validation_sha256":  "b098deac6cd2dc30741fea06a101e08015390a731e3819b180c4c7af93356a5e",
+                                                                               "training_trace_manifest_sha256":  "199d6023ee31de6819a0c443dfb0e6bfffc5d56380f777a5dbd0e8bebb63dec4"
+                                                                           },
+                                                                           {
+                                                                               "basis_sha256":  "9cd948f9db9e5f2f8e67c7b2341365ab9def51b1de062c10019b4b149cb3a39c",
+                                                                               "basis_training_sha256":  "072a327a35195297bd39f5619a0342f94426ef568920e81c15f1033f8dc72d01",
+                                                                               "evaluation_level0_validation_sha256":  "c920f22faf82dd0ad01784b3296378a98e2f95651ef581a0095cf2aa40362715",
+                                                                               "evaluation_trace_manifest_sha256":  "947a772cf0573670369620f1ad2c2117b0c477b2b85fcf463f5d9eadab62a469",
+                                                                               "evidence_grade":  "nominal_vjp_oracle",
+                                                                               "resolved_config_sha256":  "53cd284b6a2e3b48258eaf1a5768e6d3cbdc1038e7e4ca25017123fe09174eb7",
+                                                                               "result_path":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\runs\\nominal_math_val_ranks0_32_apca_f16_20260730\\nominal_vjp_oracle.csv",
+                                                                               "result_sha256":  "590be3c73850bc99a7c45996df1b06515b3a0d5f9ad894eb0592491347731381",
+                                                                               "selection_csv_ranks":  [
+                                                                                                           0,
+                                                                                                           2,
+                                                                                                           4,
+                                                                                                           8,
+                                                                                                           16,
+                                                                                                           32
+                                                                                                       ],
+                                                                               "selection_csv_sequence_ids":  [
+                                                                                                                  "math_val_01"
+                                                                                                              ],
+                                                                               "selection_csv_trace_identity_kind":  "legacy_tensors_payload_disclosed_not_label_binding",
+                                                                               "training_level0_validation_sha256":  "b098deac6cd2dc30741fea06a101e08015390a731e3819b180c4c7af93356a5e",
+                                                                               "training_trace_manifest_sha256":  "199d6023ee31de6819a0c443dfb0e6bfffc5d56380f777a5dbd0e8bebb63dec4"
+                                                                           }
+                                                                       ],
+                                                "selection_evidence_count":  2,
+                                                "status":  "pass",
+                                                "test_selection_sequence_count":  0
+                                            },
+    "integrity_revalidated_after_evaluation":  true,
+    "implementation_freeze_path":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\config\\evaluation_implementation_freeze.json",
+    "implementation_freeze_sha256":  "902f5e65a01fb36fd7e3070c83f4cfb6ba4e5dce70d4de5e328b1e5c89d9386c",
+    "evaluation_code_tree_sha256":  "cb3369a7aa4c6a87605dc9e4e0d565e4a1a5d6b3347fa79fb66d98d4ebe29e37",
+    "python_executable_sha256":  "5912d0884b23c0343983a864c6064242391e2265536f50b88624857e353882c9",
+    "numpy_version":  "2.5.1",
+    "numpy_tree_sha256":  "26730282169ce1a70f263004cce90fbe7c0cbecfc47ad8251de8b5f804bfb1c5",
+    "implementation_revalidated_after_evaluation":  true,
+    "basis_training_path":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\runs\\frozen_main_empirical_test_20260730\\basis_training.json",
+    "basis_training_file_sha256":  "dc36c048c31ab90e019ad706f882c08b0a975796974cd3a9a550578f927fe32c",
+    "basis_sha256":  "270c2791e7160af35c9e2102374e8989db8580cc8aed74096efd3e540aa6d143",
+    "basis_training_sequences":  [
+                                     "code_train_01",
+                                     "dialogue_train_01",
+                                     "instruction_train_01",
+                                     "long_context_train_01",
+                                     "math_train_01",
+                                     "prose_train_01",
+                                     "structured_train_01",
+                                     "technical_train_01"
+                                 ],
+    "basis_training_samples":  512,
+    "comparable_validation_basis_records":  [
+                                                {
+                                                    "path":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\runs\\frozen_main_empirical_validation_20260730\\frozen_selection_provenance.json",
+                                                    "sha256":  "8336bd23e92d04effa711433150fc40f8c4ffed17aaa07336508c961cbebc250"
+                                                }
+                                            ],
+    "comparable_validation_basis_record_count":  1,
+    "training_sequence_count":  8,
+    "evaluation_sequence_count":  4,
+    "actual_rank_schedule":  [
+                                 0,
+                                 2,
+                                 4,
+                                 8,
+                                 16,
+                                 32,
+                                 64
+                             ],
+    "actual_competitor_k":  32,
+    "actual_coefficient_precision_bits":  16,
+    "actual_coefficient_precision_kind":  "int16_row_scaled",
+    "actual_basis_method":  "activation_pca",
+    "actual_codec":  "high2_centered",
+    "actual_chunk_rows":  128,
+    "test_configuration_changed":  false
+}

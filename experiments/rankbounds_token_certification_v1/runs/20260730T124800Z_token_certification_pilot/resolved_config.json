@@ -1,0 +1,53 @@
+{
+  "config": {
+    "backend": {
+      "batch": 1,
+      "mlock": false,
+      "mmap": true,
+      "teacher_forced": true,
+      "ubatch": 1,
+      "warmup": false
+    },
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 20260730,
+    "coefficient_precisions": [
+      "float64",
+      "float32",
+      "float16",
+      "int8",
+      "int4"
+    ],
+    "competitor_k": [
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "evidence_grades": [
+      "empirical_shadow_agreement",
+      "nominal_vjp_oracle",
+      "rigorous_suffix_certificate",
+      "empirical_capture_backend_certificate",
+      "production_backend_validated"
+    ],
+    "initial_dataset": "existing genuine 4-position calibration plus planned enriched capture",
+    "model_path": "C:/Users/arian/LLM_VRAM_project/Qwen3.6-35B-A3B-Q8_0.gguf",
+    "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "primary_timing_label": "low_memory_nvme_experiment_timing",
+    "ranks": [
+      0,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "schema": "rankbounds_token_certification_config_v1"
+  },
+  "run_id": "20260730T124800Z_token_certification_pilot",
+  "schema_version": "token-certification-reporting-v1"
+}

@@ -1,0 +1,657 @@
+{
+  "approval_status": "pass",
+  "capture_mode": "compact",
+  "captures": [
+    {
+      "name": "attn_post_norm-0",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-0",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-0",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-0",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-1",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-1",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-1",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-1",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-2",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-2",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-2",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-2",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-3",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-3",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-3",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-3",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-4",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-4",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-4",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-4",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-5",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-5",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-5",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-5",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-6",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-6",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-6",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-6",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-7",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-7",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-7",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-7",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-8",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-8",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-8",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-8",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-9",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-9",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-9",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-9",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-10",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-10",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-10",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-10",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-11",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-11",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-11",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-11",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-12",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-12",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-12",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-12",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-13",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-13",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-13",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-13",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-14",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-14",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-14",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-14",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-15",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-15",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-15",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-15",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-16",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-16",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-16",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-16",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-17",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-17",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-17",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-17",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-18",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-18",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-18",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-18",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-19",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-19",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-19",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-19",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-20",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-20",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-20",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-20",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-21",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-21",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-21",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-21",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-22",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-22",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-22",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-22",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-23",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-23",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-23",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-23",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-24",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-24",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-24",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-24",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-25",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-25",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-25",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-25",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-26",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-26",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-26",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-26",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-27",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-27",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-27",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-27",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-28",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-28",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-28",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-28",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-29",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-29",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-29",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-29",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-30",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-30",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-30",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-30",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-31",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-31",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-31",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-31",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-32",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-32",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-32",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-32",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-33",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-33",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-33",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-33",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-34",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-34",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-34",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-34",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-35",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-35",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-35",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-35",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-36",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-36",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-36",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-36",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-37",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-37",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-37",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-37",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-38",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-38",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-38",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-38",
+      "role": "x_down"
+    },
+    {
+      "name": "attn_post_norm-39",
+      "role": "x_gu"
+    },
+    {
+      "name": "ffn_moe_topk-39",
+      "role": "selected_experts"
+    },
+    {
+      "name": "ffn_moe_weights_norm-39",
+      "role": "routing_weights"
+    },
+    {
+      "name": "ffn_moe_swiglu-39",
+      "role": "x_down"
+    }
+  ],
+  "enumeration_manifest_sha256": "b5bb8ffb1ce3f95e0953a3a1a3f136ba73404a7851443bd446169efd033beac0",
+  "graph_sha256": "2f9ca94133c1908ae7dc738be23d2f2a2875dde7ab8edc8c7cdeb5433185c852",
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-capture-map-v1",
+  "semantics": {
+    "down_reduction_semantics": "F32 per-expert ffn_moe_down outputs are multiplied by the post-normalized routing weights, then summed over all eight selected experts into ffn_moe_out",
+    "gate_up_fusion_semantics": "separate F32 MUL_MAT_ID gate and up outputs from the same attn_post_norm input and exact ffn_moe_topk expert order",
+    "routing_weight_normalization_scaling_point": "top-8 values selected from 256-way F32 softmax, divided by their F32 sum after a 2^-14 lower clamp; no subsequent scale node",
+    "swiglu_materialization_semantics": "F32 ggml_swiglu_split(gate, up) output materialized as ffn_moe_swiglu and used directly as each selected down input; the v2 swiglu_reference array is a byte-identical alias of the single captured x_down payload"
+  }
+}

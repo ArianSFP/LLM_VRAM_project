@@ -1,0 +1,30 @@
+{
+  "certificate_claim": false,
+  "certification_rate": {
+    "reason": "Level 4 was not opened because the preceding whole-token Level 3 contract is blocked. Projection-local Q8 bounds do not cover the pinned final RMSNorm and uncertain-state Q8 output head.",
+    "status": "unavailable"
+  },
+  "evidence_grade": null,
+  "false_certificate_count": {
+    "reason": "the blocked stage issued no certificate decisions",
+    "status": "unavailable"
+  },
+  "preceding_unproved_operations": [
+    "analytical contract for routed per-slot binary32 multiplication and aggregation order",
+    "analytical contract for routed-plus-shared and FFN-plus-residual binary32 additions"
+  ],
+  "first_known_unsupported_final_head_operation": "final RMSNorm binary32 square before double accumulation",
+  "first_unsupported_operation": "preceding final-MoE aggregate/add arithmetic contracts are unproved",
+  "requested_scopes": [
+    "down_only",
+    "gate_only",
+    "up_only",
+    "gate_up_exact_down",
+    "gate_up_down"
+  ],
+  "result_rows": 0,
+  "run_id": "20260730T140000Z_final_moe_blocked",
+  "schema": "rankbounds-token-certification-blocked-stage-summary-v1",
+  "stage": "final-moe",
+  "status": "scientifically_blocked"
+}

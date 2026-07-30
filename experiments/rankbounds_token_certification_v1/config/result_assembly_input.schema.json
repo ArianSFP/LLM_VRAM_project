@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rankbounds-token-certification-result-assembly-input-v1",
+  "title": "Token-certification result assembly input manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "inputs"
+  ],
+  "properties": {
+    "schema": {
+      "const": "token-certification-result-assembly-input-v1"
+    },
+    "inputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "path"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "level0_trace",
+              "backend_equivalence",
+              "grade_a_candidates",
+              "grade_b_nominal",
+              "resource_manifest",
+              "failures",
+              "controlled_soundness"
+            ]
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "coverage_path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "manifest_path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "trace_manifest_paths": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "dataset_manifest_path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "oracle_control": {
+            "type": "boolean",
+            "default": true
+          },
+          "identity": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "run_id": {
+                "type": "string"
+              },
+              "model_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "trace_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "split": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_grade": {
+                "enum": [
+                  "empirical_shadow_agreement",
+                  "nominal_vjp_oracle",
+                  "rigorous_suffix_certificate",
+                  "empirical_capture_backend_certificate",
+                  "production_backend_validated"
+                ]
+              },
+              "candidate_source": {
+                "type": "string",
+                "minLength": 1
+              },
+              "suffix_depth": {
+                "type": [
+                  "integer",
+                  "string"
+                ]
+              },
+              "approximation_scope": {
+                "type": "string",
+                "minLength": 1
+              },
+              "codec": {
+                "type": "string",
+                "minLength": 1
+              },
+              "basis": {
+                "type": "string",
+                "minLength": 1
+              },
+              "rank": {
+                "type": [
+                  "integer",
+                  "string"
+                ]
+              },
+              "coefficient_precision": {
+                "type": [
+                  "integer",
+                  "string"
+                ]
+              },
+              "competitor_k": {
+                "type": [
+                  "integer",
+                  "string"
+                ]
+              },
+              "target_dtype": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-soundness-contract": {
+    "certificate_tables": "never written by this tool",
+    "grade_a_and_b": "diagnostic only",
+    "missing_measurements": "empty cells or header-only tables, never inferred zero",
+    "bootstrap": {
+      "cluster_unit": "whole sequence_id",
+      "replicates": 2000,
+      "seed": 20260730,
+      "few_sequence_label": "screening_level_few_sequences"
+    }
+  }
+}

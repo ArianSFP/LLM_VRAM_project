@@ -1,0 +1,74 @@
+{
+  "best_existing_manifest": {
+    "available_required_fields": [
+      "context_length",
+      "down_outputs",
+      "exact_input_token_id",
+      "full_logits",
+      "gate_output",
+      "prompt_domain",
+      "routed_aggregate",
+      "routing_weights",
+      "selected_experts",
+      "sequence_id",
+      "token_position",
+      "up_output",
+      "x_down",
+      "x_gu"
+    ],
+    "committed_positions": 2,
+    "manifest_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\traces\\stage_c_calibration_prose_train_01_2tok\\manifest.json",
+    "manifest_sha256": "3bf02787785f2ca4013e6afc65368b0231bca9954da7bceb2aad2d04ae40bf78",
+    "missing_required_fields": [
+      "exact_target_token_id",
+      "final_normalised_state",
+      "final_residual_state",
+      "router_logits",
+      "target_tie_breaking_convention"
+    ],
+    "sequence_count": 1
+  },
+  "existing_trace_sufficient_for_main_pilot": false,
+  "inspection_is_read_only": true,
+  "invalid_manifest_count": 0,
+  "main_pilot_requirement": {
+    "committed_positions": 128,
+    "independent_sequences": 16
+  },
+  "manifest_count": 26,
+  "maximum_committed_positions_in_one_existing_trace": 16,
+  "maximum_independent_sequences_in_one_existing_trace": 8,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "no_single_existing_trace_has_full_required_coverage": true,
+  "payload_hash_verification_requested": true,
+  "reported_position_sum_not_deduplicated": 64,
+  "schema": "rankbounds-token-certification-existing-trace-inspection-v1",
+  "scientific_conclusion": "Existing genuine traces are admissible for smoke/correctness checks only; they do not supply one 16-sequence, 128-position trace with the full token-certification array contract.",
+  "trace_roots": [
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\traces"
+  ],
+  "union_available_required_fields": [
+    "context_length",
+    "down_outputs",
+    "exact_input_token_id",
+    "full_logits",
+    "gate_output",
+    "prompt_domain",
+    "routed_aggregate",
+    "routing_weights",
+    "selected_experts",
+    "sequence_id",
+    "token_position",
+    "up_output",
+    "x_down",
+    "x_gu"
+  ],
+  "union_missing_required_fields": [
+    "exact_target_token_id",
+    "final_normalised_state",
+    "final_residual_state",
+    "router_logits",
+    "target_tie_breaking_convention"
+  ],
+  "valid_manifest_count": 26
+}

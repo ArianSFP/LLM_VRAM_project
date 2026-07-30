@@ -1,0 +1,37 @@
+{
+  "schema": "rankbounds-token-certification-final-head-backend-gap-v1",
+  "status": "blocked",
+  "whole_suffix_grade_c_authorized": false,
+  "projection_local_q8_contract_available": true,
+  "preceding_unproved_operations": [
+    "analytical contract for routed per-slot binary32 multiplication and aggregation order",
+    "analytical contract for routed-plus-shared and FFN-plus-residual binary32 additions"
+  ],
+  "first_unsupported_final_head_operation": {
+    "operation": "final RMSNorm binary32 square before double accumulation",
+    "source": "vendor/llama.cpp/ggml/src/ggml-cpu/ops.cpp:3831",
+    "source_expression": "sum += (ggml_float)(x[i00] * x[i00])",
+    "reason": "Existing RMSNorm Lipschitz/interval proofs cover the mathematical map, not this pinned finite-precision ordering."
+  },
+  "subsequent_unsupported_operations": [
+    "serial binary64 sum ordering",
+    "binary64 division by residual width and conversion to binary32 mean",
+    "binary32 mean plus epsilon",
+    "sqrtf and binary32 reciprocal",
+    "binary32 RMSNorm scale multiplication",
+    "binary32 multiplication by F32 output_norm.weight",
+    "dynamic Q8_0 quantization of the uncertain normalized state",
+    "composition of output Q8_0 x Q8_0 dot arithmetic with full-vocabulary pairwise margins"
+  ],
+  "verified_tensor_contract": {
+    "output.weight": {
+      "ggml_type": "Q8_0",
+      "logical_shape_rows_by_input": [248320, 2048]
+    },
+    "output_norm.weight": {
+      "ggml_type": "F32",
+      "logical_shape": [2048]
+    }
+  },
+  "fail_closed_requirement": "Do not label a whole-token certificate rigorous_suffix_certificate until the preceding graph operations and every listed final-head term are analytically enclosed and tested."
+}

@@ -1,0 +1,18 @@
+{
+  "native_root_artifacts_before_layout_metadata": {
+    "basis_training.json": {
+      "bytes": 959826,
+      "sha256": "530457281a1dc1e94d0e2675af1a414177e3a76eb1889f9cf1b83a9ad71ef676"
+    },
+    "failure.json": {
+      "bytes": 730,
+      "sha256": "a7dff9ce7d35ab3f6f50fbffd60ea0d8ebf9f77760ce13dceb963a1f85c91502"
+    },
+    "unembedding_row_norms.f64.npy": {
+      "bytes": 1986688,
+      "sha256": "a550af09150f29145fd14f424037b6cf6211b6fe9595ba93d8cd50fd57131b54"
+    }
+  },
+  "run_id": "nominal_smoke_progressive_apca_repaired_20260730",
+  "schema": "rankbounds-token-certification-layout-provenance-v1"
+}

@@ -1,0 +1,12 @@
+{
+  "all_soundness_passed": true,
+  "authorized_certificates": 0,
+  "evidence_grade": null,
+  "false_certificates": 0,
+  "finished_utc": "2026-07-30T13:24:10.391871+00:00",
+  "genuine_sequences": 1,
+  "genuine_tokens": 1,
+  "records": 1,
+  "run_id": "final_down_smoke_rank0_q8x_20260730",
+  "status": "superseded_graph_centre_leakage"
+}

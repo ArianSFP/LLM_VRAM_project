@@ -1,0 +1,19 @@
+{
+  "analytical_universality_claim": false,
+  "committed_token_ids_match": true,
+  "committed_tokens": 1,
+  "disabled_logits_sha256": "e4a78304c18e5fd64a324486b8659b93b6eee6b045e3ef58c77a7e8d0de0650a",
+  "empirical_backend_discrepancy_envelope": 0.0,
+  "enabled_logits_sha256": "e4a78304c18e5fd64a324486b8659b93b6eee6b045e3ef58c77a7e8d0de0650a",
+  "evidence_grade": "empirical_capture_backend_certificate",
+  "exact_byte_match": true,
+  "exact_match_fraction": 1.0,
+  "false_equivalence_claim": false,
+  "max_abs_difference": 0.0,
+  "max_relative_difference": 0.0,
+  "maximum_ulp": 0,
+  "schema": "rankbounds-token-certification-callback-equivalence-v1",
+  "sequence_id": "prose_train_01",
+  "status": "pass",
+  "values_compared": 248320
+}

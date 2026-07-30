@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680">
+<rect width="100%" height="100%" fill="#f7f4ed"/>
+<text x="42.0" y="48.0" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#16202a">Target-token agreement versus rank</text>
+<text x="42.0" y="78.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#40505f">split: test | evidence: empirical_shadow_agreement | tokens/config=32</text>
+<text x="42.0" y="100.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#40505f">candidate: q8fp2_progressive_rank_dequantized_q8_real_head_shadow | suffix depth: 1 | basis: activation_pca</text>
+<text x="42.0" y="122.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#40505f">rank range: 0–64 | coefficients: int16_row_scaled | target dtype: authoritative_q8_backend_f32_output</text>
+<text x="42.0" y="144.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#40505f">single-configuration filter: 7 rows plotted; 9 unrelated row(s) omitted</text>
+<rect x="105" y="155" width="950" height="425" fill="#ffffff" stroke="#aab5bd"/>
+<line x1="105.0" y1="155" x2="105.0" y2="580" stroke="#e4e9ed"/>
+<line x1="105" y1="155.0" x2="1055" y2="155.0" stroke="#e4e9ed"/>
+<text x="105.0" y="605.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#52616c">-2.56</text>
+<text x="93.0" y="159.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#52616c">1.58</text>
+<line x1="295.0" y1="155" x2="295.0" y2="580" stroke="#e4e9ed"/>
+<line x1="105" y1="240.0" x2="1055" y2="240.0" stroke="#e4e9ed"/>
+<text x="295.0" y="605.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#52616c">11.26</text>
+<text x="93.0" y="244.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#52616c">1.348</text>
+<line x1="485.0" y1="155" x2="485.0" y2="580" stroke="#e4e9ed"/>
+<line x1="105" y1="325.0" x2="1055" y2="325.0" stroke="#e4e9ed"/>
+<text x="485.0" y="605.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#52616c">25.09</text>
+<text x="93.0" y="329.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#52616c">1.116</text>
+<line x1="675.0" y1="155" x2="675.0" y2="580" stroke="#e4e9ed"/>
+<line x1="105" y1="410.0" x2="1055" y2="410.0" stroke="#e4e9ed"/>
+<text x="675.0" y="605.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#52616c">38.91</text>
+<text x="93.0" y="414.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#52616c">0.884</text>
+<line x1="865.0" y1="155" x2="865.0" y2="580" stroke="#e4e9ed"/>
+<line x1="105" y1="495.0" x2="1055" y2="495.0" stroke="#e4e9ed"/>
+<text x="865.0" y="605.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#52616c">52.74</text>
+<text x="93.0" y="499.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#52616c">0.652</text>
+<line x1="1055.0" y1="155" x2="1055.0" y2="580" stroke="#e4e9ed"/>
+<line x1="105" y1="580.0" x2="1055" y2="580.0" stroke="#e4e9ed"/>
+<text x="1055.0" y="605.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="middle" fill="#52616c">66.56</text>
+<text x="93.0" y="584.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#52616c">0.42</text>
+<polyline points="140.19,367.50 167.67,367.50 195.16,367.50 250.14,367.50 360.09,367.50 580.00,367.50 1019.81,367.50" fill="none" stroke="#1d6f8a" stroke-width="2" opacity="0.65"/>
+<circle cx="140.19" cy="367.50" r="5" fill="#d75d3c" stroke="#7f2e1c"/>
+<text x="147.2" y="360.5" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#33434f">r0</text>
+<circle cx="167.67" cy="367.50" r="5" fill="#d75d3c" stroke="#7f2e1c"/>
+<text x="174.7" y="360.5" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#33434f">r2</text>
+<circle cx="195.16" cy="367.50" r="5" fill="#d75d3c" stroke="#7f2e1c"/>
+<text x="202.2" y="360.5" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#33434f">r4</text>
+<circle cx="250.14" cy="367.50" r="5" fill="#d75d3c" stroke="#7f2e1c"/>
+<text x="257.1" y="360.5" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#33434f">r8</text>
+<circle cx="360.09" cy="367.50" r="5" fill="#d75d3c" stroke="#7f2e1c"/>
+<text x="367.1" y="360.5" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#33434f">r16</text>
+<circle cx="580.00" cy="367.50" r="5" fill="#d75d3c" stroke="#7f2e1c"/>
+<text x="587.0" y="360.5" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#33434f">r32</text>
+<circle cx="1019.81" cy="367.50" r="5" fill="#d75d3c" stroke="#7f2e1c"/>
+<text x="1026.8" y="360.5" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="400" text-anchor="start" fill="#33434f">r64</text>
+<text x="580.0" y="638.0" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#16202a">rank</text>
+<text x="28" y="367.5" transform="rotate(-90 28 367.5)" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" text-anchor="middle" fill="#16202a">agreement</text>
+</svg>

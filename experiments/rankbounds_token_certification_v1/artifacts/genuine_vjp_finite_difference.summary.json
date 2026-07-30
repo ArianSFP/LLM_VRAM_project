@@ -1,0 +1,15 @@
+{
+  "authoritative_backend_vjp": false,
+  "certificate_claim": false,
+  "comparisons": 12,
+  "evidence_grade": "nominal_vjp_oracle",
+  "maximum_absolute_error": 2.136585353085252e-11,
+  "maximum_relative_error": 3.781976966538058e-05,
+  "output_csv_sha256": "191b13b7a4888de47f5ca489fceecfe510406fceb34c418ef0e6a93e4b95c88a",
+  "schema": "rankbounds-token-certification-genuine-vjp-fd-v1",
+  "sequence_count": 1,
+  "status": "pass",
+  "token_count": 4,
+  "trace_manifest_sha256": "947a772cf0573670369620f1ad2c2117b0c477b2b85fcf463f5d9eadab62a469",
+  "vjp_target_contract": "continuous_float64_rmsnorm_plus_dequantized_q8_real_unembedding_surrogate"
+}
