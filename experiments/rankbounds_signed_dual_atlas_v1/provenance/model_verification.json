@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "status": "verified",
+  "path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "size_bytes": 36903140320,
+  "sha256_expected": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "sha256_observed": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "sha256_match": true,
+  "gguf_version": 3,
+  "architecture": "qwen35moe",
+  "tensor_count": 733,
+  "metadata_entry_count": 54,
+  "geometry": {
+    "transformer_layers": 40,
+    "routed_experts_per_layer": 256,
+    "selected_experts_per_token": 8,
+    "residual_width": 2048,
+    "expert_intermediate_width": 512,
+    "vocabulary_rows": 248320,
+    "final_layer_down_shape_per_expert": [2048, 512],
+    "output_head_shape": [248320, 2048]
+  },
+  "tensors": {
+    "output.weight": {
+      "gguf_dimensions": [2048, 248320],
+      "logical_shape": [248320, 2048],
+      "type": "Q8_0",
+      "absolute_offset": 10990048,
+      "encoded_bytes": 540344320
+    },
+    "output_norm.weight": {
+      "gguf_dimensions": [2048],
+      "logical_shape": [2048],
+      "type": "F32",
+      "absolute_offset": 551334368,
+      "encoded_bytes": 8192
+    },
+    "blk.39.ffn_down_exps.weight": {
+      "gguf_dimensions": [512, 2048, 256],
+      "logical_shape_per_expert": [2048, 512],
+      "type": "Q8_0",
+      "absolute_offset": 36042046432,
+      "encoded_bytes": 285212672
+    }
+  },
+  "rms_norm_epsilon": 9.999999974752427e-7,
+  "output_bias_tensor_present": false,
+  "strict_layout_validation": "passed",
+  "trailing_bytes": 0
+}

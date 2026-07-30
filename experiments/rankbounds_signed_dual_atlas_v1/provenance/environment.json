@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "captured_utc": "2026-07-30T22:20:06.0599727Z",
+  "os": "Microsoft Windows NT 10.0.26200.0",
+  "os_architecture": "X64",
+  "process_architecture": "X64",
+  "powershell": "5.1.26100.8875",
+  "python": "3.12.13 (main, Mar 3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "git": "2.53.0.windows.3",
+  "cpu": "AMD Ryzen 5 2600 Six-Core Processor",
+  "logical_processors": 12,
+  "timezone": "GMT Standard Time"
+}

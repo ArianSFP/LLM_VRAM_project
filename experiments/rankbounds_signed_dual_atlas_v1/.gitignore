@@ -1,0 +1,4 @@
+tmp/*
+vendor/source_lfs_checkout/
+__pycache__/
+*.pyc

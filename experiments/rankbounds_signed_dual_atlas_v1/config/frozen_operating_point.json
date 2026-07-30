@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "frozen": false,
+  "test_authorized": false,
+  "test_opened": false,
+  "reason": "No validation operating point exists; Stage 0 failed."
+}

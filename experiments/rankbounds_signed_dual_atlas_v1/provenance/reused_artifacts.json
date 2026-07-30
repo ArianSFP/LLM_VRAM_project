@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "status": "input_audit_only",
+  "source_experiment": "experiments/rankbounds_affine_certificate_v1",
+  "trace_source_experiment": "experiments/rankbounds_token_certification_v1",
+  "primary_trace_corpus": "experiments/rankbounds_token_certification_v1/traces/pilot_128_q8_contract_20260730",
+  "experimental_artifacts_reused": [],
+  "reason": "Execution stopped at Stage 0 before baseline reproduction."
+}

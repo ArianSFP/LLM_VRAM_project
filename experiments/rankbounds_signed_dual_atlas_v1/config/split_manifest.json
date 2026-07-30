@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "source": "pilot_128_q8_contract_20260730 manifests",
+  "sequence_split_contract": {
+    "train_sequences": 8,
+    "train_positions": 64,
+    "validation_sequences": 4,
+    "validation_positions": 32,
+    "new_method_test_sequences": 4,
+    "new_method_test_positions": 32,
+    "total_sequences": 16,
+    "total_positions": 128
+  },
+  "train_validation_route_inventory": {
+    "tokens": 96,
+    "unique_selected_final_layer_experts": 131,
+    "unique_ordered_route_signatures": 95
+  },
+  "new_method_test_opened": false,
+  "note": "The parent experiment historically evaluated this corpus after its own freeze. It remains closed for the signed-dual method."
+}
