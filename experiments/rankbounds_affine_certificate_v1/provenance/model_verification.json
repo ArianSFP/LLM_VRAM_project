@@ -1,0 +1,225 @@
+{
+  "geometry": {
+    "epsilon": 9.999999974752427e-07,
+    "expert_intermediate_width": 512,
+    "experts": 256,
+    "layers": 40,
+    "residual_width": 2048,
+    "selected_experts": 8,
+    "unembedding_shape": [
+      248320,
+      2048
+    ]
+  },
+  "model": {
+    "absolute_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+    "expected_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "file_size_bytes": 36903140320,
+    "hash_source": "full repository_outside_before streaming snapshot",
+    "observed_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "opened_read_only_mmap": true,
+    "sha256_verified": true
+  },
+  "source_commit": "330917c6e998a821d75c1943feef735595e513a5",
+  "trace_set": {
+    "all_payloads_authenticated_by_source_reader": true,
+    "records": [
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "a75fa01bdab27ad71b1be45f2c9f445132955cf45a127de025ec30f6378259d3",
+        "sequence_ids": [
+          "code_test_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\code_test_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "54ada341d122e17aa096516940a339c0bf3b3b58f210dee3840417a264bdf5e1"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "2b566cbb0717b7c834982460e8922031ae1f3435f240f848567a0eb43875708b",
+        "sequence_ids": [
+          "code_train_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\code_train_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "1a31ef34fc04636362971f3555b292fc6e95823a64c7f781a844b0be96244675"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "17f849b874bf403ee4463a3a53b3b9b313379a4876f1a90a9e129b50084d8e9d",
+        "sequence_ids": [
+          "dialogue_test_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\dialogue_test_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "40bffd8c93f50ece38f61a42e5b865dab4def0d7782bd4060f873596031b10ff"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "e5d46aa7731dfa94f8a1b3058a5aeeb98a18789f89648be69b81fe4e9117043f",
+        "sequence_ids": [
+          "dialogue_train_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\dialogue_train_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "da3227da0569dca1c01cb6d74233788bc04bf0f438915945b6d501ecc75103ec"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "17c9572877a6252021ec09ef9119d754727cf2af5bc3b4279a70f8adc462f1e4",
+        "sequence_ids": [
+          "instruction_train_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\instruction_train_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "8090985ecc9f0338bbb5c768426865435a54a694f98e4eb73f8ad00737c6dd81"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "4062eeaad80eba104cb8c8482d194fd78de7237e28c616be9b6526cee8910844",
+        "sequence_ids": [
+          "instruction_val_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\instruction_val_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "32dd11b4e564c2e596a91d9282edad54a059b80b85bad1928c93a246cf4b7b27"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "c7f18b82cf103d3cfe6b9eb76a358c4ad5c5f7045926662e3cf2b369212788b8",
+        "sequence_ids": [
+          "long_context_test_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\long_context_test_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "5e6f3304a303baacb4812641cc5480bc3774385b7cc91ccd76e9974a5ed23f01"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "dd261cd66a73a5deb0be6cf44457072b19ef3277440e410a06c10905792724b2",
+        "sequence_ids": [
+          "long_context_train_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\long_context_train_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "0ce2c85f2299b4098f3e512c82358ae41f3b762c5d8507ca4f1c339f1e953567"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "c313a8605699f52bacf441495b7436ebda8e77183371d55e5ed0af001089cbde",
+        "sequence_ids": [
+          "math_train_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\math_train_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "687d7af977651838fb3764d14a1d043caae7d664fbd63820252813f627da8b26"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "46a3fb5979c4e628e1934b9209ade21c04ceb7073c021c34f1da29f902c3bb9f",
+        "sequence_ids": [
+          "math_val_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\math_val_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "5d271a0625dfca69940c1d30a25b7d62b604c39434ed813a65006ead1bfd469d"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "58c62578b9843a6817df9e08929cb8b3ef985ba7cc008f299efa361ca312992b",
+        "sequence_ids": [
+          "prose_train_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\prose_train_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "f68b18fa70f3e9db83c5d70b97c22aff4ef688a1344f8411429e7e62db3e652e"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "b0b63ca877fb89d525325783dce94442d760d6d6fa9ef33d2a01fcbe69c6c35f",
+        "sequence_ids": [
+          "prose_val_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\prose_val_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "ca2724d1cc1f3c4b6d453ff081371cdb5d3f4a4dabfe4dde4246a015fa6685f5"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "e3135d22fc109cd4ccfda2d1814c5fffc4a9de4947b6e6d121b040fb7994ea00",
+        "sequence_ids": [
+          "structured_train_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\structured_train_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "598cd416078b3ef9f0a8837afaa91236ef462a2c34ee15e99675f2eae1d72591"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "d1413b7d023b18003fe068d50f7d998546d31bba9834fe72ad8058aab9af7807",
+        "sequence_ids": [
+          "structured_val_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\structured_val_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "e72e8c07bf80e658fb6c4143359f82161cae2d1a48a5855abb964c0dc4e47e40"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "2d890957554698e20eaa9cc87c8b1609b7b0072ff60e371f76216a03b060b337",
+        "sequence_ids": [
+          "technical_test_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\technical_test_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "423438fbb274bafb250b2bacd6abc7f866c6562761c33a9e17bbc5083bdc5f37"
+        ]
+      },
+      {
+        "all_level3_available": true,
+        "manifest_sha256": "91160989c5dc8ae03e119e889a54412a61fd6d39e7191edc79287dc497667d70",
+        "sequence_ids": [
+          "technical_train_01"
+        ],
+        "source_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\technical_train_01__offset_000",
+        "tokens": 8,
+        "trace_payload_sha256_values": [
+          "6cecba634c1e4a2659413e096a03a4d407664c7670ebfc8622a80bc27d4ecc2a"
+        ]
+      }
+    ],
+    "root": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730",
+    "sequences": 16,
+    "tokens": 128
+  },
+  "verified_utc": "2026-07-30T18:23:28.546170+00:00"
+}

@@ -1,0 +1,438 @@
+{
+  "affine_best": {
+    "basis_method": "activation_pca",
+    "block_size": 512,
+    "candidate": "",
+    "coefficient_precision": "exact_float64",
+    "competitor": "",
+    "containment_failures": 0,
+    "evidence_grade": "nominal_affine_geometry",
+    "expert": "",
+    "generator_count": 16,
+    "macs_per_token": 82048,
+    "median_radius": 282.245262151818,
+    "method": "shared_affine_core_aggregate",
+    "model_sha": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "norm_method": "frobenius_upper",
+    "oracle_deployable_status": "offline_geometry_with_deployable_core_shape",
+    "output_rank": 4,
+    "p90_radius": 462.7654902851884,
+    "pair_clear_rate": 0.0,
+    "pairs": 64,
+    "per_expert_core_and_norm_bytes": 80,
+    "right_rank": 4,
+    "run_id": "affine_core_screen_20260730",
+    "sequence": "",
+    "shared_g_bytes_float32": 32768,
+    "shared_p_bytes_float32": 8192,
+    "source_commit": "330917c6e998a821d75c1943feef735595e513a5",
+    "split": "validation",
+    "static_bytes_256_experts": 61440,
+    "streamed_bytes_per_token_eight_experts": 640,
+    "token_clear_rate": 0.0,
+    "token_position": "",
+    "trace_sha": ""
+  },
+  "affine_clustered_ci": {
+    "cross_bilinear_radius": {
+      "ci95_lower": 265.4373808211862,
+      "ci95_upper": 344.8777686073472,
+      "estimate": 302.85973121749055
+    },
+    "cross_input_radius": {
+      "ci95_lower": 2.8876139405275696,
+      "ci95_upper": 4.81627694513922,
+      "estimate": 3.928079555959768
+    },
+    "cross_output_radius": {
+      "ci95_lower": 1.9821191630936668,
+      "ci95_upper": 3.113456658907797,
+      "estimate": 2.435676616363515
+    },
+    "nominal_pair_clear_rate": {
+      "ci95_lower": 0.0,
+      "ci95_upper": 0.0,
+      "estimate": 0.0
+    },
+    "nominal_slack": {
+      "ci95_lower": -349.94198639468004,
+      "ci95_upper": -268.5867498827104,
+      "estimate": -305.29055613244486
+    },
+    "nominal_token_clear_rate": {
+      "ci95_lower": 0.0,
+      "ci95_upper": 0.0,
+      "estimate": 0.0
+    },
+    "total_cross_radius": {
+      "ci95_lower": 272.0351286645089,
+      "ci95_upper": 352.44943973498135,
+      "estimate": 309.2234873898143
+    }
+  },
+  "affine_status": "complete",
+  "baseline_status": "pass",
+  "basis_clustered_ci": {
+    "bound_over_actual_linear_error": {
+      "ci95_lower": 106.27044846508173,
+      "ci95_upper": 256.1579693112325,
+      "estimate": 159.20879824711437
+    },
+    "nominal_bound": {
+      "ci95_lower": 5.59508866125692,
+      "ci95_upper": 6.640783795925968,
+      "estimate": 6.117936228591444
+    },
+    "nominal_pair_clear_rate": {
+      "ci95_lower": 0.0,
+      "ci95_upper": 0.375,
+      "estimate": 0.171875
+    },
+    "nominal_slack": {
+      "ci95_lower": -4.091082605576991,
+      "ci95_upper": -0.3413035860479807,
+      "estimate": -2.195073247841587
+    },
+    "nominal_token_clear_rate": {
+      "ci95_lower": 0.0,
+      "ci95_upper": 0.1875,
+      "estimate": 0.09375
+    }
+  },
+  "basis_selection": {
+    "baseline_rank0_median_bound": 7.486836570249189,
+    "baseline_rank0_nominal_token_clear_rate": 0.09375,
+    "basis_expansion_rule": "rank<=32 and (nominal token-clear rate exceeds rank0 or median bound is at least 2x lower than rank0)",
+    "median_bound": 6.297401956440469,
+    "median_bound_reduction_factor": 1.1888770356467817,
+    "passes_basis_expansion_rule": false,
+    "selected_basis_method": "activation_pca",
+    "selected_right_rank": 64,
+    "test_opened": false,
+    "validation_nominal_token_clear_rate": 0.09375,
+    "validation_pair_clear_rate": 0.171875
+  },
+  "basis_status": "complete",
+  "blockwise_best": {
+    "basis_method": "standard_coordinates",
+    "block_size": 1,
+    "candidate": "",
+    "coefficient_precision": "exact_float64",
+    "competitor": "",
+    "containment_failures": 0,
+    "evidence_grade": "nominal_affine_geometry",
+    "expert": "",
+    "generator_count": 0,
+    "median_bound": 3.0970098906631964,
+    "median_reduction_vs_global": 2.0590276687237434,
+    "method": "blockwise_validation_aggregate",
+    "model_sha": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "oracle_deployable_status": "offline_geometry_oracle",
+    "output_rank": 0,
+    "p90_bound": 4.741975600090475,
+    "pair_clear_rate": 0.515625,
+    "pairs": 64,
+    "projection_arithmetic_enclosed": true,
+    "right_rank": 0,
+    "run_id": "blockwise_screen_20260730",
+    "sequence": "",
+    "source_commit": "330917c6e998a821d75c1943feef735595e513a5",
+    "split": "validation",
+    "token_clear_rate": 0.4375,
+    "token_position": "",
+    "trace_sha": ""
+  },
+  "blockwise_clustered_ci": {
+    "bound": {
+      "ci95_lower": 2.951097902574876,
+      "ci95_upper": 3.9036662771953967,
+      "estimate": 3.3961866708005775
+    },
+    "bound_reduction_factor": {
+      "ci95_lower": 2.075347635137135,
+      "ci95_upper": 2.3010442384106127,
+      "estimate": 2.1803286942783093
+    },
+    "nominal_pair_clear_rate": {
+      "ci95_lower": 0.171875,
+      "ci95_upper": 0.78125,
+      "estimate": 0.515625
+    },
+    "nominal_slack": {
+      "ci95_lower": -1.3650347913753276,
+      "ci95_upper": 2.5783564165286936,
+      "estimate": 0.5377530973832727
+    },
+    "nominal_token_clear_rate": {
+      "ci95_lower": 0.125,
+      "ci95_upper": 0.6875,
+      "estimate": 0.4375
+    }
+  },
+  "blockwise_status": "complete",
+  "certificate_claim": false,
+  "gap_containment_failures": 0,
+  "gap_status": "complete",
+  "gap_validation_rank64": {
+    "G_cancel": {
+      "maximum": 104.22710224753415,
+      "p10": 1.1873031701395926,
+      "p25": 1.475592520401196,
+      "p50": 2.2000149383344887,
+      "p75": 3.5665117650929705,
+      "p90": 8.757378994020918,
+      "p95": 11.422177829874533,
+      "p99": 67.1347022815581
+    },
+    "G_cs": {
+      "maximum": 57.43914674449328,
+      "p10": 19.792925310392448,
+      "p25": 24.284040924669966,
+      "p50": 28.231983363234505,
+      "p75": 34.947124421568205,
+      "p90": 40.88917362834022,
+      "p95": 45.837428591633945,
+      "p99": 54.0961962968546
+    },
+    "G_total": {
+      "maximum": 4172.757219427808,
+      "p10": 30.02611442390653,
+      "p25": 44.371171764305124,
+      "p50": 61.60540702076942,
+      "p75": 105.14226048217489,
+      "p90": 305.92520138202997,
+      "p95": 357.6319359246552,
+      "p99": 2241.6699635192726
+    },
+    "abs_backend_residual": {
+      "maximum": 0.0589924782648068,
+      "p10": 0.0024166584866592736,
+      "p25": 0.003859264977371102,
+      "p50": 0.012609441850406133,
+      "p75": 0.021821066879131268,
+      "p90": 0.032656512200284205,
+      "p95": 0.041952002070329,
+      "p99": 0.05451764949728508
+    },
+    "abs_curvature_residual": {
+      "maximum": 0.055407623148863494,
+      "p10": 0.001051337414606661,
+      "p25": 0.0016026771115469265,
+      "p50": 0.004192126878438308,
+      "p75": 0.009752180950696902,
+      "p90": 0.017213160977451108,
+      "p95": 0.03140379488957966,
+      "p99": 0.053418265986583856
+    }
+  },
+  "highest_evidence_grade": "nominal_affine_geometry",
+  "measured_table_sha256": {
+    "runs/affine_core_screen/tables/affine_generator_results.csv": "5b58551e2700195d2cb42b6486cca868929494726bdbc9c8471b65096fb434b2",
+    "runs/affine_core_screen/tables/shared_affine_core_pair_results.csv": "b03eaf4e707ed7ed574372bcf4ae9dedc743295bb97dc7e7096df44497efedfe",
+    "runs/affine_core_screen/tables/shared_affine_core_results.csv": "5b58551e2700195d2cb42b6486cca868929494726bdbc9c8471b65096fb434b2",
+    "runs/affine_core_screen/tables/soundness_audit.csv": "495c099d08631b74869d168b64ed9ca5abf349d06f650627653123ca8f4f055e",
+    "runs/affine_core_screen/tables/storage_accounting.csv": "07e10352db238ed201b7d830d91b8a373e0e0e87181e3dc89e269e2a91109f74",
+    "runs/baseline_reproduction/tables/baseline_metrics.csv": "f94bd39e0f1f086c15ec1198ec470e731ec442b36b74cbd57b09b6705e96246d",
+    "runs/basis_screen/tables/basis_comparison.csv": "e694fea950de60b0e4a38996b27591203687a7d82baa0fc3f22315df3df71031",
+    "runs/basis_screen/tables/basis_pair_results.csv": "7e8c16cb0f336d4aa70b5f60140a7dab57d7c9e675ea149ecbd1e55c44ab3905",
+    "runs/basis_screen/tables/basis_sample_support.csv": "d585fac9c5891c7a60c87d4b89c87e8ebc1e5c45b37d8cd5da72e985c2e4d7ba",
+    "runs/basis_screen/tables/basis_spectrum.csv": "6364e50c23903ab50567100a181822e9fd6d316f54e55ffea78ffe2b29225ca7",
+    "runs/basis_screen/tables/certificate_greedy_directions.csv": "ede5dedd95275500c590f0906a4f99a51f4852ce4d98a56ad9c940980b76d922",
+    "runs/basis_screen/tables/first_nominal_clear_rank.csv": "33cc51483b294ce04ea7dc49b66342a60a6142f428a5818ec4ab5b99bce546ca",
+    "runs/basis_screen/tables/resource_usage.csv": "b1da3cabbc622ee11b10b370d11f22f805d557cc2edc406b9555091d1a558175",
+    "runs/basis_screen/tables/soundness_audit.csv": "ce62086a251b7505ba6b95e2efe02fb5785ef70e7320ae3fd02be5acc8c5558f",
+    "runs/basis_screen/tables/validation_selection.csv": "b5a5755a504bbfe2aa650bdd5d25b05cf033c0b9ffc004d6639604203ac121b9",
+    "runs/blockwise_screen/tables/blockwise_bounds.csv": "9a5d2cc8639ed06976d33c79ce1517f61e48d4e3508f0a59de7f517dc97adbb7",
+    "runs/blockwise_screen/tables/blockwise_pair_results.csv": "b561cb1b1d11c5d600c36343e0e7cd3b862e3cf9bd98bd1deaae6f3d56eabbae",
+    "runs/blockwise_screen/tables/blockwise_progression.csv": "c19da89b09ff2307af113c41b7b14d8b67c37c0ab8ab66db56c9b0f76637c855",
+    "runs/blockwise_screen/tables/signed_block_refinement.csv": "c19da89b09ff2307af113c41b7b14d8b67c37c0ab8ab66db56c9b0f76637c855",
+    "runs/blockwise_screen/tables/soundness_audit.csv": "936a3196b6b1463cbd1ce70d540d768e2611098d9003cc3419a4aa149030af92",
+    "runs/final_analysis/tables/confidence_intervals.csv": "a19eae66424706ccec4e4afc71f3481ec86c4eaa7d9b3ecf27ab618b3c31ea75",
+    "runs/final_analysis/tables/exact_projection_baseline.csv": "dc9bc2412e865454d2ac64d733d8a015fa2915861a690a833106653b26f9efe9",
+    "runs/final_analysis/tables/exact_scalar_baseline.csv": "dafda7e7cdc9c32a1950d296adfee00a7de7853ce1cc177e747e141921256066",
+    "runs/final_analysis/tables/memory_footprint.csv": "8dc20deaaf43db803578157409f5f2f419646331a480dc4cff05bddeff862d86",
+    "runs/final_analysis/tables/nvme_io.csv": "a1195b44bfbfecb817292fe5a06872ba135d2eb4c8527b962377ca2ad5811947",
+    "runs/final_analysis/tables/resource_usage.csv": "f897918b361795f394c57b600dd63b32a5e246ff26450c9a2cf34177d0092acd",
+    "runs/final_analysis/tables/storage_accounting.csv": "5679c5a2f9136789016fd4b19086091fb2eb5c04265d6f77fc6a463228f55429",
+    "runs/final_analysis/tables/token_cost.csv": "3144c63177b7e130fcf4ac04c5c8f6075470f9a106f478c1a3a8846a81a1d219",
+    "runs/gap_decomposition/tables/backend_gap.csv": "a276165020c66b8c6630f8023399b010b7b75f1071854380ac8b91dd342c5713",
+    "runs/gap_decomposition/tables/cauchy_angle_distribution.csv": "01679d40bc5497786a6148822fc542a862780fea795b034ac7e3a8d9861a5170",
+    "runs/gap_decomposition/tables/cross_expert_cancellation.csv": "41fd261d61cde3c12c2ec9c727858babbc51432bb965f723c14c698df8ca3044",
+    "runs/gap_decomposition/tables/expert_gap_decomposition.csv": "b8fe2295314e11d8bb687eab45e290f03c89e595c1e432636f037363df6e6c2e",
+    "runs/gap_decomposition/tables/gap_diagnosis.csv": "1d39daffd0bdab03bb6af9dd824018155f933a22c4525cb74837a70c7f812d07",
+    "runs/gap_decomposition/tables/gap_oracles.csv": "870c0f1c01d93e02222cc285a67c7ca6c0183b07dac84d5fcd1855017c5b4d81",
+    "runs/gap_decomposition/tables/nonlinear_gap.csv": "c07d26946ad59cf0380780afb86779342e8db6cbdc9f6049f787238617901046",
+    "runs/gap_decomposition/tables/soundness_audit.csv": "fee928f93f547207ee7b31cc9608104ef6fdf2fe44936fd124a5c09b246d60fc",
+    "runs/gap_decomposition/tables/token_gap_decomposition.csv": "2bbba8fa3f42939d23986000921056dd271812d9ab45414d1eb985d82a1a1420",
+    "runs/repair_benchmark/tables/repair_benchmark.csv": "6536eddc7d5ec7a238d1793fa42f5991ffbac4c2a8b6ab9598869d78e3cb36d3"
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "not_measured_tables": [
+    "runs/svd_generator_screen/tables/svd_generator_results.csv",
+    "runs/svd_generator_screen/tables/singular_block_results.csv",
+    "runs/svd_generator_screen/tables/signed_component_refinement.csv",
+    "runs/affine_core_screen/tables/affine_symbol_provenance.csv",
+    "runs/affine_core_screen/tables/affine_vs_l2_vs_coordinate.csv",
+    "runs/affine_core_screen/tables/exact_scalar_baseline.csv",
+    "runs/affine_core_screen/tables/exact_projection_baseline.csv",
+    "runs/affine_core_screen/tables/action_policy.csv",
+    "runs/affine_core_screen/tables/oracle_action_regret.csv",
+    "runs/affine_core_screen/tables/token_cost.csv",
+    "runs/affine_core_screen/tables/memory_footprint.csv",
+    "runs/affine_core_screen/tables/resource_usage.csv",
+    "runs/affine_core_screen/tables/nvme_io.csv",
+    "runs/frozen_test/tables/validation_selection.csv",
+    "runs/frozen_test/tables/frozen_operating_point.csv",
+    "runs/frozen_test/tables/test_results.csv",
+    "runs/frozen_test/tables/confidence_intervals.csv"
+  ],
+  "plots": [
+    "plots/affine_generator_count_vs_nominal_clear_rate.svg",
+    "plots/affine_vs_l2_vs_coordinate_available_geometry.svg",
+    "plots/basis_bound_vs_rank.svg",
+    "plots/basis_nominal_clear_rate_vs_rank.svg",
+    "plots/blockwise_bound_vs_block_width.svg",
+    "plots/blockwise_bound_vs_number_of_blocks.svg",
+    "plots/bound_tightness_vs_macs.svg",
+    "plots/bound_tightness_vs_storage.svg",
+    "plots/decomposition_waterfall.svg",
+    "plots/exact_target_margin_vs_bound.svg",
+    "plots/first_clear_rank_by_basis.svg",
+    "plots/g_cancel_distribution.svg",
+    "plots/g_cs_distribution.svg",
+    "plots/g_total_distribution.svg",
+    "plots/global_cauchy_vs_exact_expert_error.svg",
+    "plots/method_cost_vs_direct_exact_repair.svg",
+    "plots/rank_gain_per_byte.svg",
+    "plots/shared_core_right_output_rank_heatmap.svg",
+    "plots/signed_exact_blocks_vs_remaining_radius.svg",
+    "plots/singular_component_signed_centre_vs_tail.svg",
+    "plots/svd_generator_count_vs_bound.svg",
+    "plots/traffic_pareto_frontier.svg",
+    "plots/validation_vs_test_generalisation.svg",
+    "plots/within_expert_cosine_distribution.svg"
+  ],
+  "repair_benchmark": {
+    "backend_status": "non_authoritative_python_float64_microbenchmark",
+    "cache_state": "uncontrolled_mixed_page_cache",
+    "competitors_per_case": 2,
+    "decode_seconds": {
+      "mean": 0.04897349375187332,
+      "p50": 0.04802485000982415,
+      "p90": 0.0559410999994725
+    },
+    "evidence_grade": "nominal_affine_geometry",
+    "expert_cases": 16,
+    "modeled_eight_expert_seconds_from_sample_mean": 0.39688190000742907,
+    "physical_nvme_bytes": null,
+    "projection_seconds": {
+      "mean": 0.0005999687500661821,
+      "p50": 0.0005992500009597279,
+      "p90": 0.0006704999977955595
+    },
+    "reproduction_failures": 0,
+    "run_id": "repair_benchmark_20260730",
+    "status": "complete",
+    "table_sha256": "6536eddc7d5ec7a238d1793fa42f5991ffbac4c2a8b6ab9598869d78e3cb36d3",
+    "test_opened": false,
+    "timing_label": "low_memory_nvme_experiment_timing",
+    "total_seconds_per_expert": {
+      "mean": 0.04961023750092863,
+      "p50": 0.04866905000380939,
+      "p90": 0.056620150004164316
+    },
+    "two_margin_dot_seconds": {
+      "mean": 3.6774998989130836e-05,
+      "p50": 3.330000618007034e-05,
+      "p90": 4.369999805931002e-05
+    },
+    "wall_seconds": 2.725173300001188
+  },
+  "repair_benchmark_status": "complete",
+  "reporting_note": "Missing stages are explicit not_measured rows, never zero-valued results. Grade B and B2 quantities are not token certificates.",
+  "schema": "rankbounds-affine-report-summary-v1",
+  "selected_affine_economics": {
+    "basis_method": "activation_pca",
+    "block_size": "",
+    "candidate": "",
+    "coefficient_precision": "float32",
+    "competitor": "",
+    "evidence_grade": "modeled_economic_accounting",
+    "expert": "",
+    "generator_count": "16",
+    "logical_transfer_state": "modeled_not_measured",
+    "measured_elapsed_seconds": "",
+    "measured_physical_nvme_bytes": "",
+    "measurement_state": "storage_layout_and_macs_modeled; timing_and_physical_nvme_unavailable",
+    "method": "account_shared_affine_core",
+    "model_sha": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "modeled_expert_specific_bytes": "28160",
+    "modeled_logical_transfer_bytes_per_token": "1032",
+    "modeled_macs_per_token": "164088",
+    "modeled_padding_bytes": "0",
+    "modeled_payload_bytes": "69248",
+    "modeled_resident_bytes": "41088",
+    "modeled_shared_bytes": "41088",
+    "modeled_static_storage_bytes": "69248",
+    "notes": "One final MoE layer; 256 experts, 8 selected.",
+    "oracle_deployable_status": "economic_model_only",
+    "output_rank": "4",
+    "physical_nvme_state": "unavailable_not_measured",
+    "representation": "shared_affine_core",
+    "residency_scenario": "all_expert_data_streamed",
+    "right_rank": "4",
+    "run_id": "final_analysis_20260730",
+    "sequence": "",
+    "source_commit": "330917c6e998a821d75c1943feef735595e513a5",
+    "split": "not_applicable",
+    "storage_state": "exact_layout_of_declared_encoding_model",
+    "timing_state": "unavailable_not_measured",
+    "token_position": "",
+    "trace_sha": ""
+  },
+  "source_commit": "330917c6e998a821d75c1943feef735595e513a5",
+  "stop_rule_outcome": "basis expansion failed; per-expert SVD skipped; shared affine core failed the 50% validation clearance gate; test remained closed",
+  "svd_status": "not_evaluated_stop_rule",
+  "test_authorized": false,
+  "test_evaluated": false,
+  "test_split_opened_by_new_method_screens": false,
+  "validation_clustered_ci": {
+    "absolute_backend_residual": {
+      "ci95_lower": 0.0124634366581257,
+      "ci95_upper": 0.01963767453180186,
+      "estimate": 0.015576392562594943
+    },
+    "cross_expert_cancellation_gap": {
+      "ci95_lower": 1.9990714422483906,
+      "ci95_upper": 2.747950663847669,
+      "estimate": 2.2000149383344887
+    },
+    "exact_expert_magnitude": {
+      "ci95_lower": 0.19563662010233882,
+      "ci95_upper": 0.24250889404363257,
+      "estimate": 0.2190727570729857
+    },
+    "global_cauchy_bound": {
+      "ci95_lower": 5.595354639490407,
+      "ci95_upper": 6.640862907239438,
+      "estimate": 6.118108773364922
+    },
+    "total_geometry_gap": {
+      "ci95_lower": 53.54610709708716,
+      "ci95_upper": 82.05499328917229,
+      "estimate": 61.60540702076942
+    },
+    "within_expert_cauchy_gap": {
+      "ci95_lower": 26.511194757186285,
+      "ci95_upper": 31.02502656617481,
+      "estimate": 28.231983363234505
+    }
+  },
+  "verdicts": {
+    "basis_learning": "NO_USEFUL_IMPROVEMENT",
+    "gap_source": "WITHIN_EXPERT_CAUCHY_DOMINANT",
+    "grade_c_investment": "NOT_YET_JUSTIFIED",
+    "primary": "ECONOMICALLY INEFFECTIVE",
+    "signed_affine_method": "INEFFECTIVE"
+  }
+}

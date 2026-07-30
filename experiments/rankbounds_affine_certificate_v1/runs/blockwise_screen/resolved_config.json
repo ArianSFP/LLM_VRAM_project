@@ -1,0 +1,25 @@
+{
+  "basis_bundle_hash": "6f7e9b47cc518e76d349a8daffadb7d0a941bee41c2919428034823c4de76864",
+  "block_widths": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    512
+  ],
+  "ranks": [
+    0,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "signed_progression_width": 16,
+  "test_opened": false
+}

@@ -1,0 +1,79 @@
+{
+  "best_configuration": {
+    "basis_method": "activation_pca",
+    "block_size": 512,
+    "candidate": "",
+    "coefficient_precision": "exact_float64",
+    "competitor": "",
+    "containment_failures": 0,
+    "evidence_grade": "nominal_affine_geometry",
+    "expert": "",
+    "generator_count": 16,
+    "macs_per_token": 82048,
+    "median_radius": 282.245262151818,
+    "method": "shared_affine_core_aggregate",
+    "model_sha": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "norm_method": "frobenius_upper",
+    "oracle_deployable_status": "offline_geometry_with_deployable_core_shape",
+    "output_rank": 4,
+    "p90_radius": 462.7654902851884,
+    "pair_clear_rate": 0.0,
+    "pairs": 64,
+    "per_expert_core_and_norm_bytes": 80,
+    "right_rank": 4,
+    "run_id": "affine_core_screen_20260730",
+    "sequence": "",
+    "shared_g_bytes_float32": 32768,
+    "shared_p_bytes_float32": 8192,
+    "source_commit": "330917c6e998a821d75c1943feef735595e513a5",
+    "split": "validation",
+    "static_bytes_256_experts": 61440,
+    "streamed_bytes_per_token_eight_experts": 640,
+    "token_clear_rate": 0.0,
+    "token_position": "",
+    "trace_sha": ""
+  },
+  "configurations": [
+    [
+      4,
+      4
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      16,
+      8
+    ]
+  ],
+  "containment_failures": 0,
+  "elapsed_seconds": 102.91112250000879,
+  "evidence_grade": "nominal_affine_geometry",
+  "grade_c_certificate_claim": false,
+  "grid_scope": "representative",
+  "input_basis": "activation_pca",
+  "output_basis": "normalized_train_margin_sensitivity_thin_svd",
+  "run_id": "affine_core_screen_20260730",
+  "status": "complete",
+  "table_hashes": {
+    "affine_generator_results.csv": "5b58551e2700195d2cb42b6486cca868929494726bdbc9c8471b65096fb434b2",
+    "shared_affine_core_pair_results.csv": "b03eaf4e707ed7ed574372bcf4ae9dedc743295bb97dc7e7096df44497efedfe",
+    "shared_affine_core_results.csv": "5b58551e2700195d2cb42b6486cca868929494726bdbc9c8471b65096fb434b2",
+    "soundness_audit.csv": "495c099d08631b74869d168b64ed9ca5abf349d06f650627653123ca8f4f055e",
+    "storage_accounting.csv": "07e10352db238ed201b7d830d91b8a373e0e0e87181e3dc89e269e2a91109f74"
+  },
+  "test_opened": false
+}

@@ -1,0 +1,525 @@
+{
+  "candidate_agreement": [
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 0,
+      "split": "validation",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 2,
+      "split": "validation",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 4,
+      "split": "validation",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 8,
+      "split": "validation",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 16,
+      "split": "validation",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 32,
+      "split": "validation",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 64,
+      "split": "validation",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 0,
+      "split": "test",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 2,
+      "split": "test",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 4,
+      "split": "test",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 8,
+      "split": "test",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 16,
+      "split": "test",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 32,
+      "split": "test",
+      "tokens": 32
+    },
+    {
+      "agreement": 1.0,
+      "correct": 32,
+      "rank": 64,
+      "split": "test",
+      "tokens": 32
+    }
+  ],
+  "cpu_repair_relay_rows": 0,
+  "elapsed_seconds": 6.376003,
+  "facts": [
+    {
+      "evidence": [
+        "traces/pilot_128_q8_contract_20260730/capture_set.json",
+        "corpus/split_manifest.json",
+        "16 shard manifests and raw F32 logit payloads"
+      ],
+      "expected": {
+        "sequences": 16,
+        "split_sequences": {
+          "test": 4,
+          "train": 8,
+          "validation": 4
+        },
+        "split_tokens": {
+          "test": 32,
+          "train": 64,
+          "validation": 32
+        },
+        "tokens": 128
+      },
+      "fact_id": 1,
+      "name": "dataset_size_and_split_counts",
+      "observed": {
+        "sequences": 16,
+        "split_sequences": {
+          "test": 4,
+          "train": 8,
+          "validation": 4
+        },
+        "split_tokens": {
+          "test": 32,
+          "train": 64,
+          "validation": 32
+        },
+        "tokens": 128
+      },
+      "status": "pass",
+      "tolerance": "exact"
+    },
+    {
+      "evidence": [
+        "corpus/split_manifest.json",
+        "traces/pilot_128_q8_contract_20260730/capture_set.json"
+      ],
+      "expected": {
+        "cross_split_overlap": 0,
+        "split_unit": "whole sequence"
+      },
+      "fact_id": 2,
+      "name": "whole_sequence_split_isolation",
+      "observed": {
+        "cross_split_overlap": 0,
+        "split_unit": "whole sequence",
+        "unique_sequence_ids": 16
+      },
+      "status": "pass",
+      "tolerance": "exact"
+    },
+    {
+      "evidence": [
+        "runs/frozen_main_empirical_validation_20260730/candidate_agreement.csv",
+        "runs/frozen_main_empirical_test_20260730/candidate_agreement.csv"
+      ],
+      "expected": "final_selected_expert_down_only",
+      "fact_id": 3,
+      "name": "approximation_scope",
+      "observed": "final_selected_expert_down_only",
+      "status": "pass",
+      "tolerance": "exact"
+    },
+    {
+      "evidence": [
+        "MATHEMATICAL_CONTRACT.md",
+        "LIMITATIONS.md",
+        "config/evaluation_implementation_freeze.json",
+        "16 level0_validation.json files"
+      ],
+      "expected": {
+        "approximated": "selected_expert_final_layer_down_projections_only",
+        "exact": [
+          "route",
+          "routing_weights",
+          "gate",
+          "up",
+          "SwiGLU/down_input",
+          "shared_expert",
+          "previous_layers/remaining_target_trajectory"
+        ]
+      },
+      "fact_id": 4,
+      "name": "held_fixed_target_trajectory_contract",
+      "observed": {
+        "contract_and_limit_fragments_verified": true,
+        "frozen_final_down_sha256": "58e014867f45c4193f7dbffeb5d05c65c6b6e62f0b7c2877d9d45cfe9f70e5ae",
+        "required_capture_roles_complete_for_all_tokens": true,
+        "router_mode": "exact_route_held_fixed_by_scope"
+      },
+      "status": "pass",
+      "tolerance": "exact"
+    },
+    {
+      "evidence": [
+        "runs/frozen_main_empirical_validation_20260730/candidate_agreement.csv",
+        "runs/frozen_main_empirical_test_20260730/candidate_agreement.csv",
+        "raw final_logits.f32 rescanned with pinned tie convention"
+      ],
+      "expected": {
+        "test": {
+          "0": {
+            "correct": 32,
+            "total": 32
+          },
+          "16": {
+            "correct": 32,
+            "total": 32
+          },
+          "2": {
+            "correct": 32,
+            "total": 32
+          },
+          "32": {
+            "correct": 32,
+            "total": 32
+          },
+          "4": {
+            "correct": 32,
+            "total": 32
+          },
+          "64": {
+            "correct": 32,
+            "total": 32
+          },
+          "8": {
+            "correct": 32,
+            "total": 32
+          }
+        },
+        "validation": {
+          "0": {
+            "correct": 32,
+            "total": 32
+          },
+          "16": {
+            "correct": 32,
+            "total": 32
+          },
+          "2": {
+            "correct": 32,
+            "total": 32
+          },
+          "32": {
+            "correct": 32,
+            "total": 32
+          },
+          "4": {
+            "correct": 32,
+            "total": 32
+          },
+          "64": {
+            "correct": 32,
+            "total": 32
+          },
+          "8": {
+            "correct": 32,
+            "total": 32
+          }
+        }
+      },
+      "fact_id": 5,
+      "name": "candidate_agreement_validation_and_test",
+      "observed": {
+        "test": {
+          "0": {
+            "correct": 32,
+            "total": 32
+          },
+          "16": {
+            "correct": 32,
+            "total": 32
+          },
+          "2": {
+            "correct": 32,
+            "total": 32
+          },
+          "32": {
+            "correct": 32,
+            "total": 32
+          },
+          "4": {
+            "correct": 32,
+            "total": 32
+          },
+          "64": {
+            "correct": 32,
+            "total": 32
+          },
+          "8": {
+            "correct": 32,
+            "total": 32
+          }
+        },
+        "validation": {
+          "0": {
+            "correct": 32,
+            "total": 32
+          },
+          "16": {
+            "correct": 32,
+            "total": 32
+          },
+          "2": {
+            "correct": 32,
+            "total": 32
+          },
+          "32": {
+            "correct": 32,
+            "total": 32
+          },
+          "4": {
+            "correct": 32,
+            "total": 32
+          },
+          "64": {
+            "correct": 32,
+            "total": 32
+          },
+          "8": {
+            "correct": 32,
+            "total": 32
+          }
+        }
+      },
+      "status": "pass",
+      "tolerance": "exact"
+    },
+    {
+      "evidence": [
+        "runs/frozen_main_empirical_validation_20260730/candidate_agreement.csv",
+        "runs/frozen_main_empirical_test_20260730/candidate_agreement.csv",
+        "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv"
+      ],
+      "expected": [
+        0,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "fact_id": 6,
+      "name": "rank_schedule",
+      "observed": [
+        0,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ],
+      "status": "pass",
+      "tolerance": "exact"
+    },
+    {
+      "evidence": [
+        "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv",
+        "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_run_attestation.json"
+      ],
+      "expected": {
+        "denominator": 32,
+        "rank_0": 3,
+        "rank_64": 3
+      },
+      "fact_id": 7,
+      "name": "grade_b_top2_all_pair_token_clearance",
+      "observed": {
+        "denominator": 32,
+        "rank_0": 3,
+        "rank_64": 3
+      },
+      "status": "pass",
+      "tolerance": "exact"
+    },
+    {
+      "evidence": [
+        "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv"
+      ],
+      "expected": {
+        "mean_nominal_bound": 6.119176215231819,
+        "mean_nominal_tail_share": 0.9998858770706067,
+        "mean_shadow_margin": 3.916823964768807,
+        "median_nominal_over_actual_linearized_ratio": 62.33394408391897
+      },
+      "fact_id": 8,
+      "name": "rank64_nominal_metrics",
+      "observed": {
+        "mean_nominal_bound": 6.119176215231819,
+        "mean_nominal_tail_share": 0.9998858770706067,
+        "mean_shadow_margin": 3.916823964768807,
+        "median_nominal_over_actual_linearized_ratio": 62.33394408391897
+      },
+      "status": "pass",
+      "tolerance": "math.isclose(rel_tol=1e-12, abs_tol=1e-12)"
+    },
+    {
+      "evidence": [
+        "summary.json",
+        "runs/20260730T124800Z_token_certification_pilot/tables/*.csv"
+      ],
+      "expected": 0,
+      "fact_id": 9,
+      "name": "no_grade_c_rows",
+      "observed": 0,
+      "status": "pass",
+      "tolerance": "exact"
+    },
+    {
+      "evidence": [
+        "runs/20260730T124800Z_token_certification_pilot/tables/cpu_repair_relay.csv",
+        "runs/20260730T124800Z_token_certification_pilot/tables/speculative_depth.csv",
+        "runs/20260730T140200Z_cpu_repair_relay_blocked/summary.json"
+      ],
+      "expected": 0,
+      "fact_id": 10,
+      "name": "no_cpu_repair_relay_measurements",
+      "observed": 0,
+      "status": "pass",
+      "tolerance": "exact"
+    }
+  ],
+  "finished_utc": "2026-07-30T18:29:07.416196+00:00",
+  "grade_c_certificate_rows": 0,
+  "interpretation": "Baseline reproduced. Grade A is agreement only; Grade B is a continuous-float64 nominal local oracle only; no Grade-C certificate or CPU repair-relay measurement exists.",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "nominal_by_rank": [
+    {
+      "all_competitors_clear_token_count": 3,
+      "mean_nominal_bound": 7.435872786117359,
+      "mean_nominal_tail_share": 0.9999921492009852,
+      "mean_shadow_margin": 3.926804719348913,
+      "median_nominal_over_actual_linearized_ratio": 76.43891288798486,
+      "rank": 0,
+      "row_count": 64,
+      "token_count": 32
+    },
+    {
+      "all_competitors_clear_token_count": 3,
+      "mean_nominal_bound": 7.39413453010271,
+      "mean_nominal_tail_share": 0.9999916890373495,
+      "mean_shadow_margin": 3.9264888849030974,
+      "median_nominal_over_actual_linearized_ratio": 73.4734890564408,
+      "rank": 2,
+      "row_count": 64,
+      "token_count": 32
+    },
+    {
+      "all_competitors_clear_token_count": 3,
+      "mean_nominal_bound": 7.367112966187491,
+      "mean_nominal_tail_share": 0.9999902531057797,
+      "mean_shadow_margin": 3.924772626005249,
+      "median_nominal_over_actual_linearized_ratio": 76.62786344073112,
+      "rank": 4,
+      "row_count": 64,
+      "token_count": 32
+    },
+    {
+      "all_competitors_clear_token_count": 3,
+      "mean_nominal_bound": 7.246503656739572,
+      "mean_nominal_tail_share": 0.9999856270074453,
+      "mean_shadow_margin": 3.9257594936099602,
+      "median_nominal_over_actual_linearized_ratio": 73.56518326810945,
+      "rank": 8,
+      "row_count": 64,
+      "token_count": 32
+    },
+    {
+      "all_competitors_clear_token_count": 2,
+      "mean_nominal_bound": 7.153648160665582,
+      "mean_nominal_tail_share": 0.9999738541966402,
+      "mean_shadow_margin": 3.924959235026109,
+      "median_nominal_over_actual_linearized_ratio": 73.97824330067962,
+      "rank": 16,
+      "row_count": 64,
+      "token_count": 32
+    },
+    {
+      "all_competitors_clear_token_count": 3,
+      "mean_nominal_bound": 6.69810508265149,
+      "mean_nominal_tail_share": 0.9999459974041981,
+      "mean_shadow_margin": 3.9187783709569173,
+      "median_nominal_over_actual_linearized_ratio": 69.43815703394898,
+      "rank": 32,
+      "row_count": 64,
+      "token_count": 32
+    },
+    {
+      "all_competitors_clear_token_count": 3,
+      "mean_nominal_bound": 6.119176215231819,
+      "mean_nominal_tail_share": 0.9998858770706067,
+      "mean_shadow_margin": 3.916823964768807,
+      "median_nominal_over_actual_linearized_ratio": 62.33394408391897,
+      "rank": 64,
+      "row_count": 64,
+      "token_count": 32
+    }
+  ],
+  "raw_logit_replay": {
+    "all_recorded_targets_reproduced": true,
+    "positions": 128,
+    "tie_convention": "pinned llama.cpp CPU greedy scan in vocabulary/token-ID order; replace selected index only on strict greater-than; exact ties therefore select the lowest token ID",
+    "vocabulary_size": 248320
+  },
+  "run_id": "baseline_reproduction",
+  "schema": "rankbounds-affine-baseline-reproduction-v1",
+  "source_tree_sha256": "67e479616f7ef5cd1cb5424b68249871166bf16f2ad301ce44af58f48d5d93b2",
+  "started_utc": "2026-07-30T18:29:01.040193+00:00",
+  "status": "pass",
+  "ten_required_facts_failed": 0,
+  "ten_required_facts_passed": 10
+}

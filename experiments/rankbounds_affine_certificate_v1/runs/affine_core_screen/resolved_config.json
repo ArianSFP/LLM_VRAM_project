@@ -1,0 +1,34 @@
+{
+  "coefficient_precision": "exact_float64",
+  "configurations": [
+    [
+      4,
+      4
+    ],
+    [
+      8,
+      8
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      8,
+      16
+    ],
+    [
+      16,
+      8
+    ]
+  ],
+  "grid_scope": "representative",
+  "input_basis": "activation_pca",
+  "norm_method": "frobenius_upper",
+  "output_basis": "normalized_train_margin_sensitivity_thin_svd",
+  "test_opened": false
+}

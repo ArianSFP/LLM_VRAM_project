@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#202124}.title{font-size:15px;font-weight:600}.axis{stroke:#333;stroke-width:1.2}</style>
+<text class="title" x="380.0" y="30" text-anchor="middle">Grade B/B2 · validation · n=64 pairs · rank 64 · oracle decomposition</text>
+<line x1="90" y1="442.00" x2="735" y2="442.00" stroke="#e7e7e7"/><text x="81" y="446.00" text-anchor="end">0</text>
+<line x1="90" y1="349.00" x2="735" y2="349.00" stroke="#e7e7e7"/><text x="81" y="353.00" text-anchor="end">1.57</text>
+<line x1="90" y1="256.00" x2="735" y2="256.00" stroke="#e7e7e7"/><text x="81" y="260.00" text-anchor="end">3.15</text>
+<line x1="90" y1="163.00" x2="735" y2="163.00" stroke="#e7e7e7"/><text x="81" y="167.00" text-anchor="end">4.72</text>
+<line x1="90" y1="70.00" x2="735" y2="70.00" stroke="#e7e7e7"/><text x="81" y="74.00" text-anchor="end">6.3</text>
+<line class="axis" x1="90" y1="442" x2="735" y2="442"/><line class="axis" x1="90" y1="70" x2="90" y2="442"/>
+<rect x="109.35" y="70.00" width="90.30" height="372.00" fill="#4b87c5"/><text x="154.50" y="462" text-anchor="middle">global Cauchy</text>
+<rect x="238.35" y="430.92" width="90.30" height="11.08" fill="#4b87c5"/><text x="283.50" y="462" text-anchor="middle">absolute experts</text>
+<rect x="367.35" y="436.85" width="90.30" height="5.15" fill="#4b87c5"/><text x="412.50" y="462" text-anchor="middle">signed sum</text>
+<rect x="496.35" y="441.75" width="90.30" height="0.25" fill="#4b87c5"/><text x="541.50" y="462" text-anchor="middle">curvature</text>
+<rect x="625.35" y="441.26" width="90.30" height="0.74" fill="#4b87c5"/><text x="670.50" y="462" text-anchor="middle">backend</text>
+<text x="412.5" y="498" text-anchor="middle">nested diagnostic quantity</text>
+<text x="18" y="256.0" text-anchor="middle" transform="rotate(-90 18 256.0)">median absolute margin quantity</text>
+</svg>

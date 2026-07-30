@@ -1,0 +1,39 @@
+{
+  "policy": "whole_sequence_no_overlap",
+  "source": "../rankbounds_token_certification_v1/corpus/split_manifest.json",
+  "test_opened": false,
+  "train": {
+    "sequences": [
+      "code_train_01",
+      "dialogue_train_01",
+      "instruction_train_01",
+      "long_context_train_01",
+      "math_train_01",
+      "prose_train_01",
+      "structured_train_01",
+      "technical_train_01"
+    ],
+    "token_positions_per_sequence": 8,
+    "tokens": 64
+  },
+  "validation": {
+    "sequences": [
+      "instruction_val_01",
+      "math_val_01",
+      "prose_val_01",
+      "structured_val_01"
+    ],
+    "token_positions_per_sequence": 8,
+    "tokens": 32
+  },
+  "test": {
+    "sequences": [
+      "code_test_01",
+      "dialogue_test_01",
+      "long_context_test_01",
+      "technical_test_01"
+    ],
+    "token_positions_per_sequence": 8,
+    "tokens": 32
+  }
+}

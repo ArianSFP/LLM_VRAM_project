@@ -1,0 +1,36 @@
+{
+  "backend_status": "non_authoritative_python_float64_microbenchmark",
+  "cache_state": "uncontrolled_mixed_page_cache",
+  "competitors_per_case": 2,
+  "decode_seconds": {
+    "mean": 0.04897349375187332,
+    "p50": 0.04802485000982415,
+    "p90": 0.0559410999994725
+  },
+  "evidence_grade": "nominal_affine_geometry",
+  "expert_cases": 16,
+  "modeled_eight_expert_seconds_from_sample_mean": 0.39688190000742907,
+  "physical_nvme_bytes": null,
+  "projection_seconds": {
+    "mean": 0.0005999687500661821,
+    "p50": 0.0005992500009597279,
+    "p90": 0.0006704999977955595
+  },
+  "reproduction_failures": 0,
+  "run_id": "repair_benchmark_20260730",
+  "status": "complete",
+  "table_sha256": "6536eddc7d5ec7a238d1793fa42f5991ffbac4c2a8b6ab9598869d78e3cb36d3",
+  "test_opened": false,
+  "timing_label": "low_memory_nvme_experiment_timing",
+  "total_seconds_per_expert": {
+    "mean": 0.04961023750092863,
+    "p50": 0.04866905000380939,
+    "p90": 0.056620150004164316
+  },
+  "two_margin_dot_seconds": {
+    "mean": 3.6774998989130836e-05,
+    "p50": 3.330000618007034e-05,
+    "p90": 4.369999805931002e-05
+  },
+  "wall_seconds": 2.725173300001188
+}

@@ -1,0 +1,30 @@
+{
+  "basis_stop_rule": {
+    "baseline_rank0_median_bound": 7.486836570249189,
+    "baseline_rank0_nominal_token_clear_rate": 0.09375,
+    "basis_expansion_rule": "rank<=32 and (nominal token-clear rate exceeds rank0 or median bound is at least 2x lower than rank0)",
+    "median_bound": 6.297401956440469,
+    "median_bound_reduction_factor": 1.1888770356467817,
+    "passes_basis_expansion_rule": false,
+    "selected_basis_method": "activation_pca",
+    "selected_right_rank": 64,
+    "test_opened": false,
+    "validation_nominal_token_clear_rate": 0.09375,
+    "validation_pair_clear_rate": 0.171875
+  },
+  "elapsed_seconds": 0.17680529999779537,
+  "evidence_grade": "nominal_affine_geometry",
+  "grade_c_certificate_claim": false,
+  "run_id": "svd_generator_screen_20260730",
+  "status": "not_evaluated_stop_rule",
+  "svd_computed": false,
+  "table_hashes": {
+    "signed_component_refinement.csv": "4da1c0dd4cf1a966cd0259a569ecc883ef40d2135bda46053e26dd00a2e49aaf",
+    "singular_block_results.csv": "4da1c0dd4cf1a966cd0259a569ecc883ef40d2135bda46053e26dd00a2e49aaf",
+    "soundness_audit.csv": "4da1c0dd4cf1a966cd0259a569ecc883ef40d2135bda46053e26dd00a2e49aaf",
+    "storage_accounting.csv": "4da1c0dd4cf1a966cd0259a569ecc883ef40d2135bda46053e26dd00a2e49aaf",
+    "svd_generator_results.csv": "4da1c0dd4cf1a966cd0259a569ecc883ef40d2135bda46053e26dd00a2e49aaf"
+  },
+  "test_opened": false,
+  "weights_opened": false
+}
