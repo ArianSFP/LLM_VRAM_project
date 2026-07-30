@@ -52,3 +52,9 @@ __pycache__/
 !traces/**/*.json
 !traces/**/*.jsonl
 !traces/**/*.csv
+
+# Raw experiment evidence is useful for independent efficacy assessment and is
+# published through Git LFS. The authoritative GGUF remains excluded.
+!traces/**/*.bin
+!traces/**/*.f32
+!runs/**/*.npy
