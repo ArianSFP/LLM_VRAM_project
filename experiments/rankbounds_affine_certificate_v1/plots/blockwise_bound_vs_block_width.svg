@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#202124}.title{font-size:15px;font-weight:600}.axis{stroke:#333;stroke-width:1.2}</style>
+<text class="title" x="380.0" y="30" text-anchor="middle">Grade B2 · validation · 64 pairs · standard rank 0 · exact float64 · offline oracle</text>
+<line x1="90.00" y1="70" x2="90.00" y2="442" stroke="#e7e7e7"/><text x="90.00" y="464" text-anchor="middle">0</text>
+<line x1="251.25" y1="70" x2="251.25" y2="442" stroke="#e7e7e7"/><text x="251.25" y="464" text-anchor="middle">128</text>
+<line x1="412.50" y1="70" x2="412.50" y2="442" stroke="#e7e7e7"/><text x="412.50" y="464" text-anchor="middle">256</text>
+<line x1="573.75" y1="70" x2="573.75" y2="442" stroke="#e7e7e7"/><text x="573.75" y="464" text-anchor="middle">384</text>
+<line x1="735.00" y1="70" x2="735.00" y2="442" stroke="#e7e7e7"/><text x="735.00" y="464" text-anchor="middle">512</text>
+<line x1="90" y1="442.00" x2="735" y2="442.00" stroke="#e7e7e7"/><text x="81" y="446.00" text-anchor="end">0</text>
+<line x1="90" y1="349.00" x2="735" y2="349.00" stroke="#e7e7e7"/><text x="81" y="353.00" text-anchor="end">1.87</text>
+<line x1="90" y1="256.00" x2="735" y2="256.00" stroke="#e7e7e7"/><text x="81" y="260.00" text-anchor="end">3.74</text>
+<line x1="90" y1="163.00" x2="735" y2="163.00" stroke="#e7e7e7"/><text x="81" y="167.00" text-anchor="end">5.62</text>
+<line x1="90" y1="70.00" x2="735" y2="70.00" stroke="#e7e7e7"/><text x="81" y="74.00" text-anchor="end">7.49</text>
+<line class="axis" x1="90" y1="442" x2="735" y2="442"/><line class="axis" x1="90" y1="70" x2="90" y2="442"/>
+<polyline points="91.26,288.12 92.52,244.21 95.04,202.42 100.08,165.69 110.16,137.52 130.31,108.74 170.62,87.72 251.25,77.84 735.00,70.00" fill="none" stroke="#2166ac" stroke-width="2"/>
+<circle cx="91.26" cy="288.12" r="3" fill="#2166ac"/>
+<circle cx="92.52" cy="244.21" r="3" fill="#2166ac"/>
+<circle cx="95.04" cy="202.42" r="3" fill="#2166ac"/>
+<circle cx="100.08" cy="165.69" r="3" fill="#2166ac"/>
+<circle cx="110.16" cy="137.52" r="3" fill="#2166ac"/>
+<circle cx="130.31" cy="108.74" r="3" fill="#2166ac"/>
+<circle cx="170.62" cy="87.72" r="3" fill="#2166ac"/>
+<circle cx="251.25" cy="77.84" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="70.00" r="3" fill="#2166ac"/>
+<text x="732.00" y="64.00" text-anchor="end" fill="#2166ac">standard</text>
+<text x="412.5" y="498" text-anchor="middle">block width (512 = global)</text>
+<text x="18" y="256.0" text-anchor="middle" transform="rotate(-90 18 256.0)">median bound</text>
+</svg>

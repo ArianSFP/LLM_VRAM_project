@@ -1,0 +1,67 @@
+{
+  "basis_methods": [
+    "activation_pca",
+    "residual_svd_shared",
+    "dual_pca_raw",
+    "dual_pca_normalized",
+    "primal_dual_pca_alpha_0",
+    "primal_dual_pca_alpha_0.25",
+    "primal_dual_pca_alpha_0.5",
+    "primal_dual_pca_alpha_0.75",
+    "primal_dual_pca_alpha_1",
+    "certificate_greedy_dictionary",
+    "deterministic_random_control"
+  ],
+  "block_widths": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    512
+  ],
+  "certificate_greedy": {
+    "lambda_macs": 0.0,
+    "lambda_p90": 1.0,
+    "lambda_latency": 0.0,
+    "lambda_worst": 0.25,
+    "tie_break": [
+      "candidate_source",
+      "original_index",
+      "vector_hash"
+    ]
+  },
+  "shared_core_output_ranks": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "shared_core_right_ranks": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "singular_block_sizes": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "sound_norm_methods": [
+    "exact_svd",
+    "exact_small_matrix_spectral_norm",
+    "frobenius_upper_bound",
+    "certified_eigensolver_residual_upper_bound"
+  ],
+  "unsafe_norm_methods_rejected": [
+    "ordinary_power_iteration"
+  ]
+}

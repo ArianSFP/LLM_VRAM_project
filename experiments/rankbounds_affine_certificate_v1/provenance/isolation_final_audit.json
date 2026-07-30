@@ -1,0 +1,20 @@
+{
+  "final": true,
+  "repository_outside_unchanged": true,
+  "repository_outside_work_dir": {
+    "added": [],
+    "after_tree_sha256": "5749a05adf410cb3a43144c83e302bd70a1d85e4d7e8402878b9b59eed24f126",
+    "before_tree_sha256": "5749a05adf410cb3a43144c83e302bd70a1d85e4d7e8402878b9b59eed24f126",
+    "changed": [],
+    "removed": []
+  },
+  "schema": "rankbounds-affine-isolation-audit-v1",
+  "source": {
+    "added": [],
+    "after_tree_sha256": "67e479616f7ef5cd1cb5424b68249871166bf16f2ad301ce44af58f48d5d93b2",
+    "before_tree_sha256": "67e479616f7ef5cd1cb5424b68249871166bf16f2ad301ce44af58f48d5d93b2",
+    "changed": [],
+    "removed": []
+  },
+  "source_unchanged": true
+}

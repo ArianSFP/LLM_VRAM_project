@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#202124}.title{font-size:15px;font-weight:600}.axis{stroke:#333;stroke-width:1.2}</style>
+<text class="title" x="380.0" y="30" text-anchor="middle">Modeled economics · one final MoE layer · physical NVMe/timing unavailable</text>
+<line x1="90.00" y1="70" x2="90.00" y2="442" stroke="#e7e7e7"/><text x="90.00" y="464" text-anchor="middle">0</text>
+<line x1="251.25" y1="70" x2="251.25" y2="442" stroke="#e7e7e7"/><text x="251.25" y="464" text-anchor="middle">1.76e+07</text>
+<line x1="412.50" y1="70" x2="412.50" y2="442" stroke="#e7e7e7"/><text x="412.50" y="464" text-anchor="middle">3.52e+07</text>
+<line x1="573.75" y1="70" x2="573.75" y2="442" stroke="#e7e7e7"/><text x="573.75" y="464" text-anchor="middle">5.28e+07</text>
+<line x1="735.00" y1="70" x2="735.00" y2="442" stroke="#e7e7e7"/><text x="735.00" y="464" text-anchor="middle">7.04e+07</text>
+<line x1="90" y1="442.00" x2="735" y2="442.00" stroke="#e7e7e7"/><text x="81" y="446.00" text-anchor="end">0</text>
+<line x1="90" y1="349.00" x2="735" y2="349.00" stroke="#e7e7e7"/><text x="81" y="353.00" text-anchor="end">5.49e+05</text>
+<line x1="90" y1="256.00" x2="735" y2="256.00" stroke="#e7e7e7"/><text x="81" y="260.00" text-anchor="end">1.1e+06</text>
+<line x1="90" y1="163.00" x2="735" y2="163.00" stroke="#e7e7e7"/><text x="81" y="167.00" text-anchor="end">1.65e+06</text>
+<line x1="90" y1="70.00" x2="735" y2="70.00" stroke="#e7e7e7"/><text x="81" y="74.00" text-anchor="end">2.2e+06</text>
+<line class="axis" x1="90" y1="442" x2="735" y2="442"/><line class="axis" x1="90" y1="70" x2="90" y2="442"/>
+<polyline points="118.83,425.34 118.83,425.34 118.83,425.34 118.83,425.34 118.83,425.34 118.83,425.34 118.83,425.34 118.83,425.34 118.83,425.34 118.83,425.34 118.83,425.34 118.83,425.34 138.08,414.24 138.08,414.24 138.08,414.24 138.08,414.24 138.08,414.24 138.08,414.24 138.08,414.24 138.08,414.24 138.08,414.24 138.08,414.24 138.08,414.24 138.08,414.24 157.34,403.13 157.34,403.13 157.34,403.13 157.34,403.13 157.34,403.13 157.34,403.13 157.34,403.13 157.34,403.13 157.34,403.13 157.34,403.13 157.34,403.13 157.34,403.13 195.85,380.93 195.85,380.93 195.85,380.93 195.85,380.93 195.85,380.93 195.85,380.93 195.85,380.93 195.85,380.93 195.85,380.93 195.85,380.93 195.85,380.93 195.85,380.93 272.87,336.51 272.87,336.51 272.87,336.51 272.87,336.51 272.87,336.51 272.87,336.51 272.87,336.51 272.87,336.51 272.87,336.51 272.87,336.51 272.87,336.51 272.87,336.51 426.91,247.67 426.91,247.67 426.91,247.67 426.91,247.67 426.91,247.67 426.91,247.67 426.91,247.67 426.91,247.67 426.91,247.67 426.91,247.67 426.91,247.67 735.00,70.00 735.00,70.00 735.00,70.00 735.00,70.00 735.00,70.00 735.00,70.00 735.00,70.00 735.00,70.00 735.00,70.00 735.00,70.00 735.00,70.00" fill="none" stroke="#2166ac" stroke-width="2"/>
+<circle cx="118.83" cy="425.34" r="3" fill="#2166ac"/>
+<circle cx="118.83" cy="425.34" r="3" fill="#2166ac"/>
+<circle cx="118.83" cy="425.34" r="3" fill="#2166ac"/>
+<circle cx="118.83" cy="425.34" r="3" fill="#2166ac"/>
+<circle cx="118.83" cy="425.34" r="3" fill="#2166ac"/>
+<circle cx="118.83" cy="425.34" r="3" fill="#2166ac"/>
+<circle cx="118.83" cy="425.34" r="3" fill="#2166ac"/>
+<circle cx="118.83" cy="425.34" r="3" fill="#2166ac"/>
+<circle cx="118.83" cy="425.34" r="3" fill="#2166ac"/>
+<circle cx="118.83" cy="425.34" r="3" fill="#2166ac"/>
+<circle cx="118.83" cy="425.34" r="3" fill="#2166ac"/>
+<circle cx="118.83" cy="425.34" r="3" fill="#2166ac"/>
+<circle cx="138.08" cy="414.24" r="3" fill="#2166ac"/>
+<circle cx="138.08" cy="414.24" r="3" fill="#2166ac"/>
+<circle cx="138.08" cy="414.24" r="3" fill="#2166ac"/>
+<circle cx="138.08" cy="414.24" r="3" fill="#2166ac"/>
+<circle cx="138.08" cy="414.24" r="3" fill="#2166ac"/>
+<circle cx="138.08" cy="414.24" r="3" fill="#2166ac"/>
+<circle cx="138.08" cy="414.24" r="3" fill="#2166ac"/>
+<circle cx="138.08" cy="414.24" r="3" fill="#2166ac"/>
+<circle cx="138.08" cy="414.24" r="3" fill="#2166ac"/>
+<circle cx="138.08" cy="414.24" r="3" fill="#2166ac"/>
+<circle cx="138.08" cy="414.24" r="3" fill="#2166ac"/>
+<circle cx="138.08" cy="414.24" r="3" fill="#2166ac"/>
+<circle cx="157.34" cy="403.13" r="3" fill="#2166ac"/>
+<circle cx="157.34" cy="403.13" r="3" fill="#2166ac"/>
+<circle cx="157.34" cy="403.13" r="3" fill="#2166ac"/>
+<circle cx="157.34" cy="403.13" r="3" fill="#2166ac"/>
+<circle cx="157.34" cy="403.13" r="3" fill="#2166ac"/>
+<circle cx="157.34" cy="403.13" r="3" fill="#2166ac"/>
+<circle cx="157.34" cy="403.13" r="3" fill="#2166ac"/>
+<circle cx="157.34" cy="403.13" r="3" fill="#2166ac"/>
+<circle cx="157.34" cy="403.13" r="3" fill="#2166ac"/>
+<circle cx="157.34" cy="403.13" r="3" fill="#2166ac"/>
+<circle cx="157.34" cy="403.13" r="3" fill="#2166ac"/>
+<circle cx="157.34" cy="403.13" r="3" fill="#2166ac"/>
+<circle cx="195.85" cy="380.93" r="3" fill="#2166ac"/>
+<circle cx="195.85" cy="380.93" r="3" fill="#2166ac"/>
+<circle cx="195.85" cy="380.93" r="3" fill="#2166ac"/>
+<circle cx="195.85" cy="380.93" r="3" fill="#2166ac"/>
+<circle cx="195.85" cy="380.93" r="3" fill="#2166ac"/>
+<circle cx="195.85" cy="380.93" r="3" fill="#2166ac"/>
+<circle cx="195.85" cy="380.93" r="3" fill="#2166ac"/>
+<circle cx="195.85" cy="380.93" r="3" fill="#2166ac"/>
+<circle cx="195.85" cy="380.93" r="3" fill="#2166ac"/>
+<circle cx="195.85" cy="380.93" r="3" fill="#2166ac"/>
+<circle cx="195.85" cy="380.93" r="3" fill="#2166ac"/>
+<circle cx="195.85" cy="380.93" r="3" fill="#2166ac"/>
+<circle cx="272.87" cy="336.51" r="3" fill="#2166ac"/>
+<circle cx="272.87" cy="336.51" r="3" fill="#2166ac"/>
+<circle cx="272.87" cy="336.51" r="3" fill="#2166ac"/>
+<circle cx="272.87" cy="336.51" r="3" fill="#2166ac"/>
+<circle cx="272.87" cy="336.51" r="3" fill="#2166ac"/>
+<circle cx="272.87" cy="336.51" r="3" fill="#2166ac"/>
+<circle cx="272.87" cy="336.51" r="3" fill="#2166ac"/>
+<circle cx="272.87" cy="336.51" r="3" fill="#2166ac"/>
+<circle cx="272.87" cy="336.51" r="3" fill="#2166ac"/>
+<circle cx="272.87" cy="336.51" r="3" fill="#2166ac"/>
+<circle cx="272.87" cy="336.51" r="3" fill="#2166ac"/>
+<circle cx="272.87" cy="336.51" r="3" fill="#2166ac"/>
+<circle cx="426.91" cy="247.67" r="3" fill="#2166ac"/>
+<circle cx="426.91" cy="247.67" r="3" fill="#2166ac"/>
+<circle cx="426.91" cy="247.67" r="3" fill="#2166ac"/>
+<circle cx="426.91" cy="247.67" r="3" fill="#2166ac"/>
+<circle cx="426.91" cy="247.67" r="3" fill="#2166ac"/>
+<circle cx="426.91" cy="247.67" r="3" fill="#2166ac"/>
+<circle cx="426.91" cy="247.67" r="3" fill="#2166ac"/>
+<circle cx="426.91" cy="247.67" r="3" fill="#2166ac"/>
+<circle cx="426.91" cy="247.67" r="3" fill="#2166ac"/>
+<circle cx="426.91" cy="247.67" r="3" fill="#2166ac"/>
+<circle cx="426.91" cy="247.67" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="70.00" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="70.00" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="70.00" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="70.00" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="70.00" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="70.00" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="70.00" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="70.00" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="70.00" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="70.00" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="70.00" r="3" fill="#2166ac"/>
+<text x="732.00" y="64.00" text-anchor="end" fill="#2166ac">layer_shared_rank_band</text>
+<polyline points="90.63,441.83 91.46,441.56 92.21,441.22 92.66,441.22 94.01,440.52 102.72,436.36" fill="none" stroke="#b2182b" stroke-width="2"/>
+<circle cx="90.63" cy="441.83" r="3" fill="#b2182b"/>
+<circle cx="91.46" cy="441.56" r="3" fill="#b2182b"/>
+<circle cx="92.21" cy="441.22" r="3" fill="#b2182b"/>
+<circle cx="92.66" cy="441.22" r="3" fill="#b2182b"/>
+<circle cx="94.01" cy="440.52" r="3" fill="#b2182b"/>
+<circle cx="102.72" cy="436.36" r="3" fill="#b2182b"/>
+<text x="99.72" y="430.36" text-anchor="end" fill="#b2182b">shared_affine_core</text>
+<text x="412.5" y="498" text-anchor="middle">static representation bytes</text>
+<text x="18" y="256.0" text-anchor="middle" transform="rotate(-90 18 256.0)">logical bytes/token</text>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "basis_bundle_sha256": "6f7e9b47cc518e76d349a8daffadb7d0a941bee41c2919428034823c4de76864",
+  "geometry_cache_sha256": "58d19e644edc66a3623a2bf436541ad6e2314f6db3aae0c070e127ee86360141",
+  "model_sha": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "source_commit": "330917c6e998a821d75c1943feef735595e513a5",
+  "test_opened": false
+}

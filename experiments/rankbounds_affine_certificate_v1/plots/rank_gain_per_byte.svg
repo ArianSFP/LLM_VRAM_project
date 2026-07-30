@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#202124}.title{font-size:15px;font-weight:600}.axis{stroke:#333;stroke-width:1.2}</style>
+<text class="title" x="380.0" y="30" text-anchor="middle">Grade B2 · validation · median bound reduction per float32 basis byte</text>
+<line x1="90.00" y1="70" x2="90.00" y2="442" stroke="#e7e7e7"/><text x="90.00" y="464" text-anchor="middle">0</text>
+<line x1="251.25" y1="70" x2="251.25" y2="442" stroke="#e7e7e7"/><text x="251.25" y="464" text-anchor="middle">16</text>
+<line x1="412.50" y1="70" x2="412.50" y2="442" stroke="#e7e7e7"/><text x="412.50" y="464" text-anchor="middle">32</text>
+<line x1="573.75" y1="70" x2="573.75" y2="442" stroke="#e7e7e7"/><text x="573.75" y="464" text-anchor="middle">48</text>
+<line x1="735.00" y1="70" x2="735.00" y2="442" stroke="#e7e7e7"/><text x="735.00" y="464" text-anchor="middle">64</text>
+<line x1="90" y1="442.00" x2="735" y2="442.00" stroke="#e7e7e7"/><text x="81" y="446.00" text-anchor="end">0</text>
+<line x1="90" y1="349.00" x2="735" y2="349.00" stroke="#e7e7e7"/><text x="81" y="353.00" text-anchor="end">2.41e-06</text>
+<line x1="90" y1="256.00" x2="735" y2="256.00" stroke="#e7e7e7"/><text x="81" y="260.00" text-anchor="end">4.82e-06</text>
+<line x1="90" y1="163.00" x2="735" y2="163.00" stroke="#e7e7e7"/><text x="81" y="167.00" text-anchor="end">7.23e-06</text>
+<line x1="90" y1="70.00" x2="735" y2="70.00" stroke="#e7e7e7"/><text x="81" y="74.00" text-anchor="end">9.64e-06</text>
+<line class="axis" x1="90" y1="442" x2="735" y2="442"/><line class="axis" x1="90" y1="70" x2="90" y2="442"/>
+<polyline points="110.16,157.12 130.31,140.84 170.62,152.71 251.25,268.62 412.50,93.90 735.00,91.78" fill="none" stroke="#2166ac" stroke-width="2"/>
+<circle cx="110.16" cy="157.12" r="3" fill="#2166ac"/>
+<circle cx="130.31" cy="140.84" r="3" fill="#2166ac"/>
+<circle cx="170.62" cy="152.71" r="3" fill="#2166ac"/>
+<circle cx="251.25" cy="268.62" r="3" fill="#2166ac"/>
+<circle cx="412.50" cy="93.90" r="3" fill="#2166ac"/>
+<circle cx="735.00" cy="91.78" r="3" fill="#2166ac"/>
+<text x="732.00" y="85.78" text-anchor="end" fill="#2166ac">activation_pca</text>
+<polyline points="110.16,131.23 130.31,138.14 170.62,175.26 251.25,275.32" fill="none" stroke="#b2182b" stroke-width="2"/>
+<circle cx="110.16" cy="131.23" r="3" fill="#b2182b"/>
+<circle cx="130.31" cy="138.14" r="3" fill="#b2182b"/>
+<circle cx="170.62" cy="175.26" r="3" fill="#b2182b"/>
+<circle cx="251.25" cy="275.32" r="3" fill="#b2182b"/>
+<text x="248.25" y="269.32" text-anchor="end" fill="#b2182b">certificate_greedy_dictionary</text>
+<polyline points="110.16,173.42 130.31,173.83 170.62,161.75 251.25,318.78 412.50,189.05 735.00,177.30" fill="none" stroke="#1b7837" stroke-width="2"/>
+<circle cx="110.16" cy="173.42" r="3" fill="#1b7837"/>
+<circle cx="130.31" cy="173.83" r="3" fill="#1b7837"/>
+<circle cx="170.62" cy="161.75" r="3" fill="#1b7837"/>
+<circle cx="251.25" cy="318.78" r="3" fill="#1b7837"/>
+<circle cx="412.50" cy="189.05" r="3" fill="#1b7837"/>
+<circle cx="735.00" cy="177.30" r="3" fill="#1b7837"/>
+<text x="732.00" y="171.30" text-anchor="end" fill="#1b7837">dual_pca_normalized</text>
+<polyline points="110.16,70.00 130.31,123.25 170.62,116.13 251.25,277.84 412.50,157.03 735.00,149.95" fill="none" stroke="#762a83" stroke-width="2"/>
+<circle cx="110.16" cy="70.00" r="3" fill="#762a83"/>
+<circle cx="130.31" cy="123.25" r="3" fill="#762a83"/>
+<circle cx="170.62" cy="116.13" r="3" fill="#762a83"/>
+<circle cx="251.25" cy="277.84" r="3" fill="#762a83"/>
+<circle cx="412.50" cy="157.03" r="3" fill="#762a83"/>
+<circle cx="735.00" cy="149.95" r="3" fill="#762a83"/>
+<text x="732.00" y="143.95" text-anchor="end" fill="#762a83">primal_dual_pca_alpha_0.25</text>
+<polyline points="110.16,209.53 130.31,207.59 170.62,205.97 251.25,377.39 412.50,208.25 735.00,180.48" fill="none" stroke="#e08214" stroke-width="2"/>
+<circle cx="110.16" cy="209.53" r="3" fill="#e08214"/>
+<circle cx="130.31" cy="207.59" r="3" fill="#e08214"/>
+<circle cx="170.62" cy="205.97" r="3" fill="#e08214"/>
+<circle cx="251.25" cy="377.39" r="3" fill="#e08214"/>
+<circle cx="412.50" cy="208.25" r="3" fill="#e08214"/>
+<circle cx="735.00" cy="180.48" r="3" fill="#e08214"/>
+<text x="732.00" y="174.48" text-anchor="end" fill="#e08214">residual_svd_shared</text>
+<text x="412.5" y="498" text-anchor="middle">right rank</text>
+<text x="18" y="256.0" text-anchor="middle" transform="rotate(-90 18 256.0)">margin-radius reduction / byte</text>
+</svg>

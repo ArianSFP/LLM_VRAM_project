@@ -1,0 +1,10 @@
+{
+  "captured_utc": "2026-07-30T18:23:28.568412+00:00",
+  "logical_cpu_count": 12,
+  "low_memory_nvme_experiment_timing": true,
+  "machine": "AMD64",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 23 Model 8 Stepping 2, AuthenticAMD",
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "timing_not_production_throughput": true
+}

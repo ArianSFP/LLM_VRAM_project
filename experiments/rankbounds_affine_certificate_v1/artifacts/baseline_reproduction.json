@@ -1,0 +1,709 @@
+{
+  "run_id": "baseline_reproduction",
+  "run_output_sha256": {
+    "runs/baseline_reproduction/REPORT.md": "3569976379a51648c89764c05567086221ff97b7600ffe0be6921bee29c92ed2",
+    "runs/baseline_reproduction/STATUS.md": "a6a57f53060d41e08ba357605ef643e18cc8812fc1d22dbe15e40f505a2a1309",
+    "runs/baseline_reproduction/checkpoints/README.md": "c5863bf95a172f73fcd21ed6fb5d494f0407953fb3bbf88ab4785339b8bdf127",
+    "runs/baseline_reproduction/failures/README.md": "c5863bf95a172f73fcd21ed6fb5d494f0407953fb3bbf88ab4785339b8bdf127",
+    "runs/baseline_reproduction/logs/README.md": "c5863bf95a172f73fcd21ed6fb5d494f0407953fb3bbf88ab4785339b8bdf127",
+    "runs/baseline_reproduction/plots/README.md": "c5863bf95a172f73fcd21ed6fb5d494f0407953fb3bbf88ab4785339b8bdf127",
+    "runs/baseline_reproduction/provenance.json": "270a9575858d51ea1c9176a604bffe50a79bf35a4b7d8fb36ec32d9a9de5ba0d",
+    "runs/baseline_reproduction/resolved_config.json": "036c404646ac8d59a07a0f427a7fbe56b60fc7d7ae48ab9d8e76735a88eb67df",
+    "runs/baseline_reproduction/summary.json": "3604e89715d2b5139abc77efae34d43c70bae00f2c46539385d52ee09a6b0820",
+    "runs/baseline_reproduction/tables/baseline_metrics.csv": "f94bd39e0f1f086c15ec1198ec470e731ec442b36b74cbd57b09b6705e96246d"
+  },
+  "schema": "rankbounds-affine-baseline-reproduction-v1",
+  "source_evidence_sha256": {
+    "LIMITATIONS.md": "54fb1aa42142a3bf813f10c4f806d66c55627c1bfa3d9c1f06c6bdccebcce9b7",
+    "MATHEMATICAL_CONTRACT.md": "1552acfb8b6d56dd5724873af86b7f1085dc7bde52c209623682ccbb81acb123",
+    "config/evaluation_implementation_freeze.json": "902f5e65a01fb36fd7e3070c83f4cfb6ba4e5dce70d4de5e328b1e5c89d9386c",
+    "corpus/split_manifest.json": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f",
+    "corpus/teacher_forced_sequences.jsonl": "7fcdda0cb659f73850b367f17ff76aabdf09834f34e9315344e4c130f6165f40",
+    "corpus/test_sequences.txt": "f63f3479587de6554127479a800070979d0aec582702fe098aa7a85f0a453a34",
+    "corpus/train_sequences.txt": "01a1d9a10f6853ebb76fc889634282211e5a1dda92a8df001ca1f15618148710",
+    "corpus/validation_sequences.txt": "0cc8cc32b971a07ab2a81bffb0630f63c43a5e730ade92f6cd4e6d3c928c7943",
+    "runs/20260730T124800Z_token_certification_pilot/tables/approximation_scope_results.csv": "29005889be963eb50de60eee4e189da0a60a1defb56ae898248709d11da56f93",
+    "runs/20260730T124800Z_token_certification_pilot/tables/backend_equivalence.csv": "ef6c407923ca61fb3ddc7a0b4b94c4b6cf5bb21c31e254e91c75f1e796e59dbb",
+    "runs/20260730T124800Z_token_certification_pilot/tables/basis_comparison.csv": "966151bf22cce89f94061f39ffb5a9f62dd74c1051f1c22c0dfefa80f9abef3e",
+    "runs/20260730T124800Z_token_certification_pilot/tables/bound_tightness.csv": "7fb947a9291396abecc110f72e432bc9abe57b3f5fe805a85f6fead73dac8ac8",
+    "runs/20260730T124800Z_token_certification_pilot/tables/candidate_agreement.csv": "20ae2761820d66351a7c904372e102a1fd6c75f3672f9804b33e9d677ec4718f",
+    "runs/20260730T124800Z_token_certification_pilot/tables/certificate_slack.csv": "632fa6f93f53d776c54e5d5b81e5796df34ee7e698498be4a16274d632c4b6fd",
+    "runs/20260730T124800Z_token_certification_pilot/tables/coefficient_precision.csv": "091051a463f6cb4a6e9f66e5abf47cbcc154e2554b8fc581363a922e5aca416b",
+    "runs/20260730T124800Z_token_certification_pilot/tables/conditional_certification.csv": "0804773a3e6178b024157c04d02535f0de5f699d989c5e9629c736f5a0e0aae7",
+    "runs/20260730T124800Z_token_certification_pilot/tables/confidence_intervals.csv": "9a86e7f6f0e0236d88668fef64d5e58d04f1ed58049b15961382aafc05bcd4cb",
+    "runs/20260730T124800Z_token_certification_pilot/tables/cpu_repair_relay.csv": "30b3c2d0182e3762073ae1cab050704ac168842fa316f45e1880c57a6ad2a3ca",
+    "runs/20260730T124800Z_token_certification_pilot/tables/domain_generalisation.csv": "e1507bdd7f1f3f6c5cfaaf018f899037d160f771acf7633725f2048793d4de9e",
+    "runs/20260730T124800Z_token_certification_pilot/tables/error_budget.csv": "b20d8814f8b9d002214eb4db601e36f666462e5503f57f2c70a95b96c1ed0fb4",
+    "runs/20260730T124800Z_token_certification_pilot/tables/exact_margin_distribution.csv": "d97777a715064fcb988a5be58837ed59c5a54e8b6bd0fe23f49aadc803b0e144",
+    "runs/20260730T124800Z_token_certification_pilot/tables/exact_repair_actions.csv": "02b39854c0cce1598e9545751e0d49255eceee3734834f52dd70341f2b882538",
+    "runs/20260730T124800Z_token_certification_pilot/tables/failure_reproductions.csv": "b3661ee8afe67876ade67cc1f540eddd3e1c7f0422c946a33f47b574ea67da86",
+    "runs/20260730T124800Z_token_certification_pilot/tables/first_certification_rank.csv": "9a597e882d76d505a9cf635a2d438c33ebb2b81d82e6cd2396d774757e6f23c5",
+    "runs/20260730T124800Z_token_certification_pilot/tables/hard_layers.csv": "4d603a1ce3f2b7d6d842faec9f014877f0152ab54ebede66b3ba59d485bc6f0c",
+    "runs/20260730T124800Z_token_certification_pilot/tables/hard_routes.csv": "6e82124f13ae9bc6c34c9b7eae80b17924744fcf95b02932201c7696ffa04e4a",
+    "runs/20260730T124800Z_token_certification_pilot/tables/hard_tokens.csv": "b53fa91888cb987956831248575618d4255b89eb9917e1246ef76fe349386c58",
+    "runs/20260730T124800Z_token_certification_pilot/tables/margin_deciles.csv": "166ee198c72c02a92d0e4eb52f13059f27029beae6b7a0057a656f36230168e8",
+    "runs/20260730T124800Z_token_certification_pilot/tables/memory_footprint.csv": "934b5644ff41b28a9ca14f6f577305c3138d5731797cf44abeb549a0dbe508a1",
+    "runs/20260730T124800Z_token_certification_pilot/tables/nominal_oracle_vs_rigorous.csv": "1cfda45e7b43d83c818fb47688f1ef2b35e579b67103e30364bf8c687e70206e",
+    "runs/20260730T124800Z_token_certification_pilot/tables/nvme_io.csv": "c2c0c61acd3612fa9f8b899261c1d74c6a284cf1f65c36a8d18949c75bef12c1",
+    "runs/20260730T124800Z_token_certification_pilot/tables/oracle_action_regret.csv": "225816b01fb6eea82d006c5c211b28e4c9f78da2eed27021aff5924b3246cf89",
+    "runs/20260730T124800Z_token_certification_pilot/tables/rank_gain_per_byte.csv": "a38608a95d113b6f2810bb78fd42e1fc5ba85c53d9e1e1a051071848adea5316",
+    "runs/20260730T124800Z_token_certification_pilot/tables/resource_usage.csv": "14fbcdce72d718ef81817cbb6c09dec80d2e661a41daed77b1046d70b067f0a0",
+    "runs/20260730T124800Z_token_certification_pilot/tables/router_certification.csv": "ba73958a51ab0fa74b5aa62a1685fe760574a995e464721c02c5ad49e8b0fbc3",
+    "runs/20260730T124800Z_token_certification_pilot/tables/shadow_margin_distribution.csv": "92ff3b7551bca9e6198de0544755b83e8c94384d347227b77575f20e7a3ac42a",
+    "runs/20260730T124800Z_token_certification_pilot/tables/soundness_audit.csv": "291320d283ec26c4ca90b10230927297bd567b3e3e19527c4393e6d08fac28d8",
+    "runs/20260730T124800Z_token_certification_pilot/tables/speculative_depth.csv": "e9966ddc4f76c04b1b7638237bb01afbeddac61d73d21ac64f2fe1328519b0aa",
+    "runs/20260730T124800Z_token_certification_pilot/tables/suffix_depth_results.csv": "38e1c4e4d119de60659a8f559afff94acaa445386c9d3d9d2f606402255803e0",
+    "runs/20260730T124800Z_token_certification_pilot/tables/token_certification_by_rank.csv": "7682774ebecc2b19a05d82fc987e2e50a50830d0e010405d818b051d4133c0aa",
+    "runs/20260730T124800Z_token_certification_pilot/tables/trace_coverage.csv": "e62375dd313d108c975150d2015ca866a0211bde644f378ae6a28b409db4a9bb",
+    "runs/20260730T124800Z_token_certification_pilot/tables/unconditional_certification.csv": "c97b9673f453541f58be22ea5b8a5e20f45b92553f9236c7b9d780d01c1bab7a",
+    "runs/20260730T124800Z_token_certification_pilot/tables/vocabulary_competitors.csv": "6ca319f6f5f9f605ad9e70910bdf75cb54d87a7f4d61cab17617d4a975048df4",
+    "runs/20260730T124800Z_token_certification_pilot/tables/vocabulary_tail.csv": "a7175cd7a280a193ed2c536084efdb310c89ad3b36a3f9a5db1ca8ea259deff7",
+    "runs/20260730T140200Z_cpu_repair_relay_blocked/summary.json": "d2f4e0de426dd407ffe6fe64da5237c6d2006b1652ef7b74575682b508f7f7c2",
+    "runs/frozen_main_empirical_test_20260730/candidate_agreement.csv": "eef09273acff979a77b8a6dda2d887b4ad2f845f75c5d5049e3ae7d7136e90ae",
+    "runs/frozen_main_empirical_validation_20260730/candidate_agreement.csv": "01ec3f1aeaa9935c2edd9b47b087bbf314415835d2217d33ada4cff8a5fcb65d",
+    "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_run_attestation.json": "9ddd7e14ca79e378e81527bd17e3f5fd1ec4ffc4e0bb4ddffadf1aa5ea473fb5",
+    "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv": "ca2a5002b935f1972ffb095f3e54dd25f84750c87ad9916756d2f1d3b95de483",
+    "runs/nominal_validation_top2_corrected_ranks0_64_20260730/summary.json": "fdff7dc6971d89278a4c2f61469e44caf47f20da7e0281d4f7c5d8941d2c6a6e",
+    "src/token_certification/final_down.py": "58e014867f45c4193f7dbffeb5d05c65c6b6e62f0b7c2877d9d45cfe9f70e5ae",
+    "summary.json": "23647c5fa894ce4b6d5ad75ba4504e8b98dee03749548e9b76fa0c5950aad3f9",
+    "traces/pilot_128_q8_contract_20260730/capture_set.json": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+    "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/final_logits.f32": "09baabb64474eccd714d27fc5a2f119c5e0dfa3d3c208312bffe8336392db6e2",
+    "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/final_logits.jsonl": "81c980b8edd071b50c965f5fd62c19f574571f5eed2fc68f5757169ae50732e1",
+    "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/greedy_targets.jsonl": "020d8ce62bec6e812763307bb289130a20f86971d4a8c2ae253abf14999d672d",
+    "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/level0_validation.json": "81d64b48f60b1fde4b6b51ca6092439bf5e4e77465d38f5d0f130d33b59206fe",
+    "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/manifest.json": "a75fa01bdab27ad71b1be45f2c9f445132955cf45a127de025ec30f6378259d3",
+    "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/tensors.bin": "54ada341d122e17aa096516940a339c0bf3b3b58f210dee3840417a264bdf5e1",
+    "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/tensors.jsonl": "d66ade6c730380fe9d237e211e2017afc3df991fd6de7f545caf115564785104",
+    "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/final_logits.f32": "fd8704c780dd1d4bac83232fa2eb727dded699639a05fb68d407eda57652c63c",
+    "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/final_logits.jsonl": "c8df34c48b4ac66ac3879c5f3acd0ff928bc7ef1d52907d52fcf5e476fde3402",
+    "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/greedy_targets.jsonl": "af1cd0ce9961551c7bea42490c5fdccb59984ba8c3a93e518e8eb673179b8920",
+    "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/level0_validation.json": "d4aae4ac14beb6968c71cee16a7ea5c10c6ad1041acad2edd0828ab7fca9cbc9",
+    "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/manifest.json": "2b566cbb0717b7c834982460e8922031ae1f3435f240f848567a0eb43875708b",
+    "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/tensors.bin": "1a31ef34fc04636362971f3555b292fc6e95823a64c7f781a844b0be96244675",
+    "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/tensors.jsonl": "08531e201614ae6cb8a1ec3aa4c6af46893b353a9a0a9cd119bb87d2bf77168a",
+    "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/final_logits.f32": "d47d0f4aba5e77d30d305ca1257535aae4ed4d4d55030232323473129269853a",
+    "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/final_logits.jsonl": "312b2c8e069fb6b186e4e0616308b7fec81b768b094680c3c6129da84d382f35",
+    "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/greedy_targets.jsonl": "dafbb8053fdf30f656dd349d1d01bbb37f9816e7137751c0e08d2c896a596674",
+    "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/level0_validation.json": "12d44044e41f206aaff79e12b97045458aa9e8661cbf67d40ab52aefe2d618a3",
+    "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/manifest.json": "17f849b874bf403ee4463a3a53b3b9b313379a4876f1a90a9e129b50084d8e9d",
+    "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/tensors.bin": "40bffd8c93f50ece38f61a42e5b865dab4def0d7782bd4060f873596031b10ff",
+    "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/tensors.jsonl": "f01e6954e462fe0e09997354c618a831da7bd40789816b13c72bbacce283fe38",
+    "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/final_logits.f32": "bfec9ddbc3b8aa886b06bc300995a461a173b23465007f6f2c2e12d76342ff14",
+    "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/final_logits.jsonl": "2d43cec5bad80b784b79da2a7e83f7ece6af5efb74195a98ed2ed507408c4b5d",
+    "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/greedy_targets.jsonl": "effeb8ca7006b889338701d1aaefb6827029d425a4f8b67fcaa91584eaa4891c",
+    "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/level0_validation.json": "51412a84a8e0b30a0ccb8c076a063bcd36d6f25c87eaecf60e234806f7de088b",
+    "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/manifest.json": "e5d46aa7731dfa94f8a1b3058a5aeeb98a18789f89648be69b81fe4e9117043f",
+    "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/tensors.bin": "da3227da0569dca1c01cb6d74233788bc04bf0f438915945b6d501ecc75103ec",
+    "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/tensors.jsonl": "e02dfe353ed944594156787d65a589e155c1c1e3fc96f2215dd45a6c78c00db3",
+    "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/final_logits.f32": "8015c396ed58e038edb7fad7526f020ced893d7d8aee73034440abbaaeb24cce",
+    "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/final_logits.jsonl": "55172e2eb7904df12f7977a2727658bb5c62e22d12ba063786163126d1578918",
+    "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/greedy_targets.jsonl": "0eb4a506444f1530cae22e11935d61bac188622bc96f12335aeb2ae3905dd0d6",
+    "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/level0_validation.json": "0e450ce0a49a5c5c622b337d6e9519b346394265cc0acc441b704cfe74168bfa",
+    "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/manifest.json": "17c9572877a6252021ec09ef9119d754727cf2af5bc3b4279a70f8adc462f1e4",
+    "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/tensors.bin": "8090985ecc9f0338bbb5c768426865435a54a694f98e4eb73f8ad00737c6dd81",
+    "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/tensors.jsonl": "df3916e11402fc0d68d9984f6922628b59f3fe7a26d4d81ee1fc3ebe7351b477",
+    "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/final_logits.f32": "261b4fde1d5bdeefc81c33566bb463302778d39fd50449192942f611c45addbc",
+    "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/final_logits.jsonl": "f4d02a8b11dc49bcb985fcabaf313af1c91c3e97a7049e3479f19579d891d085",
+    "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/greedy_targets.jsonl": "ed668a568ca90ec48cbca92a0cc11f6bf6a3f5bd882aa72fe984d3ac86e16da3",
+    "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/level0_validation.json": "21c115106a7c2f61ea11333fa46de56c4184967150398522b5c69c34a07b1667",
+    "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/manifest.json": "4062eeaad80eba104cb8c8482d194fd78de7237e28c616be9b6526cee8910844",
+    "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/tensors.bin": "32dd11b4e564c2e596a91d9282edad54a059b80b85bad1928c93a246cf4b7b27",
+    "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/tensors.jsonl": "ad7594e9bf62cfa30e502d3f27df486767ed56d26489076f3f6eecd02c5f6f87",
+    "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/final_logits.f32": "41dd130c83d0bc254dd54df0fbdf6ea53f6171d11e71f37a3e916855bbb82e87",
+    "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/final_logits.jsonl": "3ccb7cda3cb138a84c3294e6f38877da9a02101a4bac683987f63e42cedf66d8",
+    "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/greedy_targets.jsonl": "9f1cd705f6a0c412a7041186629ad2c22f16fa74141ca37b603b1d5ceee0deda",
+    "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/level0_validation.json": "aaed40e678e3913889988c097755733ffc78b0d484eaf69a77d45f397bbc7758",
+    "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/manifest.json": "c7f18b82cf103d3cfe6b9eb76a358c4ad5c5f7045926662e3cf2b369212788b8",
+    "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/tensors.bin": "5e6f3304a303baacb4812641cc5480bc3774385b7cc91ccd76e9974a5ed23f01",
+    "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/tensors.jsonl": "3d4986e3014bbb84b4ba5a94f019b03d364daa6c538e9ada2a05b43141ee673e",
+    "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/final_logits.f32": "25fc8e6923e5d0a48a4714b1d8efa975a27066190fc3148d1d9b3bddfe45130d",
+    "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/final_logits.jsonl": "03e75732d03d5a757ce0d74179324319ae121d4103df1596c2eb8ba218df3719",
+    "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/greedy_targets.jsonl": "e1eb384a8858a3df35f56ba90526d20fd436ccdc8ed36d91b93cbce3a0165990",
+    "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/level0_validation.json": "9cd936a04c58d384255fb7069a9ace7e3eff2ba8fe7de4ed70143f65b30c9d6c",
+    "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/manifest.json": "dd261cd66a73a5deb0be6cf44457072b19ef3277440e410a06c10905792724b2",
+    "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/tensors.bin": "0ce2c85f2299b4098f3e512c82358ae41f3b762c5d8507ca4f1c339f1e953567",
+    "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/tensors.jsonl": "a5742c1ce25e7a20da4b44612707e5635cf34c313935b2e7f46c3630b88783de",
+    "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/final_logits.f32": "45cf46e13833f100a216dc4cb3683f88011f039be4ef5421cdbaf7b2994eaaa8",
+    "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/final_logits.jsonl": "b33f4bdf1878b78f581dfd01920ff492a9039fa9ae6690ab89e0eed5a4cd4a85",
+    "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/greedy_targets.jsonl": "9298148a6471047f3b595cf6148a4662e065206bf5cf4e6948e848c2f0d0a39b",
+    "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/level0_validation.json": "101eff5d484e286c007947a3c609db46192b6a9f5d601b6a4d857be35b92b7f2",
+    "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/manifest.json": "c313a8605699f52bacf441495b7436ebda8e77183371d55e5ed0af001089cbde",
+    "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/tensors.bin": "687d7af977651838fb3764d14a1d043caae7d664fbd63820252813f627da8b26",
+    "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/tensors.jsonl": "f5f519c0cf0a5fc2c8dd5e9e9de372e3ffb209312864554450c8c419180c572f",
+    "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/final_logits.f32": "e90b8edf9d53361105ad6cd670517e84a31d2ed7c81142abaa3db050e91d26f3",
+    "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/final_logits.jsonl": "476c35f56bd958be0650bf82dbf065b568ec861212117c7f28605d1d74dbb029",
+    "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/greedy_targets.jsonl": "2b553d10a9ad9331398ba53f6a54f775d2f2341f9a81fdea28b9209bbd5eae61",
+    "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/level0_validation.json": "e97c91b454a0dca368ca7d3991d49a445786dc589279fda34b489124de1fb443",
+    "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/manifest.json": "46a3fb5979c4e628e1934b9209ade21c04ceb7073c021c34f1da29f902c3bb9f",
+    "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/tensors.bin": "5d271a0625dfca69940c1d30a25b7d62b604c39434ed813a65006ead1bfd469d",
+    "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/tensors.jsonl": "d7f4468919a83c22cec08ca44564b2cc2500c22bd139c4affaf34f6d687c928f",
+    "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/final_logits.f32": "5e0a701803f89f9ced395960c0c020fb165fa3050abb4f0c13223888c001cd1e",
+    "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/final_logits.jsonl": "e48f695e1703660849d9ab91c70a96cddc49c699105709f9dbcda83431786003",
+    "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/greedy_targets.jsonl": "8feab959b0d86de1dd3f4a3c0f50d220f6ac02e8d04feb1a0c3d47e2c2fba2e5",
+    "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/level0_validation.json": "76af6096875fd5146e168efe8f3610a4f62e600fae474139377fa332f2e8c7a2",
+    "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/manifest.json": "58c62578b9843a6817df9e08929cb8b3ef985ba7cc008f299efa361ca312992b",
+    "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/tensors.bin": "f68b18fa70f3e9db83c5d70b97c22aff4ef688a1344f8411429e7e62db3e652e",
+    "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/tensors.jsonl": "504559242ff44f1ecfb164316470bf3fc0acc1d48646b993b9d34337bc16289b",
+    "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/final_logits.f32": "98bfc98c1093ceca66a9274db4ab4bba66555c74072c854dc5c52a81d03014ff",
+    "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/final_logits.jsonl": "cea40bbdc1cf4c29134165b313d0ec6213996d5e0dfffd4ab11aba3f26e62cac",
+    "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/greedy_targets.jsonl": "da3b936506505c44179c3726d5d24fb92c69de682259acc79f4cf8df33f3b6cf",
+    "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/level0_validation.json": "101759f3ec24c33ec4806d10fbadc328ecc005d8093f7b817f435fd55afb8196",
+    "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/manifest.json": "b0b63ca877fb89d525325783dce94442d760d6d6fa9ef33d2a01fcbe69c6c35f",
+    "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/tensors.bin": "ca2724d1cc1f3c4b6d453ff081371cdb5d3f4a4dabfe4dde4246a015fa6685f5",
+    "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/tensors.jsonl": "fbe5dc7466f35148c87d2aa8f1529b712503fc3836b89ec109ec31f6887e8477",
+    "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/final_logits.f32": "c399c9f85f463ae0f93332c9718e7121e4498c894cd18cf95d4c1e30e4cbe3c5",
+    "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/final_logits.jsonl": "93f0a15678cb11640f922fff799bd79dbb583bd3bd41fc1d5535dacde849fd27",
+    "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/greedy_targets.jsonl": "cd7f1bd55c48aa6989bfaa867dccc5e5125f868aed27792740c9ef928f509a83",
+    "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/level0_validation.json": "b27ab07348ab8210918f2bf4eff81ac2d16d8a5160bd93cb827e6f0d359d1509",
+    "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/manifest.json": "e3135d22fc109cd4ccfda2d1814c5fffc4a9de4947b6e6d121b040fb7994ea00",
+    "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/tensors.bin": "598cd416078b3ef9f0a8837afaa91236ef462a2c34ee15e99675f2eae1d72591",
+    "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/tensors.jsonl": "d8d1e5b77fae97b2186f3c0a1c5e1d416d1663d309df1ad51c204bff5b260361",
+    "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/final_logits.f32": "42597b93b33f24560db5527434aa03bd9d32d16f7ee5f707d063354dcd34d1bf",
+    "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/final_logits.jsonl": "34f897b6d9f65bdef4817d197824c40308fec241fdd0f17fd9bb7476ec6a820f",
+    "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/greedy_targets.jsonl": "43ecf1d70b1acaf6ada3e93d659d34cc7e7b0bad81170d1123c4b842f64e0443",
+    "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/level0_validation.json": "ae827678ae22f92befb23c68c77871026e3bea9528ac727f6f929df93419facc",
+    "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/manifest.json": "d1413b7d023b18003fe068d50f7d998546d31bba9834fe72ad8058aab9af7807",
+    "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/tensors.bin": "e72e8c07bf80e658fb6c4143359f82161cae2d1a48a5855abb964c0dc4e47e40",
+    "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/tensors.jsonl": "ac2359beb26bdaa3b1bf26ec03de56136cf920507fea3bea7d7e040a14c8c6ed",
+    "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/final_logits.f32": "bab764258fb3180cc7de6e4ff9eef0960cb8a733c2fae93f8b0c25eabcc8514c",
+    "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/final_logits.jsonl": "200e384f186b4a932bc9e55847d08ce90b16bbf0526cb76cb698b1d35171be7d",
+    "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/greedy_targets.jsonl": "e2b4ad23ba82f95e3c8ccdb38b0d6943ecfd9638d282a191a667d7810926c09f",
+    "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/level0_validation.json": "6592ae0d2031ef1e62a5992249887e4358a36e39baafd3e86eef190afad12ca1",
+    "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/manifest.json": "2d890957554698e20eaa9cc87c8b1609b7b0072ff60e371f76216a03b060b337",
+    "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/tensors.bin": "423438fbb274bafb250b2bacd6abc7f866c6562761c33a9e17bbc5083bdc5f37",
+    "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/tensors.jsonl": "4cb89aae77a90a1ad37af9eb6f30e6497ce906975f9bb9e1aec6db9e1e739d5a",
+    "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/final_logits.f32": "4763931da41cccce0b8a2c11f0b0993e989806fe4cc3035ace933fec09f98eab",
+    "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/final_logits.jsonl": "d30d2af0ebd7f825f220eef207b749c3521cbdab0c73bdf92f2c9d1f572a6858",
+    "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/greedy_targets.jsonl": "1f62a4167127de5aaf8ad1ed22bb681b182ece5dae1d591c2f8a18abd75d21bf",
+    "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/level0_validation.json": "5b29edd2ca69d7b91ca8eafd058171cda80dcccf084b3e2b06dd36bfa565e0e0",
+    "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/manifest.json": "91160989c5dc8ae03e119e889a54412a61fd6d39e7191edc79287dc497667d70",
+    "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/tensors.bin": "6cecba634c1e4a2659413e096a03a4d407664c7670ebfc8622a80bc27d4ecc2a",
+    "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/tensors.jsonl": "79fb9255fe1229ea63d08985d2d9df5ff7dd3fe4c1424effa831e8c168d7d6e4"
+  },
+  "status": "pass",
+  "summary": {
+    "candidate_agreement": [
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 0,
+        "split": "validation",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 2,
+        "split": "validation",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 4,
+        "split": "validation",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 8,
+        "split": "validation",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 16,
+        "split": "validation",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 32,
+        "split": "validation",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 64,
+        "split": "validation",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 0,
+        "split": "test",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 2,
+        "split": "test",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 4,
+        "split": "test",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 8,
+        "split": "test",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 16,
+        "split": "test",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 32,
+        "split": "test",
+        "tokens": 32
+      },
+      {
+        "agreement": 1.0,
+        "correct": 32,
+        "rank": 64,
+        "split": "test",
+        "tokens": 32
+      }
+    ],
+    "cpu_repair_relay_rows": 0,
+    "elapsed_seconds": 6.376003,
+    "facts": [
+      {
+        "evidence": [
+          "traces/pilot_128_q8_contract_20260730/capture_set.json",
+          "corpus/split_manifest.json",
+          "16 shard manifests and raw F32 logit payloads"
+        ],
+        "expected": {
+          "sequences": 16,
+          "split_sequences": {
+            "test": 4,
+            "train": 8,
+            "validation": 4
+          },
+          "split_tokens": {
+            "test": 32,
+            "train": 64,
+            "validation": 32
+          },
+          "tokens": 128
+        },
+        "fact_id": 1,
+        "name": "dataset_size_and_split_counts",
+        "observed": {
+          "sequences": 16,
+          "split_sequences": {
+            "test": 4,
+            "train": 8,
+            "validation": 4
+          },
+          "split_tokens": {
+            "test": 32,
+            "train": 64,
+            "validation": 32
+          },
+          "tokens": 128
+        },
+        "status": "pass",
+        "tolerance": "exact"
+      },
+      {
+        "evidence": [
+          "corpus/split_manifest.json",
+          "traces/pilot_128_q8_contract_20260730/capture_set.json"
+        ],
+        "expected": {
+          "cross_split_overlap": 0,
+          "split_unit": "whole sequence"
+        },
+        "fact_id": 2,
+        "name": "whole_sequence_split_isolation",
+        "observed": {
+          "cross_split_overlap": 0,
+          "split_unit": "whole sequence",
+          "unique_sequence_ids": 16
+        },
+        "status": "pass",
+        "tolerance": "exact"
+      },
+      {
+        "evidence": [
+          "runs/frozen_main_empirical_validation_20260730/candidate_agreement.csv",
+          "runs/frozen_main_empirical_test_20260730/candidate_agreement.csv"
+        ],
+        "expected": "final_selected_expert_down_only",
+        "fact_id": 3,
+        "name": "approximation_scope",
+        "observed": "final_selected_expert_down_only",
+        "status": "pass",
+        "tolerance": "exact"
+      },
+      {
+        "evidence": [
+          "MATHEMATICAL_CONTRACT.md",
+          "LIMITATIONS.md",
+          "config/evaluation_implementation_freeze.json",
+          "16 level0_validation.json files"
+        ],
+        "expected": {
+          "approximated": "selected_expert_final_layer_down_projections_only",
+          "exact": [
+            "route",
+            "routing_weights",
+            "gate",
+            "up",
+            "SwiGLU/down_input",
+            "shared_expert",
+            "previous_layers/remaining_target_trajectory"
+          ]
+        },
+        "fact_id": 4,
+        "name": "held_fixed_target_trajectory_contract",
+        "observed": {
+          "contract_and_limit_fragments_verified": true,
+          "frozen_final_down_sha256": "58e014867f45c4193f7dbffeb5d05c65c6b6e62f0b7c2877d9d45cfe9f70e5ae",
+          "required_capture_roles_complete_for_all_tokens": true,
+          "router_mode": "exact_route_held_fixed_by_scope"
+        },
+        "status": "pass",
+        "tolerance": "exact"
+      },
+      {
+        "evidence": [
+          "runs/frozen_main_empirical_validation_20260730/candidate_agreement.csv",
+          "runs/frozen_main_empirical_test_20260730/candidate_agreement.csv",
+          "raw final_logits.f32 rescanned with pinned tie convention"
+        ],
+        "expected": {
+          "test": {
+            "0": {
+              "correct": 32,
+              "total": 32
+            },
+            "16": {
+              "correct": 32,
+              "total": 32
+            },
+            "2": {
+              "correct": 32,
+              "total": 32
+            },
+            "32": {
+              "correct": 32,
+              "total": 32
+            },
+            "4": {
+              "correct": 32,
+              "total": 32
+            },
+            "64": {
+              "correct": 32,
+              "total": 32
+            },
+            "8": {
+              "correct": 32,
+              "total": 32
+            }
+          },
+          "validation": {
+            "0": {
+              "correct": 32,
+              "total": 32
+            },
+            "16": {
+              "correct": 32,
+              "total": 32
+            },
+            "2": {
+              "correct": 32,
+              "total": 32
+            },
+            "32": {
+              "correct": 32,
+              "total": 32
+            },
+            "4": {
+              "correct": 32,
+              "total": 32
+            },
+            "64": {
+              "correct": 32,
+              "total": 32
+            },
+            "8": {
+              "correct": 32,
+              "total": 32
+            }
+          }
+        },
+        "fact_id": 5,
+        "name": "candidate_agreement_validation_and_test",
+        "observed": {
+          "test": {
+            "0": {
+              "correct": 32,
+              "total": 32
+            },
+            "16": {
+              "correct": 32,
+              "total": 32
+            },
+            "2": {
+              "correct": 32,
+              "total": 32
+            },
+            "32": {
+              "correct": 32,
+              "total": 32
+            },
+            "4": {
+              "correct": 32,
+              "total": 32
+            },
+            "64": {
+              "correct": 32,
+              "total": 32
+            },
+            "8": {
+              "correct": 32,
+              "total": 32
+            }
+          },
+          "validation": {
+            "0": {
+              "correct": 32,
+              "total": 32
+            },
+            "16": {
+              "correct": 32,
+              "total": 32
+            },
+            "2": {
+              "correct": 32,
+              "total": 32
+            },
+            "32": {
+              "correct": 32,
+              "total": 32
+            },
+            "4": {
+              "correct": 32,
+              "total": 32
+            },
+            "64": {
+              "correct": 32,
+              "total": 32
+            },
+            "8": {
+              "correct": 32,
+              "total": 32
+            }
+          }
+        },
+        "status": "pass",
+        "tolerance": "exact"
+      },
+      {
+        "evidence": [
+          "runs/frozen_main_empirical_validation_20260730/candidate_agreement.csv",
+          "runs/frozen_main_empirical_test_20260730/candidate_agreement.csv",
+          "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv"
+        ],
+        "expected": [
+          0,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "fact_id": 6,
+        "name": "rank_schedule",
+        "observed": [
+          0,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "status": "pass",
+        "tolerance": "exact"
+      },
+      {
+        "evidence": [
+          "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv",
+          "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_run_attestation.json"
+        ],
+        "expected": {
+          "denominator": 32,
+          "rank_0": 3,
+          "rank_64": 3
+        },
+        "fact_id": 7,
+        "name": "grade_b_top2_all_pair_token_clearance",
+        "observed": {
+          "denominator": 32,
+          "rank_0": 3,
+          "rank_64": 3
+        },
+        "status": "pass",
+        "tolerance": "exact"
+      },
+      {
+        "evidence": [
+          "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv"
+        ],
+        "expected": {
+          "mean_nominal_bound": 6.119176215231819,
+          "mean_nominal_tail_share": 0.9998858770706067,
+          "mean_shadow_margin": 3.916823964768807,
+          "median_nominal_over_actual_linearized_ratio": 62.33394408391897
+        },
+        "fact_id": 8,
+        "name": "rank64_nominal_metrics",
+        "observed": {
+          "mean_nominal_bound": 6.119176215231819,
+          "mean_nominal_tail_share": 0.9998858770706067,
+          "mean_shadow_margin": 3.916823964768807,
+          "median_nominal_over_actual_linearized_ratio": 62.33394408391897
+        },
+        "status": "pass",
+        "tolerance": "math.isclose(rel_tol=1e-12, abs_tol=1e-12)"
+      },
+      {
+        "evidence": [
+          "summary.json",
+          "runs/20260730T124800Z_token_certification_pilot/tables/*.csv"
+        ],
+        "expected": 0,
+        "fact_id": 9,
+        "name": "no_grade_c_rows",
+        "observed": 0,
+        "status": "pass",
+        "tolerance": "exact"
+      },
+      {
+        "evidence": [
+          "runs/20260730T124800Z_token_certification_pilot/tables/cpu_repair_relay.csv",
+          "runs/20260730T124800Z_token_certification_pilot/tables/speculative_depth.csv",
+          "runs/20260730T140200Z_cpu_repair_relay_blocked/summary.json"
+        ],
+        "expected": 0,
+        "fact_id": 10,
+        "name": "no_cpu_repair_relay_measurements",
+        "observed": 0,
+        "status": "pass",
+        "tolerance": "exact"
+      }
+    ],
+    "finished_utc": "2026-07-30T18:29:07.416196+00:00",
+    "grade_c_certificate_rows": 0,
+    "interpretation": "Baseline reproduced. Grade A is agreement only; Grade B is a continuous-float64 nominal local oracle only; no Grade-C certificate or CPU repair-relay measurement exists.",
+    "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "nominal_by_rank": [
+      {
+        "all_competitors_clear_token_count": 3,
+        "mean_nominal_bound": 7.435872786117359,
+        "mean_nominal_tail_share": 0.9999921492009852,
+        "mean_shadow_margin": 3.926804719348913,
+        "median_nominal_over_actual_linearized_ratio": 76.43891288798486,
+        "rank": 0,
+        "row_count": 64,
+        "token_count": 32
+      },
+      {
+        "all_competitors_clear_token_count": 3,
+        "mean_nominal_bound": 7.39413453010271,
+        "mean_nominal_tail_share": 0.9999916890373495,
+        "mean_shadow_margin": 3.9264888849030974,
+        "median_nominal_over_actual_linearized_ratio": 73.4734890564408,
+        "rank": 2,
+        "row_count": 64,
+        "token_count": 32
+      },
+      {
+        "all_competitors_clear_token_count": 3,
+        "mean_nominal_bound": 7.367112966187491,
+        "mean_nominal_tail_share": 0.9999902531057797,
+        "mean_shadow_margin": 3.924772626005249,
+        "median_nominal_over_actual_linearized_ratio": 76.62786344073112,
+        "rank": 4,
+        "row_count": 64,
+        "token_count": 32
+      },
+      {
+        "all_competitors_clear_token_count": 3,
+        "mean_nominal_bound": 7.246503656739572,
+        "mean_nominal_tail_share": 0.9999856270074453,
+        "mean_shadow_margin": 3.9257594936099602,
+        "median_nominal_over_actual_linearized_ratio": 73.56518326810945,
+        "rank": 8,
+        "row_count": 64,
+        "token_count": 32
+      },
+      {
+        "all_competitors_clear_token_count": 2,
+        "mean_nominal_bound": 7.153648160665582,
+        "mean_nominal_tail_share": 0.9999738541966402,
+        "mean_shadow_margin": 3.924959235026109,
+        "median_nominal_over_actual_linearized_ratio": 73.97824330067962,
+        "rank": 16,
+        "row_count": 64,
+        "token_count": 32
+      },
+      {
+        "all_competitors_clear_token_count": 3,
+        "mean_nominal_bound": 6.69810508265149,
+        "mean_nominal_tail_share": 0.9999459974041981,
+        "mean_shadow_margin": 3.9187783709569173,
+        "median_nominal_over_actual_linearized_ratio": 69.43815703394898,
+        "rank": 32,
+        "row_count": 64,
+        "token_count": 32
+      },
+      {
+        "all_competitors_clear_token_count": 3,
+        "mean_nominal_bound": 6.119176215231819,
+        "mean_nominal_tail_share": 0.9998858770706067,
+        "mean_shadow_margin": 3.916823964768807,
+        "median_nominal_over_actual_linearized_ratio": 62.33394408391897,
+        "rank": 64,
+        "row_count": 64,
+        "token_count": 32
+      }
+    ],
+    "raw_logit_replay": {
+      "all_recorded_targets_reproduced": true,
+      "positions": 128,
+      "tie_convention": "pinned llama.cpp CPU greedy scan in vocabulary/token-ID order; replace selected index only on strict greater-than; exact ties therefore select the lowest token ID",
+      "vocabulary_size": 248320
+    },
+    "run_id": "baseline_reproduction",
+    "schema": "rankbounds-affine-baseline-reproduction-v1",
+    "source_tree_sha256": "67e479616f7ef5cd1cb5424b68249871166bf16f2ad301ce44af58f48d5d93b2",
+    "started_utc": "2026-07-30T18:29:01.040193+00:00",
+    "status": "pass",
+    "ten_required_facts_failed": 0,
+    "ten_required_facts_passed": 10
+  }
+}

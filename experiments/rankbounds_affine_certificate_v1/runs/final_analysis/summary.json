@@ -1,0 +1,24 @@
+{
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20260730,
+  "evidence_grades": [
+    "nominal_vjp_oracle",
+    "nominal_affine_geometry",
+    "modeled_economic_accounting"
+  ],
+  "grade_c_certificate_claim": false,
+  "repair_microbenchmark_included": true,
+  "run_id": "final_analysis_20260730",
+  "status": "complete",
+  "table_row_counts": {
+    "confidence_intervals.csv": 2078,
+    "exact_projection_baseline.csv": 3,
+    "exact_scalar_baseline.csv": 3,
+    "memory_footprint.csv": 94,
+    "nvme_io.csv": 100,
+    "resource_usage.csv": 100,
+    "storage_accounting.csv": 94,
+    "token_cost.csv": 100
+  },
+  "test_opened": false
+}

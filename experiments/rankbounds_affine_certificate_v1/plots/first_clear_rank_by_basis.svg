@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#202124}.title{font-size:15px;font-weight:600}.axis{stroke:#333;stroke-width:1.2}</style>
+<text class="title" x="380.0" y="30" text-anchor="middle">Grade B2 · validation · n=384 token-method rows · ranks 0–64</text>
+<line x1="90" y1="442.00" x2="735" y2="442.00" stroke="#e7e7e7"/><text x="81" y="446.00" text-anchor="end">0</text>
+<line x1="90" y1="349.00" x2="735" y2="349.00" stroke="#e7e7e7"/><text x="81" y="353.00" text-anchor="end">1</text>
+<line x1="90" y1="256.00" x2="735" y2="256.00" stroke="#e7e7e7"/><text x="81" y="260.00" text-anchor="end">2</text>
+<line x1="90" y1="163.00" x2="735" y2="163.00" stroke="#e7e7e7"/><text x="81" y="167.00" text-anchor="end">3</text>
+<line x1="90" y1="70.00" x2="735" y2="70.00" stroke="#e7e7e7"/><text x="81" y="74.00" text-anchor="end">4</text>
+<line class="axis" x1="90" y1="442" x2="735" y2="442"/><line class="axis" x1="90" y1="70" x2="90" y2="442"/>
+<rect x="99.67" y="163.00" width="34.40" height="279.00" fill="#4b87c5"/><text x="116.88" y="460" text-anchor="middle">activation_pca</text>
+<rect x="153.43" y="163.00" width="34.40" height="279.00" fill="#4b87c5"/><text x="170.62" y="460" text-anchor="middle">activation_pca_normalized</text>
+<rect x="207.18" y="163.00" width="34.40" height="279.00" fill="#4b87c5"/><text x="224.38" y="460" text-anchor="middle">certificate_greedy_dictionary</text>
+<rect x="260.93" y="163.00" width="34.40" height="279.00" fill="#4b87c5"/><text x="278.12" y="460" text-anchor="middle">deterministic_random_control</text>
+<rect x="314.68" y="70.00" width="34.40" height="372.00" fill="#4b87c5"/><text x="331.88" y="460" text-anchor="middle">dual_pca_normalized</text>
+<rect x="368.43" y="163.00" width="34.40" height="279.00" fill="#4b87c5"/><text x="385.62" y="460" text-anchor="middle">dual_pca_raw</text>
+<rect x="422.18" y="70.00" width="34.40" height="372.00" fill="#4b87c5"/><text x="439.38" y="460" text-anchor="middle">primal_dual_pca_alpha_0.00</text>
+<rect x="475.93" y="70.00" width="34.40" height="372.00" fill="#4b87c5"/><text x="493.12" y="460" text-anchor="middle">primal_dual_pca_alpha_0.25</text>
+<rect x="529.67" y="163.00" width="34.40" height="279.00" fill="#4b87c5"/><text x="546.88" y="460" text-anchor="middle">primal_dual_pca_alpha_0.50</text>
+<rect x="583.42" y="163.00" width="34.40" height="279.00" fill="#4b87c5"/><text x="600.62" y="460" text-anchor="middle">primal_dual_pca_alpha_0.75</text>
+<rect x="637.17" y="163.00" width="34.40" height="279.00" fill="#4b87c5"/><text x="654.38" y="460" text-anchor="middle">primal_dual_pca_alpha_1.00</text>
+<rect x="690.92" y="163.00" width="34.40" height="279.00" fill="#4b87c5"/><text x="708.12" y="460" text-anchor="middle">residual_svd_shared</text>
+<text x="412.5" y="498" text-anchor="middle">configuration</text>
+<text x="18" y="256.0" text-anchor="middle" transform="rotate(-90 18 256.0)">tokens clearing by rank 64</text>
+</svg>
