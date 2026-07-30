@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700" role="img" aria-labelledby="plot-title plot-desc">
+<style>
+text{font-family:Segoe UI,Arial,sans-serif;fill:#111827}.axis{stroke:#4b5563;stroke-width:1}.grid{stroke:#d1d5db;stroke-width:1}.muted{fill:#4b5563}.plot-bg{fill:#ffffff}@media(prefers-color-scheme:dark){text{fill:#f3f4f6}.axis{stroke:#9ca3af}.grid{stroke:#374151}.muted{fill:#d1d5db}.plot-bg{fill:#111827}}
+</style>
+<title id="plot-title">Basis-method comparison after counted repair traffic</title>
+<desc id="plot-desc">Basis-method comparison after counted repair traffic. split=validation | evidence_grade=genuine_activation_nvme_screening | codec=high2_centered basis=multiple (shown series) | coefficient_precision=64 | target_dtype=float32 sample_count=3840 (projection occurrences) | source=basis_comparison.csv</desc>
+<metadata>{&quot;configuration&quot;: {&quot;basis_method&quot;: &quot;multiple (shown series)&quot;, &quot;codec&quot;: &quot;high2_centered&quot;, &quot;coefficient_precision&quot;: &quot;64&quot;, &quot;evidence_grade&quot;: &quot;genuine_activation_nvme_screening&quot;, &quot;rank&quot;: &quot;0&quot;, &quot;split&quot;: &quot;validation&quot;, &quot;target_dtype&quot;: &quot;float32&quot;}, &quot;family&quot;: &quot;basis_method_comparison&quot;, &quot;note&quot;: &quot;&quot;, &quot;sample_count&quot;: 3840, &quot;sample_count_kind&quot;: &quot;projection occurrences&quot;, &quot;source_tables&quot;: [&quot;basis_comparison.csv&quot;], &quot;y_scale&quot;: &quot;linear&quot;}</metadata>
+<rect class="plot-bg" x="0" y="0" width="1120" height="700"/>
+<text x="560.0" y="30" text-anchor="middle" font-size="20" font-weight="600">Basis-method comparison after counted repair traffic</text>
+<line class="axis" x1="88.0" y1="510.0" x2="1062.0" y2="510.0"/>
+<line class="axis" x1="88.0" y1="90.0" x2="88.0" y2="510.0"/>
+<line class="grid" x1="88.0" y1="510.00" x2="1062.0" y2="510.00"/>
+<text class="muted" x="78.0" y="514.00" text-anchor="end" font-size="11">-1</text>
+<line class="grid" x1="88.0" y1="426.00" x2="1062.0" y2="426.00"/>
+<text class="muted" x="78.0" y="430.00" text-anchor="end" font-size="11">-0.6</text>
+<line class="grid" x1="88.0" y1="342.00" x2="1062.0" y2="342.00"/>
+<text class="muted" x="78.0" y="346.00" text-anchor="end" font-size="11">-0.2</text>
+<line class="grid" x1="88.0" y1="258.00" x2="1062.0" y2="258.00"/>
+<text class="muted" x="78.0" y="262.00" text-anchor="end" font-size="11">0.2</text>
+<line class="grid" x1="88.0" y1="174.00" x2="1062.0" y2="174.00"/>
+<text class="muted" x="78.0" y="178.00" text-anchor="end" font-size="11">0.6</text>
+<line class="grid" x1="88.0" y1="90.00" x2="1062.0" y2="90.00"/>
+<text class="muted" x="78.0" y="94.00" text-anchor="end" font-size="11">1</text>
+<text x="575.00" y="575.0" text-anchor="middle" font-size="13">Basis Method</text>
+<text x="18" y="300.00" text-anchor="middle" font-size="13" transform="rotate(-90 18 300.00)">Byte reduction fraction</text>
+<line x1="100" y1="62" x2="122" y2="62" stroke="#2563eb" stroke-width="3"/>
+<text x="128" y="66" font-size="12">Byte reduction</text>
+<rect x="122.09" y="300.00" width="175.32" height="1.00" fill="#2563eb"><title>Byte reduction: -0.004733</title></rect>
+<rect x="365.59" y="300.00" width="175.32" height="1.00" fill="#2563eb"><title>Byte reduction: -0.004733</title></rect>
+<rect x="609.09" y="300.00" width="175.32" height="1.00" fill="#2563eb"><title>Byte reduction: -0.004733</title></rect>
+<rect x="852.59" y="300.00" width="175.32" height="1.00" fill="#2563eb"><title>Byte reduction: -0.004733</title></rect>
+<text class="muted" x="209.75" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 209.75 534.0)">activation_pca</text>
+<text class="muted" x="453.25" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 453.25 534.0)">joint_greedy</text>
+<text class="muted" x="696.75" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 696.75 534.0)">random_control</text>
+<text class="muted" x="940.25" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 940.25 534.0)">residual_svd</text>
+<text class="muted" x="560.0" y="610" text-anchor="middle" font-size="12">split=validation | evidence_grade=genuine_activation_nvme_screening | codec=high2_centered</text>
+<text class="muted" x="560.0" y="628" text-anchor="middle" font-size="12">basis=multiple (shown series) | coefficient_precision=64 | target_dtype=float32</text>
+<text class="muted" x="560.0" y="646" text-anchor="middle" font-size="12">sample_count=3840 (projection occurrences) | source=basis_comparison.csv</text>
+</svg>

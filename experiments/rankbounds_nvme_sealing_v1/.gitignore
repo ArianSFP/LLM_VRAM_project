@@ -1,0 +1,12 @@
+build/
+tmp/
+traces/
+runs/
+artifacts/*.bin
+artifacts/*.pack
+artifacts/*.npz
+artifacts/*.gguf
+.venv/
+__pycache__/
+*.pyc
+

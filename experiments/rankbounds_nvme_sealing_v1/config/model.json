@@ -1,0 +1,20 @@
+{
+  "model_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "architecture": "qwen35moe",
+  "layers": 40,
+  "routed_experts_per_layer": 256,
+  "active_experts_per_token": 8,
+  "hidden_width": 2048,
+  "expert_width": 512,
+  "quantization": "Q8_0",
+  "target_dtypes": [
+    "float16",
+    "float32"
+  ],
+  "screening_target_rounding_dtype": "float32",
+  "arithmetic_contract": "float64_reference_with_outward_rounding",
+  "authoritative_contract": "original_q8_0_signed_codes_and_binary16_scales",
+  "open_mode": "read_only_mmap",
+  "mlock": false
+}

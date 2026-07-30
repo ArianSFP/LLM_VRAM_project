@@ -1,0 +1,20 @@
+{
+  "split_unit": "whole_sequence",
+  "train": [
+    "prose_train_01",
+    "code_train_01",
+    "math_train_01",
+    "dialogue_train_01"
+  ],
+  "validation": [
+    "instruction_val_01",
+    "structured_val_01"
+  ],
+  "test": [
+    "technical_test_01",
+    "factual_test_01"
+  ],
+  "adjacent_tokens_may_cross_splits": false,
+  "seed": 20260729
+}
+

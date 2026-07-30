@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700" role="img" aria-labelledby="plot-title plot-desc">
+<style>
+text{font-family:Segoe UI,Arial,sans-serif;fill:#111827}.axis{stroke:#4b5563;stroke-width:1}.grid{stroke:#d1d5db;stroke-width:1}.muted{fill:#4b5563}.plot-bg{fill:#ffffff}@media(prefers-color-scheme:dark){text{fill:#f3f4f6}.axis{stroke:#9ca3af}.grid{stroke:#374151}.muted{fill:#d1d5db}.plot-bg{fill:#111827}}
+</style>
+<title id="plot-title">First-seal-rank histogram</title>
+<desc id="plot-desc">First-seal-rank histogram. split=validation | evidence_grade=genuine_activation_nvme_screening | codec=high2_centered basis=joint_greedy | coefficient_precision=64 | target_dtype=float32 sample_count=3932160 (rows) | source=first_seal_waterfall.csv</desc>
+<metadata>{&quot;configuration&quot;: {&quot;basis_method&quot;: &quot;joint_greedy&quot;, &quot;codec&quot;: &quot;high2_centered&quot;, &quot;coefficient_precision&quot;: &quot;64&quot;, &quot;evidence_grade&quot;: &quot;genuine_activation_nvme_screening&quot;, &quot;rank&quot;: &quot;64&quot;, &quot;split&quot;: &quot;validation&quot;, &quot;target_dtype&quot;: &quot;float32&quot;}, &quot;family&quot;: &quot;first_seal_rank_histogram&quot;, &quot;note&quot;: &quot;&quot;, &quot;sample_count&quot;: 3932160, &quot;sample_count_kind&quot;: &quot;rows&quot;, &quot;source_tables&quot;: [&quot;first_seal_waterfall.csv&quot;], &quot;y_scale&quot;: &quot;linear&quot;}</metadata>
+<rect class="plot-bg" x="0" y="0" width="1120" height="700"/>
+<text x="560.0" y="30" text-anchor="middle" font-size="20" font-weight="600">First-seal-rank histogram</text>
+<line class="axis" x1="88.0" y1="510.0" x2="1062.0" y2="510.0"/>
+<line class="axis" x1="88.0" y1="90.0" x2="88.0" y2="510.0"/>
+<line class="grid" x1="88.0" y1="510.00" x2="1062.0" y2="510.00"/>
+<text class="muted" x="78.0" y="514.00" text-anchor="end" font-size="11">-313k</text>
+<line class="grid" x1="88.0" y1="426.00" x2="1062.0" y2="426.00"/>
+<text class="muted" x="78.0" y="430.00" text-anchor="end" font-size="11">595k</text>
+<line class="grid" x1="88.0" y1="342.00" x2="1062.0" y2="342.00"/>
+<text class="muted" x="78.0" y="346.00" text-anchor="end" font-size="11">1.5M</text>
+<line class="grid" x1="88.0" y1="258.00" x2="1062.0" y2="258.00"/>
+<text class="muted" x="78.0" y="262.00" text-anchor="end" font-size="11">2.41M</text>
+<line class="grid" x1="88.0" y1="174.00" x2="1062.0" y2="174.00"/>
+<text class="muted" x="78.0" y="178.00" text-anchor="end" font-size="11">3.32M</text>
+<line class="grid" x1="88.0" y1="90.00" x2="1062.0" y2="90.00"/>
+<text class="muted" x="78.0" y="94.00" text-anchor="end" font-size="11">4.23M</text>
+<text x="575.00" y="575.0" text-anchor="middle" font-size="13">First seal rank</text>
+<text x="18" y="300.00" text-anchor="middle" font-size="13" transform="rotate(-90 18 300.00)">Rows</text>
+<line x1="100" y1="62" x2="122" y2="62" stroke="#2563eb" stroke-width="3"/>
+<text x="128" y="66" font-size="12">Rows</text>
+<rect x="107.48" y="479.49" width="100.18" height="1.55" fill="#2563eb"><title>Rows: 16.8k</title></rect>
+<rect x="246.62" y="481.03" width="100.18" height="1.00" fill="#2563eb"><title>Rows: 0</title></rect>
+<rect x="385.77" y="481.03" width="100.18" height="1.00" fill="#2563eb"><title>Rows: 0</title></rect>
+<rect x="524.91" y="481.03" width="100.18" height="1.00" fill="#2563eb"><title>Rows: 0</title></rect>
+<rect x="664.05" y="481.03" width="100.18" height="1.00" fill="#2563eb"><title>Rows: 0</title></rect>
+<rect x="803.19" y="481.03" width="100.18" height="1.00" fill="#2563eb"><title>Rows: 0</title></rect>
+<rect x="942.34" y="118.97" width="100.18" height="362.07" fill="#2563eb"><title>Rows: 3.92M</title></rect>
+<text class="muted" x="157.57" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 157.57 534.0)">0</text>
+<text class="muted" x="296.71" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 296.71 534.0)">4</text>
+<text class="muted" x="435.86" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 435.86 534.0)">8</text>
+<text class="muted" x="575.00" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 575.00 534.0)">16</text>
+<text class="muted" x="714.14" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 714.14 534.0)">32</text>
+<text class="muted" x="853.29" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 853.29 534.0)">64</text>
+<text class="muted" x="992.43" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 992.43 534.0)">exact_residual_row</text>
+<text class="muted" x="560.0" y="610" text-anchor="middle" font-size="12">split=validation | evidence_grade=genuine_activation_nvme_screening | codec=high2_centered</text>
+<text class="muted" x="560.0" y="628" text-anchor="middle" font-size="12">basis=joint_greedy | coefficient_precision=64 | target_dtype=float32</text>
+<text class="muted" x="560.0" y="646" text-anchor="middle" font-size="12">sample_count=3932160 (rows) | source=first_seal_waterfall.csv</text>
+</svg>

@@ -1,0 +1,13 @@
+﻿{
+    "schema":  "rankbounds-model-hash-v1",
+    "path":  "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+    "bytes":  36903140320,
+    "gib":  34.368728,
+    "mtime_utc":  "2026-07-29T10:47:39.0362824Z",
+    "algorithm":  "SHA-256",
+    "expected_sha256":  "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "actual_sha256":  "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "verified":  true,
+    "opened_read_only":  true,
+    "generated_utc":  "2026-07-29T14:19:25.4837185Z"
+}

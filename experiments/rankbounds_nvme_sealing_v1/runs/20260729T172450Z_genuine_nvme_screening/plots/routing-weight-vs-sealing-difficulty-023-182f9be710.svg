@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="plot-title plot-desc">
+<style>
+text{font-family:Segoe UI,Arial,sans-serif;fill:#111827}.axis{stroke:#4b5563;stroke-width:1}.grid{stroke:#d1d5db;stroke-width:1}.muted{fill:#4b5563}.plot-bg{fill:#ffffff}@media(prefers-color-scheme:dark){text{fill:#f3f4f6}.axis{stroke:#9ca3af}.grid{stroke:#374151}.muted{fill:#d1d5db}.plot-bg{fill:#111827}}
+</style>
+<title id="plot-title">Routing weight versus sealing difficulty</title>
+<desc id="plot-desc">Routing weight versus sealing difficulty. split=validation | evidence_grade=genuine_activation_nvme_screening | codec=high2_centered basis=activation_pca | coefficient_precision=16 | target_dtype=float32 sample_count=3840 (projection occurrences) | source=routing_weight_strata.csv</desc>
+<metadata>{&quot;configuration&quot;: {&quot;basis_method&quot;: &quot;activation_pca&quot;, &quot;codec&quot;: &quot;high2_centered&quot;, &quot;coefficient_precision&quot;: &quot;16&quot;, &quot;evidence_grade&quot;: &quot;genuine_activation_nvme_screening&quot;, &quot;rank&quot;: &quot;8&quot;, &quot;split&quot;: &quot;validation&quot;, &quot;target_dtype&quot;: &quot;float32&quot;}, &quot;family&quot;: &quot;routing_weight_vs_sealing_difficulty&quot;, &quot;note&quot;: &quot;&quot;, &quot;sample_count&quot;: 3840, &quot;sample_count_kind&quot;: &quot;projection occurrences&quot;, &quot;source_tables&quot;: [&quot;routing_weight_strata.csv&quot;], &quot;y_scale&quot;: &quot;linear&quot;}</metadata>
+<rect class="plot-bg" x="0" y="0" width="1120" height="680"/>
+<text x="560.0" y="30" text-anchor="middle" font-size="20" font-weight="600">Routing weight versus sealing difficulty</text>
+<line class="axis" x1="88.0" y1="520.0" x2="1062.0" y2="520.0"/>
+<line class="axis" x1="88.0" y1="90.0" x2="88.0" y2="520.0"/>
+<line class="grid" x1="88.00" y1="90.0" x2="88.00" y2="520.0"/>
+<text class="muted" x="88.00" y="542.0" text-anchor="middle" font-size="11">0.28</text>
+<line class="grid" x1="88.0" y1="520.00" x2="1062.0" y2="520.00"/>
+<text class="muted" x="78.0" y="524.00" text-anchor="end" font-size="11">0</text>
+<line class="grid" x1="282.80" y1="90.0" x2="282.80" y2="520.0"/>
+<text class="muted" x="282.80" y="542.0" text-anchor="middle" font-size="11">2.368</text>
+<line class="grid" x1="88.0" y1="434.00" x2="1062.0" y2="434.00"/>
+<text class="muted" x="78.0" y="438.00" text-anchor="end" font-size="11">0.2</text>
+<line class="grid" x1="477.60" y1="90.0" x2="477.60" y2="520.0"/>
+<text class="muted" x="477.60" y="542.0" text-anchor="middle" font-size="11">4.456</text>
+<line class="grid" x1="88.0" y1="348.00" x2="1062.0" y2="348.00"/>
+<text class="muted" x="78.0" y="352.00" text-anchor="end" font-size="11">0.4</text>
+<line class="grid" x1="672.40" y1="90.0" x2="672.40" y2="520.0"/>
+<text class="muted" x="672.40" y="542.0" text-anchor="middle" font-size="11">6.544</text>
+<line class="grid" x1="88.0" y1="262.00" x2="1062.0" y2="262.00"/>
+<text class="muted" x="78.0" y="266.00" text-anchor="end" font-size="11">0.6</text>
+<line class="grid" x1="867.20" y1="90.0" x2="867.20" y2="520.0"/>
+<text class="muted" x="867.20" y="542.0" text-anchor="middle" font-size="11">8.632</text>
+<line class="grid" x1="88.0" y1="176.00" x2="1062.0" y2="176.00"/>
+<text class="muted" x="78.0" y="180.00" text-anchor="end" font-size="11">0.8</text>
+<line class="grid" x1="1062.00" y1="90.0" x2="1062.00" y2="520.0"/>
+<text class="muted" x="1062.00" y="542.0" text-anchor="middle" font-size="11">10.72</text>
+<line class="grid" x1="88.0" y1="90.00" x2="1062.0" y2="90.00"/>
+<text class="muted" x="78.0" y="94.00" text-anchor="end" font-size="11">1</text>
+<text x="575.00" y="568.0" text-anchor="middle" font-size="13">Routing-weight decile</text>
+<text x="18" y="305.00" text-anchor="middle" font-size="13" transform="rotate(-90 18 305.00)">Unresolved fraction</text>
+<line x1="100" y1="62" x2="122" y2="62" stroke="#2563eb" stroke-width="3"/>
+<text x="128" y="66" font-size="12">down</text>
+<line x1="183" y1="62" x2="205" y2="62" stroke="#dc2626" stroke-width="3"/>
+<text x="211" y="66" font-size="12">gate</text>
+<line x1="266" y1="62" x2="288" y2="62" stroke="#059669" stroke-width="3"/>
+<text x="294" y="66" font-size="12">up</text>
+<circle cx="155.17" cy="90.00" r="3.5" fill="#2563eb"><title>down: x=1, y=1</title></circle>
+<circle cx="248.47" cy="90.00" r="3.5" fill="#2563eb"><title>down: x=2, y=1</title></circle>
+<circle cx="341.76" cy="90.00" r="3.5" fill="#2563eb"><title>down: x=3, y=1</title></circle>
+<circle cx="435.06" cy="90.00" r="3.5" fill="#2563eb"><title>down: x=4, y=1</title></circle>
+<circle cx="528.35" cy="90.00" r="3.5" fill="#2563eb"><title>down: x=5, y=1</title></circle>
+<circle cx="621.65" cy="90.00" r="3.5" fill="#2563eb"><title>down: x=6, y=1</title></circle>
+<circle cx="714.94" cy="90.00" r="3.5" fill="#2563eb"><title>down: x=7, y=1</title></circle>
+<circle cx="808.24" cy="90.00" r="3.5" fill="#2563eb"><title>down: x=8, y=1</title></circle>
+<circle cx="901.53" cy="90.00" r="3.5" fill="#2563eb"><title>down: x=9, y=1</title></circle>
+<circle cx="994.83" cy="90.00" r="3.5" fill="#2563eb"><title>down: x=10, y=1</title></circle>
+<polyline points="155.17,90.00 248.47,90.00 341.76,90.00 435.06,90.00 528.35,90.00 621.65,90.00 714.94,90.00 808.24,90.00 901.53,90.00 994.83,90.00" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="155.17" cy="90.00" r="3.5" fill="#dc2626"><title>gate: x=1, y=1</title></circle>
+<circle cx="248.47" cy="90.00" r="3.5" fill="#dc2626"><title>gate: x=2, y=1</title></circle>
+<circle cx="341.76" cy="90.00" r="3.5" fill="#dc2626"><title>gate: x=3, y=1</title></circle>
+<circle cx="435.06" cy="90.00" r="3.5" fill="#dc2626"><title>gate: x=4, y=1</title></circle>
+<circle cx="528.35" cy="90.00" r="3.5" fill="#dc2626"><title>gate: x=5, y=1</title></circle>
+<circle cx="621.65" cy="90.00" r="3.5" fill="#dc2626"><title>gate: x=6, y=1</title></circle>
+<circle cx="714.94" cy="90.00" r="3.5" fill="#dc2626"><title>gate: x=7, y=1</title></circle>
+<circle cx="808.24" cy="90.00" r="3.5" fill="#dc2626"><title>gate: x=8, y=1</title></circle>
+<circle cx="901.53" cy="90.00" r="3.5" fill="#dc2626"><title>gate: x=9, y=1</title></circle>
+<circle cx="994.83" cy="90.00" r="3.5" fill="#dc2626"><title>gate: x=10, y=1</title></circle>
+<polyline points="155.17,90.00 248.47,90.00 341.76,90.00 435.06,90.00 528.35,90.00 621.65,90.00 714.94,90.00 808.24,90.00 901.53,90.00 994.83,90.00" fill="none" stroke="#dc2626" stroke-width="2"/>
+<circle cx="155.17" cy="90.00" r="3.5" fill="#059669"><title>up: x=1, y=1</title></circle>
+<circle cx="248.47" cy="90.00" r="3.5" fill="#059669"><title>up: x=2, y=1</title></circle>
+<circle cx="341.76" cy="90.00" r="3.5" fill="#059669"><title>up: x=3, y=1</title></circle>
+<circle cx="435.06" cy="90.00" r="3.5" fill="#059669"><title>up: x=4, y=1</title></circle>
+<circle cx="528.35" cy="90.00" r="3.5" fill="#059669"><title>up: x=5, y=1</title></circle>
+<circle cx="621.65" cy="90.00" r="3.5" fill="#059669"><title>up: x=6, y=1</title></circle>
+<circle cx="714.94" cy="90.00" r="3.5" fill="#059669"><title>up: x=7, y=1</title></circle>
+<circle cx="808.24" cy="90.00" r="3.5" fill="#059669"><title>up: x=8, y=1</title></circle>
+<circle cx="901.53" cy="90.00" r="3.5" fill="#059669"><title>up: x=9, y=1</title></circle>
+<circle cx="994.83" cy="90.00" r="3.5" fill="#059669"><title>up: x=10, y=1</title></circle>
+<polyline points="155.17,90.00 248.47,90.00 341.76,90.00 435.06,90.00 528.35,90.00 621.65,90.00 714.94,90.00 808.24,90.00 901.53,90.00 994.83,90.00" fill="none" stroke="#059669" stroke-width="2"/>
+<text class="muted" x="560.0" y="590" text-anchor="middle" font-size="12">split=validation | evidence_grade=genuine_activation_nvme_screening | codec=high2_centered</text>
+<text class="muted" x="560.0" y="608" text-anchor="middle" font-size="12">basis=activation_pca | coefficient_precision=16 | target_dtype=float32</text>
+<text class="muted" x="560.0" y="626" text-anchor="middle" font-size="12">sample_count=3840 (projection occurrences) | source=routing_weight_strata.csv</text>
+</svg>

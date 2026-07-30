@@ -1,0 +1,94 @@
+﻿{
+    "schema":  "rankbounds-environment-v2",
+    "generated_utc":  "2026-07-29T22:23:14.9797554Z",
+    "machine":  {
+                    "computer_name":  "DESKTOP-4UMQUSL",
+                    "cpu":  "AMD Ryzen 5 2600 Six-Core Processor",
+                    "physical_cores":  6,
+                    "logical_processors":  12,
+                    "physical_ram_bytes":  34300231680,
+                    "available_ram_bytes":  28266045440,
+                    "os_caption":  "Microsoft Windows 11 Pro",
+                    "os_version":  "10.0.26200",
+                    "os_build":  "26200",
+                    "architecture":  "64-bit",
+                    "timezone":  "GMT Standard Time",
+                    "gpu":  "NVIDIA GeForce RTX 3060, 560.94, 12288, 00000000:54:00.0",
+                    "pcie":  "generation 3 x16 (user-supplied machine fact)",
+                    "storage":  "NVMe (user-supplied machine fact)"
+                },
+    "python":  {
+                   "executable":  "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+                   "version":  "Python 3.12.13",
+                   "packages":  [
+                                    {
+                                        "value":  [
+                                                      {
+                                                          "name":  "colorama",
+                                                          "version":  "0.4.6"
+                                                      },
+                                                      {
+                                                          "name":  "iniconfig",
+                                                          "version":  "2.3.0"
+                                                      },
+                                                      {
+                                                          "name":  "numpy",
+                                                          "version":  "2.5.1"
+                                                      },
+                                                      {
+                                                          "name":  "packaging",
+                                                          "version":  "26.2"
+                                                      },
+                                                      {
+                                                          "name":  "pandas",
+                                                          "version":  "3.0.5"
+                                                      },
+                                                      {
+                                                          "name":  "pip",
+                                                          "version":  "25.0.1"
+                                                      },
+                                                      {
+                                                          "name":  "pluggy",
+                                                          "version":  "1.6.0"
+                                                      },
+                                                      {
+                                                          "name":  "Pygments",
+                                                          "version":  "2.20.0"
+                                                      },
+                                                      {
+                                                          "name":  "pytest",
+                                                          "version":  "9.1.1"
+                                                      },
+                                                      {
+                                                          "name":  "python-dateutil",
+                                                          "version":  "2.9.0.post0"
+                                                      },
+                                                      {
+                                                          "name":  "rankbounds-qwen",
+                                                          "version":  "0.1.0",
+                                                          "editable_project_location":  "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2"
+                                                      },
+                                                      {
+                                                          "name":  "six",
+                                                          "version":  "1.17.0"
+                                                      },
+                                                      {
+                                                          "name":  "tzdata",
+                                                          "version":  "2026.3"
+                                                      }
+                                                  ],
+                                        "Count":  13
+                                    }
+                                ]
+               },
+    "source_repository":  {
+                              "root":  "C:\\Users\\arian\\LLM_VRAM_project",
+                              "commit":  "7acca4c2fc2e681b8adb4ce2d96774602acbdc5b",
+                              "snapshot_versioning":  "repository_commit_recorded"
+                          },
+    "trace_backend":  {
+                          "llama_cpp_commit":  "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+                          "executable":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\build\\llama-ranktrace\\bin\\llama-ranktrace.exe",
+                          "executable_sha256":  "1f6469095d1295b8d5e230cc673214188cf9800a8f2018bcee8e8eae2dc84093"
+                      }
+}

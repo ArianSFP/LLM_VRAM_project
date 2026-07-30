@@ -1,0 +1,68 @@
+{
+  "schema": "rankbounds-nvme-experiment-v1",
+  "experiment_name": "rankbounds_nvme_sealing_v1",
+  "evidence_grade": "genuine_activation_nvme_screening",
+  "model_config": "model.json",
+  "rank_config": "ranks.json",
+  "corpus_splits": "corpus_splits.json",
+  "storage": {
+    "gguf": "authoritative_read_only_mmap",
+    "traces": "immutable_npz_shards",
+    "checkpoints": "atomic_json_per_layer_projection_expert",
+    "temporary_root": "tmp"
+  },
+  "memory": {
+    "maximum_process_working_set_gib": 22,
+    "minimum_system_available_gib": 6,
+    "stop_available_gib": 4,
+    "matrix_scope": "one_layer_projection_expert",
+    "coefficient_scope": "one_layer_projection_expert"
+  },
+  "capture": {
+    "cpu_only_initially": true,
+    "mmap": true,
+    "mlock": false,
+    "warmup": false,
+    "batch_size": 1,
+    "ubatch_size": 1,
+    "teacher_forced": true,
+    "committed_token_stages": [
+      1,
+      8,
+      16,
+      64,
+      256
+    ],
+    "writer_queue_capacity": 64,
+    "drop_policy": "forbidden"
+  },
+  "checkpoint": {
+    "capture_unit": "sequence",
+    "evaluation_unit": "layer_projection_expert",
+    "atomic": true
+  },
+  "basis_construction": {
+    "activation_rows": "training_sequences_only",
+    "residual_method": "deterministic_expert_spread_row_sample",
+    "residual_rows_per_layer_projection": 64,
+    "sample_seed": 20260729,
+    "thin_factor_pca": true
+  },
+  "bound_evaluator": "prepared_bounds_norm_identity_exact_zero_ideal_control_v4",
+  "held_out_rank_diagnostic": {
+    "id": "target_cell_endpoint_deficit_loghist_v1",
+    "ranks": [
+      0,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "selected_precision_plus_exact_float64": true,
+    "used_for_operating_point_selection": false
+  },
+  "timing_label": "low_memory_nvme_experiment_timing",
+  "used_for_production_throughput_claims": false,
+  "seed": 20260729
+}

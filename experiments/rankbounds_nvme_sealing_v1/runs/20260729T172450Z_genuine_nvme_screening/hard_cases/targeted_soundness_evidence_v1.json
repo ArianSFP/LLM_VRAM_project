@@ -1,0 +1,181 @@
+{
+  "aggregate": {
+    "coefficient_precision_subtests": 4,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "failed_tests": 0,
+    "passed_tests": 3,
+    "requested_tests": 3,
+    "unittest_tests": 3
+  },
+  "artifact_version": 1,
+  "backend": {
+    "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62"
+  },
+  "checks": [
+    {
+      "cases": 4,
+      "check_id": "S06",
+      "evidence_scope": "controlled_unit_soundness_supporting_genuine_activation_nvme_screening",
+      "failures": 0,
+      "notes": "4/8/16/32-bit coefficient quantization decoded-error envelopes contained every true coefficient error in the named deterministic unit test; execution argv and authenticated log are embedded.",
+      "status": "pass",
+      "worst_violation": 0
+    },
+    {
+      "cases": 1,
+      "check_id": "S13",
+      "evidence_scope": "controlled_unit_soundness_supporting_genuine_activation_nvme_screening",
+      "failures": 0,
+      "notes": "Routed-down aggregate containment/order test passed across its deterministic synthetic configurations; exact execution argv and authenticated log are embedded.",
+      "status": "pass",
+      "worst_violation": 0
+    },
+    {
+      "cases": 2,
+      "check_id": "S16",
+      "evidence_scope": "controlled_unit_soundness_supporting_genuine_activation_nvme_screening",
+      "failures": 0,
+      "notes": "Both generic out-of-core and routed-down aggregate resumed-vs-uninterrupted scientific identity tests passed; exact execution argv and authenticated logs are embedded.",
+      "status": "pass",
+      "worst_violation": 0
+    }
+  ],
+  "created_utc": "2026-07-29T20:16:56.6016100Z",
+  "environment": {
+    "PYTHONPATH": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\src",
+    "TEMP": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\tmp\\targeted_soundness_v1",
+    "TMP": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\tmp\\targeted_soundness_v1",
+    "all_temporary_paths_within_work_dir": true,
+    "working_directory": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1"
+  },
+  "evidence_scope": "controlled_unit_soundness_supporting_genuine_activation_nvme_screening",
+  "interpreter": {
+    "bytecode_writes_disabled_by_flag": true,
+    "path": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+    "sha256": "5912d0884b23c0343983a864c6064242391e2265536f50b88624857e353882c9"
+  },
+  "limitations": "These controlled tests support the named mathematical/workflow checks; they are not activation-conditioned Qwen efficacy measurements.",
+  "model": {
+    "opened_read_only": true,
+    "path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+    "sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "sha256_verified": true
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "run": {
+    "complete": true,
+    "evidence_grade": "genuine_activation_nvme_screening",
+    "provenance_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\provenance.json",
+    "provenance_sha256": "c2f9a2daafc022e5b9b4c51de5bb0fc817a89ae5d66d25b7d578bde41b5cab81",
+    "run_directory": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening",
+    "run_id": "20260729T172450Z_genuine_nvme_screening",
+    "scientific_result_sha256": "4f8dcefe643283ac2c7f87701e706544977e77a1e07ae4212c9e7c0bfed44a37",
+    "summary_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\summary.json",
+    "summary_sha256": "360d9d441a0e056a57b107f3c7e1dfb986a1326114c53df4c36959f53ad70cd7"
+  },
+  "schema": "rankbounds-soundness-evidence-v1",
+  "status": "pass",
+  "tests": [
+    {
+      "argv": [
+        "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "tests.test_bounds.BoundTests.test_quantized_metadata_error_contains_true_coefficients"
+      ],
+      "check_id": "S06",
+      "check_name": "coefficient_quantization_containment",
+      "environment": {
+        "PYTHONPATH": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\src",
+        "TEMP": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\tmp\\targeted_soundness_v1",
+        "TMP": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\tmp\\targeted_soundness_v1"
+      },
+      "exit_code": 0,
+      "implementation_file": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\src\\rankbounds_nvme\\bounds.py",
+      "implementation_file_sha256": "8f3d6deb1c808c48dbd4d1a293fb5b7d97515fed163b59cc9e8b7879ad7db2ea",
+      "log_bytes": 1220,
+      "log_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\logs\\targeted_soundness_v1_coefficient_quantization.log",
+      "log_relative_path": "logs/targeted_soundness_v1_coefficient_quantization.log",
+      "log_sha256": "60d3b1214e69a49eb4cd9336ed0373f81b938aa943c7a55d387f2cff833d354c",
+      "status": "pass",
+      "subtest_cases": 4,
+      "test_file": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\tests\\test_bounds.py",
+      "test_file_sha256": "7cfa3a5ac9b66bf26735911372985c1bbb7c72fd02ddb5062008233751b1fb74",
+      "test_identifier": "tests.test_bounds.BoundTests.test_quantized_metadata_error_contains_true_coefficients",
+      "unittest_tests": 1,
+      "working_directory": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1"
+    },
+    {
+      "argv": [
+        "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "tests.test_out_of_core.OutOfCoreEvaluationTests.test_resumed_and_uninterrupted_scientific_results_are_identical"
+      ],
+      "check_id": "S16",
+      "check_name": "resumed_uninterrupted_identity",
+      "environment": {
+        "PYTHONPATH": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\src",
+        "TEMP": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\tmp\\targeted_soundness_v1",
+        "TMP": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\tmp\\targeted_soundness_v1"
+      },
+      "exit_code": 0,
+      "implementation_file": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\src\\rankbounds_nvme\\out_of_core.py",
+      "implementation_file_sha256": "91774aee6321363684b805612ea1e653a1f6e67f9e9aace4c63f7f49477be585",
+      "log_bytes": 1290,
+      "log_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\logs\\targeted_soundness_v1_resume_identity.log",
+      "log_relative_path": "logs/targeted_soundness_v1_resume_identity.log",
+      "log_sha256": "a7c1b20246b8bdae819ca69209e8ef91b1fc0027fa453be4b4fac5357c91ca2d",
+      "status": "pass",
+      "subtest_cases": 0,
+      "test_file": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\tests\\test_out_of_core.py",
+      "test_file_sha256": "966d246e9fdf23655f5be000a5a2dc5ac787a66ebb34f340cc7d6673b4f8b13a",
+      "test_identifier": "tests.test_out_of_core.OutOfCoreEvaluationTests.test_resumed_and_uninterrupted_scientific_results_are_identical",
+      "unittest_tests": 1,
+      "working_directory": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1"
+    },
+    {
+      "argv": [
+        "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "-v",
+        "tests.test_down_aggregate_screen.DownAggregateScreenTests.test_containment_order_and_resume_identity"
+      ],
+      "check_id": "S13+S16",
+      "check_name": "routed_down_aggregate_containment_order_and_resume_identity",
+      "environment": {
+        "PYTHONPATH": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\src",
+        "TEMP": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\tmp\\targeted_soundness_v1",
+        "TMP": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\tmp\\targeted_soundness_v1"
+      },
+      "exit_code": 0,
+      "implementation_file": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\src\\rankbounds_nvme\\down_aggregate_screen.py",
+      "implementation_file_sha256": "78e43ee01d6bbb7dbf66da2ce5e438ddc7c077dfc473ec60a59f225793253a87",
+      "log_bytes": 1222,
+      "log_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\logs\\targeted_soundness_v1_down_aggregate_resume.log",
+      "log_relative_path": "logs/targeted_soundness_v1_down_aggregate_resume.log",
+      "log_sha256": "48e5094725feeed5fb83bc36ed3854d0ad542840669e16622f793975001cdfee",
+      "status": "pass",
+      "subtest_cases": 0,
+      "test_file": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\tests\\test_down_aggregate_screen.py",
+      "test_file_sha256": "e60e26ebbd88b1ccfbf945da45287df42c42e569d7a5d172fc70c83f0202a3fb",
+      "test_identifier": "tests.test_down_aggregate_screen.DownAggregateScreenTests.test_containment_order_and_resume_identity",
+      "unittest_tests": 1,
+      "working_directory": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1"
+    }
+  ],
+  "traces": {
+    "calibration_manifest_sha256": "347800abc318a27558a191fed2f4e6f967ee9a67d86312dce575238a4b8bdeed",
+    "compact_manifest_sha256": "20de954c2104320fee2c2b4c82b05fc403ee967f1b07f91073bdb168a7ff5724"
+  }
+}

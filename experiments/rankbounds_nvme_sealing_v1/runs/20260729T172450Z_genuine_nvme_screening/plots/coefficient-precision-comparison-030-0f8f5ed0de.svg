@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700" role="img" aria-labelledby="plot-title plot-desc">
+<style>
+text{font-family:Segoe UI,Arial,sans-serif;fill:#111827}.axis{stroke:#4b5563;stroke-width:1}.grid{stroke:#d1d5db;stroke-width:1}.muted{fill:#4b5563}.plot-bg{fill:#ffffff}@media(prefers-color-scheme:dark){text{fill:#f3f4f6}.axis{stroke:#9ca3af}.grid{stroke:#374151}.muted{fill:#d1d5db}.plot-bg{fill:#111827}}
+</style>
+<title id="plot-title">Coefficient-precision comparison</title>
+<desc id="plot-desc">Coefficient-precision comparison. split=validation | evidence_grade=genuine_activation_nvme_screening | codec=high2_centered basis=residual_svd | coefficient_precision=multiple (shown series) | target_dtype=float32 sample_count=3840 (projection occurrences) | source=precision_comparison.csv</desc>
+<metadata>{&quot;configuration&quot;: {&quot;basis_method&quot;: &quot;residual_svd&quot;, &quot;codec&quot;: &quot;high2_centered&quot;, &quot;coefficient_precision&quot;: &quot;multiple (shown series)&quot;, &quot;evidence_grade&quot;: &quot;genuine_activation_nvme_screening&quot;, &quot;rank&quot;: &quot;8&quot;, &quot;split&quot;: &quot;validation&quot;, &quot;target_dtype&quot;: &quot;float32&quot;}, &quot;family&quot;: &quot;coefficient_precision_comparison&quot;, &quot;note&quot;: &quot;&quot;, &quot;sample_count&quot;: 3840, &quot;sample_count_kind&quot;: &quot;projection occurrences&quot;, &quot;source_tables&quot;: [&quot;precision_comparison.csv&quot;], &quot;y_scale&quot;: &quot;linear&quot;}</metadata>
+<rect class="plot-bg" x="0" y="0" width="1120" height="700"/>
+<text x="560.0" y="30" text-anchor="middle" font-size="20" font-weight="600">Coefficient-precision comparison</text>
+<line class="axis" x1="88.0" y1="510.0" x2="1062.0" y2="510.0"/>
+<line class="axis" x1="88.0" y1="90.0" x2="88.0" y2="510.0"/>
+<line class="grid" x1="88.0" y1="510.00" x2="1062.0" y2="510.00"/>
+<text class="muted" x="78.0" y="514.00" text-anchor="end" font-size="11">0</text>
+<line class="grid" x1="88.0" y1="426.00" x2="1062.0" y2="426.00"/>
+<text class="muted" x="78.0" y="430.00" text-anchor="end" font-size="11">191k</text>
+<line class="grid" x1="88.0" y1="342.00" x2="1062.0" y2="342.00"/>
+<text class="muted" x="78.0" y="346.00" text-anchor="end" font-size="11">383k</text>
+<line class="grid" x1="88.0" y1="258.00" x2="1062.0" y2="258.00"/>
+<text class="muted" x="78.0" y="262.00" text-anchor="end" font-size="11">574k</text>
+<line class="grid" x1="88.0" y1="174.00" x2="1062.0" y2="174.00"/>
+<text class="muted" x="78.0" y="178.00" text-anchor="end" font-size="11">766k</text>
+<line class="grid" x1="88.0" y1="90.00" x2="1062.0" y2="90.00"/>
+<text class="muted" x="78.0" y="94.00" text-anchor="end" font-size="11">957k</text>
+<text x="575.00" y="575.0" text-anchor="middle" font-size="13">Coefficient Precision</text>
+<text x="18" y="300.00" text-anchor="middle" font-size="13" transform="rotate(-90 18 300.00)">Repair bytes per occurrence</text>
+<line x1="100" y1="62" x2="122" y2="62" stroke="#2563eb" stroke-width="3"/>
+<text x="128" y="66" font-size="12">Bytes</text>
+<rect x="156.18" y="108.17" width="350.64" height="401.83" fill="#2563eb"><title>Bytes: 916k</title></rect>
+<rect x="643.18" y="91.35" width="350.64" height="418.65" fill="#2563eb"><title>Bytes: 954k</title></rect>
+<text class="muted" x="331.50" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 331.50 534.0)">16</text>
+<text class="muted" x="818.50" y="534.0" text-anchor="middle" font-size="10" transform="rotate(-25 818.50 534.0)">64</text>
+<text class="muted" x="560.0" y="610" text-anchor="middle" font-size="12">split=validation | evidence_grade=genuine_activation_nvme_screening | codec=high2_centered</text>
+<text class="muted" x="560.0" y="628" text-anchor="middle" font-size="12">basis=residual_svd | coefficient_precision=multiple (shown series) | target_dtype=float32</text>
+<text class="muted" x="560.0" y="646" text-anchor="middle" font-size="12">sample_count=3840 (projection occurrences) | source=precision_comparison.csv</text>
+</svg>
