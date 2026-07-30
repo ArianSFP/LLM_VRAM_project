@@ -1,0 +1,45 @@
+{
+  "flat_cumulative_ranks": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "down_correctness_subset_extra_ranks": [
+    512
+  ],
+  "stage_d_screen_ranks": [
+    0,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "basis_methods": [
+    "activation_pca",
+    "residual_svd",
+    "joint_greedy",
+    "random_control"
+  ],
+  "codecs": [
+    "high2_centered",
+    "four_level_exact_residual",
+    "high2_trunc"
+  ],
+  "coefficient_modes": [
+    "exact_float64",
+    "float32",
+    "quantized_16",
+    "quantized_8",
+    "quantized_4"
+  ],
+  "bootstrap_replicates": 2000,
+  "seed": 20260729
+}

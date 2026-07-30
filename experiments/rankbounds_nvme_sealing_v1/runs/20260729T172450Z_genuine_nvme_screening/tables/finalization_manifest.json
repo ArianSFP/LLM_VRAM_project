@@ -1,0 +1,203 @@
+{
+  "backend_cross_run_imported": true,
+  "backend_sealing_rows_imported": false,
+  "efficacy_tables_allowed": true,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "outputs": {
+    "T03_trace_coverage.csv": {
+      "bytes": 830,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T03_trace_coverage.csv",
+      "sha256": "29a4c9923c0fbd753f837478a6cfe69b4eeab04df138dd7a7649120bfcc7ecdb"
+    },
+    "T04_reference_validation.csv": {
+      "bytes": 552,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T04_reference_validation.csv",
+      "sha256": "2ca96dca37b4d88b757ac829623f6e5f0d28cdae742532b392b6d8e43d60e2ad"
+    },
+    "T05_basis_quality.csv": {
+      "bytes": 326,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T05_basis_quality.csv",
+      "sha256": "b1fdd1741e7d21db82d247c1571147b0f8ac84afec7223dd194d5fc8aa2e82de"
+    },
+    "T06_unresolved_by_rank_precision.csv": {
+      "bytes": 20111,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T06_unresolved_by_rank_precision.csv",
+      "sha256": "7aca47166dbe072c89fbe54ee428cd32c55ff4f7f5f6807aa6d62322117d85d0"
+    },
+    "T07_first_seal_stage.csv": {
+      "bytes": 1123959,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T07_first_seal_stage.csv",
+      "sha256": "4bfc50af8afbe1ea5d4f638719d2061ab8d7f675a51775121b45debd4cc67e08"
+    },
+    "T08_complete_seal_rates.csv": {
+      "bytes": 14710,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T08_complete_seal_rates.csv",
+      "sha256": "c130e73458d8fe9de8a6e2cc4cfd959c5c92418553d240d53f9b22bb8af4597c"
+    },
+    "T09_layer_difficulty.csv": {
+      "bytes": 9633,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T09_layer_difficulty.csv",
+      "sha256": "c7961fb9ef4bf15a48296ea62340bc21fd4944f3a837ac115476123c21ff524d"
+    },
+    "T10_expert_difficulty.csv": {
+      "bytes": 42783,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T10_expert_difficulty.csv",
+      "sha256": "8a1deb737b95175c18ccc31d0f7bc2b6cde12b1d4456215b29723af22a6205b6"
+    },
+    "T11_error_budget.csv": {
+      "bytes": 2840755,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T11_error_budget.csv",
+      "sha256": "632e00847e9f85ca69a36af183d448e4079e04703fdf13383ebbf2678a5776c4"
+    },
+    "T12_branch_occupancy.csv": {
+      "bytes": 157,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T12_branch_occupancy.csv",
+      "sha256": "ac8426a4f96cea5c959c7e574274860b790b2f93e254b8ee866dd7d2722f071d"
+    },
+    "T13_selector_regret.csv": {
+      "bytes": 30944,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T13_selector_regret.csv",
+      "sha256": "1adcb530e45ab8e5dda1f3d97180a5a7ce35debca69a820f66c872a66caa7246"
+    },
+    "T14_fallback_distribution.csv": {
+      "bytes": 19086,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T14_fallback_distribution.csv",
+      "sha256": "8889fd43d72dcaa7f5c4f64586a57083cb5a0816a2fa02ba474d7f55685117d1"
+    },
+    "T15_traffic_pcie.csv": {
+      "bytes": 8931,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T15_traffic_pcie.csv",
+      "sha256": "73a3626688998a5934d3b9c6ee4ef2a7ed2c0c77a455e7b2b62201312edd343d"
+    },
+    "T16_compute_timing.csv": {
+      "bytes": 496087,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T16_compute_timing.csv",
+      "sha256": "b351bf5fe735af14f530d5a4bd3a4eb09cc59bc72ad3ea3d519451083c500fa2"
+    },
+    "T17_action_break_even.csv": {
+      "bytes": 1888,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T17_action_break_even.csv",
+      "sha256": "82c5304d9f730e114d8b258a2915388785b295f13c2fb2e7761c89d64c5aaa1d"
+    },
+    "T18_memory_footprint.csv": {
+      "bytes": 2306,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T18_memory_footprint.csv",
+      "sha256": "f36c1b3d46a78f6cc6aa0127393651926369774c9fee711b9c6688cc24db6292"
+    },
+    "T19_throughput_projection.csv": {
+      "bytes": 250,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T19_throughput_projection.csv",
+      "sha256": "ea503d4d6a4423fabc9954d2930062845ee5a9813b8ef66b2c452d5ce762665a"
+    },
+    "T20_soundness_audit.csv": {
+      "bytes": 24082,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T20_soundness_audit.csv",
+      "sha256": "55582551f7aa07ffd0134c4fd494f940b5cd1627247cf2dc71cab7521d953e5b"
+    },
+    "T21_hard_cases.csv": {
+      "bytes": 271,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T21_hard_cases.csv",
+      "sha256": "ee996fafaa8ac6d7a39eb171118a6d9c71ec604143e36433fb4a8eb33715c406"
+    },
+    "T22_generalization.csv": {
+      "bytes": 66070,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\T22_generalization.csv",
+      "sha256": "0660171fb7fd46895b1902c3b4af5474cce3ce71c0b967352b534edf6b25aa78"
+    },
+    "backend_calibration.csv": {
+      "bytes": 2408,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\backend_calibration.csv",
+      "sha256": "44df2d6843cb7acda3b1b07ccc09891db51b57d69a838581faed23438544f66d"
+    },
+    "capture_resource_provenance.csv": {
+      "bytes": 4346,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\capture_resource_provenance.csv",
+      "sha256": "ec4a3deecbd58d3d7cb882e38600b2817790f61cacd4930973aa4afb8b22631b"
+    },
+    "cross_run_backend_import.json": {
+      "bytes": 6376,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\cross_run_backend_import.json",
+      "sha256": "b84eea8200aa87182f0198bf7c6132d87eba5b71da3e21e6e1e07e4045747df0"
+    },
+    "final_soundness_audit.csv": {
+      "bytes": 27775,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\final_soundness_audit.csv",
+      "sha256": "638ee6fbfa61f9037c920a5d80e79f6724991989a991dbf8b453eb0603fdeafb"
+    },
+    "instrumentation_equivalence.csv": {
+      "bytes": 649,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\instrumentation_equivalence.csv",
+      "sha256": "e3acbcdf2ae9949e093e396e56b1610c2209e0d321da1e4b1e58037b5b86c04d"
+    },
+    "legacy_table_availability.csv": {
+      "bytes": 17729,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\legacy_table_availability.csv",
+      "sha256": "f52c837118a005343bf18fb7e89d899ec6d45faa9af12f8cb2970f091b56ec4b"
+    },
+    "study/backend_calibration.csv": {
+      "bytes": 2408,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\study\\backend_calibration.csv",
+      "sha256": "44df2d6843cb7acda3b1b07ccc09891db51b57d69a838581faed23438544f66d"
+    },
+    "study/instrumentation_equivalence.csv": {
+      "bytes": 649,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\study\\instrumentation_equivalence.csv",
+      "sha256": "e3acbcdf2ae9949e093e396e56b1610c2209e0d321da1e4b1e58037b5b86c04d"
+    },
+    "study/resource_usage.csv": {
+      "bytes": 2458,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\study\\resource_usage.csv",
+      "sha256": "ba84ee2e2be177c374f65be8501eb41f08d44d3a351682b5ff8dfbbd49fd18f2"
+    },
+    "study/soundness_audit.csv": {
+      "bytes": 6138,
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\study\\soundness_audit.csv",
+      "sha256": "bc7cbca5e9696305fe6209a286820cea0a607af838b99fa0cd292724f025f930"
+    }
+  },
+  "physical_nvme_bytes_measured_by_capture_resources": false,
+  "run_id": "20260729T172450Z_genuine_nvme_screening",
+  "schema": "rankbounds-final-report-tables-v1",
+  "soundness_checks": {
+    "fail": 0,
+    "not_applicable": 1,
+    "not_evaluated": 0,
+    "pass": 15,
+    "total": 16
+  },
+  "source_run": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening",
+  "source_run_complete": true,
+  "source_study_table_sha256": {
+    "activation_norm_strata.csv": "5878b1b35c3856d682e7c759429d9e05165ea6852e6377e02a73999daf0055d7",
+    "backend_calibration.csv": "58158776d7af0950036723d40e15a1b5aeed04a426dbd51ab60f094554088468",
+    "basis_comparison.csv": "4a9e039f37a35328b82ccf8bca7594ba2cd931f251183e7dbd5e209e9a93f4dc",
+    "codec_comparison.csv": "5066d075fda11e06ba98dc308ab5021cb3e4a0b602917680b79c435f11e63660",
+    "complete_vector_sealing.csv": "80a76aa74726ac07339ca42a85ee28370dad11c6f25472f10c43c5828501c947",
+    "context_strata.csv": "ae808b712123ccebf6f616232236767d7b4cf69ab75a79176eb4fd93d096b156",
+    "domain_generalisation.csv": "1ced357450ca2d663bfcf7d47f3a28a821532d708aabcb8d6d1248650b4d2eb6",
+    "down_aggregate_sealing.csv": "7045724ef0ca2f687ab08d64fd96f9c8b982206edff788dee86ee97ca814c7b1",
+    "down_expert_sealing.csv": "11838aec8b0a428d590709b9b79a09008e4b28ca8de2756680f5147fc7f6c5d2",
+    "error_budget.csv": "0591e727188c485f2bdfa135996db704640edc21bea7fc6338ed40b2e8b5edc7",
+    "expert_balanced_results.csv": "8a1d5a0278c12fdb260de717515c0179818fae6f177244b949738417a9315f44",
+    "failure_reproductions.csv": "cd4f18fb6ee52a8c5adfb8afa7a5ef894b3e13a9bf228b8cef427225889d5ffe",
+    "fallback_distribution.csv": "1f0b745567e26c4a8e5c6d47301aa26b9890c891e0a5840658e12e845dacfff8",
+    "first_seal_waterfall.csv": "b54420718385049bb6b0b27e6bbe5a14f6b29b4b568e1b88d343060ddb25a9ae",
+    "gate_up_joint_sealing.csv": "cc407d6e20f313629bdadd67e7c932a810abc262fa5daa28dbb824b9007cf120",
+    "hard_experts.csv": "2f2e3ed08bf77632c5d29644055f894a40a862bd1d4fcb442c2eac5c69918877",
+    "hard_layers.csv": "92334ae327ff73671afd7f49d3a663ff784b640481bdce5ad96e32d09697baac",
+    "instrumentation_equivalence.csv": "9b00c3049efbf7d757088126cc3ccaad6b668ee2f482b76b241725681882ed32",
+    "layer_rank_requirements.csv": "b7529dd187c82fa1435b3fb4684227a3911242a40d404b115d34aacbdfa1012d",
+    "memory_footprint.csv": "d6e298ca8708066b7fc9f4146036b8c01a5d4cb8251a98e0e6a7ce07d4ebdc5f",
+    "nvme_io.csv": "6883fbe5b17aa7bde307fca9a6ea8c2a8ead6232213ccc558c49245224e0c2aa",
+    "oracle_actions.csv": "65eef3ce61f06b42e23afde4f0b0205d822cf96b18c3cbfa991edb37e8b7b2aa",
+    "precision_comparison.csv": "0847083e95561cb23aea2a1cba7731aaa56cd93c53a69a4dd03b1230539821c5",
+    "resource_usage.csv": "79986cae24d37ad4bf8df320bbe9c9ed1499b457c668377223337665f020ca98",
+    "resume_manifest.csv": "8368c85a0fbe0eeec9b1b33f215adb69cff5e0d1dbd491633a851e2f7069851f",
+    "routing_weight_strata.csv": "5e6e045685ddef7e1e1383411af424d2db404e9558de50488b55a5a6924e0a0b",
+    "row_sealing_by_rank.csv": "8cbf6fcb84b41f181a815108082eb153f178702b90923ec5847d43a053db422f",
+    "soundness_audit.csv": "f60f686dc9b26f46f07dfe2a309bdeee158e0a4fd3060ff5e5b560d4b6840423",
+    "trace_coverage.csv": "4bd7834bd13e52dbb18fd21b1fd012049b4b3b39a45cbde4e813600845bf20e4",
+    "traffic_pareto.csv": "b55ebdae1c447b880873d2e426a2324ce913f91d702062ec84730dda8e1d847c"
+  },
+  "trace_manifest_sha256": "20de954c2104320fee2c2b4c82b05fc403ee967f1b07f91073bdb168a7ff5724"
+}

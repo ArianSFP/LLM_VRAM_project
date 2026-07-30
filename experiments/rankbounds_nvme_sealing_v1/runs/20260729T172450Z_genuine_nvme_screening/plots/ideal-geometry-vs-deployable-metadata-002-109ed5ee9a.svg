@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680" role="img" aria-labelledby="plot-title plot-desc">
+<style>
+text{font-family:Segoe UI,Arial,sans-serif;fill:#111827}.axis{stroke:#4b5563;stroke-width:1}.grid{stroke:#d1d5db;stroke-width:1}.muted{fill:#4b5563}.plot-bg{fill:#ffffff}@media(prefers-color-scheme:dark){text{fill:#f3f4f6}.axis{stroke:#9ca3af}.grid{stroke:#374151}.muted{fill:#d1d5db}.plot-bg{fill:#111827}}
+</style>
+<title id="plot-title">Ideal geometry versus deployable metadata</title>
+<desc id="plot-desc">Ideal geometry versus deployable metadata. split=validation | evidence_grade=genuine_activation_nvme_screening | codec=high2_centered basis=activation_pca | coefficient_precision=16 | target_dtype=float32 sample_count=3840 (paired projection occurrences) | source=ideal_vs_deployable.csv</desc>
+<metadata>{&quot;configuration&quot;: {&quot;basis_method&quot;: &quot;activation_pca&quot;, &quot;codec&quot;: &quot;high2_centered&quot;, &quot;coefficient_precision&quot;: &quot;16&quot;, &quot;evidence_grade&quot;: &quot;genuine_activation_nvme_screening&quot;, &quot;rank&quot;: &quot;multiple (x-axis)&quot;, &quot;split&quot;: &quot;validation&quot;, &quot;target_dtype&quot;: &quot;float32&quot;}, &quot;family&quot;: &quot;ideal_geometry_vs_deployable_metadata&quot;, &quot;note&quot;: &quot;Each ideal control is losslessly paired with the same occurrence and rank under deployable metadata.&quot;, &quot;sample_count&quot;: 3840, &quot;sample_count_kind&quot;: &quot;paired projection occurrences&quot;, &quot;source_tables&quot;: [&quot;ideal_vs_deployable.csv&quot;], &quot;y_scale&quot;: &quot;linear&quot;}</metadata>
+<rect class="plot-bg" x="0" y="0" width="1120" height="680"/>
+<text x="560.0" y="30" text-anchor="middle" font-size="20" font-weight="600">Ideal geometry versus deployable metadata</text>
+<line class="axis" x1="88.0" y1="520.0" x2="1062.0" y2="520.0"/>
+<line class="axis" x1="88.0" y1="90.0" x2="88.0" y2="520.0"/>
+<line class="grid" x1="88.00" y1="90.0" x2="88.00" y2="520.0"/>
+<text class="muted" x="88.00" y="542.0" text-anchor="middle" font-size="11">-5.12</text>
+<line class="grid" x1="88.0" y1="520.00" x2="1062.0" y2="520.00"/>
+<text class="muted" x="78.0" y="524.00" text-anchor="end" font-size="11">2.63G</text>
+<line class="grid" x1="282.80" y1="90.0" x2="282.80" y2="520.0"/>
+<text class="muted" x="282.80" y="542.0" text-anchor="middle" font-size="11">9.728</text>
+<line class="grid" x1="88.0" y1="434.00" x2="1062.0" y2="434.00"/>
+<text class="muted" x="78.0" y="438.00" text-anchor="end" font-size="11">3.8G</text>
+<line class="grid" x1="477.60" y1="90.0" x2="477.60" y2="520.0"/>
+<text class="muted" x="477.60" y="542.0" text-anchor="middle" font-size="11">24.58</text>
+<line class="grid" x1="88.0" y1="348.00" x2="1062.0" y2="348.00"/>
+<text class="muted" x="78.0" y="352.00" text-anchor="end" font-size="11">4.97G</text>
+<line class="grid" x1="672.40" y1="90.0" x2="672.40" y2="520.0"/>
+<text class="muted" x="672.40" y="542.0" text-anchor="middle" font-size="11">39.42</text>
+<line class="grid" x1="88.0" y1="262.00" x2="1062.0" y2="262.00"/>
+<text class="muted" x="78.0" y="266.00" text-anchor="end" font-size="11">6.13G</text>
+<line class="grid" x1="867.20" y1="90.0" x2="867.20" y2="520.0"/>
+<text class="muted" x="867.20" y="542.0" text-anchor="middle" font-size="11">54.27</text>
+<line class="grid" x1="88.0" y1="176.00" x2="1062.0" y2="176.00"/>
+<text class="muted" x="78.0" y="180.00" text-anchor="end" font-size="11">7.3G</text>
+<line class="grid" x1="1062.00" y1="90.0" x2="1062.00" y2="520.0"/>
+<text class="muted" x="1062.00" y="542.0" text-anchor="middle" font-size="11">69.12</text>
+<line class="grid" x1="88.0" y1="90.00" x2="1062.0" y2="90.00"/>
+<text class="muted" x="78.0" y="94.00" text-anchor="end" font-size="11">8.47G</text>
+<text x="575.00" y="568.0" text-anchor="middle" font-size="13">Cumulative rank</text>
+<text x="18" y="305.00" text-anchor="middle" font-size="13" transform="rotate(-90 18 305.00)">Total repair bytes</text>
+<line x1="100" y1="62" x2="122" y2="62" stroke="#2563eb" stroke-width="3"/>
+<text x="128" y="66" font-size="12">Ideal geometry</text>
+<line x1="253" y1="62" x2="275" y2="62" stroke="#dc2626" stroke-width="3"/>
+<text x="281" y="66" font-size="12">Deployable metadata</text>
+<circle cx="155.17" cy="490.34" r="3.5" fill="#2563eb"><title>Ideal geometry: x=0, y=3.03G</title></circle>
+<circle cx="207.65" cy="467.18" r="3.5" fill="#2563eb"><title>Ideal geometry: x=4, y=3.35G</title></circle>
+<circle cx="260.13" cy="444.01" r="3.5" fill="#2563eb"><title>Ideal geometry: x=8, y=3.66G</title></circle>
+<circle cx="365.09" cy="397.67" r="3.5" fill="#2563eb"><title>Ideal geometry: x=16, y=4.29G</title></circle>
+<circle cx="575.00" cy="305.00" r="3.5" fill="#2563eb"><title>Ideal geometry: x=32, y=5.55G</title></circle>
+<circle cx="994.83" cy="119.66" r="3.5" fill="#2563eb"><title>Ideal geometry: x=64, y=8.07G</title></circle>
+<polyline points="155.17,490.34 207.65,467.18 260.13,444.01 365.09,397.67 575.00,305.00 994.83,119.66" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="155.17" cy="490.34" r="3.5" fill="#dc2626"><title>Deployable metadata: x=0, y=3.03G</title></circle>
+<circle cx="207.65" cy="471.07" r="3.5" fill="#dc2626"><title>Deployable metadata: x=4, y=3.3G</title></circle>
+<circle cx="260.13" cy="454.85" r="3.5" fill="#dc2626"><title>Deployable metadata: x=8, y=3.52G</title></circle>
+<circle cx="365.09" cy="422.42" r="3.5" fill="#dc2626"><title>Deployable metadata: x=16, y=3.96G</title></circle>
+<circle cx="575.00" cy="357.55" r="3.5" fill="#dc2626"><title>Deployable metadata: x=32, y=4.84G</title></circle>
+<circle cx="994.83" cy="227.81" r="3.5" fill="#dc2626"><title>Deployable metadata: x=64, y=6.6G</title></circle>
+<polyline points="155.17,490.34 207.65,471.07 260.13,454.85 365.09,422.42 575.00,357.55 994.83,227.81" fill="none" stroke="#dc2626" stroke-width="2"/>
+<text class="muted" x="560.0" y="590" text-anchor="middle" font-size="12">split=validation | evidence_grade=genuine_activation_nvme_screening | codec=high2_centered</text>
+<text class="muted" x="560.0" y="608" text-anchor="middle" font-size="12">basis=activation_pca | coefficient_precision=16 | target_dtype=float32</text>
+<text class="muted" x="560.0" y="626" text-anchor="middle" font-size="12">sample_count=3840 (paired projection occurrences) | source=ideal_vs_deployable.csv</text>
+<text class="muted" x="560.0" y="644" text-anchor="middle" font-size="12">Each ideal control is losslessly paired with the same occurrence and rank under deployable metadata.</text>
+</svg>

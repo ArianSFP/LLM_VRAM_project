@@ -1,0 +1,69 @@
+{
+  "schema": "rankbounds-memory-residency-assumptions-v1",
+  "purpose": "screening-level complete RAM/VRAM accounting; not a production fit certification",
+  "byte_unit": "binary bytes",
+  "fixed_components": {
+    "q8fp2_routed_base_bytes": 10066329600,
+    "q8fp2_routed_base_source": "user-supplied measured 9.375 GiB",
+    "non_expert_backbone_bytes": 2677912109,
+    "non_expert_backbone_source": "user-supplied measured 2.494 GiB; byte count reflects the rounded GiB value",
+    "kv_cache_bytes": 335544320,
+    "kv_cache_assumption": "4096 tokens * 40 layers * 2 KV heads * (256 key + 256 value elements) * binary16",
+    "runtime_scratch_bytes": 1073741824,
+    "runtime_scratch_assumption": "1.0 GiB conservative engineering allowance; not measured",
+    "safety_allowance_bytes": 536870912,
+    "safety_allowance_assumption": "0.5 GiB conservative engineering allowance",
+    "host_staging_cache_bytes": 536870912,
+    "host_staging_cache_assumption": "0.5 GiB bounded metadata and exact-row staging cache"
+  },
+  "gguf_metadata_evidence": {
+    "context_length_max": 262144,
+    "attention_head_count": 16,
+    "attention_head_count_kv": 2,
+    "attention_key_length": 256,
+    "attention_value_length": 256,
+    "kv_cache_dtype": "float16",
+    "accounted_context_length": 4096
+  },
+  "cache_policy": {
+    "measured_hot_experts_per_layer": 16,
+    "hot_expert_selection": "top routing-frequency experts per layer in the genuine screening trace",
+    "prefetched_experts_per_current_layer": 8,
+    "all_routed_experts_per_layer": 256,
+    "layers": 40
+  },
+  "scenarios": [
+    {
+      "id": "all_metadata_streamed_cold",
+      "resident_layer_shared_basis": false,
+      "resident_expert_metadata": "none",
+      "streamed_expert_metadata": "all selected cold experts"
+    },
+    {
+      "id": "measured_hot_expert_cache",
+      "resident_layer_shared_basis": false,
+      "resident_expert_metadata": "top 16 routing-frequency experts per layer",
+      "streamed_expert_metadata": "cold selected experts"
+    },
+    {
+      "id": "currently_prefetched_experts_only",
+      "resident_layer_shared_basis": false,
+      "resident_expert_metadata": "eight selected experts for the current layer",
+      "streamed_expert_metadata": "next-layer prefetch not assumed"
+    },
+    {
+      "id": "layer_shared_basis_resident_expert_coefficients_streamed",
+      "resident_layer_shared_basis": true,
+      "resident_expert_metadata": "no expert coefficients or radii",
+      "streamed_expert_metadata": "selected expert-specific metadata"
+    },
+    {
+      "id": "layer_shared_basis_and_hot_expert_coefficients_resident",
+      "resident_layer_shared_basis": true,
+      "resident_expert_metadata": "top 16 routing-frequency expert coefficients, radii, masks, and indices per layer",
+      "streamed_expert_metadata": "cold selected experts"
+    }
+  ],
+  "fit_limit_bytes": 12884901888,
+  "fit_policy": "Every fixed and scenario-specific component must be counted; unknown components make fit indeterminate, never true."
+}

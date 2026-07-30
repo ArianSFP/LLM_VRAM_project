@@ -1,0 +1,68 @@
+{
+  "basis_methods": [
+    "activation_pca",
+    "residual_svd",
+    "joint_greedy",
+    "random_control"
+  ],
+  "bound_evaluator": "prepared_bounds_norm_identity_exact_zero_ideal_control_v4",
+  "calibration_manifest": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\traces\\v2_stage_c_calibration_2seq_4tok\\manifest.json",
+  "codecs": [
+    "high2_centered"
+  ],
+  "coefficient_precisions": [
+    64,
+    16
+  ],
+  "compact_manifest": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\traces\\v2_stage_d_screening_8seq_16tok\\manifest.json",
+  "corpus_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\corpus\\screening_sequences.jsonl",
+  "evidence_grade": "genuine_activation_nvme_screening",
+  "expected_model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "geometry": {
+    "expert_size": 512,
+    "experts": 256,
+    "experts_per_token": 8,
+    "hidden_size": 2048,
+    "layers": 40
+  },
+  "maximum_page_faults_per_group": null,
+  "metadata_alignment": 64,
+  "minimum_system_available_bytes": 6442450944,
+  "model_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "ranks": [
+    0,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "residual_basis_sample_rows": 64,
+  "residual_row_alignment": 64,
+  "run_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening",
+  "run_id": "20260729T172450Z_genuine_nvme_screening",
+  "schema": "rankbounds-nvme-sealing-pilot-config-v1",
+  "seed": 20260729,
+  "selection_policy": "minimum validation total declared metadata plus exact-row fallback bytes; ties prefer more sealing, lower rank, stable key",
+  "source_kind": "genuine_qwen_activation",
+  "split_config": {
+    "test": [
+      "factual_test_01",
+      "technical_test_01"
+    ],
+    "train": [
+      "code_train_01",
+      "dialogue_train_01",
+      "math_train_01",
+      "prose_train_01"
+    ],
+    "validation": [
+      "instruction_val_01",
+      "structured_val_01"
+    ]
+  },
+  "target_dtype": "float32",
+  "test_access_policy": "test occurrence evaluation begins only after validation checkpoints are complete and operating_point.json is committed",
+  "timing_label": "low_memory_nvme_experiment_timing",
+  "working_set_budget_bytes": 23622320128
+}

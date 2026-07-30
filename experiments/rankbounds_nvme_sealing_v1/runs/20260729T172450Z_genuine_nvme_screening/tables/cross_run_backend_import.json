@@ -1,0 +1,93 @@
+{
+  "allowed_roles": [
+    "callback_backend_calibration_only"
+  ],
+  "artifacts": [
+    {
+      "bytes": 600,
+      "copied_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\cross_run_backend\\backend_calibration.csv",
+      "copied_sha256": "4874e92c95b7f367adfaf86918f07d3c93478587a845ca884de97be06a123768",
+      "role": "callback_backend_calibration_only",
+      "sealing_rows_imported": false,
+      "source_relative_path": "backend_calibration.csv",
+      "source_run": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T161900Z_genuine_nvme_screening",
+      "source_sha256": "4874e92c95b7f367adfaf86918f07d3c93478587a845ca884de97be06a123768"
+    },
+    {
+      "bytes": 600,
+      "copied_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\cross_run_backend\\instrumentation_equivalence.csv",
+      "copied_sha256": "4874e92c95b7f367adfaf86918f07d3c93478587a845ca884de97be06a123768",
+      "role": "callback_backend_calibration_only",
+      "sealing_rows_imported": false,
+      "source_relative_path": "instrumentation_equivalence.csv",
+      "source_run": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T161900Z_genuine_nvme_screening",
+      "source_sha256": "4874e92c95b7f367adfaf86918f07d3c93478587a845ca884de97be06a123768"
+    },
+    {
+      "bytes": 661,
+      "copied_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\cross_run_backend\\INSTRUMENTATION_EQUIVALENCE.md",
+      "copied_sha256": "87f996a0e57194bb15bc99fe7b0c8f71f6f0bbb38b4d2ffd6d17201e9a980397",
+      "role": "callback_backend_calibration_only",
+      "sealing_rows_imported": false,
+      "source_relative_path": "INSTRUMENTATION_EQUIVALENCE.md",
+      "source_run": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T161900Z_genuine_nvme_screening",
+      "source_sha256": "87f996a0e57194bb15bc99fe7b0c8f71f6f0bbb38b4d2ffd6d17201e9a980397"
+    },
+    {
+      "bytes": 10225441,
+      "copied_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\cross_run_backend\\backend_reference_comparison.csv",
+      "copied_sha256": "e5e28cf97633f20cb20738c098dc97a7d9ff5e5b61555edc217c434e41b2b5ac",
+      "role": "callback_backend_calibration_only",
+      "sealing_rows_imported": false,
+      "source_relative_path": "backend_reference_comparison.csv",
+      "source_run": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T161900Z_genuine_nvme_screening",
+      "source_sha256": "e5e28cf97633f20cb20738c098dc97a7d9ff5e5b61555edc217c434e41b2b5ac"
+    },
+    {
+      "bytes": 43499,
+      "copied_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\cross_run_backend\\backend_reference_summary.json",
+      "copied_sha256": "91054c5d0853b663785aa85eeb1bfcc57bf18b3689478dcb86306c1334d4dd49",
+      "role": "callback_backend_calibration_only",
+      "sealing_rows_imported": false,
+      "source_relative_path": "backend_reference_summary.json",
+      "source_run": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T161900Z_genuine_nvme_screening",
+      "source_sha256": "91054c5d0853b663785aa85eeb1bfcc57bf18b3689478dcb86306c1334d4dd49"
+    },
+    {
+      "bytes": 64790,
+      "copied_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\cross_run_backend\\hard_cases__backend_reference_hard_cases.csv",
+      "copied_sha256": "883ef2e14813a58fb716094cb23ba7529be7d26ce2bb2fc14f15dc83ef5f315a",
+      "role": "callback_backend_calibration_only",
+      "sealing_rows_imported": false,
+      "source_relative_path": "hard_cases/backend_reference_hard_cases.csv",
+      "source_run": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T161900Z_genuine_nvme_screening",
+      "source_sha256": "883ef2e14813a58fb716094cb23ba7529be7d26ce2bb2fc14f15dc83ef5f315a"
+    },
+    {
+      "bytes": 3209,
+      "copied_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\cross_run_backend\\provenance.json",
+      "copied_sha256": "2ca248b5e933df67513560ee6600a97641b7d375e222a5d57e4a65831ab4b643",
+      "role": "callback_backend_calibration_only",
+      "sealing_rows_imported": false,
+      "source_relative_path": "provenance.json",
+      "source_run": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T161900Z_genuine_nvme_screening",
+      "source_sha256": "2ca248b5e933df67513560ee6600a97641b7d375e222a5d57e4a65831ab4b643"
+    },
+    {
+      "bytes": 738,
+      "copied_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T172450Z_genuine_nvme_screening\\tables\\cross_run_backend\\SUPERSEDED.md",
+      "copied_sha256": "34e86512f2e1a5d219009480a4738a0c5c8752c6848faf1c9470938f5be4a84b",
+      "role": "callback_backend_calibration_only",
+      "sealing_rows_imported": false,
+      "source_relative_path": "SUPERSEDED.md",
+      "source_run": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T161900Z_genuine_nvme_screening",
+      "source_sha256": "34e86512f2e1a5d219009480a4738a0c5c8752c6848faf1c9470938f5be4a84b"
+    }
+  ],
+  "calibration_trace_sha256": "347800abc318a27558a191fed2f4e6f967ee9a67d86312dce575238a4b8bdeed",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-cross-run-backend-import-v1",
+  "sealing_rows_imported": false,
+  "source_run": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\runs\\20260729T161900Z_genuine_nvme_screening",
+  "target_run_id": "20260729T172450Z_genuine_nvme_screening"
+}
