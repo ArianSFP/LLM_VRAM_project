@@ -1,0 +1,39 @@
+{
+    "schema":  "rankbounds-folded-mips-stage-decision-v1",
+    "stage":  "run_wand_search",
+    "method":  "maxscore_wand_block_max_wand",
+    "status":  "not_run",
+    "reason_code":  "activation_contracted_oracle_is_not_deployable_geometry",
+    "reason":  "The sequential result uses an activation-contracted residual oracle. It is a scientific scan baseline, not deployable static MaxScore/WAND block geometry.",
+    "prerequisite_summary_path":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\runs\\genuine_factor_validation\\summary.json",
+    "prerequisite_summary_sha256":  "7145a0fb08405e87177eff637598f7049b85cc77cf9d949acf61e211ea0ec266",
+    "prerequisite_observations":  {
+                                      "residual_bound_scope":  "sound activation-contracted exact residual absolute oracle; scientific scan baseline, not deployable static pair metadata",
+                                      "best_bound_family":  "exact_activation_contracted_residual_abs_oracle",
+                                      "best_factorisation":  "output_head_randomized",
+                                      "best_rank":  0,
+                                      "best_search_method":  "complete_sequential_scan",
+                                      "best_full_vocabulary_status":  "complete",
+                                      "explicit_deployable_sequential_geometry_gate":  null,
+                                      "containment_failures":  0,
+                                      "false_certificates":  0,
+                                      "test_opened":  false,
+                                      "test_positions_opened":  0
+                                  },
+    "controlled_tests":  {
+                             "paths":  [
+                                           "tests\\test_exact_search.py"
+                                       ],
+                             "exit_code":  0,
+                             "passed":  true
+                         },
+    "genuine_index_executed":  false,
+    "metrics_written":  false,
+    "evidence_grade":  "not_applicable_stage_decision",
+    "full_vocabulary_status":  "not_run",
+    "tables_written":  [
+
+                       ],
+    "test_opened":  false,
+    "created_utc":  "2026-07-31T12:39:46.2264279Z"
+}

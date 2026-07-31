@@ -1,0 +1,11 @@
+{
+  "schema": "rankbounds-folded-mips-reused-artifacts-v1",
+  "source_commit": "81d8e59a7e20aac008e078aa88a5a02490adb0a1",
+  "trace_capture_set_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+  "trace_manifest_chain_sha256": "57dfcafc68583fcdb1ed6a4d438ebe48cecff23dc3f513d7fff758461403302c",
+  "split_manifest_sha256": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f",
+  "model_verification_source_sha256": "9efe0776322294e2a3f99792e4a8601ba6cb6568e550eaa30eb4518190a123b4",
+  "reuse_mode": "read_only",
+  "test_semantic_payload_loaded": false
+}
+

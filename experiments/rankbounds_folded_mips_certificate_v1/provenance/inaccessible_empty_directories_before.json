@@ -1,0 +1,18 @@
+{
+  "schema": "rankbounds-empty-directory-isolation-v1",
+  "phase": "before",
+  "verification": "recursive cmd dir /s /a /b returned File Not Found for every entry",
+  "file_count": 0,
+  "paths": [
+    ".pytest_cache",
+    "experiments/rankbounds_affine_certificate_v1/tmp/pytest-of-arian",
+    "experiments/rankbounds_nvme_sealing_v1/.pytest_cache",
+    "experiments/rankbounds_token_certification_v1/build/baseline_tests/.pytest_cache",
+    "experiments/rankbounds_token_certification_v1/tmp/pytest_cache",
+    "experiments/rankbounds_token_certification_v1/tmp/pytest_cache_audit",
+    "experiments/rankbounds_token_certification_v1/tmp/pytest_plot_artifacts",
+    "experiments/rankbounds_token_certification_v1/tmp/pytest_run_layout",
+    "rankbounds_codex_pack_real_qwen_v2/.pytest_cache"
+  ]
+}
+

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "os": "Microsoft Windows NT 10.0.26200.0",
+  "architecture": "x86_64",
+  "powershell": "5.1.26100.8875",
+  "python": "3.12.13",
+  "numpy": "2.5.1",
+  "pandas": "3.0.5",
+  "cpu": "AMD Ryzen 5 2600 Six-Core Processor",
+  "logical_processors": 12,
+  "timezone": "Europe/London",
+  "python_execution_contract": {
+    "bytecode_disabled": true,
+    "pycache_root": "tmp/pycache",
+    "temporary_root": "tmp",
+    "pytest_cache_provider_disabled": true
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 20260730,
+    "cluster_unit": "whole_sequence"
+  }
+}
+

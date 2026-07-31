@@ -1,0 +1,339 @@
+{
+  "compared_utc": "2026-07-31T13:10:13.438573+00:00",
+  "comparisons": [
+    {
+      "added": [],
+      "added_count": 0,
+      "after_aggregate_sha256": "fd4a320796bcd12a934cb0a3b1ec68b2982f81034d5fabe99a3053e04a263502",
+      "after_enumeration_errors": [
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache' is denied."
+        ]
+      ],
+      "after_file_count": 23463,
+      "before_aggregate_sha256": "fd4a320796bcd12a934cb0a3b1ec68b2982f81034d5fabe99a3053e04a263502",
+      "before_enumeration_errors": [
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache' is denied."
+        ]
+      ],
+      "before_file_count": 23463,
+      "changed": [],
+      "changed_count": 0,
+      "enumeration_errors_stable": true,
+      "label": "source_experiment",
+      "passed": true,
+      "removed": [],
+      "removed_count": 0,
+      "status": "pass"
+    },
+    {
+      "added": [],
+      "added_count": 0,
+      "after_aggregate_sha256": "2a7c76d2dc18d7600e75aa4a579bae2c8bc5798016a64728c3634c5cacc5e7e0",
+      "after_enumeration_errors": [
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache' is denied."
+        ]
+      ],
+      "after_file_count": 1183,
+      "before_aggregate_sha256": "2a7c76d2dc18d7600e75aa4a579bae2c8bc5798016a64728c3634c5cacc5e7e0",
+      "before_enumeration_errors": [
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache' is denied."
+        ]
+      ],
+      "before_file_count": 1183,
+      "changed": [],
+      "changed_count": 0,
+      "enumeration_errors_stable": true,
+      "label": "trace_source_experiment",
+      "passed": true,
+      "removed": [],
+      "removed_count": 0,
+      "status": "pass"
+    },
+    {
+      "added": [],
+      "added_count": 0,
+      "after_aggregate_sha256": "6695212fcbc35eef9cae8efa6bfffb8d18abc60ad98d5fd6ab1d2e1b1bb71c66",
+      "after_enumeration_errors": [
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache' is denied."
+        ]
+      ],
+      "after_file_count": 54954,
+      "before_aggregate_sha256": "6695212fcbc35eef9cae8efa6bfffb8d18abc60ad98d5fd6ab1d2e1b1bb71c66",
+      "before_enumeration_errors": [
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout' is denied."
+        ],
+        [
+          "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache",
+          "PermissionDenied",
+          "Access to the path 'C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache' is denied."
+        ]
+      ],
+      "before_file_count": 54954,
+      "changed": [],
+      "changed_count": 0,
+      "enumeration_errors_stable": true,
+      "label": "repository_outside_work_dir",
+      "passed": true,
+      "removed": [],
+      "removed_count": 0,
+      "status": "pass"
+    }
+  ],
+  "passed": true,
+  "schema": "rankbounds-folded-mips-operational-control-v1-isolation-comparison",
+  "status": "pass",
+  "test_access_remains_closed_on_failure": true
+}

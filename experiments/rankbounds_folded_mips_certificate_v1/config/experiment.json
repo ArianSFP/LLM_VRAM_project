@@ -1,0 +1,27 @@
+{
+  "schema": "rankbounds-folded-mips-certificate-experiment-v1",
+  "source_branch": "agent/rankbounds-signed-dual-atlas-v1",
+  "source_commit": "81d8e59a7e20aac008e078aa88a5a02490adb0a1",
+  "work_branch": "agent/rankbounds-folded-mips-certificate-v1",
+  "scope": "final_selected_expert_down_only",
+  "target": "continuous_dequantized_q8_full_vocabulary_token_certificate",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "vocabulary_rows": 248320,
+  "residual_width": 2048,
+  "expert_width": 512,
+  "selected_experts": 8,
+  "ranks": [0, 4, 8, 16, 32, 64, 128],
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20260730,
+  "test_opened": false,
+  "out_of_scope": [
+    "cpu_exact_repair_relay",
+    "speculative_verifier",
+    "mtp_prefetch",
+    "gpu_runtime",
+    "pcie_scheduler",
+    "production_inference",
+    "authoritative_dynamic_q8_grade_c"
+  ]
+}
+

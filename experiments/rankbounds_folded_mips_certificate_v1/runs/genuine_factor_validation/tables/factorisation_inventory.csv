@@ -1,0 +1,4 @@
+run_id,factorisation,construction,rank_max,random_seed,oversampling,power_iterations,matrix_passes,orthogonality_defect,basis_bytes_f64,approximate_core_bytes_f64,explicit_residual_evaluated,test_opened
+genuine_factor_validation,output_head_randomized,one_pass_range_with_train_query_rotation,128,20260730,0,0,1,1.288745740672386e-14,254279680,2097152,True,False
+genuine_factor_validation,correction_query_svd_train,one_pass_range_with_train_query_rotation,128,20260730,0,0,1,1.2214376431396587e-14,254279680,2097152,True,False
+genuine_factor_validation,joint_query_svd_train,one_pass_range_with_train_query_rotation,128,20260730,0,0,1,1.3331947729262566e-14,254279680,2097152,True,False

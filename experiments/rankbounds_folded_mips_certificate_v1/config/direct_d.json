@@ -1,0 +1,16 @@
+{
+  "schema": "rankbounds-sparse-direct-d-v1",
+  "dense_stage_bits": 4,
+  "signed_correction_counts": [4, 8, 16, 32, 64, 128, 256, 512],
+  "deployable_orders": [
+    "largest_absolute_residual",
+    "training_expected_absolute_product",
+    "training_p90_absolute_product",
+    "candidate_specific",
+    "expert_specific"
+  ],
+  "diagnostic_only_order": "per_token_oracle",
+  "final_fallback": "exact_or_interval_complete_direct_d",
+  "higher_expert_weight_precision_allowed": false
+}
+

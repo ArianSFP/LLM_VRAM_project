@@ -1,0 +1,15 @@
+{
+  "schema": "rankbounds-folded-mips-implementation-freeze-v1",
+  "status": "not_frozen_validation_gate_failed_or_incomplete",
+  "source_commit": "81d8e59a7e20aac008e078aa88a5a02490adb0a1",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "code_tree_sha256": "a03d4e5d9dd4e06c29c6c48965e717bbc8a26879dd56ebf0d17efc7b78aeab35",
+  "code_tree_file_count": 48,
+  "validation_selection_sha256": "f03a40fbabf71a244f0e5a25623b8d6bc91e9e29ed10a600c3b27dfa7e568a7b",
+  "final_summary_sha256": "7723bff6169b877523e90481ca91a4213eddafb30a34f6515844c4211fef475f",
+  "validation_gate_passed": false,
+  "test_authorized": false,
+  "test_opened": false,
+  "freeze_binding_sha256": null,
+  "reason": "No operating point may be frozen because the 80% conditional certificate gate failed and traffic/direct-D gate evidence is unavailable."
+}

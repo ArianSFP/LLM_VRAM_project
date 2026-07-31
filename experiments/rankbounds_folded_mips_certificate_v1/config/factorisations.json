@@ -1,0 +1,20 @@
+{
+  "schema": "rankbounds-folded-factorisations-v1",
+  "seed": 20260730,
+  "oversampling": 16,
+  "power_iterations": 1,
+  "methods": [
+    "output_head",
+    "correction_only",
+    "joint_full_score",
+    "routing_frequency_weighted",
+    "margin_weighted",
+    "minimax_greedy",
+    "candidate_specific_on_demand"
+  ],
+  "ranks": [0, 4, 8, 16, 32, 64, 128],
+  "construction_split": "train_only",
+  "explicit_residual_required": true,
+  "randomized_singular_values_not_used_for_soundness": true
+}
+
