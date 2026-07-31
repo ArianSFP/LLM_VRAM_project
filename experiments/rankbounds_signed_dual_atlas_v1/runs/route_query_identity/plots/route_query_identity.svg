@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img">
+<title>Route-query identity centre difference and contained radius</title>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#17212b}.tick{font-size:11px}.label{font-size:13px;font-weight:600}.meta{font-size:11px}.legend{font-size:11px}</style>
+<rect x="0" y="0" width="960" height="720" fill="#ffffff"/>
+<text x="480.00" y="30" text-anchor="middle" font-size="18" font-weight="700">Route-query identity centre difference and contained radius</text>
+<metadata>split: 64 train + 32 validation | evidence grade: grade_b_continuous_route_query_identity_audit | sample count: 96 | candidate source: label-free shadow rank-0 | representation: ordered route-query F_j(S)^T q | precision: binary64 centres with proven outward radii | full-vocabulary status: not evaluated; identity only | static-storage assumption: authenticated dual_pilot_k8 T records | test-opened status: closed</metadata>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="82.000" y="512.000" text-anchor="middle">-3.8</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="498.000" text-anchor="end">-7.9329253e-12</text>
+<line x1="293.000" y1="68.000" x2="293.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="293.000" y="512.000" text-anchor="middle">21.85</text>
+<line x1="82.000" y1="387.500" x2="926.000" y2="387.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="391.500" text-anchor="end">4.5614321e-11</text>
+<line x1="504.000" y1="68.000" x2="504.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="504.000" y="512.000" text-anchor="middle">47.5</text>
+<line x1="82.000" y1="281.000" x2="926.000" y2="281.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="285.000" text-anchor="end">9.9161567e-11</text>
+<line x1="715.000" y1="68.000" x2="715.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="715.000" y="512.000" text-anchor="middle">73.15</text>
+<line x1="82.000" y1="174.500" x2="926.000" y2="174.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="178.500" text-anchor="end">1.5270881e-10</text>
+<line x1="926.000" y1="68.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="926.000" y="512.000" text-anchor="middle">98.8</text>
+<line x1="82.000" y1="68.000" x2="926.000" y2="68.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="72.000" text-anchor="end">2.0625606e-10</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<text class="label" x="504.000" y="540.000" text-anchor="middle">train/validation token index</text>
+<text class="label" x="20" y="281.000" text-anchor="middle" transform="rotate(-90 20 281.000)">absolute score units</text>
+<polyline points="113.259,478.212 121.485,478.219 129.712,478.215 137.938,478.219 146.164,478.220 154.390,478.215 162.616,478.222 170.842,478.222 179.068,478.222 187.294,478.220 195.520,478.217 203.747,478.220 211.973,478.215 220.199,478.219 228.425,478.219 236.651,478.219 244.877,478.219 253.103,478.222 261.329,478.217 269.556,478.219 277.782,478.222 286.008,478.217 294.234,478.222 302.460,478.222 310.686,478.222 318.912,478.219 327.138,478.222 335.365,478.219 343.591,478.212 351.817,478.219 360.043,478.220 368.269,478.219 376.495,478.220 384.721,478.222 392.947,478.220 401.173,478.220 409.400,478.222 417.626,478.219 425.852,478.222 434.078,478.222 442.304,478.220 450.530,478.215 458.756,478.219 466.982,478.222 475.209,478.219 483.435,478.222 491.661,478.222 499.887,478.219 508.113,478.217 516.339,478.222 524.565,478.222 532.791,478.219 541.018,478.219 549.244,478.219 557.470,478.219 565.696,478.219 573.922,478.219 582.148,478.219 590.374,478.222 598.600,478.220 606.827,478.217 615.053,478.222 623.279,478.215 631.505,478.219 639.731,478.219 647.957,478.220 656.183,478.217 664.409,478.219 672.635,478.222 680.862,478.222 689.088,478.222 697.314,478.220 705.540,478.219 713.766,478.219 721.992,478.222 730.218,478.220 738.444,478.215 746.671,478.219 754.897,478.215 763.123,478.219 771.349,478.217 779.575,478.219 787.801,478.219 796.027,478.220 804.253,478.222 812.480,478.222 820.706,478.222 828.932,478.219 837.158,478.222 845.384,478.215 853.610,478.219 861.836,478.217 870.062,478.217 878.288,478.222 886.515,478.215 894.741,478.222" fill="none" stroke="#0b6e99" stroke-width="2"/>
+<circle cx="113.259" cy="478.212" r="3" fill="#0b6e99"/>
+<circle cx="121.485" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="129.712" cy="478.215" r="3" fill="#0b6e99"/>
+<circle cx="137.938" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="146.164" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="154.390" cy="478.215" r="3" fill="#0b6e99"/>
+<circle cx="162.616" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="170.842" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="179.068" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="187.294" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="195.520" cy="478.217" r="3" fill="#0b6e99"/>
+<circle cx="203.747" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="211.973" cy="478.215" r="3" fill="#0b6e99"/>
+<circle cx="220.199" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="228.425" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="236.651" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="244.877" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="253.103" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="261.329" cy="478.217" r="3" fill="#0b6e99"/>
+<circle cx="269.556" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="277.782" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="286.008" cy="478.217" r="3" fill="#0b6e99"/>
+<circle cx="294.234" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="302.460" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="310.686" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="318.912" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="327.138" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="335.365" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="343.591" cy="478.212" r="3" fill="#0b6e99"/>
+<circle cx="351.817" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="360.043" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="368.269" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="376.495" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="384.721" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="392.947" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="401.173" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="409.400" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="417.626" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="425.852" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="434.078" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="442.304" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="450.530" cy="478.215" r="3" fill="#0b6e99"/>
+<circle cx="458.756" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="466.982" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="475.209" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="483.435" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="491.661" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="499.887" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="508.113" cy="478.217" r="3" fill="#0b6e99"/>
+<circle cx="516.339" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="524.565" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="532.791" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="541.018" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="549.244" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="557.470" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="565.696" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="573.922" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="582.148" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="590.374" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="598.600" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="606.827" cy="478.217" r="3" fill="#0b6e99"/>
+<circle cx="615.053" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="623.279" cy="478.215" r="3" fill="#0b6e99"/>
+<circle cx="631.505" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="639.731" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="647.957" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="656.183" cy="478.217" r="3" fill="#0b6e99"/>
+<circle cx="664.409" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="672.635" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="680.862" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="689.088" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="697.314" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="705.540" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="713.766" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="721.992" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="730.218" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="738.444" cy="478.215" r="3" fill="#0b6e99"/>
+<circle cx="746.671" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="754.897" cy="478.215" r="3" fill="#0b6e99"/>
+<circle cx="763.123" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="771.349" cy="478.217" r="3" fill="#0b6e99"/>
+<circle cx="779.575" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="787.801" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="796.027" cy="478.220" r="3" fill="#0b6e99"/>
+<circle cx="804.253" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="812.480" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="820.706" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="828.932" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="837.158" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="845.384" cy="478.215" r="3" fill="#0b6e99"/>
+<circle cx="853.610" cy="478.219" r="3" fill="#0b6e99"/>
+<circle cx="861.836" cy="478.217" r="3" fill="#0b6e99"/>
+<circle cx="870.062" cy="478.217" r="3" fill="#0b6e99"/>
+<circle cx="878.288" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="886.515" cy="478.215" r="3" fill="#0b6e99"/>
+<circle cx="894.741" cy="478.222" r="3" fill="#0b6e99"/>
+<line x1="92.000" y1="84.000" x2="112.000" y2="84.000" stroke="#0b6e99" stroke-width="2"/>
+<text class="legend" x="118.000" y="88.000">absolute centre difference</text>
+<polyline points="113.259,283.092 121.485,307.070 129.712,324.014 137.938,288.132 146.164,319.756 154.390,347.503 162.616,342.664 170.842,291.135 179.068,328.366 187.294,300.809 195.520,330.277 203.747,305.633 211.973,83.778 220.199,323.311 228.425,318.180 236.651,296.624 244.877,308.133 253.103,309.592 261.329,311.212 269.556,343.331 277.782,322.667 286.008,315.246 294.234,281.394 302.460,352.403 310.686,297.023 318.912,291.471 327.138,300.225 335.365,273.226 343.591,266.667 351.817,333.183 360.043,305.083 368.269,339.421 376.495,298.573 384.721,296.159 392.947,289.533 401.173,277.070 409.400,327.597 417.626,317.160 425.852,257.276 434.078,295.078 442.304,289.662 450.530,287.230 458.756,340.419 466.982,293.101 475.209,314.591 483.435,327.067 491.661,334.715 499.887,328.854 508.113,287.249 516.339,315.070 524.565,261.597 532.791,320.554 541.018,225.062 549.244,268.120 557.470,325.551 565.696,298.766 573.922,318.091 582.148,281.079 590.374,295.108 598.600,308.384 606.827,288.941 615.053,272.142 623.279,332.322 631.505,332.845 639.731,288.709 647.957,311.852 656.183,335.665 664.409,277.514 672.635,318.751 680.862,308.246 689.088,332.834 697.314,310.935 705.540,265.275 713.766,211.376 721.992,326.841 730.218,337.266 738.444,330.099 746.671,342.687 754.897,305.294 763.123,337.411 771.349,295.440 779.575,312.292 787.801,303.400 796.027,268.903 804.253,336.368 812.480,281.515 820.706,275.536 828.932,310.390 837.158,257.327 845.384,332.756 853.610,281.831 861.836,286.545 870.062,312.983 878.288,293.640 886.515,328.518 894.741,293.559" fill="none" stroke="#c94c4c" stroke-width="2"/>
+<circle cx="113.259" cy="283.092" r="3" fill="#c94c4c"/>
+<circle cx="121.485" cy="307.070" r="3" fill="#c94c4c"/>
+<circle cx="129.712" cy="324.014" r="3" fill="#c94c4c"/>
+<circle cx="137.938" cy="288.132" r="3" fill="#c94c4c"/>
+<circle cx="146.164" cy="319.756" r="3" fill="#c94c4c"/>
+<circle cx="154.390" cy="347.503" r="3" fill="#c94c4c"/>
+<circle cx="162.616" cy="342.664" r="3" fill="#c94c4c"/>
+<circle cx="170.842" cy="291.135" r="3" fill="#c94c4c"/>
+<circle cx="179.068" cy="328.366" r="3" fill="#c94c4c"/>
+<circle cx="187.294" cy="300.809" r="3" fill="#c94c4c"/>
+<circle cx="195.520" cy="330.277" r="3" fill="#c94c4c"/>
+<circle cx="203.747" cy="305.633" r="3" fill="#c94c4c"/>
+<circle cx="211.973" cy="83.778" r="3" fill="#c94c4c"/>
+<circle cx="220.199" cy="323.311" r="3" fill="#c94c4c"/>
+<circle cx="228.425" cy="318.180" r="3" fill="#c94c4c"/>
+<circle cx="236.651" cy="296.624" r="3" fill="#c94c4c"/>
+<circle cx="244.877" cy="308.133" r="3" fill="#c94c4c"/>
+<circle cx="253.103" cy="309.592" r="3" fill="#c94c4c"/>
+<circle cx="261.329" cy="311.212" r="3" fill="#c94c4c"/>
+<circle cx="269.556" cy="343.331" r="3" fill="#c94c4c"/>
+<circle cx="277.782" cy="322.667" r="3" fill="#c94c4c"/>
+<circle cx="286.008" cy="315.246" r="3" fill="#c94c4c"/>
+<circle cx="294.234" cy="281.394" r="3" fill="#c94c4c"/>
+<circle cx="302.460" cy="352.403" r="3" fill="#c94c4c"/>
+<circle cx="310.686" cy="297.023" r="3" fill="#c94c4c"/>
+<circle cx="318.912" cy="291.471" r="3" fill="#c94c4c"/>
+<circle cx="327.138" cy="300.225" r="3" fill="#c94c4c"/>
+<circle cx="335.365" cy="273.226" r="3" fill="#c94c4c"/>
+<circle cx="343.591" cy="266.667" r="3" fill="#c94c4c"/>
+<circle cx="351.817" cy="333.183" r="3" fill="#c94c4c"/>
+<circle cx="360.043" cy="305.083" r="3" fill="#c94c4c"/>
+<circle cx="368.269" cy="339.421" r="3" fill="#c94c4c"/>
+<circle cx="376.495" cy="298.573" r="3" fill="#c94c4c"/>
+<circle cx="384.721" cy="296.159" r="3" fill="#c94c4c"/>
+<circle cx="392.947" cy="289.533" r="3" fill="#c94c4c"/>
+<circle cx="401.173" cy="277.070" r="3" fill="#c94c4c"/>
+<circle cx="409.400" cy="327.597" r="3" fill="#c94c4c"/>
+<circle cx="417.626" cy="317.160" r="3" fill="#c94c4c"/>
+<circle cx="425.852" cy="257.276" r="3" fill="#c94c4c"/>
+<circle cx="434.078" cy="295.078" r="3" fill="#c94c4c"/>
+<circle cx="442.304" cy="289.662" r="3" fill="#c94c4c"/>
+<circle cx="450.530" cy="287.230" r="3" fill="#c94c4c"/>
+<circle cx="458.756" cy="340.419" r="3" fill="#c94c4c"/>
+<circle cx="466.982" cy="293.101" r="3" fill="#c94c4c"/>
+<circle cx="475.209" cy="314.591" r="3" fill="#c94c4c"/>
+<circle cx="483.435" cy="327.067" r="3" fill="#c94c4c"/>
+<circle cx="491.661" cy="334.715" r="3" fill="#c94c4c"/>
+<circle cx="499.887" cy="328.854" r="3" fill="#c94c4c"/>
+<circle cx="508.113" cy="287.249" r="3" fill="#c94c4c"/>
+<circle cx="516.339" cy="315.070" r="3" fill="#c94c4c"/>
+<circle cx="524.565" cy="261.597" r="3" fill="#c94c4c"/>
+<circle cx="532.791" cy="320.554" r="3" fill="#c94c4c"/>
+<circle cx="541.018" cy="225.062" r="3" fill="#c94c4c"/>
+<circle cx="549.244" cy="268.120" r="3" fill="#c94c4c"/>
+<circle cx="557.470" cy="325.551" r="3" fill="#c94c4c"/>
+<circle cx="565.696" cy="298.766" r="3" fill="#c94c4c"/>
+<circle cx="573.922" cy="318.091" r="3" fill="#c94c4c"/>
+<circle cx="582.148" cy="281.079" r="3" fill="#c94c4c"/>
+<circle cx="590.374" cy="295.108" r="3" fill="#c94c4c"/>
+<circle cx="598.600" cy="308.384" r="3" fill="#c94c4c"/>
+<circle cx="606.827" cy="288.941" r="3" fill="#c94c4c"/>
+<circle cx="615.053" cy="272.142" r="3" fill="#c94c4c"/>
+<circle cx="623.279" cy="332.322" r="3" fill="#c94c4c"/>
+<circle cx="631.505" cy="332.845" r="3" fill="#c94c4c"/>
+<circle cx="639.731" cy="288.709" r="3" fill="#c94c4c"/>
+<circle cx="647.957" cy="311.852" r="3" fill="#c94c4c"/>
+<circle cx="656.183" cy="335.665" r="3" fill="#c94c4c"/>
+<circle cx="664.409" cy="277.514" r="3" fill="#c94c4c"/>
+<circle cx="672.635" cy="318.751" r="3" fill="#c94c4c"/>
+<circle cx="680.862" cy="308.246" r="3" fill="#c94c4c"/>
+<circle cx="689.088" cy="332.834" r="3" fill="#c94c4c"/>
+<circle cx="697.314" cy="310.935" r="3" fill="#c94c4c"/>
+<circle cx="705.540" cy="265.275" r="3" fill="#c94c4c"/>
+<circle cx="713.766" cy="211.376" r="3" fill="#c94c4c"/>
+<circle cx="721.992" cy="326.841" r="3" fill="#c94c4c"/>
+<circle cx="730.218" cy="337.266" r="3" fill="#c94c4c"/>
+<circle cx="738.444" cy="330.099" r="3" fill="#c94c4c"/>
+<circle cx="746.671" cy="342.687" r="3" fill="#c94c4c"/>
+<circle cx="754.897" cy="305.294" r="3" fill="#c94c4c"/>
+<circle cx="763.123" cy="337.411" r="3" fill="#c94c4c"/>
+<circle cx="771.349" cy="295.440" r="3" fill="#c94c4c"/>
+<circle cx="779.575" cy="312.292" r="3" fill="#c94c4c"/>
+<circle cx="787.801" cy="303.400" r="3" fill="#c94c4c"/>
+<circle cx="796.027" cy="268.903" r="3" fill="#c94c4c"/>
+<circle cx="804.253" cy="336.368" r="3" fill="#c94c4c"/>
+<circle cx="812.480" cy="281.515" r="3" fill="#c94c4c"/>
+<circle cx="820.706" cy="275.536" r="3" fill="#c94c4c"/>
+<circle cx="828.932" cy="310.390" r="3" fill="#c94c4c"/>
+<circle cx="837.158" cy="257.327" r="3" fill="#c94c4c"/>
+<circle cx="845.384" cy="332.756" r="3" fill="#c94c4c"/>
+<circle cx="853.610" cy="281.831" r="3" fill="#c94c4c"/>
+<circle cx="861.836" cy="286.545" r="3" fill="#c94c4c"/>
+<circle cx="870.062" cy="312.983" r="3" fill="#c94c4c"/>
+<circle cx="878.288" cy="293.640" r="3" fill="#c94c4c"/>
+<circle cx="886.515" cy="328.518" r="3" fill="#c94c4c"/>
+<circle cx="894.741" cy="293.559" r="3" fill="#c94c4c"/>
+<line x1="92.000" y1="101.000" x2="112.000" y2="101.000" stroke="#c94c4c" stroke-width="2"/>
+<text class="legend" x="118.000" y="105.000">formal + direct radius</text>
+<text class="meta" x="24.000" y="572.000">split: 64 train + 32 validation</text>
+<text class="meta" x="24.000" y="590.000">evidence grade: grade_b_continuous_route_query_identity_audit</text>
+<text class="meta" x="24.000" y="608.000">sample count: 96</text>
+<text class="meta" x="24.000" y="626.000">candidate source: label-free shadow rank-0</text>
+<text class="meta" x="24.000" y="644.000">representation: ordered route-query F_j(S)^T q</text>
+<text class="meta" x="504.000" y="572.000">precision: binary64 centres with proven outward radii</text>
+<text class="meta" x="504.000" y="590.000">full-vocabulary status: not evaluated; identity only</text>
+<text class="meta" x="504.000" y="608.000">static-storage assumption: authenticated dual_pilot_k8 T records</text>
+<text class="meta" x="504.000" y="626.000">test-opened status: closed</text>
+</svg>

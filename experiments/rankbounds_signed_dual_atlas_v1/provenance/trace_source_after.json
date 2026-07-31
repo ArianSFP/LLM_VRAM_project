@@ -2,12 +2,12 @@
     "schema_version":  1,
     "label":  "trace_source_experiment_after",
     "root":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1",
-    "generated_utc":  "2026-07-30T22:19:56.3947450Z",
+    "generated_utc":  "2026-07-31T01:27:01.5166524Z",
     "hash_algorithm":  "sha256",
     "tree_hash_contract":  "sha256(concat(path_utf8 || NUL || decimal_size || NUL || sha256_hex || LF), ordinal path order)",
-    "tree_sha256":  "1837157be0f50b87fedea04d52d011adff03dc664e77ff8f08058bd1e1b6ca24",
-    "file_count":  1186,
-    "total_bytes":  446707731,
+    "tree_sha256":  "f0e6d01f0714d88f1ef0df16da4e929b66ca64752ade9f8b6636639a335ea8c3",
+    "file_count":  1183,
+    "total_bytes":  446657564,
     "exclusions":  [
 
                    ],
@@ -3564,21 +3564,6 @@
                       "path":  "src/rankbounds_nvme/__main__.py",
                       "size_bytes":  49,
                       "sha256":  "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7"
-                  },
-                  {
-                      "path":  "src/rankbounds_nvme/__pycache__/__init__.cpython-312.pyc",
-                      "size_bytes":  413,
-                      "sha256":  "053dcebd61ae247d508354751b5d69e5ecd228f362bc53d1ea20c05521c5131e"
-                  },
-                  {
-                      "path":  "src/rankbounds_nvme/__pycache__/codecs.cpython-312.pyc",
-                      "size_bytes":  11110,
-                      "sha256":  "c29aa94b6162a746e18f638acc62160d2562fd2dd1b0002c808aaf231fe61a59"
-                  },
-                  {
-                      "path":  "src/rankbounds_nvme/__pycache__/gguf.cpython-312.pyc",
-                      "size_bytes":  38644,
-                      "sha256":  "b2e2ff798bd33a5747722681072ce96df42a98079998e1df04908b8b62836690"
                   },
                   {
                       "path":  "src/rankbounds_nvme/accounting.py",

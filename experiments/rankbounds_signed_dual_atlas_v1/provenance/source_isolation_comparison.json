@@ -1,42 +1,58 @@
-{
-  "schema_version": 1,
-  "source_experiment": {
-    "before_tree_sha256": "b3dd765c067ad3e3b72de03946f00a84511b45f2ac7ab3df8155ccbddce3ca04",
-    "after_tree_sha256": "b3dd765c067ad3e3b72de03946f00a84511b45f2ac7ab3df8155ccbddce3ca04",
-    "before_file_count": 731,
-    "after_file_count": 731,
-    "before_total_bytes": 186485229,
-    "after_total_bytes": 186485229,
-    "unchanged": true,
-    "unreadable_entries": 1
-  },
-  "trace_source_experiment": {
-    "before_tree_sha256": "f0e6d01f0714d88f1ef0df16da4e929b66ca64752ade9f8b6636639a335ea8c3",
-    "after_tree_sha256": "1837157be0f50b87fedea04d52d011adff03dc664e77ff8f08058bd1e1b6ca24",
-    "before_file_count": 1183,
-    "after_file_count": 1186,
-    "before_total_bytes": 446657564,
-    "after_total_bytes": 446707731,
-    "byte_delta": 50167,
-    "unchanged": false,
-    "unreadable_entries": 5,
-    "difference_record": "isolation_failure.json"
-  },
-  "repository_outside_work_dir": {
-    "before_tree_sha256": "177d65e3b6707cb512aa61d6b483f14dd485d878f053ef88c9d26b2a9222e7c1",
-    "after_tree_sha256": "94ae4dd8d792f899ec369e4e5732c4342307a90f0f1d3be70b83f786aaf52b69",
-    "before_file_count": 31491,
-    "after_file_count": 31494,
-    "before_total_bytes": 42310049055,
-    "after_total_bytes": 42310099222,
-    "byte_delta": 50167,
-    "added_files": 3,
-    "removed_files": 0,
-    "changed_files": 0,
-    "unreadable_entries_before": 9,
-    "unreadable_entries_after": 9,
-    "difference_is_exactly_the_trace_source_incident": true
-  },
-  "policy_result": "blocking_failure",
-  "note": "Unreadable pytest cache paths are explicitly incorporated into both tree digests as error records."
+﻿{
+    "schema":  "rankbounds-signed-dual-isolation-comparison-v1",
+    "generated_utc":  "2026-07-31T01:37:35.9546859Z",
+    "status":  "pass_with_preexisting_unreadable_scope",
+    "work_dir":  "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_signed_dual_atlas_v1",
+    "source_experiments_accessible_files_unchanged":  true,
+    "source_experiments_complete_immutability_proven":  false,
+    "repository_outside_work_dir_accessible_files_unchanged":  true,
+    "repository_outside_work_dir_complete_immutability_proven":  false,
+    "limitation":  "Pre-existing ACL-inaccessible pytest cache directories are recorded in both manifests. Their path/error scope must remain stable, but their contents cannot be hashed without modifying upstream permissions.",
+    "comparisons":  [
+                        {
+                            "label":  "source_experiment",
+                            "no_unexpected_accessible_change":  true,
+                            "accessible_files_unchanged":  true,
+                            "unreadable_scope_stable":  true,
+                            "complete_immutability_proven":  false,
+                            "before_tree_sha256":  "b3dd765c067ad3e3b72de03946f00a84511b45f2ac7ab3df8155ccbddce3ca04",
+                            "after_tree_sha256":  "b3dd765c067ad3e3b72de03946f00a84511b45f2ac7ab3df8155ccbddce3ca04",
+                            "before_file_count":  731,
+                            "after_file_count":  731,
+                            "before_total_bytes":  186485229,
+                            "after_total_bytes":  186485229,
+                            "before_unreadable_count":  1,
+                            "after_unreadable_count":  1
+                        },
+                        {
+                            "label":  "trace_source_experiment",
+                            "no_unexpected_accessible_change":  true,
+                            "accessible_files_unchanged":  true,
+                            "unreadable_scope_stable":  true,
+                            "complete_immutability_proven":  false,
+                            "before_tree_sha256":  "f0e6d01f0714d88f1ef0df16da4e929b66ca64752ade9f8b6636639a335ea8c3",
+                            "after_tree_sha256":  "f0e6d01f0714d88f1ef0df16da4e929b66ca64752ade9f8b6636639a335ea8c3",
+                            "before_file_count":  1183,
+                            "after_file_count":  1183,
+                            "before_total_bytes":  446657564,
+                            "after_total_bytes":  446657564,
+                            "before_unreadable_count":  5,
+                            "after_unreadable_count":  5
+                        },
+                        {
+                            "label":  "repository_outside_work_dir",
+                            "no_unexpected_accessible_change":  true,
+                            "accessible_files_unchanged":  true,
+                            "unreadable_scope_stable":  true,
+                            "complete_immutability_proven":  false,
+                            "before_tree_sha256":  "177d65e3b6707cb512aa61d6b483f14dd485d878f053ef88c9d26b2a9222e7c1",
+                            "after_tree_sha256":  "177d65e3b6707cb512aa61d6b483f14dd485d878f053ef88c9d26b2a9222e7c1",
+                            "before_file_count":  31491,
+                            "after_file_count":  31491,
+                            "before_total_bytes":  42310049055,
+                            "after_total_bytes":  42310049055,
+                            "before_unreadable_count":  9,
+                            "after_unreadable_count":  9
+                        }
+                    ]
 }

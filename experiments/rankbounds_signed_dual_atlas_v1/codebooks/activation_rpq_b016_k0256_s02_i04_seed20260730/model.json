@@ -1,0 +1,48 @@
+{
+  "authoritative_model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "block_count": 32,
+  "block_size": 16,
+  "build_seconds": 8.517360799989547,
+  "codebook_sha256": "72097886790742f4ed1eacb59bf2d0ff9a4c7bf7b0af10915e71f39fcfca2f74",
+  "codebook_size": 256,
+  "dimension": 512,
+  "iterations": 4,
+  "model_id": "activation_rpq_b016_k0256_s02_i04_seed20260730",
+  "representation": "residual_product_vq_binary64_v1",
+  "resumability": "verify metadata, every shard checksum, and codebook SHA",
+  "schema": "residual-product-vq-model-v1",
+  "seed": 20260730,
+  "serialization_seconds": 0.05869849999726284,
+  "stage_count": 2,
+  "stages": [
+    {
+      "bytes": 1048576,
+      "dtype": "little_endian_float64",
+      "file": "stage_00.f64",
+      "sha256": "7281e30b57d01d45fd5a427c8b412d5626b12a083003e05e61f6375e4174f095",
+      "shape": [
+        32,
+        256,
+        16
+      ],
+      "stage_index": 0
+    },
+    {
+      "bytes": 1048576,
+      "dtype": "little_endian_float64",
+      "file": "stage_01.f64",
+      "sha256": "dabdfdd036fde87a8442a9cae5219d7b7f98604eb2f9ad597b13d71101db9b98",
+      "shape": [
+        32,
+        256,
+        16
+      ],
+      "stage_index": 1
+    }
+  ],
+  "test_vectors_used": 0,
+  "training_pool_sha256": "6fa516b0ad995cdae12448a554a9e4cc53f94e183150a88482c9f76e85e245dc",
+  "training_split": "train_only",
+  "training_vectors": 512,
+  "validation_vectors_used_for_training": 0
+}

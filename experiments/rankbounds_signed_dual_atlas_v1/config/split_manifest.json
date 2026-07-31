@@ -14,7 +14,10 @@
   "train_validation_route_inventory": {
     "tokens": 96,
     "unique_selected_final_layer_experts": 131,
-    "unique_ordered_route_signatures": 95
+    "unique_ordered_expert_id_tuples": 95,
+    "expert_id_tuple_contract": "ordered final-layer selected-expert IDs only; routing weights and provenance are excluded",
+    "authenticated_route_signatures": 96,
+    "authenticated_route_signature_contract": "ordered expert IDs, captured routing weights and normalization semantics, trace hash, and model hash"
   },
   "new_method_test_opened": false,
   "note": "The parent experiment historically evaluated this corpus after its own freeze. It remains closed for the signed-dual method."

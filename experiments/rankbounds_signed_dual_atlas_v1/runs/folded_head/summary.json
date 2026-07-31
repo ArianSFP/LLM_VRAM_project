@@ -1,0 +1,74 @@
+{
+  "algebraic_contract": {
+    "numerical_validation_scope": "nominal Grade-B float64 full-vocabulary scan",
+    "statement": "With a finite positive token-wise RMSNorm denominator and no output bias, division by that common positive scalar does not change the lowest-ID-tie argmax of (output.weight * output_norm.weight) @ h.",
+    "status": "VALID"
+  },
+  "bias_audit": {
+    "all_passed": true,
+    "graph_records_checked": 96,
+    "graph_sequences_checked": 12,
+    "model_output_bias_present": false
+  },
+  "candidate_top_k": {
+    "continuous_full_label_free": true,
+    "high2_centered_shadow_label_free": true,
+    "k": 129,
+    "representations": [
+      "continuous_full",
+      "high2_centered_shadow"
+    ],
+    "rows": 24768,
+    "rows_per_representation": 12384,
+    "token_key_format": "<split>/<sequence_id>/<token_position:03d>"
+  },
+  "contained_proof_database": {
+    "evidence_grade": "not_claimed",
+    "status": "not_evaluated_grade_b2_reserved_for_contained_full_vocab_db_proof"
+  },
+  "denominator": {
+    "all_finite_positive": true,
+    "maximum": 0.5134424467807512,
+    "minimum": 0.2898508496177494
+  },
+  "evidence_grade": "grade_b_nominal_continuous_dequantized_full_q8",
+  "identity_error": {
+    "maximum_absolute": 1.5987211554602254e-14,
+    "maximum_scaled": 9.777820559205641e-16
+  },
+  "model": {
+    "gguf_version": 3,
+    "output_norm_type": "F32",
+    "output_weight_gguf_dimensions": [
+      2048,
+      248320
+    ],
+    "output_weight_logical_shape": [
+      248320,
+      2048
+    ],
+    "output_weight_type": "Q8_0",
+    "rmsnorm_epsilon": 9.999999974752427e-07,
+    "tensor_count": 733
+  },
+  "new_method_test_opened": false,
+  "outputs": {
+    "provenance.json": "4848904ebad9655146df1d5e967c9b465ffe5325c0fd3b69749444973772d71d",
+    "resolved_config.json": "f20a0b8c3788ef4dcfc269d8c29c512220830fec85ef81a40dc277fb6b8b43d4",
+    "tables/output_bias_audit.csv": "80841f2ae02c844cf01ab6724cc036fd718de355e074b6eeed27143a239c4ce0",
+    "tables/rmsnorm_cancellation_audit.csv": "379388dc42425e61e90bb654e93905b1ca2fdc49631986aa4d589a2def60c009",
+    "tables/top129_candidates.csv": "450cb21ee9ee0845e0e87eb997296f92bdd8b9ae6734c4c1b5eb529e1b0d11fd"
+  },
+  "run_id": "folded_head",
+  "schema": "rankbounds-signed-dual-folded-head-audit-v1",
+  "status": "pass",
+  "tie_convention": "strict greater-than scan in ascending vocabulary/token-ID order; exact ties select the lowest token ID",
+  "tokens": {
+    "continuous_full_backend_argmax_matches": 94,
+    "folded_full_argmax_matches": 96,
+    "high2_shadow_backend_argmax_matches": 94,
+    "total": 96,
+    "train": 64,
+    "validation": 32
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "expected_evidence_sha256": {
+    "affine_pairs": "b03eaf4e707ed7ed574372bcf4ae9dedc743295bb97dc7e7096df44497efedfe",
+    "affine_results": "5b58551e2700195d2cb42b6486cca868929494726bdbc9c8471b65096fb434b2",
+    "affine_soundness": "495c099d08631b74869d168b64ed9ca5abf349d06f650627653123ca8f4f055e",
+    "affine_summary": "07300ed60a4496335e4eebf1829dcefc9cfd43d6d32c9687e3463a135542617c",
+    "basis_soundness": "ce62086a251b7505ba6b95e2efe02fb5785ef70e7320ae3fd02be5acc8c5558f",
+    "basis_summary": "647146be4dafafa711bfed596c837c488d256fbc968a19f2b8174cf4f09ec9f0",
+    "blockwise_bounds": "9a5d2cc8639ed06976d33c79ce1517f61e48d4e3508f0a59de7f517dc97adbb7",
+    "blockwise_pairs": "b561cb1b1d11c5d600c36343e0e7cd3b862e3cf9bd98bd1deaae6f3d56eabbae",
+    "blockwise_soundness": "936a3196b6b1463cbd1ce70d540d768e2611098d9003cc3419a4aa149030af92",
+    "blockwise_summary": "8904a899051d23f65a9e00c1c58e14397358a2247809908861311d942e9712f2",
+    "gap_oracles": "870c0f1c01d93e02222cc285a67c7ca6c0183b07dac84d5fcd1855017c5b4d81",
+    "gap_rows": "2bbba8fa3f42939d23986000921056dd271812d9ab45414d1eb985d82a1a1420",
+    "gap_soundness": "fee928f93f547207ee7b31cc9608104ef6fdf2fe44936fd124a5c09b246d60fc",
+    "gap_summary": "242e1ebbbe666156623da2bd71f2100c1c22c039bd919dc27742f48f7cd99fdf",
+    "repair_rows": "6536eddc7d5ec7a238d1793fa42f5991ffbac4c2a8b6ab9598869d78e3cb36d3",
+    "repair_summary": "4daf42bd6cc10a953656c1411705fa49d73d47abbd715f9a77c9bf81b7e45144",
+    "source_experiment_config": "dda2fd94091145e00ad1ee12ae8123568d9791974886c3f63ee771e793f42d4b",
+    "source_report": "63abe55109d9d2199c84a85a5d2f52d07d9d8a350b98e09f3b26cdd04b5477b0",
+    "source_split_manifest": "6b5b98673064e9f9e24bdb833107135d0f1a17eb1f6eec1f156036a99f04ab52",
+    "source_summary": "73785b13fd5fcbd577d28f738362ab088d6a572aae947119700674ffcd837b3b",
+    "trace_capture_set": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+    "trace_contract": "1552acfb8b6d56dd5724873af86b7f1085dc7bde52c209623682ccbb81acb123",
+    "trace_split_manifest": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f",
+    "trace_summary": "23647c5fa894ce4b6d5ad75ba4504e8b98dee03749548e9b76fa0c5950aad3f9"
+  },
+  "filters": {
+    "geometry": {
+      "aggregation": "median_over_64_candidate_competitor_rows",
+      "method": "signed_gap_decomposition",
+      "rank": 64,
+      "right_rank": 64,
+      "split": "validation"
+    },
+    "oracle": {
+      "competitors_per_token": 2,
+      "rank": 64,
+      "split": "validation",
+      "token_rule": "all_pair_rows_strictly_clear"
+    },
+    "shared_affine_selected": {
+      "basis_method": "activation_pca",
+      "generator_count": 16,
+      "output_rank": 4,
+      "right_rank": 4,
+      "split": "validation"
+    },
+    "width_one": {
+      "basis_method": "standard_coordinates",
+      "block_size": 1,
+      "coefficient_precision": "exact_float64",
+      "output_rank": 0,
+      "right_rank": 0,
+      "split": "validation"
+    }
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "repo_root": "C:\\Users\\arian\\LLM_VRAM_project",
+  "run_id": "baseline_reproduction",
+  "schema": "rankbounds-signed-dual-atlas-baseline-v1-resolved-config",
+  "source_branch": "agent/rankbounds-affine-certificate-v1",
+  "source_checkpoint": "34ae6a40dc324236ec9b97fc7a7a88c9338aa351",
+  "source_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1",
+  "source_parent_commit_recorded_in_tables": "330917c6e998a821d75c1943feef735595e513a5",
+  "test_policy": "metadata_only_no_test_shard_manifest_tensor_target_or_logit_access",
+  "trace_source_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1",
+  "work_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_signed_dual_atlas_v1"
+}

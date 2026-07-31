@@ -1,0 +1,28 @@
+{
+  "cascade_order": [
+    "train_only_atlas",
+    "train_only_scalar_RVQ",
+    "signed_block_refinement",
+    "progressive_direct_D_K2",
+    "progressive_direct_D_K8",
+    "exact_D_fallback",
+    "full_vocabulary_tree",
+    "expert_weight_fallback",
+    "cpu_exact_repair_relay"
+  ],
+  "expected_validation_tokens": 32,
+  "required_runs": [
+    "progressive_dual",
+    "activation_codebooks",
+    "scalar_lookup",
+    "proof_atlas",
+    "vocabulary_tree",
+    "signed_block_refinement"
+  ],
+  "run_id": "combined_cascade",
+  "schema": "rankbounds-signed-dual-combined-cascade-v1",
+  "selected_codebook": "activation_rpq_b008_k0016_s04_i06_seed20260730",
+  "test_opened": false,
+  "test_selectable": false,
+  "validation_only": true
+}

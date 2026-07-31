@@ -1,8 +1,13 @@
 # Rankbounds Signed Dual Atlas v1
 
-This workspace was created for the signed-dual proof-database experiment.
-Execution stopped at Stage 0 after a hard source-isolation failure.
+This isolated experiment investigates signed, progressively refinable
+dual-residual proof records for continuous token-margin certification before
+expert-weight fetch.
 
-Start with `STATUS.md`, `REPORT.md`, and
-`provenance/isolation_failure.json`. Do not treat this workspace as containing
-dual-row or token-certification results.
+Start with `REPORT.md` and `STATUS.md`. The canonical consolidated artifacts
+are under `runs/final_report/`. A row marked `NOT_RUN` or `BLOCKED` is an
+explicit absence of evidence, not a zero measurement. Top-K pair clearance is
+not a token certificate unless every remaining vocabulary row is eliminated
+by a sound full-vocabulary bound.
+
+New-method test tensors remain closed.

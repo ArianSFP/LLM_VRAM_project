@@ -1,0 +1,29 @@
+{
+  "claim_scope": "contained train/validation signed pair bounds over selected shadow competitor dictionaries up to K=2; full vocabulary not covered, therefore not a token certificate",
+  "evidence_grade": "grade_b_contained_pairs_incomplete_vocabulary",
+  "full_vocabulary_status": "not_covered",
+  "grade_b2_certificate_claim": false,
+  "interpretation": "Validated extraction of existing dual-pilot measurements; no new scientific rows were generated.",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_method_test_opened": false,
+  "outputs": {
+    "tables/dual_precision_first_clear.csv": "2802f688d07f4cb0a66f6171e791e0d8b0073d0a2687ce1ff267e6dcce259624",
+    "tables/progressive_dual_precision.csv": "a6fd7e835037d7c7cef466390d8a7a8a02b2d4b2d44fabd0d24737e88588e58f"
+  },
+  "run_id": "progressive_dual_smoke_extract",
+  "schema": "rankbounds-progressive-dual-extraction-v1",
+  "soundness": {
+    "false_certificates": 0,
+    "hidden_containment_failures": 0,
+    "high_precision_audit_failures": 0,
+    "pair_containment_failures": 0
+  },
+  "source_run_id": "dual_pilot_smoke",
+  "source_summary_sha256": "f89e63187ed6b56a0703a1f4f10a887f20c32e88b6f08af1f1506a08a9600eb8",
+  "status": "pass",
+  "tokens": {
+    "total": 2,
+    "train": 1,
+    "validation": 1
+  }
+}

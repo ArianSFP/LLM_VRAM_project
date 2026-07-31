@@ -1,6 +1,227 @@
 {
-  "schema_version": 1,
-  "status": "not_run",
-  "reason": "Hard source-isolation failure occurred before baseline reproduction.",
-  "test_opened": false
+  "baseline_gate_passed": true,
+  "facts_failed": 0,
+  "facts_passed": 10,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "run_id": "baseline_reproduction",
+  "run_output_sha256": {
+    "runs/baseline_reproduction/REPORT.md": "10bd96b3115867030ece20964c7e8fec30370cbfbaf2173620429b40ec15ffcd",
+    "runs/baseline_reproduction/STATUS.md": "961c76e92ec2975066db1288d31c57aea82ff054d3cbd7806549fab73c0378d9",
+    "runs/baseline_reproduction/checkpoints/README.md": "53cc3c76cb2db80e0114fa7d7a4c20504451eeabe1da8ed62bc3925eb6e8adcc",
+    "runs/baseline_reproduction/failures/README.md": "40ebbbac3f2e3bfcd838e614363d6ef7f11010b8fc172a2b26758c78674c92da",
+    "runs/baseline_reproduction/logs/README.md": "ef93165470a87157367626d37d1f2fa0142ca78aba977bf15451d0834820748b",
+    "runs/baseline_reproduction/plots/README.md": "f1d90d1df617c7246a626ee3d9c0aa7b504373756eaf44a32fbcc43b0d0a8d67",
+    "runs/baseline_reproduction/provenance.json": "986824228534c81ecf2a6f58e3d942128e92ea4989ed2c3609fcd36b97431f40",
+    "runs/baseline_reproduction/resolved_config.json": "385b39f65a6b94d57b0648f4fc6caa5eeed2d824db097c9c414328afb1e43bf0",
+    "runs/baseline_reproduction/summary.json": "42811e33c625353959facaeca2783b195943d5288951c31aa82e6e062eaf0e54",
+    "runs/baseline_reproduction/tables/baseline_metrics.csv": "592f0ed794fc3ee2be61fca6c94e5ff0b947165dbbb218ee88196de79149fd63"
+  },
+  "schema": "rankbounds-signed-dual-atlas-baseline-v1",
+  "source_branch": "agent/rankbounds-affine-certificate-v1",
+  "source_checkpoint": "34ae6a40dc324236ec9b97fc7a7a88c9338aa351",
+  "source_evidence_sha256": {
+    "affine_pairs": "b03eaf4e707ed7ed574372bcf4ae9dedc743295bb97dc7e7096df44497efedfe",
+    "affine_results": "5b58551e2700195d2cb42b6486cca868929494726bdbc9c8471b65096fb434b2",
+    "affine_soundness": "495c099d08631b74869d168b64ed9ca5abf349d06f650627653123ca8f4f055e",
+    "affine_summary": "07300ed60a4496335e4eebf1829dcefc9cfd43d6d32c9687e3463a135542617c",
+    "basis_soundness": "ce62086a251b7505ba6b95e2efe02fb5785ef70e7320ae3fd02be5acc8c5558f",
+    "basis_summary": "647146be4dafafa711bfed596c837c488d256fbc968a19f2b8174cf4f09ec9f0",
+    "blockwise_bounds": "9a5d2cc8639ed06976d33c79ce1517f61e48d4e3508f0a59de7f517dc97adbb7",
+    "blockwise_pairs": "b561cb1b1d11c5d600c36343e0e7cd3b862e3cf9bd98bd1deaae6f3d56eabbae",
+    "blockwise_soundness": "936a3196b6b1463cbd1ce70d540d768e2611098d9003cc3419a4aa149030af92",
+    "blockwise_summary": "8904a899051d23f65a9e00c1c58e14397358a2247809908861311d942e9712f2",
+    "gap_oracles": "870c0f1c01d93e02222cc285a67c7ca6c0183b07dac84d5fcd1855017c5b4d81",
+    "gap_rows": "2bbba8fa3f42939d23986000921056dd271812d9ab45414d1eb985d82a1a1420",
+    "gap_soundness": "fee928f93f547207ee7b31cc9608104ef6fdf2fe44936fd124a5c09b246d60fc",
+    "gap_summary": "242e1ebbbe666156623da2bd71f2100c1c22c039bd919dc27742f48f7cd99fdf",
+    "repair_rows": "6536eddc7d5ec7a238d1793fa42f5991ffbac4c2a8b6ab9598869d78e3cb36d3",
+    "repair_summary": "4daf42bd6cc10a953656c1411705fa49d73d47abbd715f9a77c9bf81b7e45144",
+    "source_experiment_config": "dda2fd94091145e00ad1ee12ae8123568d9791974886c3f63ee771e793f42d4b",
+    "source_report": "63abe55109d9d2199c84a85a5d2f52d07d9d8a350b98e09f3b26cdd04b5477b0",
+    "source_split_manifest": "6b5b98673064e9f9e24bdb833107135d0f1a17eb1f6eec1f156036a99f04ab52",
+    "source_summary": "73785b13fd5fcbd577d28f738362ab088d6a572aae947119700674ffcd837b3b",
+    "trace_capture_set": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+    "trace_contract": "1552acfb8b6d56dd5724873af86b7f1085dc7bde52c209623682ccbb81acb123",
+    "trace_split_manifest": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f",
+    "trace_summary": "23647c5fa894ce4b6d5ad75ba4504e8b98dee03749548e9b76fa0c5950aad3f9"
+  },
+  "source_parent_commit_recorded_in_tables": "330917c6e998a821d75c1943feef735595e513a5",
+  "status": "pass",
+  "summary": {
+    "baseline_gate_passed": true,
+    "details": {
+      "corpus": {
+        "cross_split_overlap": 0,
+        "positions": 128,
+        "sequences": 16,
+        "split_positions": {
+          "test": 32,
+          "train": 64,
+          "validation": 32
+        },
+        "split_sequences": {
+          "test": 4,
+          "train": 8,
+          "validation": 4
+        },
+        "whole_sequence_split": true
+      },
+      "exact_components": [
+        "earlier_layers",
+        "final_layer_input",
+        "router",
+        "selected_experts",
+        "routing_weights",
+        "gate",
+        "up",
+        "materialized_swiglu_down_input",
+        "shared_expert",
+        "other_residual_branches"
+      ],
+      "grade_c": {
+        "certificate_claim": false,
+        "grade_c_certificate_rows": 0,
+        "highest_source_evidence_grade": "nominal_affine_geometry"
+      },
+      "scope": "final_selected_expert_down_only",
+      "shared_affine_core": {
+        "all_configurations_token_clear": 0,
+        "configurations": 6,
+        "per_configuration": {
+          "activation_pca/16/16/256": {
+            "pair_clear": 0,
+            "pairs": 64,
+            "token_clear": 0,
+            "tokens": 32
+          },
+          "activation_pca/16/8/128": {
+            "pair_clear": 0,
+            "pairs": 64,
+            "token_clear": 0,
+            "tokens": 32
+          },
+          "activation_pca/32/32/1024": {
+            "pair_clear": 0,
+            "pairs": 64,
+            "token_clear": 0,
+            "tokens": 32
+          },
+          "activation_pca/4/4/16": {
+            "pair_clear": 0,
+            "pairs": 64,
+            "token_clear": 0,
+            "tokens": 32
+          },
+          "activation_pca/8/16/128": {
+            "pair_clear": 0,
+            "pairs": 64,
+            "token_clear": 0,
+            "tokens": 32
+          },
+          "activation_pca/8/8/64": {
+            "pair_clear": 0,
+            "pairs": 64,
+            "token_clear": 0,
+            "tokens": 32
+          }
+        },
+        "selected": {
+          "basis_method": "activation_pca",
+          "generator_count": 16,
+          "median_radius": 282.245262151818,
+          "output_rank": 4,
+          "pair_clear": 0,
+          "pairs": 64,
+          "right_rank": 4,
+          "token_clear": 0,
+          "tokens": 32
+        }
+      },
+      "soundness": {
+        "by_method": {
+          "basis_screen": {
+            "failures": 0,
+            "rows_checked": 5248
+          },
+          "blockwise_screen": {
+            "failures": 0,
+            "rows_checked": 19584
+          },
+          "gap_decomposition": {
+            "failures": 0,
+            "rows_checked": 10752
+          },
+          "shared_affine_core": {
+            "failures": 0,
+            "rows_checked": 3264
+          }
+        },
+        "containment_checks": 38848,
+        "containment_failures": 0,
+        "repair_reproduction": {
+          "failures": 0,
+          "maximum_scalar_error": 8.326672684688674e-17,
+          "rows_checked": 16
+        }
+      },
+      "test_status": {
+        "evidence_access": "metadata_only",
+        "test_authorized": false,
+        "test_evaluated": false,
+        "test_opened": false,
+        "test_shard_payload_files_read": 0
+      },
+      "validation_rank64_geometry": {
+        "G_cancel": 2.2000149383344887,
+        "G_cs": 28.231983363234505,
+        "G_total": 61.60540702076942,
+        "rows": 64,
+        "tokens": 32
+      },
+      "validation_rank64_oracles": {
+        "oracle_0_global_cauchy": {
+          "pair_clear": 11,
+          "pairs": 64,
+          "token_clear": 3,
+          "tokens": 32
+        },
+        "oracle_1_exact_absolute_experts": {
+          "pair_clear": 63,
+          "pairs": 64,
+          "token_clear": 31,
+          "tokens": 32
+        },
+        "oracle_2_signed_expert_aggregation": {
+          "pair_clear": 63,
+          "pairs": 64,
+          "token_clear": 31,
+          "tokens": 32
+        }
+      },
+      "width_one": {
+        "basis_method": "standard_coordinates",
+        "block_size": 1,
+        "median_bound": 3.0970098906631964,
+        "pair_clear": 33,
+        "pairs": 64,
+        "right_rank": 0,
+        "token_clear": 14,
+        "tokens": 32
+      }
+    },
+    "facts_failed": 0,
+    "facts_passed": 10,
+    "interpretation": "All required PR #3 facts independently reproduce from immutable aggregate and train/validation evidence. Grade-B oracle geometry is diagnostic and is not a token certificate. No test-shard payload was opened.",
+    "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "run_id": "baseline_reproduction",
+    "schema": "rankbounds-signed-dual-atlas-baseline-v1",
+    "source_branch": "agent/rankbounds-affine-certificate-v1",
+    "source_checkpoint": "34ae6a40dc324236ec9b97fc7a7a88c9338aa351",
+    "source_parent_commit_recorded_in_tables": "330917c6e998a821d75c1943feef735595e513a5",
+    "status": "pass",
+    "test_opened": false,
+    "test_payload_files_read": 0
+  },
+  "test_opened": false,
+  "test_payload_files_read": 0
 }

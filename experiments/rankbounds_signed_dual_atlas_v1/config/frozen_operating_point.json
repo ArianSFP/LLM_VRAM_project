@@ -1,7 +1,18 @@
 {
+  "schema": "rankbounds-signed-dual-frozen-operating-point-v1",
   "schema_version": 1,
   "frozen": false,
   "test_authorized": false,
   "test_opened": false,
-  "reason": "No validation operating point exists; Stage 0 failed."
+  "single_open_contract": true,
+  "reason": "Freeze refused because the genuine validation gate failed full-vocabulary certification and both logical-payload thresholds.",
+  "required_gate_path": "runs/combined_cascade/validation_gate.json",
+  "validation_gate_sha256": "d99aaf3f3695ed764d115f2deb5a4e275c26539c01491436ed008168cf486131",
+  "validation_gate_status": "fail",
+  "failed_thresholds": [
+    "full_vocabulary_continuous_certification",
+    "median_logical_payload",
+    "p95_logical_payload"
+  ],
+  "test_access_policy": "fail_closed; the new-method test split remains unopened"
 }

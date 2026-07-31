@@ -1,0 +1,63 @@
+{
+  "schema": "rankbounds-signed-dual-cascade-config-v1",
+  "status": "complete_validation_gate_failed",
+  "candidate_source": "rank0_shadow_candidate",
+  "ordered_stages": [
+    "proof_atlas_cell",
+    "coarse_scalar_codebook",
+    "deeper_scalar_codebook",
+    "low_bit_direct_D",
+    "higher_bit_direct_D",
+    "signed_block_refinement",
+    "exact_D_row",
+    "authoritative_output_head_proof",
+    "higher_precision_expert_weights",
+    "full_exact_cpu_repair"
+  ],
+  "prerequisite_runs": {
+    "progressive_dual": "runs/progressive_dual/summary.json",
+    "activation_codebooks": "runs/activation_codebooks/summary.json",
+    "scalar_lookup": "runs/scalar_lookup/summary.json",
+    "proof_atlas": "runs/proof_atlas/summary.json",
+    "vocabulary_tree": "runs/vocabulary_tree/summary.json"
+  },
+  "fail_closed_conditions": [
+    "any_containment_failure",
+    "any_false_certificate",
+    "missing_full_vocabulary_coverage",
+    "non_strict_pair_margin",
+    "missing_or_changed_artifact_hash",
+    "test_opened_before_freeze"
+  ],
+  "validation_gate": {
+    "schema": "rankbounds-signed-dual-validation-gate-v1",
+    "containment_failures_max": 0,
+    "false_certificates_max": 0,
+    "top_two_continuous_clearance_rate_min": 0.95,
+    "full_vocabulary_continuous_certification_rate_min": 0.8,
+    "median_logical_proof_bytes_per_token_max": 262144,
+    "p95_logical_proof_bytes_per_token_max": 2097152,
+    "exact_dual_fallback_rate_max": 0.2,
+    "expert_weight_fallback_rate_max": 0.1,
+    "material_savings_before_exact_dual_fallback_required": true
+  },
+  "current_result": {
+    "combined_run_available": true,
+    "validation_gate_evaluated": true,
+    "validation_gate_passed": false,
+    "full_vocabulary_certified_tokens": 0,
+    "validation_tokens": 32,
+    "median_logical_proof_bytes_per_token": 592239616,
+    "p95_logical_proof_bytes_per_token": 592268544,
+    "exact_D_fallback_rate": 0.03125,
+    "expert_weight_fallback_required_rate": 0.03125,
+    "containment_failures": 0,
+    "false_certificates": 0,
+    "frozen_operating_point": false,
+    "test_opened": false,
+    "certificate_claim": false,
+    "source_summary": "runs/combined_cascade/summary.json",
+    "source_summary_sha256": "70f584e3dccb162182cdf689d9a97dfb592f36e576f5a597fad9ba464ef44478",
+    "validation_gate_sha256": "d99aaf3f3695ed764d115f2deb5a4e275c26539c01491436ed008168cf486131"
+  }
+}

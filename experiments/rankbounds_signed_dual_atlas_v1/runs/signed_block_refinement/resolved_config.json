@@ -1,0 +1,34 @@
+{
+  "arithmetic": "exact_dyadic_fraction_runtime_simulation",
+  "block_widths": [
+    64,
+    32,
+    16,
+    8,
+    4,
+    2,
+    1
+  ],
+  "candidate_source": "high2_centered_shadow_rank_0_label_free",
+  "competitor_dictionary": "shadow_top2",
+  "full_vocabulary_status": "not_covered",
+  "initial_precision_bits": 4,
+  "input_run_id": "dual_pilot_k8",
+  "model_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "policies": [
+    "largest_radius_contribution",
+    "deficit_reduction_per_byte",
+    "deficit_reduction_per_page",
+    "deficit_reduction_per_mac",
+    "oracle_lower_gain"
+  ],
+  "refinement_payload": "authenticated_binary64_lower_and_upper_endpoints",
+  "run_id": "signed_block_refinement",
+  "schema": "rankbounds-genuine-signed-block-refinement-v1",
+  "source_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1",
+  "split": "validation_only",
+  "test_opened": false,
+  "test_selectable": false,
+  "work_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_signed_dual_atlas_v1"
+}

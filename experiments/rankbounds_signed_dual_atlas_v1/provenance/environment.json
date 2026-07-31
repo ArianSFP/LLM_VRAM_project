@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "captured_utc": "2026-07-30T22:20:06.0599727Z",
+  "captured_utc": "2026-07-31T01:45:41.5257028Z",
   "os": "Microsoft Windows NT 10.0.26200.0",
   "os_architecture": "X64",
   "process_architecture": "X64",
@@ -9,5 +9,23 @@
   "git": "2.53.0.windows.3",
   "cpu": "AMD Ryzen 5 2600 Six-Core Processor",
   "logical_processors": 12,
-  "timezone": "GMT Standard Time"
+  "timezone": "GMT Standard Time",
+  "python_execution_contract": {
+    "bytecode_disabled": true,
+    "pycache_root": "experiments/rankbounds_signed_dual_atlas_v1/tmp/pycache_final",
+    "temporary_root": "experiments/rankbounds_signed_dual_atlas_v1/tmp",
+    "python_hash_seed": 0,
+    "pytest_cache_provider_disabled": true
+  },
+  "final_test_result": {
+    "framework": "pytest",
+    "passed": 175,
+    "failed": 0,
+    "duration_seconds": 24.19
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 20260730,
+    "cluster_unit": "whole_sequence"
+  }
 }

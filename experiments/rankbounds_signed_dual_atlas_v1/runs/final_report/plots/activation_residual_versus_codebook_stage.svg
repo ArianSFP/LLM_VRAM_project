@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img">
+<title>Activation residual versus codebook stage</title>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#17212b}.tick{font-size:11px}.label{font-size:13px;font-weight:600}.meta{font-size:11px}.legend{font-size:11px}</style>
+<rect x="0" y="0" width="960" height="720" fill="#ffffff"/>
+<text x="480.00" y="30" text-anchor="middle" font-size="18" font-weight="700">Activation residual versus codebook stage</text>
+<metadata>split: validation | evidence grade: GRADE_B nominal activation geometry | sample count: 22 | candidate source: not used | representation: train-only residual product VQ | precision: binary64 codewords plus interval residual | full-vocabulary status: no token proof evaluated | static-storage assumption: unconstrained static NVMe; runtime traffic primary | test-opened status: closed</metadata>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="82.000" y="512.000" text-anchor="middle">0.88</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="498.000" text-anchor="end">6.198562</text>
+<line x1="293.000" y1="68.000" x2="293.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="293.000" y="512.000" text-anchor="middle">1.69</text>
+<line x1="82.000" y1="387.500" x2="926.000" y2="387.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="391.500" text-anchor="end">6.6542295</text>
+<line x1="504.000" y1="68.000" x2="504.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="504.000" y="512.000" text-anchor="middle">2.5</text>
+<line x1="82.000" y1="281.000" x2="926.000" y2="281.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="285.000" text-anchor="end">7.109897</text>
+<line x1="715.000" y1="68.000" x2="715.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="715.000" y="512.000" text-anchor="middle">3.31</text>
+<line x1="82.000" y1="174.500" x2="926.000" y2="174.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="178.500" text-anchor="end">7.5655645</text>
+<line x1="926.000" y1="68.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="926.000" y="512.000" text-anchor="middle">4.12</text>
+<line x1="82.000" y1="68.000" x2="926.000" y2="68.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="72.000" text-anchor="end">8.021232</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<text class="label" x="504.000" y="540.000" text-anchor="middle">residual-VQ stages</text>
+<text class="label" x="20" y="281.000" text-anchor="middle" transform="rotate(-90 20 281.000)">median contained residual L2 upper bound</text>
+<polyline points="113.259,83.778 373.753,298.131 634.247,301.396 894.741,478.222" fill="none" stroke="#0b6e99" stroke-width="2"/>
+<circle cx="113.259" cy="83.778" r="3" fill="#0b6e99"/>
+<circle cx="373.753" cy="298.131" r="3" fill="#0b6e99"/>
+<circle cx="634.247" cy="301.396" r="3" fill="#0b6e99"/>
+<circle cx="894.741" cy="478.222" r="3" fill="#0b6e99"/>
+<line x1="92.000" y1="84.000" x2="112.000" y2="84.000" stroke="#0b6e99" stroke-width="2"/>
+<text class="legend" x="118.000" y="88.000">all trained codebooks</text>
+<text class="meta" x="24.000" y="572.000">split: validation</text>
+<text class="meta" x="24.000" y="590.000">evidence grade: GRADE_B nominal activation geometry</text>
+<text class="meta" x="24.000" y="608.000">sample count: 22</text>
+<text class="meta" x="24.000" y="626.000">candidate source: not used</text>
+<text class="meta" x="24.000" y="644.000">representation: train-only residual product VQ</text>
+<text class="meta" x="504.000" y="572.000">precision: binary64 codewords plus interval residual</text>
+<text class="meta" x="504.000" y="590.000">full-vocabulary status: no token proof evaluated</text>
+<text class="meta" x="504.000" y="608.000">static-storage assumption: unconstrained static NVMe; runtime traffic primary</text>
+<text class="meta" x="504.000" y="626.000">test-opened status: closed</text>
+</svg>

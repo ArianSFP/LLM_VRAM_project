@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "blocking_failure",
+  "status": "recovered_incident",
   "detected_utc": "2026-07-30T22:14:00Z",
   "before_snapshot_utc": "2026-07-30T22:12:24.9826122Z",
   "affected_tree": "experiments/rankbounds_token_certification_v1",
@@ -35,8 +35,19 @@
     }
   ],
   "total_added_bytes": 50167,
-  "recovery_attempted": false,
-  "recovery_blocker": "The task explicitly prohibits modifying or deleting files in TRACE_SOURCE_DIR. Removing these files requires new user authorization.",
-  "experimental_execution_stopped_at": "stage_0",
+  "recovery_attempted": true,
+  "recovery_authorized_by_user": true,
+  "recovery_action": "Deleted exactly the three hash-verified generated .pyc files and their empty __pycache__ directory.",
+  "recovery_deleted_files": 3,
+  "recovery_deleted_bytes": 50167,
+  "recovery_status": "restored_exactly",
+  "blocking_failure_active": false,
+  "resolution": "User explicitly authorized deletion of the three generated files; fresh before manifests were captured only after every readable source and repository-outside file matched the clean tree hashes. Pre-existing ACL-inaccessible cache directories are recorded separately and prevent an unqualified every-file proof.",
+  "recovery_clean_tree_hashes": {
+    "source_tree_sha256": "b3dd765c067ad3e3b72de03946f00a84511b45f2ac7ab3df8155ccbddce3ca04",
+    "trace_source_tree_sha256": "f0e6d01f0714d88f1ef0df16da4e929b66ca64752ade9f8b6636639a335ea8c3",
+    "repository_outside_tree_sha256": "177d65e3b6707cb512aa61d6b483f14dd485d878f053ef88c9d26b2a9222e7c1"
+  },
+  "experimental_execution_stopped_at": "stage_0_then_resumed_after_authorized_recovery",
   "test_opened": false
 }

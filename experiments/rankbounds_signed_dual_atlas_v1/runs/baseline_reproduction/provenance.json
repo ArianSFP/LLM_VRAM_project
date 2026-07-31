@@ -1,0 +1,261 @@
+{
+  "evidence_access_log": [
+    {
+      "access": "read_only",
+      "bytes": 222611,
+      "name": "affine_pairs",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\affine_core_screen\\tables\\shared_affine_core_pair_results.csv",
+      "relative_path": "runs/affine_core_screen/tables/shared_affine_core_pair_results.csv",
+      "root": "source",
+      "sha256": "b03eaf4e707ed7ed574372bcf4ae9dedc743295bb97dc7e7096df44497efedfe",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 2833,
+      "name": "affine_results",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\affine_core_screen\\tables\\shared_affine_core_results.csv",
+      "relative_path": "runs/affine_core_screen/tables/shared_affine_core_results.csv",
+      "root": "source",
+      "sha256": "5b58551e2700195d2cb42b6486cca868929494726bdbc9c8471b65096fb434b2",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 1533206,
+      "name": "affine_soundness",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\affine_core_screen\\tables\\soundness_audit.csv",
+      "relative_path": "runs/affine_core_screen/tables/soundness_audit.csv",
+      "root": "source",
+      "sha256": "495c099d08631b74869d168b64ed9ca5abf349d06f650627653123ca8f4f055e",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 2397,
+      "name": "affine_summary",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\affine_core_screen\\summary.json",
+      "relative_path": "runs/affine_core_screen/summary.json",
+      "root": "source",
+      "sha256": "07300ed60a4496335e4eebf1829dcefc9cfd43d6d32c9687e3463a135542617c",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 2292039,
+      "name": "basis_soundness",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\basis_screen\\tables\\soundness_audit.csv",
+      "relative_path": "runs/basis_screen/tables/soundness_audit.csv",
+      "root": "source",
+      "sha256": "ce62086a251b7505ba6b95e2efe02fb5785ef70e7320ae3fd02be5acc8c5558f",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 2244,
+      "name": "basis_summary",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\basis_screen\\summary.json",
+      "relative_path": "runs/basis_screen/summary.json",
+      "root": "source",
+      "sha256": "647146be4dafafa711bfed596c837c488d256fbc968a19f2b8174cf4f09ec9f0",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 106890,
+      "name": "blockwise_bounds",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\blockwise_screen\\tables\\blockwise_bounds.csv",
+      "relative_path": "runs/blockwise_screen/tables/blockwise_bounds.csv",
+      "root": "source",
+      "sha256": "9a5d2cc8639ed06976d33c79ce1517f61e48d4e3508f0a59de7f517dc97adbb7",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 10018099,
+      "name": "blockwise_pairs",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\blockwise_screen\\tables\\blockwise_pair_results.csv",
+      "relative_path": "runs/blockwise_screen/tables/blockwise_pair_results.csv",
+      "root": "source",
+      "sha256": "b561cb1b1d11c5d600c36343e0e7cd3b862e3cf9bd98bd1deaae6f3d56eabbae",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 8953104,
+      "name": "blockwise_soundness",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\blockwise_screen\\tables\\soundness_audit.csv",
+      "relative_path": "runs/blockwise_screen/tables/soundness_audit.csv",
+      "root": "source",
+      "sha256": "936a3196b6b1463cbd1ce70d540d768e2611098d9003cc3419a4aa149030af92",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 2163,
+      "name": "blockwise_summary",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\blockwise_screen\\summary.json",
+      "relative_path": "runs/blockwise_screen/summary.json",
+      "root": "source",
+      "sha256": "8904a899051d23f65a9e00c1c58e14397358a2247809908861311d942e9712f2",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 3353409,
+      "name": "gap_oracles",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\gap_decomposition\\tables\\gap_oracles.csv",
+      "relative_path": "runs/gap_decomposition/tables/gap_oracles.csv",
+      "root": "source",
+      "sha256": "870c0f1c01d93e02222cc285a67c7ca6c0183b07dac84d5fcd1855017c5b4d81",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 1033045,
+      "name": "gap_rows",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\gap_decomposition\\tables\\token_gap_decomposition.csv",
+      "relative_path": "runs/gap_decomposition/tables/token_gap_decomposition.csv",
+      "root": "source",
+      "sha256": "2bbba8fa3f42939d23986000921056dd271812d9ab45414d1eb985d82a1a1420",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 135,
+      "name": "gap_soundness",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\gap_decomposition\\tables\\soundness_audit.csv",
+      "relative_path": "runs/gap_decomposition/tables/soundness_audit.csv",
+      "root": "source",
+      "sha256": "fee928f93f547207ee7b31cc9608104ef6fdf2fe44936fd124a5c09b246d60fc",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 2127,
+      "name": "gap_summary",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\gap_decomposition\\summary.json",
+      "relative_path": "runs/gap_decomposition/summary.json",
+      "root": "source",
+      "sha256": "242e1ebbbe666156623da2bd71f2100c1c22c039bd919dc27742f48f7cd99fdf",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 11192,
+      "name": "repair_rows",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\repair_benchmark\\tables\\repair_benchmark.csv",
+      "relative_path": "runs/repair_benchmark/tables/repair_benchmark.csv",
+      "root": "source",
+      "sha256": "6536eddc7d5ec7a238d1793fa42f5991ffbac4c2a8b6ab9598869d78e3cb36d3",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 1185,
+      "name": "repair_summary",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\repair_benchmark\\summary.json",
+      "relative_path": "runs/repair_benchmark/summary.json",
+      "root": "source",
+      "sha256": "4daf42bd6cc10a953656c1411705fa49d73d47abbd715f9a77c9bf81b7e45144",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 811,
+      "name": "source_experiment_config",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\config\\experiment.json",
+      "relative_path": "config/experiment.json",
+      "root": "source",
+      "sha256": "dda2fd94091145e00ad1ee12ae8123568d9791974886c3f63ee771e793f42d4b",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 11596,
+      "name": "source_report",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\REPORT.md",
+      "relative_path": "REPORT.md",
+      "root": "source",
+      "sha256": "63abe55109d9d2199c84a85a5d2f52d07d9d8a350b98e09f3b26cdd04b5477b0",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 866,
+      "name": "source_split_manifest",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\config\\split_manifest.json",
+      "relative_path": "config/split_manifest.json",
+      "root": "source",
+      "sha256": "6b5b98673064e9f9e24bdb833107135d0f1a17eb1f6eec1f156036a99f04ab52",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 19312,
+      "name": "source_summary",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\artifacts\\summary.json",
+      "relative_path": "artifacts/summary.json",
+      "root": "source",
+      "sha256": "73785b13fd5fcbd577d28f738362ab088d6a572aae947119700674ffcd837b3b",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 16297,
+      "name": "trace_capture_set",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\capture_set.json",
+      "relative_path": "traces/pilot_128_q8_contract_20260730/capture_set.json",
+      "root": "trace",
+      "sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 6783,
+      "name": "trace_contract",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\MATHEMATICAL_CONTRACT.md",
+      "relative_path": "MATHEMATICAL_CONTRACT.md",
+      "root": "trace",
+      "sha256": "1552acfb8b6d56dd5724873af86b7f1085dc7bde52c209623682ccbb81acb123",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 2250,
+      "name": "trace_split_manifest",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\corpus\\split_manifest.json",
+      "relative_path": "corpus/split_manifest.json",
+      "root": "trace",
+      "sha256": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f",
+      "test_payload": false
+    },
+    {
+      "access": "read_only",
+      "bytes": 64842,
+      "name": "trace_summary",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\summary.json",
+      "relative_path": "summary.json",
+      "root": "trace",
+      "sha256": "23647c5fa894ce4b6d5ad75ba4504e8b98dee03749548e9b76fa0c5950aad3f9",
+      "test_payload": false
+    }
+  ],
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "output_determinism": "no timestamps; canonical sorted-key JSON; LF text; stable CSV order",
+  "python_dont_write_bytecode": true,
+  "python_hash_seed": "0",
+  "python_implementation": "cpython",
+  "python_version": [
+    3,
+    12,
+    13
+  ],
+  "run_id": "baseline_reproduction",
+  "schema": "rankbounds-signed-dual-atlas-baseline-v1-provenance",
+  "source_branch": "agent/rankbounds-affine-certificate-v1",
+  "source_checkpoint": "34ae6a40dc324236ec9b97fc7a7a88c9338aa351",
+  "source_parent_commit_recorded_in_tables": "330917c6e998a821d75c1943feef735595e513a5",
+  "test_opened": false,
+  "test_payload_files_read": 0
+}

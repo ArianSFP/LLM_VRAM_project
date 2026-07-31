@@ -1,0 +1,8 @@
+{
+  "model.json": "c59039da9beaab26ac0c762267e361ccbf4c595f0070f0be08f18055881e8567",
+  "schema": "residual-product-vq-checksums-v1",
+  "stage_00.f64": "451bfc8896f39a8dd246c46aacee94c075ef86771d4fdc5196f7e2af33af377b",
+  "stage_01.f64": "6803d44ea62d0dd519ce76d71deac85f1e0b68d9e34fc5724589d754e94e482e",
+  "stage_02.f64": "d6b95303b52bbf8b6f1c899edad356cd3db44d5b46875172556e916bdf8d9e81",
+  "stage_03.f64": "ebcf34374177d9f09afb3952661a5180855a5b1be38b51b0ac29902961ce2e0b"
+}

@@ -1,0 +1,63 @@
+{
+  "claim_scope": "contained train/validation signed pair bounds over selected shadow competitor dictionaries up to K=8; full vocabulary not covered, therefore not a token certificate",
+  "construction_elapsed_seconds": 2786.507826000001,
+  "continuous_reconstruction_max_abs": 1.7763568394002505e-15,
+  "database": {
+    "d_rows": 6108,
+    "files": 11648,
+    "four_kib_pages": 34944,
+    "logical_payload_bytes": 95420416,
+    "static_bytes": 143130624,
+    "t_rows": 5540,
+    "values_stored": 11927552
+  },
+  "evidence_grade": "grade_b_contained_pairs_incomplete_vocabulary",
+  "full_vocabulary_status": "not_covered",
+  "grade_b2_certificate_claim": false,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_method_test_opened": false,
+  "outputs": {
+    "provenance.json": "9b6ac0ce11ba9f8f1deae0d0cee9b9c087dba043069995f142801a54bc1cce6d",
+    "resolved_config.json": "aa6b669a695fedd76b5f94d49abca9339c3f79b6523dca33dd02268b23bf17b2",
+    "tables/direct_difference_audit.csv": "cb98e406505e74f6a9f3536a206be0227d918e39835c7748ca53d9c1a707abf0",
+    "tables/dual_precision_first_clear.csv": "3170e00fd73940068a6cd95e717650c9d09116a5fd2b9d957dc6275a3adea030",
+    "tables/dual_row_inventory.csv": "32d4c2353152b2822cf7e2c9e3af1f93ff7b7167cf7541d768bea388947c3477",
+    "tables/dual_row_reference_audit.csv": "bdbdff320b8d70772d6284acf36498b5267243a339b8e7bad0ce721800299e51",
+    "tables/exact_pair_margins.csv": "6b2845e3d45b2b29ac739415ab05722fec0a255adabb119a9030206d6f6ddc18",
+    "tables/progressive_dual_precision.csv": "5ef5ac9a5122ef2a03bdc283405627990c307e541570482d896a145480ab42ec"
+  },
+  "pair_uses": 1282,
+  "run_id": "dual_pilot_k8",
+  "schema": "rankbounds-signed-dual-pilot-v1",
+  "shadow_real_vs_f32_max_abs": 2.4818864030606846e-07,
+  "soundness": {
+    "false_certificates": 0,
+    "hidden_containment_failures": 0,
+    "high_precision_audit_failures": 0,
+    "pair_containment_failures": 0
+  },
+  "status": "pass",
+  "tokens": {
+    "total": 96,
+    "train": 64,
+    "validation": 32
+  },
+  "train_kmax": {
+    "candidate_agreement": 63,
+    "exact_D_topk_clear": 63,
+    "progressive_topk_clear": 63,
+    "tokens": 64
+  },
+  "unique_T_rows": 5540,
+  "unique_direct_D_rows": 6108,
+  "validation_kmax": {
+    "candidate_agreement": 31,
+    "exact_D_fallback_tokens": 0,
+    "exact_D_topk_clear": 31,
+    "expert_weight_fallback_tokens": 1,
+    "median_logical_bytes": 36864.0,
+    "p95_logical_bytes": 39936.0,
+    "progressive_topk_clear": 31,
+    "tokens": 32
+  }
+}

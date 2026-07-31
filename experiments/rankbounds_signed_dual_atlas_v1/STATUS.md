@@ -1,17 +1,18 @@
 # Status
 
-Status: **BLOCKED AT STAGE 0 — SOURCE ISOLATION FAILURE**
+Status: **COMPLETE — VALIDATION GATE FAILED**
 
-The initial model audit passed, but experimental execution stopped before
-baseline reproduction. Three Python bytecode files were unintentionally
-created under the read-only trace source after the `trace_source_before.json`
-snapshot. The exact files, hashes, timestamps, and confirmed cause are recorded
-in `provenance/isolation_failure.json`.
+- Baseline reproduction: PASS, 10/10 required facts.
+- Continuous folded-head identity: VALID on 96/96 train/validation positions.
+- Direct-D K=8: 31/32 top-K clearance by 6 bits; incomplete vocabulary.
+- Scalar lookup: 18/32 best top-2 clearance; economically ineffective.
+- Exact-route atlas: 0/32 validation hits and 0/32 certifications.
+- Full-vocabulary tree: 0/32 Grade-B2 certificates; all competitors survived.
+- Combined median/p95 payload: 592,239,616 / 592,268,544 bytes.
+- Containment failures / false certificates: 0 / 0.
+- Validation gate passed: **FALSE**.
+- New-method test opened: **FALSE**.
+- Authoritative dynamic-Q8 work: **NOT YET JUSTIFIED**.
+- Primary verdict: **ECONOMICALLY INEFFECTIVE**.
 
-No baseline, folded-head, dual-row, codebook, atlas, vocabulary-tree, cascade,
-validation, test, or Grade-C run was executed after the breach. New-method test
-tensors remain unopened by this experiment.
-
-Recovery requires explicit authorization to remove exactly the three generated
-bytecode files, followed by a fresh before snapshot and a restart of Stage 0
-with `PYTHONDONTWRITEBYTECODE=1` and `python -B`.
+The CPU exact-repair relay remains the unconditional recommended fallback.

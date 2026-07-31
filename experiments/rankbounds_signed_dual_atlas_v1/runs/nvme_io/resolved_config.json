@@ -1,0 +1,72 @@
+{
+  "extent_bytes": 65536,
+  "first_read_cache_status": "best_effort_first_read_in_this_process; OS cache was not and cannot safely be forcibly flushed; construction or other processes may have left pages resident",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_method_test_opened": false,
+  "page_bytes": 4096,
+  "physical_device_bytes_status": "unavailable_no_physical_device_counter; application_read_bytes_are_not_physical_NVMe_bytes",
+  "read_method": "os.open plus explicit os.read loop; full immutable record per timed sample; application bytes/calls counted",
+  "readiness": {
+    "competing_process_check_status": "unavailable_psutil_not_installed",
+    "competing_processes": [],
+    "dual_k128_validation1_snapshot": {
+      "bytes": 25264128,
+      "files": 2056
+    },
+    "dual_k8_snapshot": {
+      "bytes": 143130624,
+      "files": 11648
+    },
+    "runs_checked": [
+      "dual_pilot_k8",
+      "scalar_lookup",
+      "dual_pilot_k128_validation1",
+      "signed_block_refinement"
+    ],
+    "scalar_snapshot": {
+      "bytes": 104857600,
+      "files": 1024
+    },
+    "status": "pass_terminal_summaries_no_partials_stable_snapshot"
+  },
+  "record_order": "dual_first_then_scalar; lexicographic_identity",
+  "run_id": "nvme_io",
+  "schema": "rankbounds-nvme-io-study-v1",
+  "selected_validation_tokens": [
+    [
+      "instruction_val_01",
+      0
+    ],
+    [
+      "instruction_val_01",
+      1
+    ],
+    [
+      "math_val_01",
+      0
+    ],
+    [
+      "math_val_01",
+      1
+    ],
+    [
+      "prose_val_01",
+      0
+    ],
+    [
+      "prose_val_01",
+      1
+    ],
+    [
+      "structured_val_01",
+      0
+    ],
+    [
+      "structured_val_01",
+      1
+    ]
+  ],
+  "split": "validation_only",
+  "system_quiescence_status": "no exclusive NVMe/device access; unrelated OS I/O was not blocked",
+  "token_limit": 8
+}

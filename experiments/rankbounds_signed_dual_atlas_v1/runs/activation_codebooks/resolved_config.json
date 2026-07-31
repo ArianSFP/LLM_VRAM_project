@@ -1,0 +1,75 @@
+{
+  "configurations": [
+    {
+      "block_size": 8,
+      "codebook_size": 16,
+      "iterations": 6,
+      "model_id": "activation_rpq_b008_k0016_s04_i06_seed20260730",
+      "seed": 20260730,
+      "stage_count": 4
+    },
+    {
+      "block_size": 16,
+      "codebook_size": 16,
+      "iterations": 6,
+      "model_id": "activation_rpq_b016_k0016_s04_i06_seed20260730",
+      "seed": 20260730,
+      "stage_count": 4
+    },
+    {
+      "block_size": 32,
+      "codebook_size": 16,
+      "iterations": 6,
+      "model_id": "activation_rpq_b032_k0016_s04_i06_seed20260730",
+      "seed": 20260730,
+      "stage_count": 4
+    },
+    {
+      "block_size": 64,
+      "codebook_size": 16,
+      "iterations": 6,
+      "model_id": "activation_rpq_b064_k0016_s04_i06_seed20260730",
+      "seed": 20260730,
+      "stage_count": 4
+    },
+    {
+      "block_size": 16,
+      "codebook_size": 64,
+      "iterations": 6,
+      "model_id": "activation_rpq_b016_k0064_s04_i06_seed20260730",
+      "seed": 20260730,
+      "stage_count": 4
+    },
+    {
+      "block_size": 16,
+      "codebook_size": 256,
+      "iterations": 4,
+      "model_id": "activation_rpq_b016_k0256_s02_i04_seed20260730",
+      "seed": 20260730,
+      "stage_count": 2
+    }
+  ],
+  "label_fields_used": [],
+  "loader": "folded_head.load_allowed_train_validation",
+  "run_id": "activation_codebooks",
+  "schema": "rankbounds-signed-dual-activation-codebook-study-v1-resolved-config",
+  "seed": 20260730,
+  "test_opened": false,
+  "trace_source_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1",
+  "train_sequence_allowlist": [
+    "code_train_01",
+    "dialogue_train_01",
+    "instruction_train_01",
+    "long_context_train_01",
+    "math_train_01",
+    "prose_train_01",
+    "structured_train_01",
+    "technical_train_01"
+  ],
+  "validation_sequence_allowlist": [
+    "instruction_val_01",
+    "math_val_01",
+    "prose_val_01",
+    "structured_val_01"
+  ]
+}

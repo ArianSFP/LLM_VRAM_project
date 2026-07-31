@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-07-31T00:58:32.550391+00:00",
+  "implementation_sha256": "8379ddf7f608b809a2968490cd696e59d93801037e6af1ce3cbfc81de06dce8a",
+  "input_summary_sha256": {
+    "dual_pilot_k128_validation1": "377951e3a606916abfcac107603fba89f5a74ab4f5f29139e94bf4c0078189b5",
+    "dual_pilot_k8": "63440631f4c9ee9b254f7b703eb89f462846302f8f18d84a4def4524deeaa857",
+    "scalar_lookup": "c145788c3c3058e09ed82248d2aac5bb4ce08b5cf20135ae6e58918b0b3ef66b",
+    "signed_block_refinement": "ebc1032464018622912e8cdaea0c647bff3a0b72314b52babb269c9646849dcc"
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "numpy": "2.5.1",
+  "physical_device_counter": "not_available",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.13",
+  "route_signature_table_sha256": "78f54ee1a7dc1534bd48e7fc53d5dac28c34d3cd1407607701dd8fb528bc095c",
+  "run_id": "nvme_io",
+  "scalar_result_table_sha256": "884e964b9c318a82ac7ab2be1e5c0b9ad2c3712b5e118f5852a6148fc9025f77",
+  "schema": "rankbounds-nvme-io-study-v1",
+  "test_opened": false
+}

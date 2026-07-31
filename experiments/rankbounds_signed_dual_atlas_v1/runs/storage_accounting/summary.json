@@ -1,0 +1,34 @@
+{
+  "certificate_scope": "none_static_projection_only",
+  "containment_failure_count": 0,
+  "dual_projection_rows": 36,
+  "false_certificate_count": 0,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_method_test_opened": false,
+  "observed_io_status": "not_measured_projection_only",
+  "outputs": {
+    "REPORT.md": "7dc24fd49ddf7e6173cf0f0800388c62e9ee2c72245b99c36edfe0e3f5aff595",
+    "STATUS.md": "080528f6c8529a8c97871a743495e46b69d38b62018c38e097f6b3557d560f65",
+    "plots/storage_size_vs_runtime_pages.svg": "9f83a7a5a5cac9d63a8edd20da9b9d70e4c541e51e54c0d6653815fb7764f018",
+    "provenance.json": "be16b8defd4e14805ba379eb718db0b63b7499858f5a0b75ee6ff02ebbb036ea",
+    "resolved_config.json": "d28ecea11cf95665e39d14b070aa1213d9f6c3e8619521c95212d97ed7eb2b21",
+    "tables/database_build_cost.csv": "2b96d9cb9d8e33b3d608578471adbaa33f2d882b935bf6d89a48fc9182f82df9",
+    "tables/dual_storage_projection.csv": "2e8278b5bf86cfe0159a6d2fbd5be5b42e4355c32f9db62ab04997274b32c1c8",
+    "tables/storage_accounting.csv": "fdcd7d1c337522381a5cdb42d917d9ae13d48224649587dcbe56cba2f1bd78b3"
+  },
+  "placeholder_rows": 2,
+  "run_id": "storage_accounting",
+  "scenario_rows": 44,
+  "schema": "rankbounds-signed-dual-storage-accounting-v1",
+  "selected_results": {
+    "complete_T_4bit_projected_pages_per_token": 74,
+    "complete_T_4bit_total_bytes": 260383387648,
+    "complete_T_4bit_total_tib": "0.23681731149554",
+    "complete_T_exact_endpoint_total_bytes": 781148172288,
+    "complete_T_exact_endpoint_total_tib": "0.71045012399554",
+    "direct_D_K128_exact_endpoint_total_bytes": 99986965790720,
+    "direct_D_K128_exact_endpoint_total_tib": "90.937615633011"
+  },
+  "status": "pass",
+  "trace_manifest_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+}

@@ -2,12 +2,12 @@
     "schema_version":  1,
     "label":  "repository_outside_work_dir_after",
     "root":  "C:\\Users\\arian\\LLM_VRAM_project",
-    "generated_utc":  "2026-07-30T22:26:38.9018769Z",
+    "generated_utc":  "2026-07-31T01:36:00.0106897Z",
     "hash_algorithm":  "sha256",
     "tree_hash_contract":  "sha256(concat(path_utf8 || NUL || decimal_size || NUL || sha256_hex || LF), ordinal path order)",
-    "tree_sha256":  "94ae4dd8d792f899ec369e4e5732c4342307a90f0f1d3be70b83f786aaf52b69",
-    "file_count":  31494,
-    "total_bytes":  42310099222,
+    "tree_sha256":  "177d65e3b6707cb512aa61d6b483f14dd485d878f053ef88c9d26b2a9222e7c1",
+    "file_count":  31491,
+    "total_bytes":  42310049055,
     "exclusions":  [
                        "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_signed_dual_atlas_v1\\",
                        "C:\\Users\\arian\\LLM_VRAM_project\\.git\\"
@@ -119994,21 +119994,6 @@
                       "path":  "experiments/rankbounds_token_certification_v1/src/rankbounds_nvme/__main__.py",
                       "size_bytes":  49,
                       "sha256":  "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7"
-                  },
-                  {
-                      "path":  "experiments/rankbounds_token_certification_v1/src/rankbounds_nvme/__pycache__/__init__.cpython-312.pyc",
-                      "size_bytes":  413,
-                      "sha256":  "053dcebd61ae247d508354751b5d69e5ecd228f362bc53d1ea20c05521c5131e"
-                  },
-                  {
-                      "path":  "experiments/rankbounds_token_certification_v1/src/rankbounds_nvme/__pycache__/codecs.cpython-312.pyc",
-                      "size_bytes":  11110,
-                      "sha256":  "c29aa94b6162a746e18f638acc62160d2562fd2dd1b0002c808aaf231fe61a59"
-                  },
-                  {
-                      "path":  "experiments/rankbounds_token_certification_v1/src/rankbounds_nvme/__pycache__/gguf.cpython-312.pyc",
-                      "size_bytes":  38644,
-                      "sha256":  "b2e2ff798bd33a5747722681072ce96df42a98079998e1df04908b8b62836690"
                   },
                   {
                       "path":  "experiments/rankbounds_token_certification_v1/src/rankbounds_nvme/accounting.py",

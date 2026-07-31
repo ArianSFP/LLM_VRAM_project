@@ -1,0 +1,113 @@
+{
+  "certificate_scope": "none_io_measurement_only",
+  "checksum_failures": 0,
+  "containment_failures": 0,
+  "dual_observations": 128,
+  "false_certificates": 0,
+  "first_read_cache_status": "best_effort_first_read_in_this_process; OS cache was not and cannot safely be forcibly flushed; construction or other processes may have left pages resident",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "observations": 384,
+  "outputs": {
+    "REPORT.md": "96dba4906a73a36d2660e9de30883ddbdf241e0258cde6e4ccc08ee39e04a1fd",
+    "STATUS.md": "41ce3c1d8652bda55a8de0d18d6e58445d2c1c1f2bcf7278e92adfc7f7ef5a90",
+    "checkpoints/resume_validation.json": "acb5b8bf527d33a9043ffe7f68a05b8868ef9a83ca5f29e838c1e77a7cab7a8c",
+    "failures/README.md": "cfffec1880d011eeebb6119f32ba9de9071fb508adb92b436fedb6a45981c207",
+    "logs/README.md": "bb2caed76717e9f16fe0098ab699fef2a80e3b90ff753f13b232a9dbb5850293",
+    "plots/README.md": "d940cd8585654f7e03b5fabe69bf11d0259c5f231f93607e604a91ca3dfe1d6b",
+    "provenance.json": "1cda3c48b9828049c403c364652e8fbd590375288284d3f7d800f2a95b3b4bb1",
+    "resolved_config.json": "7a3b06e26c9836b7c2bfb4dbed166068fd63f31a51bd6a5766e0dedf70fc1971",
+    "tables/database_build_cost.csv": "66b41f330253c186fa65e60546ad2fd0d2414dbb9f8f50e18f9d18f34b915e95",
+    "tables/nvme_io.csv": "de50d3fccbd8ae53da9f84bd1bd1d40aee8cab7622cae0241de87e69e82e22d3",
+    "tables/resource_usage.csv": "d4dd2f76962e4ed8d8e759b658da6204f9f9a8b812824fca6eb9daf239e79ebe"
+  },
+  "physical_device_bytes": null,
+  "physical_device_bytes_status": "unavailable_no_physical_device_counter; application_read_bytes_are_not_physical_NVMe_bytes",
+  "process_cpu_seconds": 0.453125,
+  "readiness": {
+    "competing_process_check_status": "unavailable_psutil_not_installed",
+    "competing_processes": [],
+    "dual_k128_validation1_snapshot": {
+      "bytes": 25264128,
+      "files": 2056
+    },
+    "dual_k8_snapshot": {
+      "bytes": 143130624,
+      "files": 11648
+    },
+    "runs_checked": [
+      "dual_pilot_k8",
+      "scalar_lookup",
+      "dual_pilot_k128_validation1",
+      "signed_block_refinement"
+    ],
+    "scalar_snapshot": {
+      "bytes": 104857600,
+      "files": 1024
+    },
+    "status": "pass_terminal_summaries_no_partials_stable_snapshot"
+  },
+  "representations": {
+    "direct_D_binary64_interval_full_record::not_applicable": {
+      "application_first_read_bytes": 1572864,
+      "logical_4k_pages": 384,
+      "logical_64k_extents": 128,
+      "logical_payload_bytes": 1048576,
+      "median_application_bytes_per_token": 196608.0,
+      "median_first_read_us": 84.95,
+      "median_immediate_warm_read_us": 83.0,
+      "median_logical_4k_pages_per_token": 48.0,
+      "p95_application_bytes_per_token": 196608.0,
+      "p95_first_read_us": 129.70499999999998,
+      "p95_immediate_warm_read_us": 93.2,
+      "p95_logical_4k_pages_per_token": 48.0,
+      "records": 128
+    },
+    "scalar_lookup_all_stages_full_record::activation_rpq_b008_k0016_s04_i06_seed20260730": {
+      "application_first_read_bytes": 8912896,
+      "logical_4k_pages": 2176,
+      "logical_64k_extents": 256,
+      "logical_payload_bytes": 8388608,
+      "median_application_bytes_per_token": 1114112.0,
+      "median_first_read_us": 14808.55,
+      "median_immediate_warm_read_us": 115.95,
+      "median_logical_4k_pages_per_token": 272.0,
+      "p95_application_bytes_per_token": 1114112.0,
+      "p95_first_read_us": 16896.23,
+      "p95_immediate_warm_read_us": 144.32,
+      "p95_logical_4k_pages_per_token": 272.0,
+      "records": 128
+    },
+    "scalar_lookup_all_stages_full_record::activation_rpq_b016_k0064_s04_i06_seed20260730": {
+      "application_first_read_bytes": 17301504,
+      "logical_4k_pages": 4224,
+      "logical_64k_extents": 384,
+      "logical_payload_bytes": 16777216,
+      "median_application_bytes_per_token": 2162688.0,
+      "median_first_read_us": 16003.55,
+      "median_immediate_warm_read_us": 120.3,
+      "median_logical_4k_pages_per_token": 528.0,
+      "p95_application_bytes_per_token": 2162688.0,
+      "p95_first_read_us": 20141.714999999997,
+      "p95_immediate_warm_read_us": 149.195,
+      "p95_logical_4k_pages_per_token": 528.0,
+      "records": 128
+    }
+  },
+  "resume_validation": {
+    "created": false,
+    "mtime_ns_unchanged": true,
+    "record_checksum_sha256": "f6aa6471331f8ebc727237724b71d7ad8d44d4c0b9d886d39484a2a6faf2f7b6",
+    "record_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_signed_dual_atlas_v1\\databases\\dual_pilot_k8\\expert_142\\D\\candidate_000955_competitor_063142.dual",
+    "sha256_unchanged": true,
+    "size_unchanged": true,
+    "status": "pass_existing_identical_checkpoint_reused"
+  },
+  "run_id": "nvme_io",
+  "scalar_observations": 256,
+  "schema": "rankbounds-nvme-io-study-v1",
+  "split": "validation_only",
+  "status": "pass",
+  "test_opened": false,
+  "validation_tokens_sampled": 8,
+  "wall_seconds": 4.387034799990943
+}

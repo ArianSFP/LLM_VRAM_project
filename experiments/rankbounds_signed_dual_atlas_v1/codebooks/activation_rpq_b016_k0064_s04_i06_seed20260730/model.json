@@ -1,0 +1,72 @@
+{
+  "authoritative_model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "block_count": 32,
+  "block_size": 16,
+  "build_seconds": 6.302467300003627,
+  "codebook_sha256": "b8b1d9feecd781905fb3a6b64aad150fdca0d2246c3e51d52f4f51f4a444458e",
+  "codebook_size": 64,
+  "dimension": 512,
+  "iterations": 6,
+  "model_id": "activation_rpq_b016_k0064_s04_i06_seed20260730",
+  "representation": "residual_product_vq_binary64_v1",
+  "resumability": "verify metadata, every shard checksum, and codebook SHA",
+  "schema": "residual-product-vq-model-v1",
+  "seed": 20260730,
+  "serialization_seconds": 0.0800776000105543,
+  "stage_count": 4,
+  "stages": [
+    {
+      "bytes": 262144,
+      "dtype": "little_endian_float64",
+      "file": "stage_00.f64",
+      "sha256": "451bfc8896f39a8dd246c46aacee94c075ef86771d4fdc5196f7e2af33af377b",
+      "shape": [
+        32,
+        64,
+        16
+      ],
+      "stage_index": 0
+    },
+    {
+      "bytes": 262144,
+      "dtype": "little_endian_float64",
+      "file": "stage_01.f64",
+      "sha256": "6803d44ea62d0dd519ce76d71deac85f1e0b68d9e34fc5724589d754e94e482e",
+      "shape": [
+        32,
+        64,
+        16
+      ],
+      "stage_index": 1
+    },
+    {
+      "bytes": 262144,
+      "dtype": "little_endian_float64",
+      "file": "stage_02.f64",
+      "sha256": "d6b95303b52bbf8b6f1c899edad356cd3db44d5b46875172556e916bdf8d9e81",
+      "shape": [
+        32,
+        64,
+        16
+      ],
+      "stage_index": 2
+    },
+    {
+      "bytes": 262144,
+      "dtype": "little_endian_float64",
+      "file": "stage_03.f64",
+      "sha256": "ebcf34374177d9f09afb3952661a5180855a5b1be38b51b0ac29902961ce2e0b",
+      "shape": [
+        32,
+        64,
+        16
+      ],
+      "stage_index": 3
+    }
+  ],
+  "test_vectors_used": 0,
+  "training_pool_sha256": "6fa516b0ad995cdae12448a554a9e4cc53f94e183150a88482c9f76e85e245dc",
+  "training_split": "train_only",
+  "training_vectors": 512,
+  "validation_vectors_used_for_training": 0
+}

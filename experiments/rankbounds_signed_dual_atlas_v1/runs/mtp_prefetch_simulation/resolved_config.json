@@ -1,0 +1,5 @@
+{
+  "current_action": "mark_unavailable_without_trace_access",
+  "mode": "preliminary_if_genuine_mtp_trace_becomes_available",
+  "schema": "rankbounds-mtp-prefetch-config-v1"
+}

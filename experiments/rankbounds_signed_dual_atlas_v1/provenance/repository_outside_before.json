@@ -2,7 +2,7 @@
     "schema_version":  1,
     "label":  "repository_outside_work_dir_before",
     "root":  "C:\\Users\\arian\\LLM_VRAM_project",
-    "generated_utc":  "2026-07-30T22:18:32.3228254Z",
+    "generated_utc":  "2026-07-30T23:02:54.0109088Z",
     "hash_algorithm":  "sha256",
     "tree_hash_contract":  "sha256(concat(path_utf8 || NUL || decimal_size || NUL || sha256_hex || LF), ordinal path order)",
     "tree_sha256":  "177d65e3b6707cb512aa61d6b483f14dd485d878f053ef88c9d26b2a9222e7c1",
