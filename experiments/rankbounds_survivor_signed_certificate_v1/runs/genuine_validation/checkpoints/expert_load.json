@@ -1,0 +1,8 @@
+{
+  "active_experts": 131,
+  "status": "complete",
+  "test_opened": false,
+  "train_positions": 64,
+  "uniform_probe_columns": 32,
+  "validation_positions": 32
+}

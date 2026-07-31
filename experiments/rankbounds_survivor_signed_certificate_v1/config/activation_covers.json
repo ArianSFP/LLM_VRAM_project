@@ -1,0 +1,11 @@
+{
+  "variants": [
+    "global_dominating",
+    "blockwise_dominating",
+    "hierarchical_positive_residual",
+    "expert_specific",
+    "candidate_expert_specific"
+  ],
+  "membership": "coordinatewise_domination_required",
+  "failed_membership": "fail_closed"
+}

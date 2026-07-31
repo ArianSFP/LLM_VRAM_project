@@ -1,0 +1,17 @@
+{
+  "executing_driver_sha256": "9458f15a60923a5ddb9d5e5c9e355c4be75f0b80e009f0ca42861f5a89ed4bf7",
+  "methods": [
+    "output_head_basis",
+    "folded_uniform_true_T_columns"
+  ],
+  "ranks": [
+    0,
+    4,
+    8,
+    16,
+    32
+  ],
+  "source_commit": "ab7572fab6a0e2864c6234dc9199d0aa60c163e8",
+  "status": "complete",
+  "test_opened": false
+}

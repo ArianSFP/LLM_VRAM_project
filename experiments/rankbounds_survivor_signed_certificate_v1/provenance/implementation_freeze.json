@@ -1,0 +1,32 @@
+{
+  "schema": "rankbounds-survivor-implementation-freeze-v1",
+  "frozen_utc": "2026-07-31T19:31:00Z",
+  "purpose": "final validation implementation and report freeze; not a test operating-point authorization",
+  "source_branch": "agent/rankbounds-folded-mips-certificate-v1",
+  "source_commit": "ab7572fab6a0e2864c6234dc9199d0aa60c163e8",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "folded_G_sha256": "b51a0e348b5a87bd1bbc9896f9583c92797193cdf92f7376043ee3299e0efc6e",
+  "genuine_validation": {
+    "driver_sha256": "9458f15a60923a5ddb9d5e5c9e355c4be75f0b80e009f0ca42861f5a89ed4bf7",
+    "driver_test_sha256": "110c01ae5302e42cf34c00e617fbbb8400a39641b0ba75001b201ec17a8d4e9d",
+    "summary_sha256": "225d6c5aa7dc7ba307458e8b1b354147fffe2cc506682c2c46898f1527ce24ae",
+    "test_opened": false
+  },
+  "final_code_tree": {
+    "algorithm": "sha256",
+    "roots": ["src", "scripts", "tests"],
+    "suffixes": [".py", ".ps1"],
+    "file_count": 57,
+    "sha256": "edf9daa96102eb443950614609b7a62b2c293204372b540b1e8b1cbd5300f7c2"
+  },
+  "verification": {
+    "full_controlled_tests_passed": 169,
+    "full_controlled_tests_failed": 0,
+    "python_bytecode_writes_disabled": true,
+    "continuation_gate_passed": false,
+    "final_validation_gate_passed": false,
+    "protocol_freeze_blockers": 5,
+    "test_authorized": false,
+    "test_opened": false
+  }
+}

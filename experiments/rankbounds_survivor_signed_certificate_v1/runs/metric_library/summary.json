@@ -1,0 +1,10 @@
+{
+  "continuation_gate": false,
+  "executing_driver_sha256": "9458f15a60923a5ddb9d5e5c9e355c4be75f0b80e009f0ca42861f5a89ed4bf7",
+  "expert_weight_precision_fallback_count": 0,
+  "final_gate": false,
+  "operator_continuation_gate": false,
+  "status": "not_run_gate",
+  "survivor_direct_d_payload_below_complete_repair": false,
+  "test_opened": false
+}

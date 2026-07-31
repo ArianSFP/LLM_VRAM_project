@@ -1,0 +1,14 @@
+{
+  "families": [
+    "expert_operator_pair_l2",
+    "direct_pair_l2",
+    "blockwise_l2",
+    "width_one",
+    "holder",
+    "young_metric_library"
+  ],
+  "block_widths": [128, 64, 32, 16, 8, 4, 2, 1],
+  "holder_p": ["1", "4/3", "2", "4", "infinity"],
+  "metric_library_sizes": [1, 2, 4, 8, 16, 32, 64],
+  "outward_arithmetic": "binary64_nextafter_and_gamma_bounds"
+}

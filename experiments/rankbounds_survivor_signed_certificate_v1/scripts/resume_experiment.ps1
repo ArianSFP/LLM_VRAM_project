@@ -1,0 +1,16 @@
+[CmdletBinding()]
+param([switch]$NoWrite)
+
+$ErrorActionPreference = "Stop"
+$WorkDir = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
+$RepoRoot = (Resolve-Path (Join-Path $WorkDir "..\..")).Path
+$PinnedPython = Join-Path $RepoRoot "rankbounds_codex_pack_real_qwen_v2\.venv\Scripts\python.exe"
+$Python = if (Test-Path -LiteralPath $PinnedPython -PathType Leaf) { $PinnedPython } else { "python" }
+$Program = Join-Path $WorkDir "src\operational_control.py"
+$Arguments = @("-B", $Program, "resume", "--work-dir", $WorkDir)
+if (-not $NoWrite) {
+    $Arguments += @("--output", (Join-Path $WorkDir "artifacts\resume_state.json"))
+}
+$env:PYTHONDONTWRITEBYTECODE = "1"
+& $Python @Arguments
+if ($LASTEXITCODE -ne 0) { throw "Resume audit failed closed: $LASTEXITCODE" }

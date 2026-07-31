@@ -1,0 +1,16 @@
+{
+  "candidate_set_size": 1,
+  "methods": [
+    "output_head_basis",
+    "folded_uniform_true_T_columns"
+  ],
+  "operator_block_width": 128,
+  "ranks": [
+    0,
+    4,
+    8,
+    16,
+    32
+  ],
+  "test_opened": false
+}

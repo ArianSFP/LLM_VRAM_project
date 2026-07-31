@@ -1,0 +1,703 @@
+{
+  "activation_cover_verdict": {
+    "reason": "64 train positions are insufficient for authenticated candidate/expert cover expansion",
+    "status": "not_run"
+  },
+  "best_factorisation": "folded_uniform_true_T_columns",
+  "best_rank": 0,
+  "continuation_gate": {
+    "checks": [
+      {
+        "field": "containment_failures",
+        "observed": 0.0,
+        "operator": "eq",
+        "passed": true,
+        "reason": "evaluated",
+        "threshold": 0
+      },
+      {
+        "field": "false_certificates",
+        "observed": 0.0,
+        "operator": "eq",
+        "passed": true,
+        "reason": "evaluated",
+        "threshold": 0
+      },
+      {
+        "field": "median_coarse_survivors",
+        "observed": 248319.0,
+        "operator": "le",
+        "passed": false,
+        "reason": "evaluated",
+        "threshold": 8
+      },
+      {
+        "field": "p95_coarse_survivors",
+        "observed": 248319.0,
+        "operator": "le",
+        "passed": false,
+        "reason": "evaluated",
+        "threshold": 128
+      },
+      {
+        "field": "maximum_coarse_survivors",
+        "observed": 248319.0,
+        "operator": "le",
+        "passed": false,
+        "reason": "evaluated",
+        "threshold": 2048
+      },
+      {
+        "field": "survivor_direct_d_payload_below_complete_repair",
+        "observed": false,
+        "operator": "eq",
+        "passed": false,
+        "reason": "evaluated",
+        "threshold": true
+      }
+    ],
+    "failed_fields": [
+      "median_coarse_survivors",
+      "p95_coarse_survivors",
+      "maximum_coarse_survivors",
+      "survivor_direct_d_payload_below_complete_repair"
+    ],
+    "gate": "continuation",
+    "passed": false,
+    "schema": "rankbounds-survivor-signed-continuation-gate-v1",
+    "status": "fail"
+  },
+  "deployment_contract_gate": {
+    "blocked_grade_b2_rows": 0,
+    "eligible_grade_b2_rows": 321,
+    "passed": true,
+    "requirements": {
+      "authenticated_records": true,
+      "interval_complete_arithmetic": true,
+      "oracle_inputs_forbidden": true
+    },
+    "status": "pass"
+  },
+  "direct_d4_clear": "not_run",
+  "direct_d6_clear": "not_run",
+  "direct_d_first_stage_counts": {},
+  "direct_ds_clear": "not_run",
+  "evidence_correction": {
+    "affected_primary_table_rows": 2311,
+    "reclassified_headlines": {
+      "aggregate_correction_direct_pair_l2": {
+        "conditional": 0.0967741935483871,
+        "maximum_survivors": 1293,
+        "median_survivors": 4.0,
+        "p95_survivors": 85.6,
+        "unconditional": 0.09375
+      },
+      "aggregate_correction_width_one": {
+        "conditional": 0.3870967741935484,
+        "maximum_survivors": 95,
+        "median_survivors": 1.0,
+        "p95_survivors": 13.25,
+        "unconditional": 0.375
+      },
+      "exact_activation_contracted_factor_scan": {
+        "conditional": 1.0,
+        "maximum_survivors": 1,
+        "median_survivors": 0.0,
+        "p95_survivors": 0.0,
+        "unconditional": 0.96875
+      }
+    },
+    "verdict": "ORACLE_RECLASSIFICATION_REQUIRED"
+  },
+  "exact_d_fallback_count": "not_run — direct-D cascade unavailable",
+  "final_validation_gate": {
+    "checks": [
+      {
+        "field": "containment_failures",
+        "observed": 0.0,
+        "operator": "eq",
+        "passed": true,
+        "reason": "evaluated",
+        "threshold": 0
+      },
+      {
+        "field": "false_certificates",
+        "observed": 0.0,
+        "operator": "eq",
+        "passed": true,
+        "reason": "evaluated",
+        "threshold": 0
+      },
+      {
+        "field": "conditional_post_direct_d_certificate_rate",
+        "observed": null,
+        "operator": "ge",
+        "passed": false,
+        "reason": "missing",
+        "threshold": 0.8
+      },
+      {
+        "field": "median_runtime_proof_bytes",
+        "observed": null,
+        "operator": "le",
+        "passed": false,
+        "reason": "missing",
+        "threshold": 16777216
+      },
+      {
+        "field": "p95_runtime_proof_bytes",
+        "observed": null,
+        "operator": "le",
+        "passed": false,
+        "reason": "missing",
+        "threshold": 67108864
+      },
+      {
+        "field": "exact_d_fallback_rate",
+        "observed": null,
+        "operator": "le",
+        "passed": false,
+        "reason": "missing",
+        "threshold": 0.2
+      },
+      {
+        "field": "unresolved_after_exact_d_correct_candidate_rate",
+        "observed": null,
+        "operator": "le",
+        "passed": false,
+        "reason": "missing",
+        "threshold": 0.05
+      },
+      {
+        "field": "expert_weight_precision_fallback_count",
+        "observed": 0.0,
+        "operator": "eq",
+        "passed": true,
+        "reason": "evaluated",
+        "threshold": 0
+      }
+    ],
+    "failed_fields": [
+      "conditional_post_direct_d_certificate_rate",
+      "median_runtime_proof_bytes",
+      "p95_runtime_proof_bytes",
+      "exact_d_fallback_rate",
+      "unresolved_after_exact_d_correct_candidate_rate"
+    ],
+    "gate": "final-validation",
+    "passed": false,
+    "schema": "rankbounds-survivor-signed-final-validation-gate-v1",
+    "status": "fail"
+  },
+  "future_grade_c_justified": false,
+  "generated_utc": "2026-07-31T19:33:21.303150+00:00",
+  "holder_result": {
+    "reason": "coarse continuation gate failed survivor geometry or modeled D6 payload economics",
+    "status": "not_run"
+  },
+  "intersection_verdict": {
+    "reason": "coarse continuation gate failed survivor geometry or modeled D6 payload economics",
+    "status": "not_run"
+  },
+  "metric_verdict": {
+    "conclusion": "no learned diagonal metric dictionary was evaluated; fixed alpha=1 Young bounds are not a learned metric result",
+    "fixed_young_alpha_1_rows": 0,
+    "reason": "only fixed alpha=1 Young pilot evaluated",
+    "status": "not_run"
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "multi_candidate_verdict": {
+    "conclusion": "C>1 target containment is Grade-A post-hoc diagnostic only; full candidate proofs were not run",
+    "rows": [
+      {
+        "candidate_set_size": 1,
+        "certification_status": "evaluated_top1",
+        "target_containment": 31
+      },
+      {
+        "candidate_set_size": 2,
+        "certification_status": "not_run_full_candidate_proofs",
+        "target_containment": 32
+      },
+      {
+        "candidate_set_size": 4,
+        "certification_status": "not_run_full_candidate_proofs",
+        "target_containment": 32
+      },
+      {
+        "candidate_set_size": 8,
+        "certification_status": "not_run_full_candidate_proofs",
+        "target_containment": 32
+      }
+    ],
+    "status": "top1_only"
+  },
+  "next_mathematical_step": "Construct a genuine candidate-major direct-pair residual pilot, or a verified one-sided low-rank upper factorisation of its absolute tail. The hidden-side node/operator norm erased all row specificity and left the complete vocabulary unresolved at every tested rank.",
+  "plot_count": 23,
+  "plot_inventory": {
+    "activation_cover_depth_vs_bound.svg": {
+      "reason": "required source tables not run: activation_cover_results.csv",
+      "sha256": "4b03caaa85ca6d2e20cac4a1cbadf253c18e491ce8243c70884ff31448f7c552",
+      "status": "not_run"
+    },
+    "block_width_vs_survivors.svg": {
+      "reason": "required source tables not run: blockwise_pair_bounds.csv",
+      "sha256": "83b1314da59bf1051a7af9709cf35c71c938d739c4b04f90bf40d7f1093027dc",
+      "status": "not_run"
+    },
+    "certificate_rate_vs_factor_rank.svg": {
+      "reason": "source rows available; exact values are in the linked tables",
+      "sha256": "e0bf670baef9190f2c2090954511a4031d0379b8af03235d1bc212a6310dd1ae",
+      "status": "available"
+    },
+    "certification_vs_logical_bytes.svg": {
+      "reason": "source rows available; exact values are in the linked tables",
+      "sha256": "202e627bebfb3d4ee9226fae0635deb2217fe2654ea5fa464ccee5f58fce3894",
+      "status": "available"
+    },
+    "direct_pair_vs_rowwise_radius.svg": {
+      "reason": "required source tables not run: expert_side_residual_bounds.csv",
+      "sha256": "a61bde30ec821b75cd120d8164225fbcf4673d4c1788053bf298d1a7608da944",
+      "status": "not_run"
+    },
+    "exact_d_fallback_rate.svg": {
+      "reason": "required source tables not run: exact_d_fallback.csv",
+      "sha256": "dde068971681094ef713ad93ce472290936f5352b31321e5218a4507ad54bf6b",
+      "status": "not_run"
+    },
+    "first_direct_d_precision_required.svg": {
+      "reason": "required source tables not run: direct_d_precision_progression.csv",
+      "sha256": "5d26a4ccf69ace67f0ca2ea04773052cedfdf5404b475a9dfee40e4ccc1558cd",
+      "status": "not_run"
+    },
+    "holder_winner_distribution.svg": {
+      "reason": "required source tables not run: holder_bounds.csv",
+      "sha256": "d267d4d2b97e859e299b2c69c79df29fe75cfd630a10ee357de0c307bd2cb1fe",
+      "status": "not_run"
+    },
+    "metric_library_improvement.svg": {
+      "reason": "required source tables not run: metric_bound_results.csv",
+      "sha256": "21b0e6ce7d179599e950a4d918840db9143b2f55c68437452b7e34e0cc190f7c",
+      "status": "not_run"
+    },
+    "multi_candidate_certification.svg": {
+      "reason": "source rows available; exact values are in the linked tables",
+      "sha256": "6a535475c5b5bb9fdb9a5e590d6cc29f8e0bced23ad7c1aae6385521d9c94341",
+      "status": "available"
+    },
+    "oracle_vs_deployable_survivor_distribution.svg": {
+      "reason": "source rows available; exact values are in the linked tables",
+      "sha256": "b8a5dfe1936091849e5475500e9ca0aec4d6bd8cda3e2d6a94cf4adab41adaff",
+      "status": "available"
+    },
+    "signed_columns_vs_proof_bytes.svg": {
+      "reason": "source rows available; exact values are in the linked tables",
+      "sha256": "fcbcb5d80d048ff6926799e772542eea262cc2c7d1781917b1b5d8f7e7418371",
+      "status": "available"
+    },
+    "signed_columns_vs_survivors.svg": {
+      "reason": "required source tables not run: column_refinement_progression.csv",
+      "sha256": "b42c1a117b113ea9fcfd7b1d0af2d34191b3a4fe1fba4dbb5b8d74147cbd7142",
+      "status": "not_run"
+    },
+    "signed_low_rank_plus_nmf_comparison.svg": {
+      "reason": "required source tables not run: signed_low_rank_nmf_results.csv",
+      "sha256": "701b57936a032dbd35178284fcf22dec4af543574e91201e0c0e4b1290503eca",
+      "status": "not_run"
+    },
+    "sound_intersection_improvement.svg": {
+      "reason": "required source tables not run: bound_intersections.csv",
+      "sha256": "3b75949129247d543f8d082230e05d00d1cd4d96d4f19821abeaddaf20978b93",
+      "status": "not_run"
+    },
+    "sparse_corrections_before_clearance.svg": {
+      "reason": "required source tables not run: sparse_d_corrections.csv",
+      "sha256": "d89a227348a8db828b94da4971f0f467b60487f21cf20165a1518d7fd3e14846",
+      "status": "not_run"
+    },
+    "survivor_cascade_waterfall.svg": {
+      "reason": "required source tables not run: proof_cascade.csv",
+      "sha256": "2afb88d257f0120063b622ffda2d0ea84e955d8d723b085098e8a2eba54b835d",
+      "status": "not_run"
+    },
+    "survivors_vs_factor_rank.svg": {
+      "reason": "source rows available; exact values are in the linked tables",
+      "sha256": "f4bb065f636e981e7a58c4a3b49aa43ecc2f296f935c00d27b26e722ac1ea07d",
+      "status": "available"
+    },
+    "survivors_vs_logical_bytes.svg": {
+      "reason": "source rows available; exact values are in the linked tables",
+      "sha256": "5ff71f6c3b17d9234099e3ab708c95d75a798ad154598d9a1008620561f70ab8",
+      "status": "available"
+    },
+    "traffic_pareto_frontier.svg": {
+      "reason": "source rows available; exact values are in the linked tables",
+      "sha256": "0af977a80995c4d0642a518ab96864526b74f716a3c3a55c45f8d83426cd1bde",
+      "status": "available"
+    },
+    "upper_nmf_rank_vs_overestimation.svg": {
+      "reason": "required source tables not run: upper_nmf_results.csv",
+      "sha256": "0e0bf7a2e1d106099d498de2dc9d3edf3f06b58fe3ad0d0a44c6f4d91f630c0c",
+      "status": "not_run"
+    },
+    "upper_nmf_rank_vs_survivors.svg": {
+      "reason": "required source tables not run: upper_nmf_results.csv",
+      "sha256": "064a6bdc55cb36a06e1c28181c03b547c101d717bf9cddbec5401cf57b02e6ab",
+      "status": "not_run"
+    },
+    "validation_vs_frozen_test.svg": {
+      "reason": "source rows available; exact values are in the linked tables",
+      "sha256": "8807828e2e15afa3ca474a408733c993b1dc43a5e15eb192ee66791305c3702c",
+      "status": "available"
+    }
+  },
+  "primary_verdict": "SCIENTIFICALLY BLOCKED",
+  "producer_gate_declarations": {
+    "continuation_gate": false,
+    "final_validation_gate": false,
+    "note": "producer gates are recorded for audit; reporter gates are recomputed from the work-package contract and fail closed on missing fields",
+    "operator_continuation_gate": false
+  },
+  "protocol_limitations": {
+    "blocking_count": 5,
+    "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_survivor_signed_certificate_v1\\artifacts\\protocol_limitations_audit.csv",
+    "rows": [
+      {
+        "claim_prohibited": "Best requested factor/rank",
+        "current_boundary": "Only output-head randomized range and uniform true-T columns at ranks 0-32 are in the genuine driver",
+        "evidence_grade": "not_evaluated",
+        "limitation_id": "L1",
+        "requested_scope": "Full A-F factorisation comparison and conditional rank 64",
+        "status": "not_evaluated",
+        "test_gate_effect": "blocks_freeze"
+      },
+      {
+        "claim_prohibited": "Deployable direct-pair full-vocabulary survivor geometry",
+        "current_boundary": "Direct-pair metadata is survivor-only after the hidden-side operator gate",
+        "evidence_grade": "not_evaluated",
+        "limitation_id": "L2",
+        "requested_scope": "Direct-pair blockwise and width-one full-vocabulary screen before continuation",
+        "status": "not_evaluated",
+        "test_gate_effect": "blocks_freeze"
+      },
+      {
+        "claim_prohibited": "Metric/Holder comparative verdict",
+        "current_boundary": "Only widths 128/1; p=1/2/infinity; fixed Young alpha=1",
+        "evidence_grade": "not_evaluated",
+        "limitation_id": "L3",
+        "requested_scope": "Complete blockwise Holder and learned metric libraries",
+        "status": "not_evaluated",
+        "test_gate_effect": "blocks_freeze"
+      },
+      {
+        "claim_prohibited": "Certificate rate traffic or recovery for these methods",
+        "current_boundary": "Controlled code exists but genuine rows are explicit not-run records",
+        "evidence_grade": "not_evaluated",
+        "limitation_id": "L4",
+        "requested_scope": "Upper-NMF signed-NMF one-sided covers and top-2/top-4/top-8 certification",
+        "status": "not_evaluated",
+        "test_gate_effect": "blocks_freeze"
+      },
+      {
+        "claim_prohibited": "Independent numerical reproduction claim",
+        "current_boundary": "Hash-pinned prior aggregate artifacts are reread without rerunning the old numerical pipeline",
+        "evidence_grade": "authenticated_prior_evidence",
+        "limitation_id": "L5",
+        "requested_scope": "Independent baseline recomputation from genuine activations",
+        "status": "not_independently_rerun",
+        "test_gate_effect": "blocks_freeze"
+      }
+    ]
+  },
+  "schema": "rankbounds-survivor-signed-final-report-v1",
+  "signed_column_count": {
+    "reason": "coarse continuation gate failed survivor geometry or modeled D6 payload economics",
+    "status": "not_run"
+  },
+  "signed_column_verdict": {
+    "reason": "coarse continuation gate failed survivor geometry or modeled D6 payload economics",
+    "status": "not_run"
+  },
+  "signed_nmf_verdict": {
+    "reason": "upper-NMF remains diagnostic",
+    "status": "not_run"
+  },
+  "source_branch": "agent/rankbounds-folded-mips-certificate-v1",
+  "source_commit": "ab7572fab6a0e2864c6234dc9199d0aa60c163e8",
+  "static_database_projection": {
+    "GiB": 3675.390625,
+    "TiB": 3.5892486572265625,
+    "bytes": 3946420633600,
+    "pages_4k": 963481600,
+    "scope": "candidate_major_G_block_norms_float32_upward"
+  },
+  "status": "complete_report",
+  "table_count": 38,
+  "table_inventory": {
+    "activation_cover_results.csv": {
+      "rows": 1,
+      "sha256": "0a7bb22373c3eede13eac76bd559ae7c1ff33d760e36d3864c946c9609a255e7",
+      "source": "runs/genuine_validation/tables/activation_cover_results.csv",
+      "status": "not_run"
+    },
+    "baseline_reproduction.csv": {
+      "rows": 11,
+      "sha256": "0311752979a7bc56528b3043c51bc900d928cbba4b45214589dc72963fffeb54",
+      "source": "runs/baseline_reproduction/tables/baseline_reproduction.csv",
+      "status": "available"
+    },
+    "blockwise_pair_bounds.csv": {
+      "rows": 1,
+      "sha256": "10a5c41889956effe52798ff19a75681eba9f2cfe756e8a5f8488399290668ba",
+      "source": "runs/genuine_validation/tables/blockwise_pair_bounds.csv",
+      "status": "not_run"
+    },
+    "bound_intersections.csv": {
+      "rows": 1,
+      "sha256": "5b6b5c3e56d4718af85f479917a1deda73ca2ca7896444862d29ca965f7fea0d",
+      "source": "runs/genuine_validation/tables/bound_intersections.csv",
+      "status": "not_run"
+    },
+    "column_refinement_progression.csv": {
+      "rows": 1,
+      "sha256": "256abdbc9ff88e7a26917577ed807e4dacf7bdd05a84ae95ebccd4d4ee303eee",
+      "source": "runs/genuine_validation/tables/column_refinement_progression.csv",
+      "status": "not_run"
+    },
+    "column_to_row_transition.csv": {
+      "rows": 1,
+      "sha256": "256abdbc9ff88e7a26917577ed807e4dacf7bdd05a84ae95ebccd4d4ee303eee",
+      "source": "runs/genuine_validation/tables/column_to_row_transition.csv",
+      "status": "not_run"
+    },
+    "confidence_intervals.csv": {
+      "rows": 11,
+      "sha256": "034b8fbad85640e5d17bd86ced9a5d642ad7ca41a108e2bb1cc9c536837ac3ed",
+      "source": "selected full_vocabulary_scan + column_refinement_progression + direct_d_precision_progression",
+      "status": "available"
+    },
+    "database_build_cost.csv": {
+      "rows": 1,
+      "sha256": "5a614f60ccdf465ae4e59e1e5b148c38b1c47ce16b2727a3320c46aa1ca2d4b2",
+      "source": "runs/genuine_validation/tables/database_build_cost.csv",
+      "status": "available"
+    },
+    "deployment_input_audit.csv": {
+      "rows": 50,
+      "sha256": "d3d9aa912ce5dbad8e2ffd27da3eb723eabec3cb31f975f1b8474908317ac3dc",
+      "source": "runs/evidence_audit/tables/deployment_input_audit.csv",
+      "status": "available"
+    },
+    "direct_d_precision_progression.csv": {
+      "rows": 1,
+      "sha256": "7f221202d67ed8e95943748298a29442586d0ae82e3ad1fc73a807a25ab2ed45",
+      "source": "runs/genuine_validation/tables/direct_d_precision_progression.csv",
+      "status": "not_run"
+    },
+    "direct_d_survivor_results.csv": {
+      "rows": 1,
+      "sha256": "7f221202d67ed8e95943748298a29442586d0ae82e3ad1fc73a807a25ab2ed45",
+      "source": "runs/genuine_validation/tables/direct_d_survivor_results.csv",
+      "status": "not_run"
+    },
+    "exact_d_fallback.csv": {
+      "rows": 1,
+      "sha256": "7f221202d67ed8e95943748298a29442586d0ae82e3ad1fc73a807a25ab2ed45",
+      "source": "runs/genuine_validation/tables/exact_d_fallback.csv",
+      "status": "not_run"
+    },
+    "expert_side_residual_bounds.csv": {
+      "rows": 1,
+      "sha256": "d93a5d91020470a5719f32c7c02f61fae23ecc2b0aa85ecaba8ed4693845e786",
+      "source": "runs/genuine_validation/tables/expert_side_residual_bounds.csv",
+      "status": "not_run"
+    },
+    "factorisation_comparison.csv": {
+      "rows": 10,
+      "sha256": "f3e0e2c21a077d9558061177067b7f7adf30fd06bda1a537ddd3a0b4ffed0f49",
+      "source": "runs/genuine_validation/tables/factorisation_comparison.csv",
+      "status": "available"
+    },
+    "factorisation_inventory.csv": {
+      "rows": 6,
+      "sha256": "4d1d094d8b9620ecc5c7cba93026783694accb7bdbdb3a1a9d86ebe459e8004a",
+      "source": "runs/genuine_validation/tables/factorisation_inventory.csv",
+      "status": "available"
+    },
+    "failure_reproductions.csv": {
+      "rows": 1,
+      "sha256": "2e0a73a9a94fb8b3891d3963680d0a0985fdbb42d79827dadf365434802e308e",
+      "source": "runs/genuine_validation/tables/failure_reproductions.csv",
+      "status": "not_run"
+    },
+    "frozen_operating_point.csv": {
+      "rows": 1,
+      "sha256": "5148df5a1efeec76795e4c2df0c309648fc03ac5b7456714ce20c6ebfc1c8936",
+      "source": "runs/genuine_validation/tables/frozen_operating_point.csv",
+      "status": "not_run"
+    },
+    "full_vocabulary_scan.csv": {
+      "rows": 320,
+      "sha256": "4cd07b067b9e88de3b927fb1ece67731ab20b8bc2b26d15a74acc149e51981cf",
+      "source": "runs/genuine_validation/tables/full_vocabulary_scan.csv",
+      "status": "available"
+    },
+    "full_vocabulary_survivors.csv": {
+      "rows": 32,
+      "sha256": "53d42f1fa39fd1afa9395602a8ba9dc0de34d2e2fc78dececb08c88a70b46b8f",
+      "source": "runs/genuine_validation/tables/full_vocabulary_survivors.csv",
+      "status": "available"
+    },
+    "holder_bounds.csv": {
+      "rows": 1,
+      "sha256": "10a5c41889956effe52798ff19a75681eba9f2cfe756e8a5f8488399290668ba",
+      "source": "runs/genuine_validation/tables/holder_bounds.csv",
+      "status": "not_run"
+    },
+    "metric_bound_results.csv": {
+      "rows": 1,
+      "sha256": "10a5c41889956effe52798ff19a75681eba9f2cfe756e8a5f8488399290668ba",
+      "source": "runs/genuine_validation/tables/metric_bound_results.csv",
+      "status": "not_run"
+    },
+    "metric_dictionary.csv": {
+      "rows": 1,
+      "sha256": "fc0283b034c1cd15e82fd183670223a4ab8c00e7f6b0794b1e7e080efea10816",
+      "source": "runs/genuine_validation/tables/metric_dictionary.csv",
+      "status": "not_run"
+    },
+    "multi_candidate_results.csv": {
+      "rows": 4,
+      "sha256": "472cdf7a4ce8dae14ed026a91a17c2f80c669de744ea7884cec5a900a8806d6f",
+      "source": "runs/genuine_validation/tables/multi_candidate_results.csv",
+      "status": "available"
+    },
+    "one_sided_activation_covers.csv": {
+      "rows": 1,
+      "sha256": "0a7bb22373c3eede13eac76bd559ae7c1ff33d760e36d3864c946c9609a255e7",
+      "source": "runs/genuine_validation/tables/one_sided_activation_covers.csv",
+      "status": "not_run"
+    },
+    "oracle_reclassification.csv": {
+      "rows": 2311,
+      "sha256": "f650aa17f541a0f888f364f0d7ddfb5321677145fc741b5453ac1335532c50d3",
+      "source": "runs/evidence_audit/tables/oracle_reclassification.csv",
+      "status": "available"
+    },
+    "proof_cascade.csv": {
+      "rows": 1,
+      "sha256": "7f221202d67ed8e95943748298a29442586d0ae82e3ad1fc73a807a25ab2ed45",
+      "source": "runs/genuine_validation/tables/proof_cascade.csv",
+      "status": "not_run"
+    },
+    "resource_usage.csv": {
+      "rows": 1,
+      "sha256": "e2db2ec7d6a58c8e349ccf52029ab0ffd1168c03e57639618ea7e2c7f2e1794c",
+      "source": "runs/genuine_validation/tables/resource_usage.csv",
+      "status": "available"
+    },
+    "runtime_traffic.csv": {
+      "rows": 10,
+      "sha256": "f3e0e2c21a077d9558061177067b7f7adf30fd06bda1a537ddd3a0b4ffed0f49",
+      "source": "runs/genuine_validation/tables/runtime_traffic.csv",
+      "status": "available"
+    },
+    "signed_low_rank_nmf_results.csv": {
+      "rows": 1,
+      "sha256": "9a17b78d961b5d741fa1c66f11da8fbf5eca96c57a08fd76eced20760ce42aad",
+      "source": "runs/genuine_validation/tables/signed_low_rank_nmf_results.csv",
+      "status": "not_run"
+    },
+    "signed_vocabulary_columns.csv": {
+      "rows": 1,
+      "sha256": "256abdbc9ff88e7a26917577ed807e4dacf7bdd05a84ae95ebccd4d4ee303eee",
+      "source": "runs/genuine_validation/tables/signed_vocabulary_columns.csv",
+      "status": "not_run"
+    },
+    "soundness_audit.csv": {
+      "rows": 5120,
+      "sha256": "0f7c54a4f5b5f330f700b1fb39cd6ad03180f6ddff875da013ebcb6687030343",
+      "source": "runs/genuine_validation/tables/soundness_audit.csv",
+      "status": "available"
+    },
+    "sparse_d_corrections.csv": {
+      "rows": 1,
+      "sha256": "c78306fe5fa57c4c17c4a84f32466c73bfc0dae8f1382ba4151283e6548613cf",
+      "source": "runs/genuine_validation/tables/sparse_d_corrections.csv",
+      "status": "not_run"
+    },
+    "storage_accounting.csv": {
+      "rows": 1,
+      "sha256": "2128537463d7767c76c3f9ed54bd92b49c5a7ceed23608076ba41bcf165297f4",
+      "source": "runs/genuine_validation/tables/storage_accounting.csv",
+      "status": "available"
+    },
+    "test_results.csv": {
+      "rows": 1,
+      "sha256": "91e62b78948968791f39ffeaa56f9be938c420fb84d9157c6abaf7659c30480c",
+      "source": "runs/genuine_validation/tables/test_results.csv",
+      "status": "not_run"
+    },
+    "upper_nmf_domination_audit.csv": {
+      "rows": 1,
+      "sha256": "f14c07200b0bf1e7bf80077fbf3046ac3b52a19d157560d51f08c132bd6d17d5",
+      "source": "runs/genuine_validation/tables/upper_nmf_domination_audit.csv",
+      "status": "not_run"
+    },
+    "upper_nmf_inventory.csv": {
+      "rows": 1,
+      "sha256": "f14c07200b0bf1e7bf80077fbf3046ac3b52a19d157560d51f08c132bd6d17d5",
+      "source": "runs/genuine_validation/tables/upper_nmf_inventory.csv",
+      "status": "not_run"
+    },
+    "upper_nmf_results.csv": {
+      "rows": 1,
+      "sha256": "f14c07200b0bf1e7bf80077fbf3046ac3b52a19d157560d51f08c132bd6d17d5",
+      "source": "runs/genuine_validation/tables/upper_nmf_results.csv",
+      "status": "not_run"
+    },
+    "validation_selection.csv": {
+      "rows": 1,
+      "sha256": "aa6d3065f29f567c99c12cf798e9f8ba4984698e8cb280b789d357c557f5657d",
+      "source": "runs/genuine_validation/tables/validation_selection.csv",
+      "status": "available"
+    }
+  },
+  "test_opened": false,
+  "true_expert_side_centre_identity": {
+    "claim_scope": "the low-rank centre alone is approximate; the centre plus its outward explicit residual interval encloses the signed correction",
+    "containment_failures": 0,
+    "expert_records_checked": 145,
+    "source_down_splits_reconstructed_exactly": true,
+    "status": "verified_as_signed_centre_plus_explicit_residual_enclosure"
+  },
+  "unresolved_after_exact_d_correct_candidate_count": "not_run",
+  "unresolved_after_exact_d_count": "not_run — exact-D progression unavailable",
+  "upper_nmf_verdict": {
+    "reason": "train-only candidate/expert residual matrix support was not constructed; validation fitting prohibited",
+    "status": "not_run"
+  },
+  "validation_metrics": {
+    "candidate_agreement": 0.96875,
+    "conditional_coarse_certificate_rate": 0.0,
+    "conditional_post_direct_d_certificate_rate": null,
+    "containment_failures": 0,
+    "exact_d_fallback_rate": null,
+    "expert_weight_precision_fallback_count": 0,
+    "false_certificates": 0,
+    "maximum_coarse_survivors": 248319,
+    "median_coarse_proof_bytes": 15893504.0,
+    "median_coarse_survivors": 248319.0,
+    "median_runtime_proof_bytes": null,
+    "p95_coarse_proof_bytes": 15893504.0,
+    "p95_coarse_survivors": 248319.0,
+    "p95_runtime_proof_bytes": null,
+    "producer_continuation_gate": false,
+    "producer_final_validation_gate": false,
+    "producer_operator_continuation_gate": false,
+    "survivor_direct_d_payload_below_complete_repair": false,
+    "unconditional_coarse_certificate_rate": 0.0,
+    "unconditional_post_direct_d_certificate_rate": null,
+    "unresolved_after_exact_d_correct_candidate_rate": null
+  }
+}

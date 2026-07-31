@@ -1,0 +1,57 @@
+{
+  "schema": "rankbounds-survivor-reused-artifacts-v1",
+  "source_commit": "ab7572fab6a0e2864c6234dc9199d0aa60c163e8",
+  "read_only": true,
+  "artifacts": [
+    {
+      "role": "authoritative_model",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+      "bytes": 36903140320,
+      "sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59"
+    },
+    {
+      "role": "folded_output_matrix_G",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\databases\\genuine_factor_validation\\G_folded.f64",
+      "bytes": 4068474880,
+      "sha256": "b51a0e348b5a87bd1bbc9896f9583c92797193cdf92f7376043ee3299e0efc6e"
+    },
+    {
+      "role": "trace_capture_manifest",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\capture_set.json",
+      "bytes": 16297,
+      "sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+    },
+    {
+      "role": "outward_interval_reference",
+      "path": "experiments/rankbounds_signed_dual_atlas_v1/src/dual_reference.py",
+      "bytes": 17444,
+      "sha256": "fe11ba01a62fedc1bd83c3e12a89b4998d45815017f33da5c48d8db403285e87"
+    },
+    {
+      "role": "direct_pair_interval_reference",
+      "path": "experiments/rankbounds_signed_dual_atlas_v1/src/pair_difference.py",
+      "bytes": 10755,
+      "sha256": "bf1852d70dcb9bb061ebe9c5a664e4d17ed01365115dec85384096602ff3ae97"
+    },
+    {
+      "role": "progressive_direct_D_reference",
+      "path": "experiments/rankbounds_signed_dual_atlas_v1/src/progressive_dual.py",
+      "bytes": 14287,
+      "sha256": "693f55c7e59fb6e5018f0556e4ed19e0279ccd6c4f72df115a872b882a9fcd1a"
+    },
+    {
+      "role": "authenticated_train_validation_loader",
+      "path": "experiments/rankbounds_signed_dual_atlas_v1/src/folded_head.py",
+      "bytes": 56439,
+      "sha256": "63fee9227517bc3c1cd06bdd6c77db3d9261abc9bd330dbc5a06911f583ecc1b"
+    },
+    {
+      "role": "read_only_GGUF_adapter",
+      "path": "experiments/rankbounds_token_certification_v1/src/token_certification/model_io.py",
+      "bytes": 11181,
+      "sha256": "03eb036730ae56f72d02a57680c7f1c208ec077d6bfd096a472cd8334d4c0276"
+    }
+  ],
+  "test_payload_files_read": 0,
+  "test_opened": false
+}

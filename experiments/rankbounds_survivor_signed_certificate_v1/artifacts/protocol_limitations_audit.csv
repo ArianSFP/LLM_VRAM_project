@@ -1,0 +1,6 @@
+limitation_id,status,evidence_grade,requested_scope,current_boundary,claim_prohibited,test_gate_effect
+L1,not_evaluated,not_evaluated,Full A-F factorisation comparison and conditional rank 64,"Only output-head randomized range and uniform true-T columns at ranks 0-32 are in the genuine driver",Best requested factor/rank,blocks_freeze
+L2,not_evaluated,not_evaluated,Direct-pair blockwise and width-one full-vocabulary screen before continuation,"Direct-pair metadata is survivor-only after the hidden-side operator gate",Deployable direct-pair full-vocabulary survivor geometry,blocks_freeze
+L3,not_evaluated,not_evaluated,Complete blockwise Holder and learned metric libraries,"Only widths 128/1; p=1/2/infinity; fixed Young alpha=1",Metric/Holder comparative verdict,blocks_freeze
+L4,not_evaluated,not_evaluated,Upper-NMF signed-NMF one-sided covers and top-2/top-4/top-8 certification,"Controlled code exists but genuine rows are explicit not-run records",Certificate rate traffic or recovery for these methods,blocks_freeze
+L5,not_independently_rerun,authenticated_prior_evidence,Independent baseline recomputation from genuine activations,"Hash-pinned prior aggregate artifacts are reread without rerunning the old numerical pipeline",Independent numerical reproduction claim,blocks_freeze

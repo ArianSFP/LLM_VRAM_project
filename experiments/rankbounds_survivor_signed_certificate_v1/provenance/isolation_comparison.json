@@ -1,0 +1,52 @@
+{
+  "schema": "rankbounds-survivor-isolation-comparison-v1",
+  "checked_utc": "2026-07-31T19:48:03Z",
+  "status": "blocked",
+  "strict_isolation_passed": false,
+  "reason": "recursive enumeration was incomplete because nine pre-existing cache directories returned PermissionDenied; the before manifests also used an older global error-scoping rule",
+  "readable_file_content_unchanged": true,
+  "scopes": [
+    {
+      "scope": "source",
+      "files": 1146,
+      "bytes": 4177274317,
+      "before_sha256": "26e1f14c0f7d21fad22ebd7ea75072eb667ee53c7cf74dafdf48c7ad82560a93",
+      "after_sha256": "26e1f14c0f7d21fad22ebd7ea75072eb667ee53c7cf74dafdf48c7ad82560a93",
+      "added": 0,
+      "removed": 0,
+      "changed": 0
+    },
+    {
+      "scope": "dual_source",
+      "files": 23463,
+      "bytes": 653444016,
+      "before_sha256": "fd4a320796bcd12a934cb0a3b1ec68b2982f81034d5fabe99a3053e04a263502",
+      "after_sha256": "fd4a320796bcd12a934cb0a3b1ec68b2982f81034d5fabe99a3053e04a263502",
+      "added": 0,
+      "removed": 0,
+      "changed": 0
+    },
+    {
+      "scope": "trace_source",
+      "files": 1183,
+      "bytes": 446657564,
+      "before_sha256": "2a7c76d2dc18d7600e75aa4a579bae2c8bc5798016a64728c3634c5cacc5e7e0",
+      "after_sha256": "2a7c76d2dc18d7600e75aa4a579bae2c8bc5798016a64728c3634c5cacc5e7e0",
+      "added": 0,
+      "removed": 0,
+      "changed": 0
+    },
+    {
+      "scope": "repository_outside_WORK_DIR",
+      "files": 56100,
+      "bytes": 47140767388,
+      "before_sha256": "8c4d7cb160fb7baaddc0781b5a6e1a13b31aaee60801f688a9ac17024a5eae60",
+      "after_sha256": "8c4d7cb160fb7baaddc0781b5a6e1a13b31aaee60801f688a9ac17024a5eae60",
+      "added": 0,
+      "removed": 0,
+      "changed": 0
+    }
+  ],
+  "enumeration_error_count": 9,
+  "test_opened": false
+}
