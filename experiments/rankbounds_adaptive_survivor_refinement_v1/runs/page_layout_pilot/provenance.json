@@ -1,0 +1,15 @@
+{
+  "survivor_table": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\runs\\validation\\tables\\full_vocabulary_survivors.csv",
+  "survivor_table_sha256": "3d31776d365f5e92adbfe2a077b255d2de827abe8abe8f121bc59b57dc16860e",
+  "route_inventory": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\runs\\validation\\tables\\candidate_expert_inventory.csv",
+  "route_inventory_sha256": "c2a457bdf4472dedbf7215cde0287d36885dea81ce43754be9980e8d00098eab",
+  "pair_stage_table": null,
+  "pair_stage_table_sha256": null,
+  "table_hashes": {
+    "page_layouts.csv": "8cfb590222a514904e63ee7496422ac456657e75677f4af2ac04cf7282607397",
+    "page_traffic.csv": "8cfb590222a514904e63ee7496422ac456657e75677f4af2ac04cf7282607397"
+  },
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "test_opened": false
+}

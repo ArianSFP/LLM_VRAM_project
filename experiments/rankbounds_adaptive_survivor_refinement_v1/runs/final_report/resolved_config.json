@@ -1,0 +1,20 @@
+{
+  "report_schema": "rankbounds-adaptive-survivor-final-report-v1",
+  "selected_operating_point": {
+    "action_policy_hash": "511a89e23d63572873588008688cfb43184d6b491aaf46550b75ea21afcf84fb",
+    "direct_d_precision_path": [
+      "D4",
+      "D6",
+      "DEXACT"
+    ],
+    "hierarchical_refinement_path": "H0:512->D4->D6->DEXACT",
+    "median_total_proof_bytes": 7965216.0,
+    "norm_encoding": "FLOAT32_UPWARD",
+    "p95_total_proof_bytes": 8515708.8,
+    "page_layout": "expert_major_streams_plus_expert_major_random_rows_cascade",
+    "selected_action_policy": "always_D4_immediately_H0",
+    "selected_coarse_width": 512,
+    "upper_factor_configuration": "not_selected_static_geometry_pilot_only"
+  },
+  "test_opened": true
+}

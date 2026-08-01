@@ -1,0 +1,19 @@
+{
+  "schema": "rankbounds-adaptive-action-policy-v1",
+  "oracle_grade": "GRADE_B_oracle_or_incomplete_geometry",
+  "deployable_features": [
+    "current_survivor_count",
+    "radius_quantiles",
+    "minimum_lower_margin",
+    "largest_competitor_upper_margin",
+    "coarse_candidate_margin",
+    "estimated_next_action_bytes",
+    "activation_norms",
+    "routing_weights",
+    "current_width",
+    "current_D_precision"
+  ],
+  "forbidden_features": ["future_action_outcome", "target_token", "target_logits"],
+  "test_opened": false
+}
+

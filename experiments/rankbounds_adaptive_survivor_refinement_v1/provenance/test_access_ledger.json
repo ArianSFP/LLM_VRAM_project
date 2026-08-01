@@ -1,0 +1,32 @@
+{
+  "authorized": true,
+  "events": [
+    {
+      "event": "test_authorized_at_freeze",
+      "frozen_record_sha256": "412696cdafc9b180c6698debec3e2c7ef65c7b8d9340752515f0d650a6717557",
+      "utc": "2026-08-01T14:57:58.036621+00:00"
+    },
+    {
+      "claimed_utc": "2026-08-01T14:58:38.556638+00:00",
+      "event": "test_open_claimed",
+      "frozen_record_sha256": "412696cdafc9b180c6698debec3e2c7ef65c7b8d9340752515f0d650a6717557",
+      "runner": "src/frozen_test_runner.py",
+      "runner_arguments": [
+        "--execute-frozen-test",
+        "--work-dir",
+        "."
+      ],
+      "runner_sha256": "2fb671923748ea893233d689b4eeb31858ba0c689a03d3c119fcf535b5313cb3",
+      "schema": "rankbounds-adaptive-survivor-operational-control-v1"
+    },
+    {
+      "error": null,
+      "event": "frozen_runner_completed",
+      "exit_code": 1,
+      "utc": "2026-08-01T14:58:39.619647+00:00"
+    }
+  ],
+  "opened": true,
+  "payload_reads": 1,
+  "schema": "rankbounds-adaptive-survivor-test-access-ledger-v1"
+}

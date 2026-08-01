@@ -1,0 +1,9 @@
+{
+  "schema": "rankbounds-adaptive-direct-d-v1",
+  "stages": ["D4", "D6", "DEXACT"],
+  "optional_sparse_stage": false,
+  "strict_lower_margin": true,
+  "higher_precision_expert_weights": false,
+  "test_opened": false
+}
+

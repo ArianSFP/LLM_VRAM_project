@@ -1,0 +1,13 @@
+{
+  "input_allowlist": [
+    "artifacts/baseline_reproduction.json",
+    "config/split_manifest.json",
+    "provenance/model_verification.json",
+    "runs/validation/summary.json",
+    "runs/validation_survivor_direct_d/summary.json"
+  ],
+  "schema": "rankbounds-adaptive-baseline-config-v1",
+  "source_branch": "agent/rankbounds-candidate-major-direct-pair-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "test_opened": false
+}

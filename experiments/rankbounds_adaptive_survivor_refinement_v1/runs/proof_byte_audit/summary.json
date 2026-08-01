@@ -1,0 +1,23 @@
+{
+  "accounting_identity_failures": 0,
+  "complete_q8_0_final_down_logical_bytes": 8912896,
+  "complete_six_bit_residual_coefficient_payload_bytes": 6291456,
+  "complete_six_bit_residual_logical_bytes": 6291520,
+  "complete_six_bit_residual_scale_bytes": 64,
+  "corrected_width_32_proof_bytes": 127139328,
+  "corrected_width_512_proof_bytes": 7946208,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "runtime_resident_base_score_bytes_removed": 3973120,
+  "schema": "rankbounds-adaptive-proof-byte-audit-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_inputs": {
+    "gguf_tensor_inventory.csv": "56a1b520a4ea07bda3b36e8f9f5f016024e7ed1e16568a52abf7f35a5d380ec7",
+    "runtime_traffic.csv": "0476e2d8d54968ff129fb777d12b16d80b78edf5affc76c21b605276032fee5c"
+  },
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "source_width_32_logical_bytes": 131112448,
+  "source_width_512_logical_bytes": 11919328,
+  "status": "complete",
+  "test_opened": false,
+  "trace_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+}

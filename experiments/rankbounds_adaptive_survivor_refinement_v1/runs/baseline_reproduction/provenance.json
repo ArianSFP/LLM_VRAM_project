@@ -1,0 +1,52 @@
+{
+  "inputs": [
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 9033,
+      "name": "baseline",
+      "relative_path": "artifacts/baseline_reproduction.json",
+      "sha256": "17d89c922804db69c24283a0f2f71896706128fe7b31da62f3a7433206463787",
+      "test_payload": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 19035,
+      "name": "validation",
+      "relative_path": "runs/validation/summary.json",
+      "sha256": "66e216ef4a647f0d33e5a7dea21fc940ee21e4eaca75471280ac0814ab92ad99",
+      "test_payload": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 2632,
+      "name": "direct_d",
+      "relative_path": "runs/validation_survivor_direct_d/summary.json",
+      "sha256": "95765766bd475f5240dfa8a2d35e9a8444928e5ef0e5e7959ad78990d00fe417",
+      "test_payload": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 998,
+      "name": "model",
+      "relative_path": "provenance/model_verification.json",
+      "sha256": "d4e9a0fd8570bf4a658a39e12dba0b7e11e64a240943fff9db802561333b7a34",
+      "test_payload": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 417,
+      "name": "split",
+      "relative_path": "config/split_manifest.json",
+      "sha256": "60f019f5ffbdf3d5b38aacac1a95e5ec2dfce5e235928d1c6d7f4bffef25a7c6",
+      "test_payload": false
+    }
+  ],
+  "schema": "rankbounds-adaptive-baseline-provenance-v1",
+  "source_authentication": {
+    "source_branch": "agent/rankbounds-candidate-major-direct-pair-v1",
+    "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+    "source_tree": "3cbe1fdd168c97022745074ca5faef0e486c0636",
+    "tracked_source_clean": true
+  },
+  "test_payload_files_read": 0
+}

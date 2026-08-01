@@ -1,0 +1,15 @@
+{
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_hashes": {
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_127_block_512.f32": "499a22d8df30ee731398b6b707484d4b6466edbc4e2a41a8e72b193d725bc6b2",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_142_block_512.f32": "5d43e5da07599cb34e000904954b49eb3e2aeed08f17982536d560f4b4425218",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_209_block_512.f32": "8aab3feae0c4eb6ddc113dfe006fee953ef508bb9bf8f03ca52b85e2c6e03aa0",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_22_block_512.f32": "02311a855c1d2845b55c132ecd71b5024be0889deb392e454fd9c841ff77f9e1",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_235_block_512.f32": "5dc44e0a02382920d619627a89473a2dafd143c1cacd40d03dd7efacbb19b593",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_251_block_512.f32": "dcd8b625b7c68e8dfe39f7f8e69ed76d19cd32c7898b6b4fc925496d147e4be9",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_37_block_512.f32": "64cdc2e96039f8e34a1e5c62e2cffd13b96eaf6670bf8f55537203dbad9e6ea2",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_83_block_512.f32": "a5379139eb12a00e9c5d5a3d2c1edb8d39c33ff18b4eef37c5dbd581e289e59b"
+  },
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "test_opened": false
+}

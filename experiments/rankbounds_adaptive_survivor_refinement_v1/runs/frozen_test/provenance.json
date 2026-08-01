@@ -1,0 +1,14 @@
+{
+  "claim_path": "provenance/single_test_open.claim.json",
+  "current_frozen_record_sha256": "d3ae5f8bb6eaa646f3b359fbf8efdb49f1afda2f31a078d508efd05439d1b3f3",
+  "failure_stage": "adapted_source_runner_import",
+  "frozen_record_sha256_at_claim": "412696cdafc9b180c6698debec3e2c7ef65c7b8d9340752515f0d650a6717557",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "operational_payload_read_claims": 1,
+  "runner_exit_code": 1,
+  "runner_sha256": "2fb671923748ea893233d689b4eeb31858ba0c689a03d3c119fcf535b5313cb3",
+  "scientific_test_payload_materializations": 0,
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "test_access_ledger_sha256": "a96d43f23faf1e25b31925bdcfb26a77e474407dea959c8a630f99b8c26386b6",
+  "test_positions_evaluated": 0
+}

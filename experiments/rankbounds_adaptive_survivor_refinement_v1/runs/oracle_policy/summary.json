@@ -1,0 +1,16 @@
+{
+  "median_oracle_total_bytes": 7962016.0,
+  "oracle_evidence_grade": "GRADE_B_oracle_or_incomplete_geometry",
+  "p95_oracle_total_bytes": 8493468.8,
+  "paths_per_position": 64,
+  "positions": 32,
+  "schema": "rankbounds-adaptive-oracle-action-policy-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "status": "complete",
+  "table_hashes": {
+    "action_paths.csv": "36dd22cad2a48ef86bac449993fb678c50545b4217ce7331bae64f71f42aad39",
+    "oracle_action_policy.csv": "9e6f61c428aba00ac72b53f197bb69f61e519b2d198e29a6cbee6bbc0fbbecd5"
+  },
+  "test_opened": false
+}

@@ -1,0 +1,35 @@
+{
+  "deployed_recovery_radius_file_hashes": {
+    "route_radius_width_1.npy": "6941d6e1502e6b1a8d85bdf548784b4fa3fce473534e25c88c4db70fd519a4ee",
+    "route_radius_width_128.npy": "f1ebb8bd623040da84ab49ca70f14cee9f9c970719074665036618a25a8279c9",
+    "route_radius_width_16.npy": "7f081242d09036e07655735cb7021b682b2f503b9824ce16d43692c48e122d7e",
+    "route_radius_width_2.npy": "3edc4ca5ef6dab01045ada399810549cd282022dd31ef8f78d2db20d54b8af67",
+    "route_radius_width_256.npy": "f4f44af7a59c85bacd4665f2ab68c8e5b394c6123ada92baede84d8364386b2a",
+    "route_radius_width_32.npy": "20f8b55e15d5fdbaed78f5bc6fdf63dda4aa127d2369ead867d68ddbbd55ebba",
+    "route_radius_width_4.npy": "8ce6d05164c01dd037cdc9009a41366633b8b1dcd9f7d03b990bc1381596552f",
+    "route_radius_width_512.npy": "4ea0f013c831ca9b079586acaa1d8a7721aec91970b29e5e6e38c98a4a4c3051",
+    "route_radius_width_64.npy": "f06276653b4b8bf0cce6a071f4ec162224a7d4a1c3ab6b9c9e163436b687a925",
+    "route_radius_width_8.npy": "e43e18f08d47c73dcc8591b89bbe0f245be11adc875d08668374abbfacd1fd5a"
+  },
+  "evidence_boundary_event": {
+    "audit_constructed_at": "2026-08-01T12:43:30.928626+00:00",
+    "audit_factory_calls": 1,
+    "construction_phase": "post_deployment_decision_seal",
+    "positions": 32,
+    "proof_decision_digest": "3d6cb6673679330e4b418acfd0e857d79fd2bed62fdda837149330ae859b5753",
+    "proof_decisions_sealed_at": "2026-08-01T12:43:19.788193+00:00",
+    "test_opened": false
+  },
+  "excluded_recovery_audit_files": [
+    "route_centres.npy",
+    "route_errors.npy"
+  ],
+  "folded_g_sha256": "b51a0e348b5a87bd1bbc9896f9583c92797193cdf92f7376043ee3299e0efc6e",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "proof_decision_digest": "3d6cb6673679330e4b418acfd0e857d79fd2bed62fdda837149330ae859b5753",
+  "schema": "rankbounds-adaptive-fixed-width-provenance-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "summary_sha256": "6e7e7d5bbbc5060e705a5df878ee75db8563f540c0872cb7787202413287eff9",
+  "test_opened": false
+}

@@ -1,0 +1,14 @@
+{
+  "corrected_base_score_charge": 0,
+  "page_bytes": 4096,
+  "schema": "rankbounds-adaptive-proof-byte-config-v1",
+  "source_base_score_convention": "two_binary64_endpoints_per_vocabulary_row",
+  "test_opened": false,
+  "widths": [
+    512,
+    256,
+    128,
+    64,
+    32
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "rankbounds-adaptive-page-layouts-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "page_bytes": 4096,
+  "extent_bytes": 65536,
+  "coarse": [
+    "expert_major_streams",
+    "interleaved_selected_expert_emulation"
+  ],
+  "survivor": [
+    "expert_major_random_rows",
+    "competitor_bundle_all_experts",
+    "route_bundle_selected_experts"
+  ],
+  "cumulative_survivor_cascade": [
+    "expert_major_random_rows_cascade",
+    "competitor_bundle_all_experts_cascade",
+    "route_bundle_selected_experts_cascade"
+  ],
+  "route_bundle_status": "projection_unless_materialized",
+  "page_accounting": "explicit_union_of_requested_byte_ranges",
+  "fixed_width_stage_membership": "authenticated pair_stage_cache; D4 uses coarse survivors, D6/DEXACT use only pairs reaching that stage",
+  "coarse_blocks_per_expert": "512 / selected starting width",
+  "test_opened": false
+}

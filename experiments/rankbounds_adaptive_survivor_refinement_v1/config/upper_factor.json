@@ -1,0 +1,20 @@
+{
+  "schema": "rankbounds-adaptive-upper-factor-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "conditional": true,
+  "trigger": "best_sound_cascade_still_dominated_by_coarse_scan_or_above_strong_baseline",
+  "initial_block_width": 512,
+  "ranks": [2, 4, 8, 16, 32, 64],
+  "pilot_ranks": [2, 4, 8],
+  "sparse_corrections": [0, 2, 4, 8, 16, 32],
+  "direction_methods": [
+    "multiplicative_nmf",
+    "rank_one",
+    "identity"
+  ],
+  "soundness": "binary64_lower_factor_product_plus_upward_positive_violation",
+  "remainder": "per_row_maximum_after_sparse_positive_corrections",
+  "seed": 20260730,
+  "test_opened": false
+}

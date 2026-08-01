@@ -1,0 +1,7 @@
+{
+  "claim_consumed": true,
+  "runner_exit_code": 1,
+  "status": "blocked_pre_payload_import",
+  "summary_sha256": "44982ee28c32df7e097d77beb3a8d034892f8659a8bbdb2dd2680a8fb8900e2b",
+  "test_positions_evaluated": 0
+}

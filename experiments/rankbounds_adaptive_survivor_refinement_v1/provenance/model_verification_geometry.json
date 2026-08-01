@@ -1,0 +1,173 @@
+{
+  "finished_utc": "2026-08-01T12:12:48.790786+00:00",
+  "gguf": {
+    "access_mode": "read_only_file_backed_mmap",
+    "alignment_bytes": 32,
+    "data_offset": 10990048,
+    "first_physical_tensor": "output.weight",
+    "geometry": {
+      "all_tensor_type_counts": {
+        "F32": 301,
+        "Q8_0": 432
+      },
+      "architecture_prefix": "qwen35moe",
+      "expected": {
+        "expert_intermediate_width": 512,
+        "experts": 256,
+        "layers": 40,
+        "residual_width": 2048,
+        "selected_experts": 8
+      },
+      "logical_projection_shapes": {
+        "down": [
+          2048,
+          512
+        ],
+        "gate": [
+          512,
+          2048
+        ],
+        "up": [
+          512,
+          2048
+        ]
+      },
+      "metadata_keys": {
+        "expert_intermediate_width": "qwen35moe.expert_feed_forward_length",
+        "experts": "qwen35moe.expert_count",
+        "layers": "qwen35moe.block_count",
+        "residual_width": "qwen35moe.embedding_length",
+        "selected_experts": "qwen35moe.expert_used_count"
+      },
+      "naming_and_layout_nuances": [
+        "The GGUF architecture prefix is 'qwen35moe'; geometry keys use that prefix.",
+        "Each layer/projection is one packed rank-3 tensor named blk.N.ffn_{gate,up,down}_exps.weight, not one tensor per expert.",
+        "GGML dimension ne0 is the contiguous projection input. Thus GGUF (input, output, experts) maps to logical per-expert [output, input].",
+        "Tensor descriptor offsets are relative to the aligned data section; absolute_offset = data_offset + relative_offset.",
+        "Descriptor-table order is not used to infer projection semantics; tensor names and dimensions are validated."
+      ],
+      "observed": {
+        "expert_intermediate_width": 512,
+        "experts": 256,
+        "layers": 40,
+        "residual_width": 2048,
+        "selected_experts": 8
+      },
+      "physical_projection_orders_seen": [
+        "down -> gate -> up"
+      ],
+      "routed_tensor_count": 120,
+      "routed_tensor_type_counts": {
+        "Q8_0": 120
+      }
+    },
+    "last_physical_tensor": "blk.39.post_attention_norm.weight",
+    "last_tensor_end_offset_exclusive": 36903140320,
+    "metadata_count": 54,
+    "mmap_length": 36903140320,
+    "required_metadata": {
+      "general.alignment": null,
+      "general.architecture": "qwen35moe",
+      "qwen35moe.block_count": 40,
+      "qwen35moe.embedding_length": 2048,
+      "qwen35moe.expert_count": 256,
+      "qwen35moe.expert_feed_forward_length": 512,
+      "qwen35moe.expert_used_count": 8
+    },
+    "tensor_count": 733,
+    "trailing_bytes_after_last_known_tensor": 0,
+    "version": 3
+  },
+  "model": {
+    "absolute_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+    "bytes_hashed": 0,
+    "dequantisation_performed": false,
+    "expected_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "file_size_bytes": 36903140320,
+    "last_write_time_utc": "2026-07-29T10:47:39.036282+00:00",
+    "model_modified": false,
+    "observed_sha256": null,
+    "opened_modes": [
+      "hash_skipped",
+      "read_only_file_backed_mmap"
+    ],
+    "payload_copy_performed": false,
+    "sha256_verified": null
+  },
+  "routed_projection_summary": {
+    "down": {
+      "expert_encoded_bytes": 1114112,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "tensor_count": 40,
+      "tensor_encoded_bytes": 285212672
+    },
+    "gate": {
+      "expert_encoded_bytes": 1114112,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "tensor_count": 40,
+      "tensor_encoded_bytes": 285212672
+    },
+    "up": {
+      "expert_encoded_bytes": 1114112,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "tensor_count": 40,
+      "tensor_encoded_bytes": 285212672
+    }
+  },
+  "runtime": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python_argv_command": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\src\\model_verification\\gguf_model_verifier.py --model C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf --expected-sha256 d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59 --output-json C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\provenance\\model_verification_geometry.json --tensor-inventory-csv C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\artifacts\\gguf_tensor_inventory.csv --routed-inventory-csv C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\artifacts\\gguf_routed_inventory.csv --skip-hash",
+    "python_executable": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+    "python_version": "3.12.13"
+  },
+  "schema": "rankbounds_token_certification.model_verification.v1",
+  "started_utc": "2026-08-01T12:12:48.241317+00:00",
+  "status": "geometry_verified_hash_skipped",
+  "timing": {
+    "hash_chunk_bytes": 33554432,
+    "hash_seconds": 8.00006091594696e-07,
+    "hash_throughput_mib_per_second": null,
+    "index_and_geometry_seconds": 0.5366410999849904,
+    "io_caveat": "Windows per-process ReadTransferCount is logical process I/O and is not a physical NVMe device-byte counter.",
+    "label": "low_memory_nvme_experiment_timing",
+    "observed_physical_nvme_bytes": null,
+    "process_counter_delta_or_final_gauge": {
+      "page_fault_count": 2466,
+      "peak_working_set_bytes": 37249024,
+      "private_usage_bytes": 18898944,
+      "read_operation_count": 0,
+      "read_transfer_bytes": 0,
+      "working_set_bytes": 27267072,
+      "write_operation_count": 0,
+      "write_transfer_bytes": 0
+    },
+    "total_seconds": 0.5500102000078186
+  }
+}

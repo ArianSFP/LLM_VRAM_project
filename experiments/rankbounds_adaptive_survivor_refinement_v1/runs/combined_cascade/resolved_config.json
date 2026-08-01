@@ -1,0 +1,5 @@
+{
+  "norm_encoding": "float32_upward",
+  "selected_policy": "predeclared_survivor_le8",
+  "test_opened": false
+}

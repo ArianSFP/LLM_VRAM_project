@@ -1,0 +1,15 @@
+{
+  "survivor_table": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\runs\\fixed_widths\\tables\\fixed_width_survivors.csv",
+  "survivor_table_sha256": "788b535bd4247cb7c8e46cdcf673fe845041c94f40d817e3a6a7c330bbb62894",
+  "route_inventory": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\runs\\validation\\tables\\candidate_expert_inventory.csv",
+  "route_inventory_sha256": "c2a457bdf4472dedbf7215cde0287d36885dea81ce43754be9980e8d00098eab",
+  "pair_stage_table": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\runs\\fixed_widths\\tables\\pair_stage_cache.csv",
+  "pair_stage_table_sha256": "123c490f58fd5803a80509d02eeda8769a3418f72275bec5f8190c70a78f681c",
+  "table_hashes": {
+    "page_layouts.csv": "b9a48e4382ad96690c15f3618ba4daa2379a9e4df5f517803dfcdf189c4c9c4f",
+    "page_traffic.csv": "b9a48e4382ad96690c15f3618ba4daa2379a9e4df5f517803dfcdf189c4c9c4f"
+  },
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "test_opened": false
+}

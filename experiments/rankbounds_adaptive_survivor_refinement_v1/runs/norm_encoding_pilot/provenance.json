@@ -1,0 +1,15 @@
+{
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "source_files": [
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_127_block_512.f32",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_142_block_512.f32",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_209_block_512.f32",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_22_block_512.f32",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_235_block_512.f32",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_251_block_512.f32",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_37_block_512.f32",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\databases\\pilot_a\\candidate_955_expert_83_block_512.f32"
+  ],
+  "test_opened": false
+}

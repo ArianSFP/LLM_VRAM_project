@@ -1,0 +1,330 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="600" viewBox="0 0 980 600">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="490.0" y="34" text-anchor="middle" font-size="23" font-weight="600">Deployable policy regret</text>
+<text x="490.0" y="59" text-anchor="middle" font-size="11" fill="#444">split=validation | evidence=Grade B2 unless noted | sequences=4 | positions=32 | starting width=512 | encoding=FLOAT32_UPWARD | layout=expert_major_streams_plus_expert_major_random_rows_cascade | full vocabulary=yes | test opened=true</text>
+<line x1="95" y1="515" x2="945" y2="515" stroke="#222"/>
+<line x1="95" y1="105" x2="95" y2="515" stroke="#222"/>
+<text x="520.0" y="576" text-anchor="middle" font-size="14">token position</text>
+<text x="24" y="310.0" text-anchor="middle" font-size="14" transform="rotate(-90 24 310.0)">regret bytes</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>structured_val_01: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="95.00" cy="489.45" r="5" fill="#1769aa"><title>structured_val_01: (0, 2816)</title></circle>
+<text x="102.00" y="482.45" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="95.00" cy="489.03" r="5" fill="#1769aa"><title>prose_val_01: (0, 6016)</title></circle>
+<text x="102.00" y="482.03" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="95.00" cy="488.65" r="5" fill="#1769aa"><title>prose_val_01: (0, 8960)</title></circle>
+<text x="102.00" y="481.65" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="95.00" cy="488.46" r="5" fill="#1769aa"><title>math_val_01: (0, 10432)</title></circle>
+<text x="102.00" y="481.46" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="95.00" cy="488.21" r="5" fill="#1769aa"><title>instruction_val_01: (0, 12288)</title></circle>
+<text x="102.00" y="481.21" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="95.00" cy="485.77" r="5" fill="#1769aa"><title>math_val_01: (0, 30848)</title></circle>
+<text x="102.00" y="478.77" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="95.00" cy="484.98" r="5" fill="#1769aa"><title>instruction_val_01: (0, 36864)</title></circle>
+<text x="102.00" y="477.98" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="95.00" cy="484.98" r="5" fill="#1769aa"><title>instruction_val_01: (0, 36864)</title></circle>
+<text x="102.00" y="477.98" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="95.00" cy="484.57" r="5" fill="#1769aa"><title>instruction_val_01: (0, 40000)</title></circle>
+<text x="102.00" y="477.57" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="95.00" cy="484.57" r="5" fill="#1769aa"><title>math_val_01: (0, 40000)</title></circle>
+<text x="102.00" y="477.57" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="95.00" cy="482.06" r="5" fill="#1769aa"><title>math_val_01: (0, 59136)</title></circle>
+<text x="102.00" y="475.06" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="95.00" cy="482.06" r="5" fill="#1769aa"><title>math_val_01: (0, 59136)</title></circle>
+<text x="102.00" y="475.06" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="95.00" cy="481.30" r="5" fill="#1769aa"><title>instruction_val_01: (0, 64960)</title></circle>
+<text x="102.00" y="474.30" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="95.00" cy="478.36" r="5" fill="#1769aa"><title>structured_val_01: (0, 87296)</title></circle>
+<text x="102.00" y="471.36" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="95.00" cy="478.36" r="5" fill="#1769aa"><title>structured_val_01: (0, 87296)</title></circle>
+<text x="102.00" y="471.36" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="95.00" cy="478.36" r="5" fill="#1769aa"><title>structured_val_01: (0, 87296)</title></circle>
+<text x="102.00" y="471.36" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="95.00" cy="467.05" r="5" fill="#1769aa"><title>prose_val_01: (0, 173504)</title></circle>
+<text x="102.00" y="460.05" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="95.00" cy="467.05" r="5" fill="#1769aa"><title>prose_val_01: (0, 173504)</title></circle>
+<text x="102.00" y="460.05" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="95.00" cy="467.05" r="5" fill="#1769aa"><title>prose_val_01: (0, 173504)</title></circle>
+<text x="102.00" y="460.05" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="216.43" cy="489.82" r="5" fill="#1769aa"><title>structured_val_01: (1, 0)</title></circle>
+<text x="223.43" y="482.82" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="216.43" cy="489.68" r="5" fill="#1769aa"><title>instruction_val_01: (1, 1088)</title></circle>
+<text x="223.43" y="482.68" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="216.43" cy="489.68" r="5" fill="#1769aa"><title>instruction_val_01: (1, 1088)</title></circle>
+<text x="223.43" y="482.68" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="216.43" cy="489.68" r="5" fill="#1769aa"><title>instruction_val_01: (1, 1088)</title></circle>
+<text x="223.43" y="482.68" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="216.43" cy="489.61" r="5" fill="#1769aa"><title>instruction_val_01: (1, 1600)</title></circle>
+<text x="223.43" y="482.61" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="216.43" cy="489.58" r="5" fill="#1769aa"><title>structured_val_01: (1, 1856)</title></circle>
+<text x="223.43" y="482.58" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="216.43" cy="489.58" r="5" fill="#1769aa"><title>structured_val_01: (1, 1856)</title></circle>
+<text x="223.43" y="482.58" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="216.43" cy="489.58" r="5" fill="#1769aa"><title>structured_val_01: (1, 1856)</title></circle>
+<text x="223.43" y="482.58" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="216.43" cy="488.54" r="5" fill="#1769aa"><title>structured_val_01: (1, 9792)</title></circle>
+<text x="223.43" y="481.54" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="216.43" cy="486.51" r="5" fill="#1769aa"><title>instruction_val_01: (1, 25280)</title></circle>
+<text x="223.43" y="479.51" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="216.43" cy="484.73" r="5" fill="#1769aa"><title>prose_val_01: (1, 38784)</title></circle>
+<text x="223.43" y="477.73" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="216.43" cy="484.56" r="5" fill="#1769aa"><title>math_val_01: (1, 40064)</title></circle>
+<text x="223.43" y="477.56" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="216.43" cy="483.78" r="5" fill="#1769aa"><title>prose_val_01: (1, 46080)</title></circle>
+<text x="223.43" y="476.78" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="216.43" cy="482.03" r="5" fill="#1769aa"><title>math_val_01: (1, 59392)</title></circle>
+<text x="223.43" y="475.03" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="216.43" cy="482.03" r="5" fill="#1769aa"><title>math_val_01: (1, 59392)</title></circle>
+<text x="223.43" y="475.03" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="216.43" cy="461.08" r="5" fill="#1769aa"><title>math_val_01: (1, 218944)</title></circle>
+<text x="223.43" y="454.08" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="216.43" cy="454.00" r="5" fill="#1769aa"><title>math_val_01: (1, 272896)</title></circle>
+<text x="223.43" y="447.00" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="216.43" cy="438.82" r="5" fill="#1769aa"><title>prose_val_01: (1, 388544)</title></circle>
+<text x="223.43" y="431.82" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="216.43" cy="438.82" r="5" fill="#1769aa"><title>prose_val_01: (1, 388544)</title></circle>
+<text x="223.43" y="431.82" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="216.43" cy="438.82" r="5" fill="#1769aa"><title>prose_val_01: (1, 388544)</title></circle>
+<text x="223.43" y="431.82" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="337.86" cy="489.82" r="5" fill="#1769aa"><title>structured_val_01: (2, 0)</title></circle>
+<text x="344.86" y="482.82" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="337.86" cy="489.82" r="5" fill="#1769aa"><title>structured_val_01: (2, 0)</title></circle>
+<text x="344.86" y="482.82" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="337.86" cy="489.82" r="5" fill="#1769aa"><title>structured_val_01: (2, 0)</title></circle>
+<text x="344.86" y="482.82" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="337.86" cy="489.81" r="5" fill="#1769aa"><title>structured_val_01: (2, 128)</title></circle>
+<text x="344.86" y="482.81" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="337.86" cy="489.63" r="5" fill="#1769aa"><title>instruction_val_01: (2, 1472)</title></circle>
+<text x="344.86" y="482.63" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="337.86" cy="489.63" r="5" fill="#1769aa"><title>instruction_val_01: (2, 1472)</title></circle>
+<text x="344.86" y="482.63" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="337.86" cy="489.63" r="5" fill="#1769aa"><title>instruction_val_01: (2, 1472)</title></circle>
+<text x="344.86" y="482.63" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="337.86" cy="489.59" r="5" fill="#1769aa"><title>instruction_val_01: (2, 1792)</title></circle>
+<text x="344.86" y="482.59" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="337.86" cy="489.58" r="5" fill="#1769aa"><title>math_val_01: (2, 1856)</title></circle>
+<text x="344.86" y="482.58" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="337.86" cy="489.58" r="5" fill="#1769aa"><title>math_val_01: (2, 1856)</title></circle>
+<text x="344.86" y="482.58" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="337.86" cy="489.58" r="5" fill="#1769aa"><title>math_val_01: (2, 1856)</title></circle>
+<text x="344.86" y="482.58" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="337.86" cy="489.56" r="5" fill="#1769aa"><title>math_val_01: (2, 1984)</title></circle>
+<text x="344.86" y="482.56" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="337.86" cy="489.30" r="5" fill="#1769aa"><title>math_val_01: (2, 3968)</title></circle>
+<text x="344.86" y="482.30" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="337.86" cy="489.22" r="5" fill="#1769aa"><title>prose_val_01: (2, 4608)</title></circle>
+<text x="344.86" y="482.22" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="337.86" cy="489.04" r="5" fill="#1769aa"><title>structured_val_01: (2, 5952)</title></circle>
+<text x="344.86" y="482.04" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="337.86" cy="488.84" r="5" fill="#1769aa"><title>prose_val_01: (2, 7488)</title></circle>
+<text x="344.86" y="481.84" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="337.86" cy="488.32" r="5" fill="#1769aa"><title>instruction_val_01: (2, 11456)</title></circle>
+<text x="344.86" y="481.32" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="337.86" cy="486.20" r="5" fill="#1769aa"><title>prose_val_01: (2, 27584)</title></circle>
+<text x="344.86" y="479.20" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="337.86" cy="482.22" r="5" fill="#1769aa"><title>prose_val_01: (2, 57920)</title></circle>
+<text x="344.86" y="475.22" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="337.86" cy="482.22" r="5" fill="#1769aa"><title>prose_val_01: (2, 57920)</title></circle>
+<text x="344.86" y="475.22" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="459.29" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (3, 0)</title></circle>
+<text x="466.29" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="459.29" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (3, 0)</title></circle>
+<text x="466.29" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="459.29" cy="489.68" r="5" fill="#1769aa"><title>instruction_val_01: (3, 1088)</title></circle>
+<text x="466.29" y="482.68" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="459.29" cy="489.68" r="5" fill="#1769aa"><title>instruction_val_01: (3, 1088)</title></circle>
+<text x="466.29" y="482.68" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="459.29" cy="489.68" r="5" fill="#1769aa"><title>instruction_val_01: (3, 1088)</title></circle>
+<text x="466.29" y="482.68" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="459.29" cy="489.61" r="5" fill="#1769aa"><title>instruction_val_01: (3, 1600)</title></circle>
+<text x="466.29" y="482.61" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="459.29" cy="489.60" r="5" fill="#1769aa"><title>math_val_01: (3, 1728)</title></circle>
+<text x="466.29" y="482.60" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="459.29" cy="489.33" r="5" fill="#1769aa"><title>structured_val_01: (3, 3776)</title></circle>
+<text x="466.29" y="482.33" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="459.29" cy="489.33" r="5" fill="#1769aa"><title>structured_val_01: (3, 3776)</title></circle>
+<text x="466.29" y="482.33" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="459.29" cy="489.33" r="5" fill="#1769aa"><title>structured_val_01: (3, 3776)</title></circle>
+<text x="466.29" y="482.33" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="459.29" cy="489.29" r="5" fill="#1769aa"><title>structured_val_01: (3, 4096)</title></circle>
+<text x="466.29" y="482.29" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="459.29" cy="488.79" r="5" fill="#1769aa"><title>structured_val_01: (3, 7872)</title></circle>
+<text x="466.29" y="481.79" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="459.29" cy="486.23" r="5" fill="#1769aa"><title>instruction_val_01: (3, 27392)</title></circle>
+<text x="466.29" y="479.23" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="459.29" cy="479.22" r="5" fill="#1769aa"><title>math_val_01: (3, 80768)</title></circle>
+<text x="466.29" y="472.22" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="459.29" cy="479.22" r="5" fill="#1769aa"><title>math_val_01: (3, 80768)</title></circle>
+<text x="466.29" y="472.22" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="459.29" cy="289.45" r="5" fill="#1769aa"><title>prose_val_01: (3, 1.52627e+06)</title></circle>
+<text x="466.29" y="282.45" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="459.29" cy="186.04" r="5" fill="#1769aa"><title>prose_val_01: (3, 2.31398e+06)</title></circle>
+<text x="466.29" y="179.04" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="459.29" cy="130.18" r="5" fill="#1769aa"><title>prose_val_01: (3, 2.73952e+06)</title></circle>
+<text x="466.29" y="123.18" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="459.29" cy="130.18" r="5" fill="#1769aa"><title>prose_val_01: (3, 2.73952e+06)</title></circle>
+<text x="466.29" y="123.18" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="459.29" cy="130.18" r="5" fill="#1769aa"><title>prose_val_01: (3, 2.73952e+06)</title></circle>
+<text x="466.29" y="123.18" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="580.71" cy="489.71" r="5" fill="#1769aa"><title>structured_val_01: (4, 896)</title></circle>
+<text x="587.71" y="482.71" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="580.71" cy="489.64" r="5" fill="#1769aa"><title>math_val_01: (4, 1408)</title></circle>
+<text x="587.71" y="482.64" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="580.71" cy="489.64" r="5" fill="#1769aa"><title>math_val_01: (4, 1408)</title></circle>
+<text x="587.71" y="482.64" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="580.71" cy="489.55" r="5" fill="#1769aa"><title>math_val_01: (4, 2112)</title></circle>
+<text x="587.71" y="482.55" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="580.71" cy="489.40" r="5" fill="#1769aa"><title>structured_val_01: (4, 3200)</title></circle>
+<text x="587.71" y="482.40" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="580.71" cy="489.40" r="5" fill="#1769aa"><title>structured_val_01: (4, 3200)</title></circle>
+<text x="587.71" y="482.40" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="580.71" cy="489.40" r="5" fill="#1769aa"><title>structured_val_01: (4, 3200)</title></circle>
+<text x="587.71" y="482.40" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="580.71" cy="489.39" r="5" fill="#1769aa"><title>structured_val_01: (4, 3328)</title></circle>
+<text x="587.71" y="482.39" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="580.71" cy="489.17" r="5" fill="#1769aa"><title>instruction_val_01: (4, 4992)</title></circle>
+<text x="587.71" y="482.17" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="580.71" cy="489.09" r="5" fill="#1769aa"><title>instruction_val_01: (4, 5568)</title></circle>
+<text x="587.71" y="482.09" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="580.71" cy="489.04" r="5" fill="#1769aa"><title>instruction_val_01: (4, 5952)</title></circle>
+<text x="587.71" y="482.04" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="580.71" cy="488.85" r="5" fill="#1769aa"><title>instruction_val_01: (4, 7424)</title></circle>
+<text x="587.71" y="481.85" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="580.71" cy="488.85" r="5" fill="#1769aa"><title>instruction_val_01: (4, 7424)</title></circle>
+<text x="587.71" y="481.85" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="580.71" cy="488.68" r="5" fill="#1769aa"><title>prose_val_01: (4, 8704)</title></circle>
+<text x="587.71" y="481.68" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="580.71" cy="488.42" r="5" fill="#1769aa"><title>prose_val_01: (4, 10688)</title></circle>
+<text x="587.71" y="481.42" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="580.71" cy="488.04" r="5" fill="#1769aa"><title>math_val_01: (4, 13568)</title></circle>
+<text x="587.71" y="481.04" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="580.71" cy="485.89" r="5" fill="#1769aa"><title>math_val_01: (4, 29952)</title></circle>
+<text x="587.71" y="478.89" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="580.71" cy="429.08" r="5" fill="#1769aa"><title>prose_val_01: (4, 462720)</title></circle>
+<text x="587.71" y="422.08" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="580.71" cy="429.08" r="5" fill="#1769aa"><title>prose_val_01: (4, 462720)</title></circle>
+<text x="587.71" y="422.08" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="580.71" cy="429.08" r="5" fill="#1769aa"><title>prose_val_01: (4, 462720)</title></circle>
+<text x="587.71" y="422.08" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>instruction_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>instruction_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>instruction_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>structured_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>structured_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>structured_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>structured_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="702.14" cy="489.82" r="5" fill="#1769aa"><title>structured_val_01: (5, 0)</title></circle>
+<text x="709.14" y="482.82" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="702.14" cy="489.81" r="5" fill="#1769aa"><title>instruction_val_01: (5, 128)</title></circle>
+<text x="709.14" y="482.81" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="702.14" cy="488.77" r="5" fill="#1769aa"><title>instruction_val_01: (5, 8064)</title></circle>
+<text x="709.14" y="481.77" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="702.14" cy="486.93" r="5" fill="#1769aa"><title>prose_val_01: (5, 22080)</title></circle>
+<text x="709.14" y="479.93" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="702.14" cy="486.42" r="5" fill="#1769aa"><title>prose_val_01: (5, 25920)</title></circle>
+<text x="709.14" y="479.42" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="702.14" cy="472.84" r="5" fill="#1769aa"><title>prose_val_01: (5, 129408)</title></circle>
+<text x="709.14" y="465.84" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="702.14" cy="472.84" r="5" fill="#1769aa"><title>prose_val_01: (5, 129408)</title></circle>
+<text x="709.14" y="465.84" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="702.14" cy="472.84" r="5" fill="#1769aa"><title>prose_val_01: (5, 129408)</title></circle>
+<text x="709.14" y="465.84" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="823.57" cy="489.82" r="5" fill="#1769aa"><title>instruction_val_01: (6, 0)</title></circle>
+<text x="830.57" y="482.82" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="823.57" cy="489.82" r="5" fill="#1769aa"><title>instruction_val_01: (6, 0)</title></circle>
+<text x="830.57" y="482.82" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="823.57" cy="489.82" r="5" fill="#1769aa"><title>instruction_val_01: (6, 0)</title></circle>
+<text x="830.57" y="482.82" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="823.57" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (6, 0)</title></circle>
+<text x="830.57" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="823.57" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (6, 0)</title></circle>
+<text x="830.57" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="823.57" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (6, 0)</title></circle>
+<text x="830.57" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="823.57" cy="489.81" r="5" fill="#1769aa"><title>math_val_01: (6, 128)</title></circle>
+<text x="830.57" y="482.81" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="823.57" cy="489.77" r="5" fill="#1769aa"><title>instruction_val_01: (6, 448)</title></circle>
+<text x="830.57" y="482.77" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="823.57" cy="489.72" r="5" fill="#1769aa"><title>structured_val_01: (6, 832)</title></circle>
+<text x="830.57" y="482.72" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="823.57" cy="489.72" r="5" fill="#1769aa"><title>structured_val_01: (6, 832)</title></circle>
+<text x="830.57" y="482.72" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="823.57" cy="489.72" r="5" fill="#1769aa"><title>structured_val_01: (6, 832)</title></circle>
+<text x="830.57" y="482.72" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="823.57" cy="489.67" r="5" fill="#1769aa"><title>structured_val_01: (6, 1152)</title></circle>
+<text x="830.57" y="482.67" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="823.57" cy="488.77" r="5" fill="#1769aa"><title>math_val_01: (6, 8064)</title></circle>
+<text x="830.57" y="481.77" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="823.57" cy="488.64" r="5" fill="#1769aa"><title>structured_val_01: (6, 9024)</title></circle>
+<text x="830.57" y="481.64" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="823.57" cy="486.94" r="5" fill="#1769aa"><title>instruction_val_01: (6, 21952)</title></circle>
+<text x="830.57" y="479.94" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="823.57" cy="484.03" r="5" fill="#1769aa"><title>prose_val_01: (6, 44160)</title></circle>
+<text x="830.57" y="477.03" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="823.57" cy="483.57" r="5" fill="#1769aa"><title>prose_val_01: (6, 47616)</title></circle>
+<text x="830.57" y="476.57" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="823.57" cy="470.05" r="5" fill="#1769aa"><title>prose_val_01: (6, 150656)</title></circle>
+<text x="830.57" y="463.05" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="823.57" cy="470.05" r="5" fill="#1769aa"><title>prose_val_01: (6, 150656)</title></circle>
+<text x="830.57" y="463.05" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="823.57" cy="470.05" r="5" fill="#1769aa"><title>prose_val_01: (6, 150656)</title></circle>
+<text x="830.57" y="463.05" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="945.00" cy="489.82" r="5" fill="#1769aa"><title>instruction_val_01: (7, 0)</title></circle>
+<text x="952.00" y="482.82" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="945.00" cy="489.82" r="5" fill="#1769aa"><title>instruction_val_01: (7, 0)</title></circle>
+<text x="952.00" y="482.82" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="945.00" cy="489.82" r="5" fill="#1769aa"><title>instruction_val_01: (7, 0)</title></circle>
+<text x="952.00" y="482.82" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="945.00" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (7, 0)</title></circle>
+<text x="952.00" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="945.00" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (7, 0)</title></circle>
+<text x="952.00" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="945.00" cy="489.82" r="5" fill="#1769aa"><title>math_val_01: (7, 0)</title></circle>
+<text x="952.00" y="482.82" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="945.00" cy="489.81" r="5" fill="#1769aa"><title>math_val_01: (7, 128)</title></circle>
+<text x="952.00" y="482.81" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="945.00" cy="489.77" r="5" fill="#1769aa"><title>instruction_val_01: (7, 448)</title></circle>
+<text x="952.00" y="482.77" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="945.00" cy="489.52" r="5" fill="#1769aa"><title>structured_val_01: (7, 2304)</title></circle>
+<text x="952.00" y="482.52" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="945.00" cy="489.52" r="5" fill="#1769aa"><title>structured_val_01: (7, 2304)</title></circle>
+<text x="952.00" y="482.52" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="945.00" cy="489.42" r="5" fill="#1769aa"><title>structured_val_01: (7, 3072)</title></circle>
+<text x="952.00" y="482.42" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="945.00" cy="489.29" r="5" fill="#1769aa"><title>structured_val_01: (7, 4096)</title></circle>
+<text x="952.00" y="482.29" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="945.00" cy="488.77" r="5" fill="#1769aa"><title>math_val_01: (7, 8064)</title></circle>
+<text x="952.00" y="481.77" font-size="11" fill="#243447">math_val_01</text>
+<circle cx="945.00" cy="487.98" r="5" fill="#1769aa"><title>structured_val_01: (7, 14016)</title></circle>
+<text x="952.00" y="480.98" font-size="11" fill="#243447">structured_val_01</text>
+<circle cx="945.00" cy="487.08" r="5" fill="#1769aa"><title>instruction_val_01: (7, 20928)</title></circle>
+<text x="952.00" y="480.08" font-size="11" fill="#243447">instruction_val_01</text>
+<circle cx="945.00" cy="481.76" r="5" fill="#1769aa"><title>prose_val_01: (7, 61440)</title></circle>
+<text x="952.00" y="474.76" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="945.00" cy="481.29" r="5" fill="#1769aa"><title>prose_val_01: (7, 65024)</title></circle>
+<text x="952.00" y="474.29" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="945.00" cy="454.39" r="5" fill="#1769aa"><title>prose_val_01: (7, 269888)</title></circle>
+<text x="952.00" y="447.39" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="945.00" cy="454.39" r="5" fill="#1769aa"><title>prose_val_01: (7, 269888)</title></circle>
+<text x="952.00" y="447.39" font-size="11" fill="#243447">prose_val_01</text>
+<circle cx="945.00" cy="454.39" r="5" fill="#1769aa"><title>prose_val_01: (7, 269888)</title></circle>
+<text x="952.00" y="447.39" font-size="11" fill="#243447">prose_val_01</text>
+<text x="945" y="592" text-anchor="end" font-size="10" fill="#666">status=measured</text>
+</svg>

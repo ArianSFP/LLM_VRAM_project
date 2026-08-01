@@ -1,0 +1,8 @@
+{
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "page": 4096,
+  "extent": 65536,
+  "starting_width": 128,
+  "pair_stage_table": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\runs\\fixed_widths\\tables\\pair_stage_cache.csv"
+}

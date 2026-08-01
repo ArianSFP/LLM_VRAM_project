@@ -1,0 +1,20 @@
+{
+  "candidate_proofs_attempted": 0,
+  "containment_failures": 0,
+  "error_type": "ImportError",
+  "failure_stage": "adapted_source_runner_import",
+  "false_certificates": 0,
+  "model_sha": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "operational_payload_read_claims": 1,
+  "reason": "The authenticated source runner imported the WORK_DIR progressive_direct_d module by bare name; DirectDContainmentError was therefore unavailable.",
+  "runner_exit_code": 1,
+  "scientific_test_payload_materializations": 0,
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "status": "complete_technical_failure_pre_payload_import",
+  "table_hashes": {
+    "test_results.csv": "bfcf1d1081c31e977d0cf2f4b8fa5a6c40e8192bc2601e0ae773e6f4ce5848dd"
+  },
+  "test_opened": true,
+  "test_positions_evaluated": 0,
+  "test_result_status": "blocked_pre_payload_import"
+}

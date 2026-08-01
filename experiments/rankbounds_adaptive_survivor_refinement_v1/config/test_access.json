@@ -1,0 +1,12 @@
+{
+  "access_state": "runner_completed",
+  "authorized": true,
+  "opened": true,
+  "opened_utc": "2026-08-01T14:58:38.556638+00:00",
+  "payload_reads": 1,
+  "policy": "test may be opened exactly once by the frozen runner after explicit authorization and a passing research gate",
+  "run_completed": true,
+  "run_completed_utc": "2026-08-01T14:58:39.619647+00:00",
+  "run_exit_code": 1,
+  "schema": "rankbounds-adaptive-survivor-test-access-v1"
+}

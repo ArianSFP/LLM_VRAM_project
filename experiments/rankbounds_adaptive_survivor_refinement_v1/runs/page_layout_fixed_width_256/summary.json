@@ -1,0 +1,57 @@
+{
+  "best_cascade_layout": "expert_major_random_rows_cascade",
+  "best_d4_layout": "route_bundle_selected_experts",
+  "cascade_median_page_bytes": {
+    "competitor_bundle_all_experts_cascade": 296960.0,
+    "expert_major_random_rows_cascade": 294912.0,
+    "route_bundle_selected_experts_cascade": 296960.0
+  },
+  "cascade_p95_page_bytes": {
+    "competitor_bundle_all_experts_cascade": 8636006.4,
+    "expert_major_random_rows_cascade": 7882342.3999999985,
+    "route_bundle_selected_experts_cascade": 9178521.6
+  },
+  "cascade_selection_rule": "minimum_median_then_minimum_p95_then_layout_ID",
+  "d4_median_page_bytes": {
+    "competitor_bundle_all_experts": 251904.0,
+    "expert_major_random_rows": 294912.0,
+    "route_bundle_selected_experts": 59392.0
+  },
+  "model_sha": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "positions": 32,
+  "route_bundle_is_projection": true,
+  "schema": "rankbounds-adaptive-genuine-page-layout-pilot-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "source_survivor_width": 256,
+  "stage_median_page_bytes": {
+    "D4": {
+      "competitor_bundle_all_experts": 251904.0,
+      "expert_major_random_rows": 294912.0,
+      "route_bundle_selected_experts": 59392.0
+    },
+    "D6": {
+      "competitor_bundle_all_experts": 0.0,
+      "expert_major_random_rows": 0.0,
+      "route_bundle_selected_experts": 0.0
+    },
+    "DEXACT": {
+      "competitor_bundle_all_experts": 0.0,
+      "expert_major_random_rows": 0.0,
+      "route_bundle_selected_experts": 0.0
+    }
+  },
+  "stage_membership": "authenticated_pair_stage_cache",
+  "stage_survivor_ids": {
+    "D4": 4613,
+    "D6": 4,
+    "DEXACT": 1
+  },
+  "status": "complete",
+  "survivor_ids": 4613,
+  "table_hashes": {
+    "page_layouts.csv": "211d2faf0d25481d3938b85a5c313cd4e0a8abbc209e34132310e077fd52e500",
+    "page_traffic.csv": "211d2faf0d25481d3938b85a5c313cd4e0a8abbc209e34132310e077fd52e500"
+  },
+  "test_opened": false
+}

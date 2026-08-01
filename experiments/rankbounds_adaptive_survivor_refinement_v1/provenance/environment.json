@@ -1,0 +1,13 @@
+{
+  "generated_utc": "2026-08-01T14:56:39.144221+00:00",
+  "git_version": "git version 2.53.0.windows.3",
+  "numpy": "2.5.1",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "python_dont_write_bytecode": "1",
+  "python_executable": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+  "python_pycache_prefix": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\tmp\\verify_inputs\\pycache",
+  "schema": "rankbounds-adaptive-survivor-environment-v1",
+  "temp": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\tmp\\verify_inputs",
+  "tmp": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\tmp\\verify_inputs"
+}

@@ -1,0 +1,33 @@
+{
+  "artifacts": [
+    {
+      "bytes": 36903140320,
+      "mode": "read_only",
+      "path": "Qwen3.6-35B-A3B-Q8_0.gguf",
+      "sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59"
+    },
+    {
+      "bytes": 4068474880,
+      "mode": "read_only_memmap",
+      "path": "experiments/rankbounds_folded_mips_certificate_v1/databases/genuine_factor_validation/G_folded.f64",
+      "sha256": "b51a0e348b5a87bd1bbc9896f9583c92797193cdf92f7376043ee3299e0efc6e"
+    },
+    {
+      "bytes": 2250,
+      "mode": "aggregate_metadata_only",
+      "path": "experiments/rankbounds_token_certification_v1/corpus/split_manifest.json",
+      "sha256": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f"
+    },
+    {
+      "bytes": 16297,
+      "mode": "train_validation_allowlist_only",
+      "path": "experiments/rankbounds_token_certification_v1/traces/pilot_128_q8_contract_20260730/capture_set.json",
+      "sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+    }
+  ],
+  "generated_utc": "2026-08-01T14:56:39.144221+00:00",
+  "schema": "rankbounds-adaptive-survivor-reused-artifacts-v1",
+  "source_branch": "agent/rankbounds-candidate-major-direct-pair-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "test_payload_reads": 0
+}
