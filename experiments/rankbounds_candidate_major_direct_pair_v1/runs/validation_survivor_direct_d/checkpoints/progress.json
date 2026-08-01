@@ -1,0 +1,19 @@
+{
+  "coarse_run_id": "validation",
+  "coarse_summary_sha256": "66e216ef4a647f0d33e5a7dea21fc940ee21e4eaca75471280ac0814ab92ad99",
+  "completed_positions": 32,
+  "direct_D_record_count": 20792,
+  "direct_D_record_manifest_sha256": "37d58aac880e7318c4990cdbf55c2cb0ac466faecab8eb8ae4abc42d66e70af6",
+  "last_completed_token": [
+    "structured_val_01",
+    7
+  ],
+  "output_run_id": "validation_survivor_direct_d",
+  "resume_semantics": "recompute token execution; authenticate and reuse every identical immutable .dual record",
+  "schema": "rankbounds-candidate-major-survivor-progress-v1",
+  "static_direct_D_bytes_observed": 255492096,
+  "status": "complete",
+  "summary_sha256": "95765766bd475f5240dfa8a2d35e9a8444928e5ef0e5e7959ad78990d00fe417",
+  "test_opened": false,
+  "total_positions": 32
+}

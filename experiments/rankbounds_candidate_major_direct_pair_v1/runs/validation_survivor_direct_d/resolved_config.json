@@ -1,0 +1,165 @@
+{
+  "D6_payload_semantics": "independent_complete_six_bit_fetch_conservative_bytes",
+  "DEXACT_payload_semantics": "binary64_endpoint_pair_per_direct_D_coefficient",
+  "coarse_run_id": "validation",
+  "coarse_summary_sha256": "66e216ef4a647f0d33e5a7dea21fc940ee21e4eaca75471280ac0814ab92ad99",
+  "diagnostic_sparse_counts": [
+    64,
+    128,
+    256,
+    512
+  ],
+  "folded_g_sha256": "b51a0e348b5a87bd1bbc9896f9583c92797193cdf92f7376043ee3299e0efc6e",
+  "model_content_hash_verified": true,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "run_id": "validation_survivor_direct_d",
+  "schema": "rankbounds-candidate-major-survivor-cascade-config-v1",
+  "selection": [
+    [
+      "instruction_val_01",
+      0
+    ],
+    [
+      "instruction_val_01",
+      1
+    ],
+    [
+      "instruction_val_01",
+      2
+    ],
+    [
+      "instruction_val_01",
+      3
+    ],
+    [
+      "instruction_val_01",
+      4
+    ],
+    [
+      "instruction_val_01",
+      5
+    ],
+    [
+      "instruction_val_01",
+      6
+    ],
+    [
+      "instruction_val_01",
+      7
+    ],
+    [
+      "math_val_01",
+      0
+    ],
+    [
+      "math_val_01",
+      1
+    ],
+    [
+      "math_val_01",
+      2
+    ],
+    [
+      "math_val_01",
+      3
+    ],
+    [
+      "math_val_01",
+      4
+    ],
+    [
+      "math_val_01",
+      5
+    ],
+    [
+      "math_val_01",
+      6
+    ],
+    [
+      "math_val_01",
+      7
+    ],
+    [
+      "prose_val_01",
+      0
+    ],
+    [
+      "prose_val_01",
+      1
+    ],
+    [
+      "prose_val_01",
+      2
+    ],
+    [
+      "prose_val_01",
+      3
+    ],
+    [
+      "prose_val_01",
+      4
+    ],
+    [
+      "prose_val_01",
+      5
+    ],
+    [
+      "prose_val_01",
+      6
+    ],
+    [
+      "prose_val_01",
+      7
+    ],
+    [
+      "structured_val_01",
+      0
+    ],
+    [
+      "structured_val_01",
+      1
+    ],
+    [
+      "structured_val_01",
+      2
+    ],
+    [
+      "structured_val_01",
+      3
+    ],
+    [
+      "structured_val_01",
+      4
+    ],
+    [
+      "structured_val_01",
+      5
+    ],
+    [
+      "structured_val_01",
+      6
+    ],
+    [
+      "structured_val_01",
+      7
+    ]
+  ],
+  "source_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "sparse_counts": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "sparse_order": "largest_absolute_residual_coefficient",
+  "stages": [
+    "D4",
+    "DS4",
+    "DS8",
+    "DS16",
+    "DS32",
+    "D6",
+    "DEXACT"
+  ],
+  "test_opened": false
+}

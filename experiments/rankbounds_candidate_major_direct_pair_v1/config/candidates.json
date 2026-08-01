@@ -1,0 +1,6 @@
+{
+  "schema": "rankbounds-candidate-major-candidate-config-v1",
+  "primary_candidate_source": "shadow_top_1_lowest_id_tie",
+  "secondary_candidate_source": "shadow_top_2_after_top_1_validation",
+  "target_label_routing_forbidden": true
+}

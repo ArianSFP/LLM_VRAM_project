@@ -1,0 +1,9 @@
+{
+  "schema": "rankbounds-candidate-major-blockwise-config-v1",
+  "widths": [512, 256, 128, 64, 32, 16, 8, 4, 2, 1],
+  "primary_encoding": "float32_upward",
+  "intersection": "minimum_of_individually_valid_route_radii",
+  "continuation_gate_scope": "at_least_one evaluated width must meet all survivor and D6-traffic limits",
+  "cascade_width_selection": "economic complete-cascade objective; need not equal the mathematically tightest width",
+  "strict_positive_lower_margin": true
+}

@@ -1,0 +1,94 @@
+{
+  "baseline_fact_count": 10,
+  "evidence_policy": "oracle rows are Grade B; no deployable Grade-B2 claim",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "parent_source_branch": "agent/rankbounds-folded-mips-certificate-v1",
+  "parent_source_commit": "ab7572fab6a0e2864c6234dc9199d0aa60c163e8",
+  "pinned_inputs": {
+    "capture_set": {
+      "access_class": "aggregate_trace_metadata_only",
+      "relative_path": "traces/pilot_128_q8_contract_20260730/capture_set.json",
+      "root": "trace",
+      "sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+    },
+    "direct_pair_summary": {
+      "access_class": "prior_train_validation_result",
+      "relative_path": "runs/genuine_direct_pair_bounds/summary.json",
+      "root": "parent",
+      "sha256": "96a8ebf18c104e577f996280f443879272cddbcfc32e10ff5484306bd7c07627"
+    },
+    "direct_pair_table": {
+      "access_class": "prior_train_validation_result",
+      "relative_path": "runs/genuine_direct_pair_bounds/tables/bound_family_selection.csv",
+      "root": "parent",
+      "sha256": "c0a277816cb8f5055d411bb5d3c47c8fe10f230121ed1e7ec42a6a6d41183aa6"
+    },
+    "factor_summary": {
+      "access_class": "prior_train_validation_result",
+      "relative_path": "runs/genuine_factor_validation/summary.json",
+      "root": "parent",
+      "sha256": "7145a0fb08405e87177eff637598f7049b85cc77cf9d949acf61e211ea0ec266"
+    },
+    "final_soundness": {
+      "access_class": "prior_train_validation_soundness_audit",
+      "relative_path": "runs/final_report/tables/soundness_audit.csv",
+      "root": "parent",
+      "sha256": "332fd22ccd876c1b32a14f1440686476a3f81533801f7235f51742a0ece0eef7"
+    },
+    "folded_baseline": {
+      "access_class": "prior_train_validation_result",
+      "relative_path": "artifacts/baseline_reproduction.json",
+      "root": "parent",
+      "sha256": "f0dadddf71a71fd19ab2a5928b1c4b44514c1d612cc8bdc76e3d8de6484c766d"
+    },
+    "survivor_baseline": {
+      "access_class": "committed_source_aggregate_result",
+      "relative_path": "artifacts/baseline_reproduction.json",
+      "root": "source",
+      "sha256": "14f43b2bbf5831406b6479776e1630658dd7582ead6eaadcb07b7a8f52b5f182"
+    },
+    "survivor_baseline_config": {
+      "access_class": "committed_source_provenance",
+      "relative_path": "runs/baseline_reproduction/resolved_config.json",
+      "root": "source",
+      "sha256": "a3a07ef0f41127f0c0c81fd93d6cfb14a160f4221917d35c027a48ed3f771deb"
+    },
+    "survivor_baseline_provenance": {
+      "access_class": "committed_source_provenance",
+      "relative_path": "runs/baseline_reproduction/provenance.json",
+      "root": "source",
+      "sha256": "249195b1ce11aee2bfd536e9b9cb30845ac0dcd9fc9ed27b64d59a35eedcfc31"
+    },
+    "survivor_evidence_correction": {
+      "access_class": "committed_source_interpretation",
+      "relative_path": "EVIDENCE_CORRECTION.md",
+      "root": "source",
+      "sha256": "d20f2066a929c2dbff92abe4b30e90c973216e7c16d1cd3691270e97d2580dab"
+    },
+    "survivor_model_verification": {
+      "access_class": "authenticated_model_metadata",
+      "relative_path": "provenance/model_verification.json",
+      "root": "source",
+      "sha256": "b31b8d75e8bd149952db709ceda7a18b94c3a5f81a0d8af85339ad5d85c5abeb"
+    },
+    "trace_split": {
+      "access_class": "aggregate_trace_metadata_only",
+      "relative_path": "corpus/split_manifest.json",
+      "root": "trace",
+      "sha256": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f"
+    }
+  },
+  "schema": "rankbounds-candidate-major-baseline-v1-resolved-config",
+  "soundness_pair_is_one_composite_fact": true,
+  "source_baseline_fact_count": 11,
+  "source_branch": "agent/rankbounds-survivor-signed-certificate-v1",
+  "source_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "test_authorized": false,
+  "test_opened": false,
+  "trace_capture_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+  "trace_read_allowlist": [
+    "corpus/split_manifest.json",
+    "traces/pilot_128_q8_contract_20260730/capture_set.json"
+  ],
+  "trace_split_sha256": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f"
+}

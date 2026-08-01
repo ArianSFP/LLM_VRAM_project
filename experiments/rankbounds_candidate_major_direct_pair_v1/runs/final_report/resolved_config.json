@@ -1,0 +1,299 @@
+{
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20260730,
+  "cluster_unit": "whole_sequence",
+  "code_tree_sha256": "58b9c89cc15d3208c606f7d236aeaf1b91744747e505f6f0af73702dc8c9c21b",
+  "generated_utc": "2026-08-01T10:03:17.709808+00:00",
+  "required_plots": [
+    "survivors_vs_block_width.svg",
+    "certificate_rate_vs_block_width.svg",
+    "runtime_bytes_vs_block_width.svg",
+    "bound_tightness_vs_block_width.svg",
+    "direct_pair_l2_vs_width_one.svg",
+    "deployable_width_one_vs_oracle.svg",
+    "cascade_waterfall.svg",
+    "first_clear_direct_d_stage.svg",
+    "sparse_correction_counts.svg",
+    "exact_d_fallback.svg",
+    "survivors_vs_proof_bytes.svg",
+    "certification_vs_proof_bytes.svg",
+    "p95_survivor_traffic_vs_complete_repair.svg",
+    "static_storage_vs_runtime.svg",
+    "top1_vs_top2.svg",
+    "validation_vs_frozen_test.svg",
+    "traffic_pareto_frontier.svg"
+  ],
+  "required_tables": [
+    "baseline_reproduction.csv",
+    "deployment_input_audit.csv",
+    "candidate_expert_inventory.csv",
+    "candidate_major_build_progress.csv",
+    "direct_pair_reference_audit.csv",
+    "direct_pair_l2.csv",
+    "blockwise_direct_pair.csv",
+    "width_one_direct_pair.csv",
+    "holder_direct_pair.csv",
+    "bound_family_intersection.csv",
+    "full_vocabulary_scan.csv",
+    "full_vocabulary_survivors.csv",
+    "survivor_rank_distribution.csv",
+    "direct_d_survivor_results.csv",
+    "direct_d_precision_progression.csv",
+    "sparse_d_corrections.csv",
+    "exact_d_fallback.csv",
+    "proof_cascade.csv",
+    "compact_norm_encoding.csv",
+    "static_storage_projection.csv",
+    "runtime_traffic.csv",
+    "database_build_cost.csv",
+    "resource_usage.csv",
+    "multi_candidate_results.csv",
+    "confidence_intervals.csv",
+    "validation_selection.csv",
+    "frozen_operating_point.csv",
+    "test_results.csv",
+    "soundness_audit.csv",
+    "failure_reproductions.csv"
+  ],
+  "schema": "rankbounds-candidate-major-final-report-v1-resolved-config",
+  "source_tables": {
+    "baseline_reproduction.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/baseline_reproduction/tables/baseline_reproduction.csv",
+      "run": "baseline_reproduction",
+      "sha256": "b8b92037be9b0b71c7bd3884f9b4c8925a4c9916d5bf033706d1f22b84b4061b"
+    },
+    "blockwise_direct_pair.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/blockwise_direct_pair.csv",
+      "run": "validation",
+      "sha256": "cbd4b775554975e34fff7d9e85fda53a675a75a630ac364b02a4981456a5be34"
+    },
+    "bound_family_intersection.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/bound_family_intersection.csv",
+      "run": "validation",
+      "sha256": "11d5762eabceb533a5c56c09a4b401ef8149a88f3196dae1db7fb2fc3e7a3e9a"
+    },
+    "candidate_expert_inventory.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/candidate_expert_inventory.csv",
+      "run": "validation",
+      "sha256": "c2a457bdf4472dedbf7215cde0287d36885dea81ce43754be9980e8d00098eab"
+    },
+    "candidate_major_build_progress.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/candidate_major_build_progress.csv",
+      "run": "validation",
+      "sha256": "0d179673a2ebd0a92127d211505ccc824a3356d62bc64d849f6c273f3d49c184"
+    },
+    "compact_norm_encoding.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/compact_norm_encoding.csv",
+      "run": "validation",
+      "sha256": "0080025cf34b6e2fb91744b88b424455871e7066f6794665aef6b4f08867d517"
+    },
+    "confidence_intervals.csv": {
+      "derivation": "whole_sequence_clustered_bootstrap_over_hash_checked_final_tables",
+      "run": "final_report"
+    },
+    "database_build_cost.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/database_build_cost.csv",
+      "run": "validation",
+      "sha256": "9dfc9311826a7383f0ee5126a88040c013ad6a0ec23082d71138f11124244d9c"
+    },
+    "deployment_input_audit.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/baseline_reproduction/tables/deployment_input_audit.csv",
+      "run": "baseline_reproduction",
+      "sha256": "7dd8b60a4cedb85d50cfc5857237c2068000d89eccda911249efc5d1e631b3b2"
+    },
+    "direct_d_precision_progression.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation_survivor_direct_d/tables/direct_d_precision_progression.csv",
+      "run": "validation_survivor_direct_d",
+      "sha256": "6ddc63e7b3fe29e66c101f63aab437e8d31fca06fb64111ced76fbe14af83eab"
+    },
+    "direct_d_survivor_results.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation_survivor_direct_d/tables/direct_d_survivor_results.csv",
+      "run": "validation_survivor_direct_d",
+      "sha256": "7f6b220dddcb09c05df87de148b5ca2a4e5585fa98182c74bd8fb0bb30058fdf"
+    },
+    "direct_pair_l2.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/direct_pair_l2.csv",
+      "run": "validation",
+      "sha256": "3901d5669d796be99136c72a00859cbb2ddb9a65d2a6c2054fce9f58874b8ffe"
+    },
+    "direct_pair_reference_audit.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/direct_pair_reference_audit.csv",
+      "run": "validation",
+      "sha256": "08bb2372382d3c4cfedefd519c0013de17df6467aed0877db27eeeb800939b5e"
+    },
+    "exact_d_fallback.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation_survivor_direct_d/tables/exact_d_fallback.csv",
+      "run": "validation_survivor_direct_d",
+      "sha256": "0e5bc371c169241993ef5321cd9d2a36dc95d30940625533c68032fb7ea60af2"
+    },
+    "failure_reproductions.csv": {
+      "derivation": "failure_json_inventory",
+      "run": "all_completed_runs"
+    },
+    "frozen_operating_point.csv": {
+      "concrete": false,
+      "hash_status": "config_hash_computed",
+      "path": "config/frozen_operating_point.json",
+      "run": "config/frozen_operating_point.json",
+      "sha256": "ff272fd5f3da51d972931da7bd7e3682b8f0906ee645b2c1e00165b9195f384e"
+    },
+    "full_vocabulary_scan.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/full_vocabulary_scan.csv",
+      "run": "validation",
+      "sha256": "d083b1d2ae66fb8fb5e05dda9253273a8c79d3b6149087dbc3a49e5e3bdeebde"
+    },
+    "full_vocabulary_survivors.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/full_vocabulary_survivors.csv",
+      "run": "validation",
+      "sha256": "3d31776d365f5e92adbfe2a077b255d2de827abe8abe8f121bc59b57dc16860e"
+    },
+    "holder_direct_pair.csv": {
+      "concrete": false,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/holder_direct_pair.csv",
+      "run": "validation",
+      "sha256": "07e844196178a67f97c0f5000856553b40840506bd62834d13d65279f7ca7c1f"
+    },
+    "multi_candidate_results.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/multi_candidate/tables/multi_candidate_results.csv",
+      "run": "multi_candidate",
+      "sha256": "1db905b8fa271e9e830bfd16aadc7df0057a3d857eb5ed54d413308e3f267a93"
+    },
+    "proof_cascade.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation_survivor_direct_d/tables/proof_cascade.csv",
+      "run": "validation_survivor_direct_d",
+      "sha256": "5133d835ddd84962bbde786c5ad1d5a19caf0a04f9be676838675bf04a50448a"
+    },
+    "resource_usage.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/resource_usage.csv",
+      "run": "validation",
+      "sha256": "d29df80f1735c1c8b609393acfec5441283ced96a81cd67fd3bf9769ff117611"
+    },
+    "runtime_traffic.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation_survivor_direct_d/tables/runtime_traffic.csv",
+      "run": "validation_survivor_direct_d",
+      "sha256": "8ad1ece33cf0e742fb08f98744c2b56638e543649a1e1906b9334d89941e1820"
+    },
+    "soundness_audit.csv": [
+      {
+        "concrete": true,
+        "hash_status": "declared_hash_verified",
+        "path": "runs/validation/tables/soundness_audit.csv",
+        "run": "validation",
+        "sha256": "c751ee34cc721a568ab5a762f6a0b2ac1470294c7680605a76ef8a6f52173ba4"
+      },
+      {
+        "concrete": true,
+        "hash_status": "declared_hash_verified",
+        "path": "runs/validation_survivor_direct_d/tables/soundness_audit.csv",
+        "run": "validation_survivor_direct_d",
+        "sha256": "a1ce425cacd539ea5f9d9cf773022672dc76489009674a8c73774a1a8791dbe9"
+      }
+    ],
+    "sparse_d_corrections.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation_survivor_direct_d/tables/sparse_d_corrections.csv",
+      "run": "validation_survivor_direct_d",
+      "sha256": "c641c902ec8dc61fa4f2259e55d8310c74563016593fa5bdcfc792bffcaed337"
+    },
+    "static_storage_projection.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/static_storage_projection.csv",
+      "run": "validation",
+      "sha256": "bd1e20d5d04164d7393b30df13e4b805bd9f0c3f5f0aa17cb6c05bcab2a4072b"
+    },
+    "survivor_rank_distribution.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/survivor_rank_distribution.csv",
+      "run": "validation",
+      "sha256": "751ca8f78d1e8eefe959926c65937e732dfb6cabad9fc3c92de31b39d588f20a"
+    },
+    "test_results.csv": {
+      "concrete": false,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/test_results.csv",
+      "run": "validation",
+      "sha256": "b2868ed23ed012a70ce46275dc2a5985b51a71b431ba451cf7dea545beb699a7"
+    },
+    "validation_selection.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/validation_selection.csv",
+      "run": "validation",
+      "sha256": "5121479abc73fb0c0b1f8048ed9e0f7709b1bea280ca005b4e73f021add3e6c5"
+    },
+    "width_one_direct_pair.csv": {
+      "concrete": true,
+      "hash_status": "declared_hash_verified",
+      "path": "runs/validation/tables/width_one_direct_pair.csv",
+      "run": "validation",
+      "sha256": "828e3f8c5a0b0bec656a4ee96929ec8a4e45d4127f0ee0c341137152fda229e6"
+    }
+  },
+  "test_state": {
+    "observations": [
+      [
+        "config/experiment.json:test_opened",
+        false
+      ],
+      [
+        "config/split_manifest.json:test_opened",
+        false
+      ],
+      [
+        "config/test_access.json:test_opened",
+        false
+      ],
+      [
+        "provenance/test_access_ledger.json:opened",
+        false
+      ],
+      [
+        "config/frozen_operating_point.json:test_opened",
+        false
+      ]
+    ],
+    "test_opened": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "coarse_run_id": "validation",
+  "coarse_summary_sha256": "66e216ef4a647f0d33e5a7dea21fc940ee21e4eaca75471280ac0814ab92ad99",
+  "dictionary_sizes": [
+    1,
+    2,
+    4
+  ],
+  "evidence_grade": "GRADE_B_nominal_geometry_or_oracle",
+  "run_id": "metric_library",
+  "schema": "rankbounds-candidate-major-controlled-metric-pilot-v1-resolved-config",
+  "selected": false,
+  "test_opened": false,
+  "training_source": "deterministic_controlled_vectors_only",
+  "validation_use": "authenticated_survivor_counts_and_storage_projection_only"
+}

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+<metadata>{&quot;block_width&quot;: [&quot;not_applicable&quot;], &quot;bound_family&quot;: [&quot;complete_survivor_cascade&quot;], &quot;candidate&quot;: [&quot;10042&quot;, &quot;11&quot;, &quot;1163&quot;, &quot;13&quot;, &quot;13019&quot;, &quot;13132&quot;, &quot;1330&quot;, &quot;1396&quot;, &quot;16&quot;, &quot;16402&quot;, &quot;1925&quot;, &quot;2129&quot;, &quot;22&quot;, &quot;220&quot;, &quot;2496&quot;, &quot;264&quot;, &quot;279&quot;, &quot;314&quot;, &quot;321&quot;, &quot;3575&quot;, &quot;49&quot;, &quot;557&quot;, &quot;6092&quot;, &quot;6408&quot;, &quot;680&quot;, &quot;7493&quot;, &quot;763&quot;, &quot;8032&quot;, &quot;816&quot;, &quot;955&quot;, &quot;995&quot;], &quot;candidate_count&quot;: 31, &quot;direct_D_stage&quot;: [&quot;D0&quot;, &quot;D4&quot;, &quot;D6&quot;, &quot;DEXACT&quot;, &quot;DS16&quot;, &quot;DS32&quot;, &quot;DS4&quot;, &quot;DS8&quot;], &quot;evidence_grade&quot;: [&quot;GRADE_B2_deployable_continuous_full_vocabulary_certificate&quot;], &quot;full_vocabulary_status&quot;: [&quot;coarse_complete_then_all_survivors_refined&quot;], &quot;generated_utc&quot;: &quot;2026-08-01T10:03:16.742360+00:00&quot;, &quot;norm_encoding&quot;: [&quot;not_applicable&quot;], &quot;point_count&quot;: 77, &quot;position_count&quot;: 32, &quot;reason&quot;: &quot;&quot;, &quot;sample_count&quot;: 32, &quot;schema&quot;: &quot;rankbounds-candidate-major-plot-metadata-v1&quot;, &quot;sequence_count&quot;: 4, &quot;source_table_hashes&quot;: {&quot;proof_cascade.csv&quot;: &quot;8b891bb73f5681334314b2df4188f47539caf60abdc0847813c60089e4abc72f&quot;}, &quot;split&quot;: [&quot;validation&quot;], &quot;status&quot;: &quot;reported&quot;, &quot;test_opened&quot;: false}</metadata>
+<rect width="100%" height="100%" fill="#fbfbfa"/>
+<text x="50" y="52" font-family="sans-serif" font-size="26" font-weight="700" fill="#202124">Certificate-cascade survivor waterfall</text>
+<text x="50" y="82" font-family="monospace" font-size="12" fill="#5f6368">split=[&#x27;validation&#x27;] | grade=[&#x27;GRADE_B2_deployable_continuous_full_vocabulary_certificate&#x27;] | n=32 | test_opened=false</text>
+<text x="50" y="102" font-family="monospace" font-size="12" fill="#5f6368">sequences=4 | positions=32 | candidates=31 | full_vocabulary=[&#x27;coarse_complete_then_all_survivors_refined&#x27;]</text>
+<text x="50" y="122" font-family="monospace" font-size="12" fill="#5f6368">bound=[&#x27;complete_survivor_cascade&#x27;] | width=[&#x27;not_applicable&#x27;] | encoding=[&#x27;not_applicable&#x27;]</text>
+<line x1="110" y1="520" x2="950" y2="520" stroke="#3c4043"/>
+<line x1="110" y1="155" x2="110" y2="520" stroke="#3c4043"/>
+<text x="530.0" y="590" text-anchor="middle" font-family="sans-serif" font-size="15">cascade stage</text>
+<text x="26" y="337.5" transform="rotate(-90 26 337.5)" text-anchor="middle" font-family="sans-serif" font-size="15">survivors</text>
+<polyline points="110.00,514.27 121.05,520.00 132.11,518.40 143.16,520.00 154.21,519.08 165.26,520.00 176.32,518.40 187.37,520.00 198.42,518.85 209.47,520.00 220.53,519.54 231.58,520.00 242.63,518.40 253.68,520.00 264.74,518.62 275.79,520.00 286.84,514.50 297.89,519.77 308.95,519.77 320.00,519.77 331.05,519.77 342.11,519.77 353.16,520.00 364.21,510.14 375.26,520.00 386.32,519.77 397.37,520.00 408.42,514.73 419.47,520.00 430.53,517.94 441.58,520.00 452.63,520.00 463.68,519.54 474.74,520.00 485.79,519.54 496.84,519.77 507.89,519.77 518.95,519.77 530.00,519.77 541.05,519.77 552.11,520.00 563.16,501.20 574.21,520.00 585.26,475.75 596.32,520.00 607.37,512.43 618.42,520.00 629.47,155.00 640.53,520.00 651.58,474.15 662.63,520.00 673.68,504.18 684.74,520.00 695.79,503.95 706.84,520.00 717.89,489.74 728.95,519.54 740.00,519.54 751.05,519.54 762.11,519.54 773.16,519.54 784.21,519.77 795.26,519.77 806.32,510.37 817.37,520.00 828.42,519.31 839.47,520.00 850.53,519.54 861.58,520.00 872.63,519.54 883.68,520.00 894.74,520.00 905.79,520.00 916.84,519.08 927.89,520.00 938.95,518.17 950.00,520.00" fill="none" stroke="#1a73e8" stroke-width="2"/>
+<circle cx="110.00" cy="514.27" r="5" fill="#1a73e8"/>
+<text x="117.00" y="507.27" font-family="monospace" font-size="11" fill="#202124">D0: 25</text>
+<circle cx="121.05" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="128.05" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="132.11" cy="518.40" r="5" fill="#1a73e8"/>
+<text x="139.11" y="511.40" font-family="monospace" font-size="11" fill="#202124">D0: 7</text>
+<circle cx="143.16" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="150.16" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="154.21" cy="519.08" r="5" fill="#1a73e8"/>
+<text x="161.21" y="512.08" font-family="monospace" font-size="11" fill="#202124">D0: 4</text>
+<circle cx="165.26" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="172.26" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="176.32" cy="518.40" r="5" fill="#1a73e8"/>
+<text x="183.32" y="511.40" font-family="monospace" font-size="11" fill="#202124">D0: 7</text>
+<circle cx="187.37" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="194.37" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="198.42" cy="518.85" r="5" fill="#1a73e8"/>
+<text x="205.42" y="511.85" font-family="monospace" font-size="11" fill="#202124">D0: 5</text>
+<circle cx="209.47" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="216.47" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="220.53" cy="519.54" r="5" fill="#1a73e8"/>
+<text x="227.53" y="512.54" font-family="monospace" font-size="11" fill="#202124">D0: 2</text>
+<circle cx="231.58" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="238.58" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="242.63" cy="518.40" r="5" fill="#1a73e8"/>
+<text x="249.63" y="511.40" font-family="monospace" font-size="11" fill="#202124">D0: 7</text>
+<circle cx="253.68" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="260.68" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="264.74" cy="518.62" r="5" fill="#1a73e8"/>
+<text x="271.74" y="511.62" font-family="monospace" font-size="11" fill="#202124">D0: 6</text>
+<circle cx="275.79" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="282.79" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="286.84" cy="514.50" r="5" fill="#1a73e8"/>
+<text x="293.84" y="507.50" font-family="monospace" font-size="11" fill="#202124">D0: 24</text>
+<circle cx="297.89" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="304.89" y="512.77" font-family="monospace" font-size="11" fill="#202124">D4: 1</text>
+<circle cx="308.95" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="315.95" y="512.77" font-family="monospace" font-size="11" fill="#202124">DS4: 1</text>
+<circle cx="320.00" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="327.00" y="512.77" font-family="monospace" font-size="11" fill="#202124">DS8: 1</text>
+<circle cx="331.05" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="338.05" y="512.77" font-family="monospace" font-size="11" fill="#202124">DS16: 1</text>
+<circle cx="342.11" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="349.11" y="512.77" font-family="monospace" font-size="11" fill="#202124">DS32: 1</text>
+<circle cx="353.16" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="360.16" y="513.00" font-family="monospace" font-size="11" fill="#202124">D6: 0</text>
+<circle cx="364.21" cy="510.14" r="5" fill="#1a73e8"/>
+<text x="371.21" y="503.14" font-family="monospace" font-size="11" fill="#202124">D0: 43</text>
+<circle cx="375.26" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="382.26" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="386.32" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="393.32" y="512.77" font-family="monospace" font-size="11" fill="#202124">D0: 1</text>
+<circle cx="397.37" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="404.37" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="408.42" cy="514.73" r="5" fill="#1a73e8"/>
+<text x="415.42" y="507.73" font-family="monospace" font-size="11" fill="#202124">D0: 23</text>
+<circle cx="419.47" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="426.47" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="430.53" cy="517.94" r="5" fill="#1a73e8"/>
+<text x="437.53" y="510.94" font-family="monospace" font-size="11" fill="#202124">D0: 9</text>
+<circle cx="441.58" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="448.58" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="452.63" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="459.63" y="513.00" font-family="monospace" font-size="11" fill="#202124">D0: 0</text>
+<circle cx="463.68" cy="519.54" r="5" fill="#1a73e8"/>
+<text x="470.68" y="512.54" font-family="monospace" font-size="11" fill="#202124">D0: 2</text>
+<circle cx="474.74" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="481.74" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="485.79" cy="519.54" r="5" fill="#1a73e8"/>
+<text x="492.79" y="512.54" font-family="monospace" font-size="11" fill="#202124">D0: 2</text>
+<circle cx="496.84" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="503.84" y="512.77" font-family="monospace" font-size="11" fill="#202124">D4: 1</text>
+<circle cx="507.89" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="514.89" y="512.77" font-family="monospace" font-size="11" fill="#202124">DS4: 1</text>
+<circle cx="518.95" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="525.95" y="512.77" font-family="monospace" font-size="11" fill="#202124">DS8: 1</text>
+<circle cx="530.00" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="537.00" y="512.77" font-family="monospace" font-size="11" fill="#202124">DS16: 1</text>
+<circle cx="541.05" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="548.05" y="512.77" font-family="monospace" font-size="11" fill="#202124">DS32: 1</text>
+<circle cx="552.11" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="559.11" y="513.00" font-family="monospace" font-size="11" fill="#202124">D6: 0</text>
+<circle cx="563.16" cy="501.20" r="5" fill="#1a73e8"/>
+<text x="570.16" y="494.20" font-family="monospace" font-size="11" fill="#202124">D0: 82</text>
+<circle cx="574.21" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="581.21" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="585.26" cy="475.75" r="5" fill="#1a73e8"/>
+<text x="592.26" y="468.75" font-family="monospace" font-size="11" fill="#202124">D0: 193</text>
+<circle cx="596.32" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="603.32" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="607.37" cy="512.43" r="5" fill="#1a73e8"/>
+<text x="614.37" y="505.43" font-family="monospace" font-size="11" fill="#202124">D0: 33</text>
+<circle cx="618.42" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="625.42" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="629.47" cy="155.00" r="5" fill="#1a73e8"/>
+<text x="636.47" y="148.00" font-family="monospace" font-size="11" fill="#202124">D0: 1592</text>
+<circle cx="640.53" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="647.53" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="651.58" cy="474.15" r="5" fill="#1a73e8"/>
+<text x="658.58" y="467.15" font-family="monospace" font-size="11" fill="#202124">D0: 200</text>
+<circle cx="662.63" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="669.63" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="673.68" cy="504.18" r="5" fill="#1a73e8"/>
+<text x="680.68" y="497.18" font-family="monospace" font-size="11" fill="#202124">D0: 69</text>
+<circle cx="684.74" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="691.74" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="695.79" cy="503.95" r="5" fill="#1a73e8"/>
+<text x="702.79" y="496.95" font-family="monospace" font-size="11" fill="#202124">D0: 70</text>
+<circle cx="706.84" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="713.84" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="717.89" cy="489.74" r="5" fill="#1a73e8"/>
+<text x="724.89" y="482.74" font-family="monospace" font-size="11" fill="#202124">D0: 132</text>
+<circle cx="728.95" cy="519.54" r="5" fill="#1a73e8"/>
+<text x="735.95" y="512.54" font-family="monospace" font-size="11" fill="#202124">D4: 2</text>
+<circle cx="740.00" cy="519.54" r="5" fill="#1a73e8"/>
+<text x="747.00" y="512.54" font-family="monospace" font-size="11" fill="#202124">DS4: 2</text>
+<circle cx="751.05" cy="519.54" r="5" fill="#1a73e8"/>
+<text x="758.05" y="512.54" font-family="monospace" font-size="11" fill="#202124">DS8: 2</text>
+<circle cx="762.11" cy="519.54" r="5" fill="#1a73e8"/>
+<text x="769.11" y="512.54" font-family="monospace" font-size="11" fill="#202124">DS16: 2</text>
+<circle cx="773.16" cy="519.54" r="5" fill="#1a73e8"/>
+<text x="780.16" y="512.54" font-family="monospace" font-size="11" fill="#202124">DS32: 2</text>
+<circle cx="784.21" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="791.21" y="512.77" font-family="monospace" font-size="11" fill="#202124">D6: 1</text>
+<circle cx="795.26" cy="519.77" r="5" fill="#1a73e8"/>
+<text x="802.26" y="512.77" font-family="monospace" font-size="11" fill="#202124">DEXACT: 1</text>
+<circle cx="806.32" cy="510.37" r="5" fill="#1a73e8"/>
+<text x="813.32" y="503.37" font-family="monospace" font-size="11" fill="#202124">D0: 42</text>
+<circle cx="817.37" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="824.37" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="828.42" cy="519.31" r="5" fill="#1a73e8"/>
+<text x="835.42" y="512.31" font-family="monospace" font-size="11" fill="#202124">D0: 3</text>
+<circle cx="839.47" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="846.47" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="850.53" cy="519.54" r="5" fill="#1a73e8"/>
+<text x="857.53" y="512.54" font-family="monospace" font-size="11" fill="#202124">D0: 2</text>
+<circle cx="861.58" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="868.58" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="872.63" cy="519.54" r="5" fill="#1a73e8"/>
+<text x="879.63" y="512.54" font-family="monospace" font-size="11" fill="#202124">D0: 2</text>
+<circle cx="883.68" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="890.68" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="894.74" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="901.74" y="513.00" font-family="monospace" font-size="11" fill="#202124">D0: 0</text>
+<circle cx="905.79" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="912.79" y="513.00" font-family="monospace" font-size="11" fill="#202124">D0: 0</text>
+<circle cx="916.84" cy="519.08" r="5" fill="#1a73e8"/>
+<text x="923.84" y="512.08" font-family="monospace" font-size="11" fill="#202124">D0: 4</text>
+<circle cx="927.89" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="934.89" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<circle cx="938.95" cy="518.17" r="5" fill="#1a73e8"/>
+<text x="945.95" y="511.17" font-family="monospace" font-size="11" fill="#202124">D0: 8</text>
+<circle cx="950.00" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="957.00" y="513.00" font-family="monospace" font-size="11" fill="#202124">D4: 0</text>
+<text x="110" y="545" font-family="monospace" font-size="11">1</text>
+<text x="950" y="545" text-anchor="end" font-family="monospace" font-size="11">77</text>
+<text x="102" y="520" text-anchor="end" font-family="monospace" font-size="11">0</text>
+<text x="102" y="160" text-anchor="end" font-family="monospace" font-size="11">1592</text>
+</svg>

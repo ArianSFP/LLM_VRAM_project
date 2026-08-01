@@ -1,0 +1,202 @@
+{
+  "audit_policy": "AuditToken_posthoc_only_after_all_deployment_outputs",
+  "block_widths_measured": [
+    512
+  ],
+  "candidate_policy_config_sha256": "92d4038bb090b35ec1cfc7153574882a3793bee49f553d7d6f080d1de0e7f18e",
+  "candidate_source": "runtime_base_scores_top2_descending_score_ascending_token_id",
+  "chunk_rows": 8192,
+  "coarse_artifact_hashes": {
+    "checkpoints/run_complete.json": "46e3061bac965cac46cac8e4e0c72afc8e89079435906cd62c83074e5b8fc961",
+    "provenance.json": "0e8505ce54c1a1bf033a485613d3b0df9093a5fa9902c856bf08ee8d9d5bde0e",
+    "resolved_config.json": "05977069142eafdf2f2e81801802b125111a31bd74f4f4eb3549145575bc14b9",
+    "summary.json": "66e216ef4a647f0d33e5a7dea21fc940ee21e4eaca75471280ac0814ab92ad99"
+  },
+  "coarse_run_id": "validation",
+  "coarse_summary_sha256": "66e216ef4a647f0d33e5a7dea21fc940ee21e4eaca75471280ac0814ab92ad99",
+  "diagnostic_sparse_counts": [
+    64,
+    128,
+    256,
+    512
+  ],
+  "folded_g_sha256": "b51a0e348b5a87bd1bbc9896f9583c92797193cdf92f7376043ee3299e0efc6e",
+  "implementation_hashes": {
+    "experiments/rankbounds_signed_dual_atlas_v1/src/dual_database.py": "6b5a3898f488b09f9f27a6c114712b5630ae0c5e9b0e0a44b0fbf9ab689b2906",
+    "experiments/rankbounds_signed_dual_atlas_v1/src/dual_reference.py": "fe11ba01a62fedc1bd83c3e12a89b4998d45815017f33da5c48d8db403285e87",
+    "scripts/run_multi_candidate.ps1": "2f7b6c598e3ae9ac0c916b7ff9ab82e8b3e5986eec16fc2f346a325d268a621e",
+    "src/blockwise_bounds.py": "704255af41c8f9d23192f2f9035947dd0cc526953d841e61377b3e3a9af60be2",
+    "src/candidate_major_builder.py": "51dcbd0a641e75556c5e4b8c7ebf853d879875e9989ca6a6064c072069abf68f",
+    "src/compact_norms.py": "e883454158f27ba4f47e66dcd2cdb46bb640ebf8697d58cf8ac8d6a29ebeb7ef",
+    "src/genuine_inputs.py": "8583498b65c907a238b6f1b664eddc52d1969f879e29d971ed91b70c0eb80ea3",
+    "src/genuine_multi_candidate.py": "d3013b2dcfb31868a2129f2eb02e3a8020b353060fdb29c48a71afe43c2b14f0",
+    "src/genuine_survivor_cascade.py": "72de5334ef27a44cc859f03daad41d32d8327a8ced29956d3c43bd0f7c7a4197",
+    "src/interval_dual_cache.py": "0572a9daa7904311c02381584210fca47905bdf2ea87b8cf929ca0c811bf4505",
+    "src/multi_candidate.py": "91d058817c35cb21ea9a91cd388dd0f26d77dac98481bd215580e5b15987c157",
+    "src/progressive_direct_d.py": "4bb26273bc413c08563ab7124658caf5b05b53b4373b9f9e06c1b2e2f4bc6216",
+    "src/sparse_direct_d.py": "b363bdecf015b3e8a99b414c53374871c3255f61da3d24d36746dc3c7f5ae96f",
+    "src/vocabulary_scan.py": "b4b741fb1e07a27f3d0faca2ff2f7ba953ae0de67504d0b6167e239a31d13103"
+  },
+  "model_content_hash_verified": true,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_hypothesis_rank": 2,
+  "norm_encoding": "float32_upward",
+  "run_id": "multi_candidate",
+  "schema": "rankbounds-candidate-major-top-two-config-v1",
+  "selection": [
+    [
+      "instruction_val_01",
+      0
+    ],
+    [
+      "instruction_val_01",
+      1
+    ],
+    [
+      "instruction_val_01",
+      2
+    ],
+    [
+      "instruction_val_01",
+      3
+    ],
+    [
+      "instruction_val_01",
+      4
+    ],
+    [
+      "instruction_val_01",
+      5
+    ],
+    [
+      "instruction_val_01",
+      6
+    ],
+    [
+      "instruction_val_01",
+      7
+    ],
+    [
+      "math_val_01",
+      0
+    ],
+    [
+      "math_val_01",
+      1
+    ],
+    [
+      "math_val_01",
+      2
+    ],
+    [
+      "math_val_01",
+      3
+    ],
+    [
+      "math_val_01",
+      4
+    ],
+    [
+      "math_val_01",
+      5
+    ],
+    [
+      "math_val_01",
+      6
+    ],
+    [
+      "math_val_01",
+      7
+    ],
+    [
+      "prose_val_01",
+      0
+    ],
+    [
+      "prose_val_01",
+      1
+    ],
+    [
+      "prose_val_01",
+      2
+    ],
+    [
+      "prose_val_01",
+      3
+    ],
+    [
+      "prose_val_01",
+      4
+    ],
+    [
+      "prose_val_01",
+      5
+    ],
+    [
+      "prose_val_01",
+      6
+    ],
+    [
+      "prose_val_01",
+      7
+    ],
+    [
+      "structured_val_01",
+      0
+    ],
+    [
+      "structured_val_01",
+      1
+    ],
+    [
+      "structured_val_01",
+      2
+    ],
+    [
+      "structured_val_01",
+      3
+    ],
+    [
+      "structured_val_01",
+      4
+    ],
+    [
+      "structured_val_01",
+      5
+    ],
+    [
+      "structured_val_01",
+      6
+    ],
+    [
+      "structured_val_01",
+      7
+    ]
+  ],
+  "signed_survivor_stages": [
+    "D4",
+    "DS4",
+    "DS8",
+    "DS16",
+    "DS32",
+    "D6",
+    "DEXACT"
+  ],
+  "source_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "sparse_counts": [
+    4,
+    8,
+    16,
+    32
+  ],
+  "target_routing": false,
+  "test_opened": false,
+  "top_one_cascade_artifact_hashes": {
+    "checkpoints/run_complete.json": "7584842defca1c1406247386fdd2a04407553d62b5c5c4efe4bc6011e0533a5c",
+    "provenance.json": "b3aaaec4efcf464caf82ba676ca5bd834a5b9e6a5a43ee38d8c6acdf4cf7b10b",
+    "resolved_config.json": "6965479463a0c7789a3b7983e7e03b73a55c6bda3b1ef6042d1d9bc890587563",
+    "summary.json": "95765766bd475f5240dfa8a2d35e9a8444928e5ef0e5e7959ad78990d00fe417"
+  },
+  "top_one_cascade_run_id": "validation_survivor_direct_d",
+  "top_one_cascade_summary_sha256": "95765766bd475f5240dfa8a2d35e9a8444928e5ef0e5e7959ad78990d00fe417"
+}

@@ -1,0 +1,37 @@
+{
+  "authenticated_completed_expert": 55,
+  "blocked_candidate": 647,
+  "blocked_token": [
+    "math_val_01",
+    1
+  ],
+  "competitor_manifest_sha256": "477f88cd9b8cfa7d1b0657f5db847df08205b2578fc266cc99f782d9837a3e86",
+  "completed_expert_payload_bytes": 1870479360,
+  "containment_failures": "not_available_rank2_posthoc_audit_not_reached",
+  "exact_survivor_count_from_completed_expert": 152220,
+  "false_certificates": "not_applicable_no_rank2_certificate_issued",
+  "minimum_D4_page_bytes": 4987944960,
+  "minimum_D4_to_complete_repair_ratio": 559.6323529411765,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "observed_partial_database_bytes": 2397253632,
+  "observed_partial_database_files": 195089,
+  "positions_requested": 32,
+  "positions_with_final_rank2_certificate": 0,
+  "rank2_cascade_complete": false,
+  "rank2_scan_complete": true,
+  "rank2_scan_covered_ids": [
+    0,
+    248319
+  ],
+  "reason": "rank2_survivor_refinement_exceeds_memory_and_repair_traffic",
+  "schema": "rankbounds-candidate-major-top-two-blocked-v1",
+  "source_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "status": "blocked",
+  "table_hashes": {
+    "failure_reproductions.csv": "fd10d000157ea6812c6e224da3d30b6725dfdc0039a24578fe07d6fffdcaf663",
+    "multi_candidate_results.csv": "1db905b8fa271e9e830bfd16aadc7df0057a3d857eb5ed54d413308e3f267a93",
+    "runtime_traffic.csv": "a3d4937cb0f4a06a4d580d2a997cb248e95d44cc3771a3b0258d8b44767999f0"
+  },
+  "test_opened": false,
+  "top_two_recovery": "not_available"
+}

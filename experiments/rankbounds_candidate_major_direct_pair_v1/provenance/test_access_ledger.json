@@ -1,0 +1,7 @@
+{
+  "schema": "rankbounds-candidate-major-test-access-ledger-v1",
+  "authorized": false,
+  "opened": false,
+  "payload_reads": 0,
+  "events": []
+}

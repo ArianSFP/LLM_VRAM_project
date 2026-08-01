@@ -1,0 +1,8 @@
+{
+  "schema": "rankbounds-candidate-major-progressive-D-config-v1",
+  "stages": ["D4", "DS4", "D6", "DEXACT"],
+  "sparse_counts": [4, 8, 16, 32, 64, 128, 256, 512],
+  "primary_sparse_order": "largest_absolute_residual_coefficient",
+  "expert_weight_precision_fallback": false,
+  "run_only_after_continuation_gate": true
+}

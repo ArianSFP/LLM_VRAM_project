@@ -1,0 +1,39 @@
+{
+  "chunk_rows": 1024,
+  "norm_encoding": "float32_upward",
+  "persist_widths": [],
+  "schema": "rankbounds-candidate-major-genuine-run-config-v1",
+  "selection": [
+    [
+      "instruction_val_01",
+      0
+    ],
+    [
+      "math_val_01",
+      0
+    ],
+    [
+      "prose_val_01",
+      0
+    ],
+    [
+      "structured_val_01",
+      0
+    ]
+  ],
+  "source_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "stage": "pilot_b",
+  "test_opened": false,
+  "widths": [
+    512,
+    256,
+    128,
+    64,
+    32,
+    16,
+    8,
+    4,
+    2,
+    1
+  ]
+}

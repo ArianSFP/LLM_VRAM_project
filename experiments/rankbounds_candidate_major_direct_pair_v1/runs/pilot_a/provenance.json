@@ -1,0 +1,17 @@
+{
+  "folded_g_sha256": "b51a0e348b5a87bd1bbc9896f9583c92797193cdf92f7376043ee3299e0efc6e",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-candidate-major-run-provenance-v1",
+  "source_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "source_tensor_hashes": {
+    "22": "206c2bd55cb56ccc0751f5e796c9b0421027064308ba0d6e4464583c2becd018",
+    "37": "53c3acbbbead754dd22bcb251ac1d06de05cba27428eb0b030cd1ccab92da34c",
+    "83": "3933cc9825f5bcd73b07466044e213e2a4ca265bcc3e428a01f4a6f4ceb13173",
+    "127": "84620dde37be30ecd063012def5629aa5f13df5603e132e3d6ea44331956fbb1",
+    "142": "ba802f902f6e861cc13010ef9cd3f738e518221773cb8f587604331ec7e1322c",
+    "209": "a56372ad35d382ef97a9f83e13bbd18945dd6396aaa00fa346e7d280b4cf3c3f",
+    "235": "be9f70da4b45a7d72fc6d30c62f0cfa41d28478e5e6dbc1999f076e949a74807",
+    "251": "703d1380529121fe57909a6c243ad3fb5039ccf8096aa35bc15df2a07d9b77cf"
+  },
+  "test_opened": false
+}

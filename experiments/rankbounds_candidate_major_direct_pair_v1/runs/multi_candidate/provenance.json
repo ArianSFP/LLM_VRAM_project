@@ -1,0 +1,10 @@
+{
+  "completed_expert_survivor_manifest_sha256": "477f88cd9b8cfa7d1b0657f5db847df08205b2578fc266cc99f782d9837a3e86",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "rank2_scan_checkpoint_sha256": "706fc28f42f0869a8c9f757062140e6b3dac2054babca2795ab52cd246b0efbb",
+  "resolved_config_sha256": "1053494c154ea9084a02fc56507a5bd163919350c0e82f0d5c79a692cf6f1737",
+  "schema": "rankbounds-candidate-major-top-two-blocked-provenance-v1",
+  "source_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "summary_sha256": "996b6f9746868c635960738f6f33cec9fad4aa46fa54637ea2cd794df606780b",
+  "test_opened": false
+}

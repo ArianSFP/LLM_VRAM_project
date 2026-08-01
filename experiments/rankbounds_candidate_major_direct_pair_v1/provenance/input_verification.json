@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "capture_set_sha256": true,
+    "final_down_shape": true,
+    "folded_g_bytes": true,
+    "folded_g_sha256": true,
+    "gguf_geometry": true,
+    "model_bytes": true,
+    "model_sha256": true,
+    "routed_tensor_count": true,
+    "source_commit": true,
+    "split_manifest_sha256": true,
+    "test_closed": true
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "status": "verified"
+}
