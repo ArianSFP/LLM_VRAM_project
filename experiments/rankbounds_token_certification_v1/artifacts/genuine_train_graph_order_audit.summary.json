@@ -1,0 +1,12 @@
+{
+  "certificate_claim": false,
+  "comparisons": 256,
+  "evidence_grade": "empirical_capture_backend_certificate",
+  "mismatch_comparisons": 0,
+  "mismatch_elements": 0,
+  "schema": "rankbounds-token-certification-graph-order-audit-v1",
+  "scope": "captured final-MoE multiply/aggregate/shared/residual graph order; empirical equality only",
+  "status": "pass",
+  "token_positions": 64,
+  "trace_directories": 8
+}

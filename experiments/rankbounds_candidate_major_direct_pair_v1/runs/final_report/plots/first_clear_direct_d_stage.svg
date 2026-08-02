@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+<metadata>{&quot;block_width&quot;: [&quot;not_applicable&quot;], &quot;bound_family&quot;: [&quot;token_survivor_result&quot;], &quot;candidate&quot;: [&quot;10042&quot;, &quot;11&quot;, &quot;1163&quot;, &quot;13&quot;, &quot;13019&quot;, &quot;13132&quot;, &quot;1330&quot;, &quot;1396&quot;, &quot;16&quot;, &quot;16402&quot;, &quot;1925&quot;, &quot;2129&quot;, &quot;22&quot;, &quot;220&quot;, &quot;2496&quot;, &quot;264&quot;, &quot;279&quot;, &quot;314&quot;, &quot;321&quot;, &quot;3575&quot;, &quot;49&quot;, &quot;557&quot;, &quot;6092&quot;, &quot;6408&quot;, &quot;680&quot;, &quot;7493&quot;, &quot;763&quot;, &quot;8032&quot;, &quot;816&quot;, &quot;955&quot;, &quot;995&quot;], &quot;candidate_count&quot;: 31, &quot;direct_D_stage&quot;: [&quot;D0&quot;], &quot;evidence_grade&quot;: [&quot;GRADE_B2_deployable_continuous_full_vocabulary_certificate&quot;], &quot;full_vocabulary_status&quot;: [&quot;coarse_complete_then_all_survivors_refined&quot;], &quot;generated_utc&quot;: &quot;2026-08-01T10:03:16.780341+00:00&quot;, &quot;norm_encoding&quot;: [&quot;not_applicable&quot;], &quot;point_count&quot;: 4, &quot;position_count&quot;: 32, &quot;reason&quot;: &quot;&quot;, &quot;sample_count&quot;: 32, &quot;schema&quot;: &quot;rankbounds-candidate-major-plot-metadata-v1&quot;, &quot;sequence_count&quot;: 4, &quot;source_table_hashes&quot;: {&quot;direct_d_survivor_results.csv&quot;: &quot;dee7aeae04bc3d0ec8cafd35e0483ec5dff694badd5bd9df08bc9c97fd37057d&quot;}, &quot;split&quot;: [&quot;validation&quot;], &quot;status&quot;: &quot;reported&quot;, &quot;test_opened&quot;: false}</metadata>
+<rect width="100%" height="100%" fill="#fbfbfa"/>
+<text x="50" y="52" font-family="sans-serif" font-size="26" font-weight="700" fill="#202124">First-clear direct-D stage</text>
+<text x="50" y="82" font-family="monospace" font-size="12" fill="#5f6368">split=[&#x27;validation&#x27;] | grade=[&#x27;GRADE_B2_deployable_continuous_full_vocabulary_certificate&#x27;] | n=32 | test_opened=false</text>
+<text x="50" y="102" font-family="monospace" font-size="12" fill="#5f6368">sequences=4 | positions=32 | candidates=31 | full_vocabulary=[&#x27;coarse_complete_then_all_survivors_refined&#x27;]</text>
+<text x="50" y="122" font-family="monospace" font-size="12" fill="#5f6368">bound=[&#x27;token_survivor_result&#x27;] | width=[&#x27;not_applicable&#x27;] | encoding=[&#x27;not_applicable&#x27;]</text>
+<line x1="110" y1="520" x2="950" y2="520" stroke="#3c4043"/>
+<line x1="110" y1="155" x2="110" y2="520" stroke="#3c4043"/>
+<text x="530.0" y="590" text-anchor="middle" font-family="sans-serif" font-size="15">direct-D stage</text>
+<text x="26" y="337.5" transform="rotate(-90 26 337.5)" text-anchor="middle" font-family="sans-serif" font-size="15">positions first cleared</text>
+<polyline points="110.00,490.80 390.00,155.00 670.00,505.40 950.00,520.00" fill="none" stroke="#1a73e8" stroke-width="2"/>
+<circle cx="110.00" cy="490.80" r="5" fill="#1a73e8"/>
+<text x="117.00" y="483.80" font-family="monospace" font-size="11" fill="#202124">D0: 3</text>
+<circle cx="390.00" cy="155.00" r="5" fill="#1a73e8"/>
+<text x="397.00" y="148.00" font-family="monospace" font-size="11" fill="#202124">D4: 26</text>
+<circle cx="670.00" cy="505.40" r="5" fill="#1a73e8"/>
+<text x="677.00" y="498.40" font-family="monospace" font-size="11" fill="#202124">D6: 2</text>
+<circle cx="950.00" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="957.00" y="513.00" font-family="monospace" font-size="11" fill="#202124">uncertified_after_exact_D: 1</text>
+<text x="110" y="545" font-family="monospace" font-size="11">1</text>
+<text x="950" y="545" text-anchor="end" font-family="monospace" font-size="11">4</text>
+<text x="102" y="520" text-anchor="end" font-family="monospace" font-size="11">1</text>
+<text x="102" y="160" text-anchor="end" font-family="monospace" font-size="11">26</text>
+</svg>

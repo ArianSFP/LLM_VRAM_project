@@ -1,0 +1,11 @@
+{
+  "policy_ids": [
+    "always_D4_immediately",
+    "predeclared_survivor_le32",
+    "predeclared_survivor_le8",
+    "predicted_byte_greedy",
+    "refine_once_256_then_D4"
+  ],
+  "test_opened": false,
+  "training_fitted_tree": "blocked"
+}

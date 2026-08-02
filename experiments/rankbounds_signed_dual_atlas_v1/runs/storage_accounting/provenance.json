@@ -1,0 +1,18 @@
+{
+  "calculation_kind": "deterministic_static_projection",
+  "implementation_sha256": {
+    "accounting.py": "cb73c8df6874374e7e9ac294bf6300497ca59a70f00ec059af98ec8b84436916",
+    "generate_storage_accounting.ps1": "dacd359cc0d312a32287493e06a20aee358a538306fd7b20724b4569c74bfa4a",
+    "reporting.py": "24e4b393653d77a636f41218c6d9cc343142cf5f25697b42d2b194ee6568297c",
+    "storage_study.py": "65efcb7d7e873cacd0384534903c67445107fcb60e2352fd5cbe5648a4c4797a"
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_method_test_opened": false,
+  "numpy": "2.5.1",
+  "observed_io_status": "not_measured",
+  "python": "3.12.13",
+  "run_id": "storage_accounting",
+  "schema": "rankbounds-signed-dual-storage-accounting-v1",
+  "source_or_trace_payloads_opened": [],
+  "trace_manifest_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+}

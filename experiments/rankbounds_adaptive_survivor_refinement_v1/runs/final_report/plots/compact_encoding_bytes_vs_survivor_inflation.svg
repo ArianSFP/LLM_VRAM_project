@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="600" viewBox="0 0 980 600">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="490.0" y="34" text-anchor="middle" font-size="23" font-weight="600">Compact encoding bytes versus survivor inflation</text>
+<text x="490.0" y="59" text-anchor="middle" font-size="11" fill="#444">split=validation | evidence=Grade B2 unless noted | sequences=4 | positions=32 | starting width=512 | encoding=FLOAT32_UPWARD | layout=expert_major_streams_plus_expert_major_random_rows_cascade | full vocabulary=yes | test opened=true</text>
+<line x1="95" y1="515" x2="945" y2="515" stroke="#222"/>
+<line x1="95" y1="105" x2="95" y2="515" stroke="#222"/>
+<text x="520.0" y="576" text-anchor="middle" font-size="14">payload bytes</text>
+<text x="24" y="310.0" text-anchor="middle" font-size="14" transform="rotate(-90 24 310.0)">survivor increase</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>FLOAT16_UPWARD: (3.97312e+06, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">FLOAT16_UPWARD</text>
+<circle cx="95.00" cy="130.18" r="5" fill="#1769aa"><title>UINT16_LOG_UPPER: (3.97312e+06, 8)</title></circle>
+<text x="102.00" y="123.18" font-size="11" fill="#243447">UINT16_LOG_UPPER</text>
+<circle cx="102.06" cy="489.82" r="5" fill="#1769aa"><title>SHARED_EXPONENT_UINT16_G128: (4.0061e+06, 0)</title></circle>
+<text x="109.06" y="482.82" font-size="11" fill="#243447">SHARED_EXPONENT_UINT16_G128</text>
+<circle cx="108.70" cy="489.82" r="5" fill="#1769aa"><title>BLOCK_SCALE_UINT16_G128: (4.03714e+06, 0)</title></circle>
+<text x="115.70" y="482.82" font-size="11" fill="#243447">BLOCK_SCALE_UINT16_G128</text>
+<circle cx="945.00" cy="489.82" r="5" fill="#1769aa"><title>FLOAT32_UPWARD: (7.94624e+06, 0)</title></circle>
+<text x="952.00" y="482.82" font-size="11" fill="#243447">FLOAT32_UPWARD</text>
+<text x="945" y="592" text-anchor="end" font-size="10" fill="#666">status=measured</text>
+</svg>

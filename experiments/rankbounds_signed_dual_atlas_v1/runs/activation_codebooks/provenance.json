@@ -1,0 +1,18 @@
+{
+  "authoritative_model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "finished_utc": "2026-07-31T00:13:15.534140+00:00",
+  "graph_audit_records": 12,
+  "label_fields_used": [],
+  "python_dont_write_bytecode": true,
+  "python_hash_seed": "0",
+  "run_id": "activation_codebooks",
+  "schema": "rankbounds-signed-dual-activation-codebook-study-v1-provenance",
+  "source_access": "read_only_explicit_train_validation_allowlist",
+  "started_utc": "2026-07-31T00:12:57.738474+00:00",
+  "test_opened": false,
+  "test_vectors": 0,
+  "train_pool_sha256": "6fa516b0ad995cdae12448a554a9e4cc53f94e183150a88482c9f76e85e245dc",
+  "train_vectors": 512,
+  "validation_pool_sha256": "ab7e4b9de27b82d119c7992be4a1ec25ffbc9153d97116ef9dc4ac0fb77920cc",
+  "validation_vectors": 256
+}

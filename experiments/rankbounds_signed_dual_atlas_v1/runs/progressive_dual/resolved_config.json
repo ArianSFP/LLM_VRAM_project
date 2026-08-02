@@ -1,0 +1,6 @@
+{
+  "input_run_id": "dual_pilot_k8",
+  "output_run_id": "progressive_dual",
+  "schema": "rankbounds-progressive-dual-extraction-config-v1",
+  "test_access": "forbidden"
+}

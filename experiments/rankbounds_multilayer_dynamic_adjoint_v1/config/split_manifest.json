@@ -1,0 +1,8 @@
+{
+  "source_split_manifest": "experiments/rankbounds_adaptive_survivor_refinement_v1/config/split_manifest.json",
+  "whole_sequence_isolation": true,
+  "training": {"sequences": 8, "positions": 64},
+  "validation": {"sequences": 4, "positions": 32},
+  "source_test": {"sequences": 4, "positions": 32, "reused": false},
+  "fresh_heldout": {"authorized": false, "opened": false, "payload_reads": 0}
+}

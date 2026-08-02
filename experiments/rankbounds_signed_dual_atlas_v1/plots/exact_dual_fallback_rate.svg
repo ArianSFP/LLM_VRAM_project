@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img">
+<title>Exact-dual fallback calls</title>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#17212b}.tick{font-size:11px}.label{font-size:13px;font-weight:600}.meta{font-size:11px}.legend{font-size:11px}</style>
+<rect x="0" y="0" width="960" height="720" fill="#ffffff"/>
+<text x="480.00" y="30" text-anchor="middle" font-size="18" font-weight="700">Exact-dual fallback calls</text>
+<metadata>split: validation | evidence grade: mixed Grade B; Grade B2 only if full vocabulary clears | sample count: 32 | candidate source: shadow rank-0 | representation: fixed fail-closed combined cascade | precision: selected 4/6-bit and interval stages | full-vocabulary status: soundly searched; 0/32 certified | static-storage assumption: unconstrained static NVMe; runtime traffic primary | test-opened status: closed</metadata>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="82.000" y="512.000" text-anchor="middle">-1.24</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="498.000" text-anchor="end">-0.04</text>
+<line x1="293.000" y1="68.000" x2="293.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="293.000" y="512.000" text-anchor="middle">7.13</text>
+<line x1="82.000" y1="387.500" x2="926.000" y2="387.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="391.500" text-anchor="end">0.23</text>
+<line x1="504.000" y1="68.000" x2="504.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="504.000" y="512.000" text-anchor="middle">15.5</text>
+<line x1="82.000" y1="281.000" x2="926.000" y2="281.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="285.000" text-anchor="end">0.5</text>
+<line x1="715.000" y1="68.000" x2="715.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="715.000" y="512.000" text-anchor="middle">23.87</text>
+<line x1="82.000" y1="174.500" x2="926.000" y2="174.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="178.500" text-anchor="end">0.77</text>
+<line x1="926.000" y1="68.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="926.000" y="512.000" text-anchor="middle">32.24</text>
+<line x1="82.000" y1="68.000" x2="926.000" y2="68.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="72.000" text-anchor="end">1.04</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<text class="label" x="504.000" y="540.000" text-anchor="middle">validation token</text>
+<text class="label" x="20" y="281.000" text-anchor="middle" transform="rotate(-90 20 281.000)">exact D called (1=yes)</text>
+<circle cx="113.259" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="138.468" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="163.677" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="188.886" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="214.096" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="239.305" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="264.514" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="289.723" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="314.932" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="340.141" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="365.350" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="390.559" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="415.768" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="440.977" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="466.186" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="491.395" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="516.605" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="541.814" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="567.023" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="592.232" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="617.441" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="642.650" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="667.859" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="693.068" cy="83.778" r="3" fill="#0b6e99"/>
+<circle cx="718.277" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="743.486" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="768.695" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="793.904" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="819.114" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="844.323" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="869.532" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="894.741" cy="478.222" r="3" fill="#0b6e99"/>
+<line x1="92.000" y1="84.000" x2="112.000" y2="84.000" stroke="#0b6e99" stroke-width="2"/>
+<text class="legend" x="118.000" y="88.000">selected validation cascade</text>
+<text class="meta" x="24.000" y="572.000">split: validation</text>
+<text class="meta" x="24.000" y="590.000">evidence grade: mixed Grade B; Grade B2 only if full vocabulary clears</text>
+<text class="meta" x="24.000" y="608.000">sample count: 32</text>
+<text class="meta" x="24.000" y="626.000">candidate source: shadow rank-0</text>
+<text class="meta" x="24.000" y="644.000">representation: fixed fail-closed combined cascade</text>
+<text class="meta" x="504.000" y="572.000">precision: selected 4/6-bit and interval stages</text>
+<text class="meta" x="504.000" y="590.000">full-vocabulary status: soundly searched; 0/32 certified</text>
+<text class="meta" x="504.000" y="608.000">static-storage assumption: unconstrained static NVMe; runtime traffic primary</text>
+<text class="meta" x="504.000" y="626.000">test-opened status: closed</text>
+</svg>

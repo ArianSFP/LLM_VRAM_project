@@ -1,0 +1,14 @@
+{
+  "precision_stages": [4, 6, 8, 12, 16],
+  "exact_interval_fallback": true,
+  "sparse_correction_counts": [4, 8, 16, 32, 64, 128, 256, 512],
+  "sparse_orders": [
+    "largest_absolute_residual",
+    "training_mean_absolute_contribution",
+    "training_p90_absolute_contribution",
+    "candidate_specific",
+    "expert_specific",
+    "candidate_expert_specific"
+  ],
+  "expert_weight_precision_fallback": false
+}

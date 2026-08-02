@@ -1,0 +1,25 @@
+{
+  "accounting_evidence_grade": "NOT_APPLICABLE",
+  "accounting_is_rigorous_H_gt_1_state_propagation": false,
+  "accounting_is_whole_model_backend_performance": false,
+  "accounting_scope": "final_down_local_periodic_replay",
+  "complete_Q8_final_down_replay_bytes": 8912896,
+  "hidden_state_exactness": false,
+  "kv_state_exactness": false,
+  "numeric_accounting_results": true,
+  "numeric_chain_results": false,
+  "replay_depths": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "schema": "rankbounds-state-continuity-capability-v1",
+  "selected_median_proof_bytes": 3992880.0,
+  "stage_A_authentication": "AUTHENTICATED_COMPLETE",
+  "stage_A_authentication_error": "",
+  "status": "blocked_beyond_single_exact_checkpoint",
+  "test_opened": false,
+  "token_decision_exactness": "final-down primitive only; later stages pending"
+}

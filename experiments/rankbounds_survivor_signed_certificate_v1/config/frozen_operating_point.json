@@ -1,0 +1,7 @@
+{
+  "schema": "rankbounds-survivor-signed-frozen-operating-point-v1",
+  "frozen": false,
+  "authorized": false,
+  "test_opened": false,
+  "reason": "not frozen: continuation and final validation gates failed; five protocol limitations block freeze; explicit test authorization is false"
+}

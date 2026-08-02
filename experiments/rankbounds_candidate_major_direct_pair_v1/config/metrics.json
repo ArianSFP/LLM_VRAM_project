@@ -1,0 +1,6 @@
+{
+  "schema": "rankbounds-candidate-major-metric-config-v1",
+  "status": "deferred_until_primary_cascade_complete",
+  "library_sizes": [1, 2, 4, 8, 16, 32],
+  "training_split_only": true
+}

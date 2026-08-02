@@ -1,0 +1,13 @@
+{
+  "schema": "rankbounds-folded-mips-frozen-operating-point-v1",
+  "frozen": false,
+  "test_authorized": false,
+  "test_opened": false,
+  "reason": "validation_gate_failed_or_incomplete",
+  "validation_gate_status": "not_run",
+  "validation_gate_passed": false,
+  "selected_deployable_factorisation": "output_head_randomized",
+  "selected_deployable_rank": 4,
+  "selected_deployable_bound": "direct_pair_l2",
+  "conditional_grade_b2_certificate_rate": 0.0967741935483871
+}

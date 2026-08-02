@@ -1,0 +1,34 @@
+{
+  "conditional_certification": 1.0,
+  "containment_failures": 0,
+  "correct_candidates": 31,
+  "exact_D_fallback_positions": 1,
+  "false_certificates": 0,
+  "median_total_logical_bytes": 7964000.0,
+  "p95_total_logical_bytes": 8915974.4,
+  "positions": 32,
+  "research_gate_checks": {
+    "conditional_certification_at_least_0_80": true,
+    "containment_failures_zero": true,
+    "exact_D_fallback_at_most_0_20": true,
+    "expert_weight_precision_escalation_zero": true,
+    "false_certificates_zero": true,
+    "median_at_most_16_MiB": true,
+    "p95_at_most_64_MiB": true,
+    "unresolved_correct_at_most_0_05": true
+  },
+  "research_gate_passed": true,
+  "schema": "rankbounds-adaptive-combined-cascade-v1",
+  "selected_policy": "predeclared_survivor_le8",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "status": "complete",
+  "strong_economic_gate": "deferred_to_authenticated_exact_repair_accounting",
+  "table_hashes": {
+    "proof_cascade.csv": "ab7cd9dbfb65bfa2e032287257e7e436252bce1bd7a70ce57f8d5c5c073e5094",
+    "runtime_traffic.csv": "f6211791c026476b12efabb023d934ec056ebcee03108c0053e7ef9ce4d6bb39"
+  },
+  "test_opened": false,
+  "unconditional_certification": 0.96875,
+  "unresolved_correct_candidates": 0
+}

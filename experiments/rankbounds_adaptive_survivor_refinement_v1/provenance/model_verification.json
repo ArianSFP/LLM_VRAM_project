@@ -1,0 +1,47 @@
+{
+  "bytes": 36903140320,
+  "checks": {
+    "capture_set_sha256": true,
+    "final_down_shape": true,
+    "folded_g_sha256": true,
+    "folded_g_shape_bytes": true,
+    "gguf_geometry": true,
+    "gguf_tensor_count": true,
+    "gguf_version": true,
+    "model_bytes": true,
+    "model_sha256": true,
+    "output_matrix_shape": true,
+    "output_norm_shape": true,
+    "routed_tensor_count": true,
+    "source_branch": true,
+    "source_commit": true,
+    "split_manifest_sha256": true,
+    "test_closed": true
+  },
+  "final_down_logical_shape": [
+    2048,
+    512
+  ],
+  "folded_output_shape": [
+    248320,
+    2048
+  ],
+  "geometry": {
+    "expert_intermediate_width": 512,
+    "experts": 256,
+    "layers": 40,
+    "residual_width": 2048,
+    "selected_experts": 8
+  },
+  "geometry_parser_report": "provenance/model_verification_geometry.json",
+  "gguf_version": 3,
+  "path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "schema": "rankbounds-adaptive-survivor-model-verification-v1",
+  "sha256_expected": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "sha256_observed": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "sha256_origin": "repository_outside_before.json direct content hash",
+  "sha256_verified": true,
+  "status": "verified",
+  "tensor_count": 733,
+  "verified_utc": "2026-08-01T14:56:39.144221+00:00"
+}

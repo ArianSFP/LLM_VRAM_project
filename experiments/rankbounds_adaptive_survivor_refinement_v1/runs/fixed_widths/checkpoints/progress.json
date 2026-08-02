@@ -1,0 +1,13 @@
+{
+  "completed_positions": 32,
+  "last_token": [
+    "structured_val_01",
+    7
+  ],
+  "schema": "rankbounds-adaptive-fixed-width-progress-v1",
+  "proof_decision_digest": "3d6cb6673679330e4b418acfd0e857d79fd2bed62fdda837149330ae859b5753",
+  "status": "complete",
+  "summary_sha256": "6e7e7d5bbbc5060e705a5df878ee75db8563f540c0872cb7787202413287eff9",
+  "test_opened": false,
+  "total_positions": 32
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "rankbounds-candidate-major-execution-failure-v1",
+  "stage": "pilot_a",
+  "attempt": 1,
+  "status": "implementation_failure_no_scientific_result",
+  "failure": "chunk accumulator omitted the [start:stop] slice",
+  "exception": "ValueError: operands could not be broadcast together with shapes (248320,) (1024,)",
+  "vocabulary_start": 0,
+  "vocabulary_stop": 1024,
+  "candidate": 955,
+  "expert": 142,
+  "scientific_claim_issued": false,
+  "test_opened": false,
+  "resolution": "slice all route accumulators by the current vocabulary chunk and rerun from scratch"
+}

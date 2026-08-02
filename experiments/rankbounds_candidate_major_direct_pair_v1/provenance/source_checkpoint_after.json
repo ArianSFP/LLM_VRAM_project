@@ -1,0 +1,17 @@
+{
+  "committed_paths_since_source": "",
+  "committed_paths_touched_since_source": "",
+  "current_branch": "agent/rankbounds-candidate-major-direct-pair-v1",
+  "current_head": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "enumeration_error_count": 9,
+  "expected_experiment_branch": "agent/rankbounds-candidate-major-direct-pair-v1",
+  "expected_source_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "generated_utc": "2026-08-01T09:58:15.674489+00:00",
+  "phase": "after",
+  "schema": "rankbounds-candidate-major-source-checkpoint-v1",
+  "source_branch": "agent/rankbounds-survivor-signed-certificate-v1",
+  "source_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "source_commit_matches": true,
+  "tracked_status": "",
+  "untracked_status": "?? experiments/rankbounds_candidate_major_direct_pair_v1/\n?? experiments/rankbounds_nvme_sealing_v1/"
+}

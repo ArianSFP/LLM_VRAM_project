@@ -1,0 +1,32 @@
+{
+  "basis_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\runs\\nominal_validation_top2_corrected_ranks0_64_20260730\\basis_training.json",
+  "basis_sha256": "dc36c048c31ab90e019ad706f882c08b0a975796974cd3a9a550578f927fe32c",
+  "certificate_claim": false,
+  "evidence_boundary": [
+    "nominal_vjp_oracle",
+    "nominal_affine_geometry"
+  ],
+  "model": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "model_sha": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "nominal_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\runs\\nominal_validation_top2_corrected_ranks0_64_20260730\\tables\\nominal_vjp_oracle.csv",
+  "nominal_sha256": "ca2a5002b935f1972ffb095f3e54dd25f84750c87ad9916756d2f1d3b95de483",
+  "ranks": [
+    0,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "run_id": "gap_decomposition_20260730",
+  "source_commit": "330917c6e998a821d75c1943feef735595e513a5",
+  "source_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1",
+  "splits": {
+    "test_opened": false,
+    "train_tokens": 64,
+    "validation_tokens": 32
+  },
+  "started_utc": "2026-07-30T18:30:02.940339+00:00",
+  "trace_root": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730"
+}

@@ -1,0 +1,4 @@
+norm_encoding,positions,correct_candidates,coarse_certificates,first_certified_D4,first_certified_D6,first_certified_exact_D,exact_D_fallback_positions,conditional_certification,unconditional_certification,coarse_survivor_p50,coarse_survivor_p95,coarse_survivor_max,median_logical_bytes,p95_logical_bytes,median_page_bytes,p95_page_bytes,containment_failures,false_certificates
+FLOAT32_UPWARD,32,31,2,27,2,0,1,1.0,0.96875,9.0,269.65,3532,7965984.0,8516476.8,8257536.0,16798515.2,0,0
+FLOAT16_UPWARD,32,31,2,27,2,0,1,1.0,0.96875,9.0,271.09999999999997,3538,3992880.0,4546435.2,4292608.0,12881100.799999999,0,0
+BLOCK_SCALE_UINT16_G128,32,31,2,27,2,0,1,1.0,0.96875,9.0,269.65,3533,4056920.0,4607412.8,4358144.0,12899123.2,0,0

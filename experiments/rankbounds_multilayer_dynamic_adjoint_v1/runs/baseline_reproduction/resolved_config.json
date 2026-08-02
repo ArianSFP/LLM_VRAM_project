@@ -1,0 +1,17 @@
+{
+  "input_allowlist": [
+    "config/split_manifest.json",
+    "runs/final_report/validation_summary.json",
+    "runs/fixed_widths/summary.json",
+    "runs/fixed_widths/tables/fixed_width_cascade.csv",
+    "runs/frozen_test/summary.json",
+    "runs/frozen_test/tables/test_results.csv",
+    "runs/norm_encoding_pilot/summary.json",
+    "runs/norm_encoding_pilot/tables/norm_encoding_results.csv",
+    "runs/proof_byte_audit/tables/exact_repair_baselines.csv"
+  ],
+  "schema": "rankbounds-multilayer-baseline-config-v1",
+  "source_branch": "agent/rankbounds-adaptive-survivor-refinement-v1",
+  "source_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "test_payload_access_permitted": false
+}

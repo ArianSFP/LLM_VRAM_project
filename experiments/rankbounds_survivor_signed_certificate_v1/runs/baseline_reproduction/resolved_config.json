@@ -1,0 +1,41 @@
+{
+  "pinned_inputs": {
+    "capture_set": [
+      "trace",
+      "traces/pilot_128_q8_contract_20260730/capture_set.json",
+      "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+    ],
+    "direct_pair_summary": [
+      "source",
+      "runs/genuine_direct_pair_bounds/summary.json",
+      "96a8ebf18c104e577f996280f443879272cddbcfc32e10ff5484306bd7c07627"
+    ],
+    "direct_pair_table": [
+      "source",
+      "runs/genuine_direct_pair_bounds/tables/bound_family_selection.csv",
+      "c0a277816cb8f5055d411bb5d3c47c8fe10f230121ed1e7ec42a6a6d41183aa6"
+    ],
+    "factor_summary": [
+      "source",
+      "runs/genuine_factor_validation/summary.json",
+      "7145a0fb08405e87177eff637598f7049b85cc77cf9d949acf61e211ea0ec266"
+    ],
+    "final_soundness": [
+      "source",
+      "runs/final_report/tables/soundness_audit.csv",
+      "332fd22ccd876c1b32a14f1440686476a3f81533801f7235f51742a0ece0eef7"
+    ],
+    "source_baseline": [
+      "source",
+      "artifacts/baseline_reproduction.json",
+      "f0dadddf71a71fd19ab2a5928b1c4b44514c1d612cc8bdc76e3d8de6484c766d"
+    ],
+    "trace_split": [
+      "trace",
+      "corpus/split_manifest.json",
+      "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f"
+    ]
+  },
+  "test_access_policy": "aggregate_metadata_only",
+  "test_opened": false
+}

@@ -1,0 +1,11 @@
+{
+  "provenance": {
+    "environment": "provenance/environment.json",
+    "model_verification": "provenance/model_verification.json",
+    "note": "Run initialized before enriched capture; missing tables remain unavailable, never zero.",
+    "upstream_before_manifest": "provenance/upstream_before.json"
+  },
+  "resolved_config_sha256": "e25bbdd3a25720d8192a3525fc0e885a7d9c5fcc257d524e4da43cd7dcd79e1e",
+  "run_id": "20260730T124800Z_token_certification_pilot",
+  "schema_version": "token-certification-reporting-v1"
+}

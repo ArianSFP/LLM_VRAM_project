@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+<metadata>{&quot;block_width&quot;: [&quot;32&quot;], &quot;bound_family&quot;: [&quot;blockwise_direct_pair_l2&quot;], &quot;candidate&quot;: [], &quot;candidate_count&quot;: 31, &quot;direct_D_stage&quot;: [], &quot;evidence_grade&quot;: [&quot;GRADE_B2_deployable_continuous_full_vocabulary_certificate&quot;], &quot;full_vocabulary_status&quot;: [&quot;complete_0_through_248319_exactly_once&quot;], &quot;generated_utc&quot;: &quot;2026-08-01T10:03:16.923164+00:00&quot;, &quot;norm_encoding&quot;: [&quot;float32_upward&quot;], &quot;point_count&quot;: 2, &quot;position_count&quot;: 32, &quot;reason&quot;: &quot;&quot;, &quot;sample_count&quot;: 32, &quot;schema&quot;: &quot;rankbounds-candidate-major-plot-metadata-v1&quot;, &quot;sequence_count&quot;: 4, &quot;source_table_hashes&quot;: {&quot;validation/summary.json&quot;: &quot;66e216ef4a647f0d33e5a7dea21fc940ee21e4eaca75471280ac0814ab92ad99&quot;}, &quot;split&quot;: [&quot;validation&quot;], &quot;status&quot;: &quot;reported&quot;, &quot;test_opened&quot;: false}</metadata>
+<rect width="100%" height="100%" fill="#fbfbfa"/>
+<text x="50" y="52" font-family="sans-serif" font-size="26" font-weight="700" fill="#202124">P95 survivor traffic versus complete repair</text>
+<text x="50" y="82" font-family="monospace" font-size="12" fill="#5f6368">split=[&#x27;validation&#x27;] | grade=[&#x27;GRADE_B2_deployable_continuous_full_vocabulary_certificate&#x27;] | n=32 | test_opened=false</text>
+<text x="50" y="102" font-family="monospace" font-size="12" fill="#5f6368">sequences=4 | positions=32 | candidates=31 | full_vocabulary=[&#x27;complete_0_through_248319_exactly_once&#x27;]</text>
+<text x="50" y="122" font-family="monospace" font-size="12" fill="#5f6368">bound=[&#x27;blockwise_direct_pair_l2&#x27;] | width=[&#x27;32&#x27;] | encoding=[&#x27;float32_upward&#x27;]</text>
+<line x1="110" y1="520" x2="950" y2="520" stroke="#3c4043"/>
+<line x1="110" y1="155" x2="110" y2="520" stroke="#3c4043"/>
+<text x="530.0" y="590" text-anchor="middle" font-family="sans-serif" font-size="15">traffic class</text>
+<text x="26" y="337.5" transform="rotate(-90 26 337.5)" text-anchor="middle" font-family="sans-serif" font-size="15">bytes</text>
+<polyline points="110.00,155.00 950.00,520.00" fill="none" stroke="#1a73e8" stroke-width="2"/>
+<circle cx="110.00" cy="155.00" r="5" fill="#1a73e8"/>
+<text x="117.00" y="148.00" font-family="monospace" font-size="11" fill="#202124">survivor proof traffic: 1.37568e+08</text>
+<circle cx="950.00" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="957.00" y="513.00" font-family="monospace" font-size="11" fill="#202124">complete repair: 8.9129e+06</text>
+<text x="110" y="545" font-family="monospace" font-size="11">1</text>
+<text x="950" y="545" text-anchor="end" font-family="monospace" font-size="11">2</text>
+<text x="102" y="520" text-anchor="end" font-family="monospace" font-size="11">8.9129e+06</text>
+<text x="102" y="160" text-anchor="end" font-family="monospace" font-size="11">1.37568e+08</text>
+</svg>

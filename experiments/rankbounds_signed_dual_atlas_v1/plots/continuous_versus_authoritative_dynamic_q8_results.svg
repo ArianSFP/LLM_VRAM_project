@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img">
+<title>continuous versus authoritative dynamic q8 results</title>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#17212b}.meta{font-size:12px}.status{font-size:30px;font-weight:700}.reason{font-size:15px}</style>
+<rect width="960" height="560" fill="#ffffff"/>
+<text x="480.0" y="46" text-anchor="middle" font-size="20" font-weight="700">continuous versus authoritative dynamic q8 results</text>
+<metadata>split: not_evaluated | evidence grade: not_applicable | sample count: 0 | candidate source: not_evaluated | representation: not_available | precision: not_applicable | full-vocabulary status: not_established | static-storage assumption: unconstrained static NVMe; runtime traffic primary | test-opened status: closed</metadata>
+<rect x="80" y="90" width="800" height="120" rx="8" fill="#f3f5f7" stroke="#6b7785"/>
+<text class="status" x="480.0" y="140" text-anchor="middle">BLOCKED</text>
+<text class="reason" x="480.0" y="180" text-anchor="middle">Grade-C dynamic-Q8 study not justified.</text>
+<text class="meta" x="90" y="260">split: not_evaluated</text>
+<text class="meta" x="90" y="288">evidence grade: not_applicable</text>
+<text class="meta" x="90" y="316">sample count: 0</text>
+<text class="meta" x="90" y="344">candidate source: not_evaluated</text>
+<text class="meta" x="90" y="372">representation: not_available</text>
+<text class="meta" x="90" y="400">precision: not_applicable</text>
+<text class="meta" x="90" y="428">full-vocabulary status: not_established</text>
+<text class="meta" x="90" y="456">static-storage assumption: unconstrained static NVMe; runtime traffic primary</text>
+<text class="meta" x="90" y="484">test-opened status: closed</text>
+</svg>

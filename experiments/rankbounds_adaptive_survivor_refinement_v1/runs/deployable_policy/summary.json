@@ -1,0 +1,85 @@
+{
+  "best_deployable_policy": "predeclared_survivor_le8",
+  "policies": [
+    {
+      "action_match_rate": 0.28125,
+      "certification_rate": 0.96875,
+      "containment_failures": 0,
+      "false_certificates": 0,
+      "median_regret_bytes": 2080.0,
+      "median_total_bytes": 7965216.0,
+      "p95_regret_bytes": 158566.39999999985,
+      "p95_total_bytes": 8515708.8,
+      "policy_id": "always_D4_immediately",
+      "positions": 32
+    },
+    {
+      "action_match_rate": 0.28125,
+      "certification_rate": 0.96875,
+      "containment_failures": 0,
+      "false_certificates": 0,
+      "median_regret_bytes": 2080.0,
+      "median_total_bytes": 7965216.0,
+      "p95_regret_bytes": 421923.19999999995,
+      "p95_total_bytes": 8915974.4,
+      "policy_id": "predeclared_survivor_le32",
+      "positions": 32
+    },
+    {
+      "action_match_rate": 0.25,
+      "certification_rate": 0.96875,
+      "containment_failures": 0,
+      "false_certificates": 0,
+      "median_regret_bytes": 3936.0,
+      "median_total_bytes": 7964000.0,
+      "p95_regret_bytes": 421923.19999999995,
+      "p95_total_bytes": 8915974.4,
+      "policy_id": "predeclared_survivor_le8",
+      "positions": 32
+    },
+    {
+      "action_match_rate": 0.0625,
+      "certification_rate": 0.96875,
+      "containment_failures": 0,
+      "false_certificates": 0,
+      "median_regret_bytes": 23616.0,
+      "median_total_bytes": 7985280.0,
+      "p95_regret_bytes": 421923.19999999995,
+      "p95_total_bytes": 8915974.4,
+      "policy_id": "predicted_byte_greedy",
+      "positions": 32
+    },
+    {
+      "action_match_rate": 0.0625,
+      "certification_rate": 0.96875,
+      "containment_failures": 0,
+      "false_certificates": 0,
+      "median_regret_bytes": 2048.0,
+      "median_total_bytes": 7964736.0,
+      "p95_regret_bytes": 132316.79999999987,
+      "p95_total_bytes": 8520083.2,
+      "policy_id": "refine_once_256_then_D4",
+      "positions": 32
+    }
+  ],
+  "schema": "rankbounds-adaptive-deployable-action-policy-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "status": "complete",
+  "table_hashes": {
+    "deployable_action_policy.csv": "0bcf74ca5e7471cb3a6747a242bfe00fe029d415801efafc4b0f8f1b9357a00f",
+    "policy_regret.csv": "0bcf74ca5e7471cb3a6747a242bfe00fe029d415801efafc4b0f8f1b9357a00f",
+    "policy_summary.csv": "d56303e1b26117e80b5b4bfa6af02eaf763a39dcf54bfd976dbecdd94f9adfd6",
+    "training_fitted_policy_status.csv": "2f78a3b7bd19a622f2843c27768ef7dddfd6f967b11a5d44259df5755b499014"
+  },
+  "target_inputs_used_by_policy": false,
+  "test_opened": false,
+  "training_fitted_decision_tree": {
+    "policy_id": "training_fitted_decision_tree",
+    "reason": "no authenticated train candidate-major recovery matrix exists; validation fitting is forbidden",
+    "status": "blocked_unavailable",
+    "test_opened_status": false,
+    "validation_rows_used_for_training": 0
+  },
+  "validation_outcome_fitting": false
+}

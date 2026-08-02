@@ -1,0 +1,9 @@
+{
+  "fresh_model_sha256": null,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-survivor-signed-operational-control-v1",
+  "source_branch": "agent/rankbounds-folded-mips-certificate-v1",
+  "source_commit": "ab7572fab6a0e2864c6234dc9199d0aa60c163e8",
+  "status": "pass",
+  "test_opened": false
+}

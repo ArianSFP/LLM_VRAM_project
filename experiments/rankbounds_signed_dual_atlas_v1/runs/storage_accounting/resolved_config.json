@@ -1,0 +1,54 @@
+{
+  "atlas_tree_parameter_status": "pilot_placeholders_not_empirical_not_validation_selected",
+  "direct_d_k": [
+    2,
+    8,
+    32,
+    64,
+    128
+  ],
+  "exact_endpoint_bytes_per_coefficient": 16,
+  "extent_size": 65536,
+  "file_header_bytes": 4096,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_method_test_opened": false,
+  "observed_io_status": "not_measured_projection_only",
+  "page_size": 4096,
+  "precision_bits": [
+    4,
+    8,
+    12,
+    16,
+    32
+  ],
+  "record_alignment_bytes": 4096,
+  "records_per_file": 262144,
+  "run_id": "storage_accounting",
+  "runtime_page_assumption_status": "not_measured",
+  "scalar_configurations": [
+    {
+      "block_size": 8,
+      "codebook_size": 256,
+      "stages": 1
+    },
+    {
+      "block_size": 16,
+      "codebook_size": 64,
+      "stages": 2
+    },
+    {
+      "block_size": 32,
+      "codebook_size": 16,
+      "stages": 4
+    }
+  ],
+  "schema": "rankbounds-signed-dual-storage-accounting-v1",
+  "sequential_write_assumption_status": "not_measured",
+  "sequential_write_bytes_per_second_assumptions": [
+    1000000000,
+    3000000000,
+    7000000000
+  ],
+  "trace_dependency": "provenance_anchor_only_no_trace_data_opened",
+  "trace_manifest_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+}

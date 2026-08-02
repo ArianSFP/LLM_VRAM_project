@@ -1,0 +1,349 @@
+{
+  "inputs": [
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "test"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "test"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "test"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "test"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "validation"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "validation"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "test"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "test"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "validation"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "validation"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "validation"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "validation"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "validation"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "validation"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "test"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "test"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/manifest.json"
+    },
+    {
+      "coverage_path": "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/trace_coverage.csv",
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "level0_trace",
+      "manifest_path": "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/manifest.json",
+      "path": "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/level0_validation.json"
+    },
+    {
+      "identity": {
+        "evidence_grade": "empirical_capture_backend_certificate",
+        "split": "training"
+      },
+      "kind": "resource_manifest",
+      "path": "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000/manifest.json"
+    },
+    {
+      "identity": {
+        "split": "training"
+      },
+      "kind": "backend_equivalence",
+      "path": "traces/callback_equivalence_q8_contract_prose_train_01_20260730/backend_equivalence.csv"
+    },
+    {
+      "kind": "backend_equivalence",
+      "path": "runs/20260730T144000Z_backend_shared_q8_contract_v2/tables/backend_equivalence.csv"
+    },
+    {
+      "dataset_manifest_path": "traces/pilot_128_q8_contract_20260730/capture_set.json",
+      "identity": {
+        "split": "validation",
+        "trace_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+      },
+      "kind": "grade_a_candidates",
+      "path": "runs/frozen_main_empirical_validation_20260730/candidate_agreement.csv",
+      "trace_manifest_paths": [
+        "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/manifest.json",
+        "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/manifest.json",
+        "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/manifest.json",
+        "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/manifest.json"
+      ]
+    },
+    {
+      "dataset_manifest_path": "traces/pilot_128_q8_contract_20260730/capture_set.json",
+      "identity": {
+        "split": "test",
+        "trace_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+      },
+      "kind": "grade_a_candidates",
+      "path": "runs/frozen_main_empirical_test_20260730/candidate_agreement.csv",
+      "trace_manifest_paths": [
+        "traces/pilot_128_q8_contract_20260730/code_test_01__offset_000/manifest.json",
+        "traces/pilot_128_q8_contract_20260730/dialogue_test_01__offset_000/manifest.json",
+        "traces/pilot_128_q8_contract_20260730/long_context_test_01__offset_000/manifest.json",
+        "traces/pilot_128_q8_contract_20260730/technical_test_01__offset_000/manifest.json"
+      ]
+    },
+    {
+      "dataset_manifest_path": "traces/pilot_128_q8_contract_20260730/capture_set.json",
+      "identity": {
+        "split": "validation",
+        "trace_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+      },
+      "kind": "grade_b_nominal",
+      "path": "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv",
+      "trace_manifest_paths": [
+        "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000/manifest.json",
+        "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000/manifest.json",
+        "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000/manifest.json",
+        "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000/manifest.json"
+      ]
+    }
+  ],
+  "schema": "token-certification-result-assembly-input-v1"
+}

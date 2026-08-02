@@ -1,0 +1,364 @@
+{
+  "checked_utc": "2026-08-01T10:03:24.144464+00:00",
+  "comparisons": [
+    {
+      "after": "source_after.json",
+      "after_aggregate": "1e8319f4bed419fdd3cec323eec27378725880c410692242ab12ac0ec82cd640",
+      "after_enumeration_error_policy": [],
+      "aggregate_count_and_bytes_equal": true,
+      "approved_unchanged_inaccessible_cache_paths": false,
+      "before": "source_before.json",
+      "before_aggregate": "1e8319f4bed419fdd3cec323eec27378725880c410692242ab12ac0ec82cd640",
+      "before_enumeration_error_policy": [],
+      "enumeration_error_path_type_sets_equal": true,
+      "file_records_equal_ignoring_timestamps": true,
+      "status": "pass",
+      "unchanged": true
+    },
+    {
+      "after": "dual_source_after.json",
+      "after_aggregate": "4e757fcd84a0ba832f316ebaa2150ac56a8b9b994954d2d72adb4ed0ba5556a4",
+      "after_enumeration_error_policy": [],
+      "aggregate_count_and_bytes_equal": true,
+      "approved_unchanged_inaccessible_cache_paths": false,
+      "before": "dual_source_before.json",
+      "before_aggregate": "4e757fcd84a0ba832f316ebaa2150ac56a8b9b994954d2d72adb4ed0ba5556a4",
+      "before_enumeration_error_policy": [],
+      "enumeration_error_path_type_sets_equal": true,
+      "file_records_equal_ignoring_timestamps": true,
+      "status": "pass",
+      "unchanged": true
+    },
+    {
+      "after": "trace_source_after.json",
+      "after_aggregate": "70104582c414517a38c098bf5db5cdbf9570b3b0187d397a1c80d58d4b396c74",
+      "after_enumeration_error_policy": [
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout",
+          "type": "PermissionError"
+        }
+      ],
+      "aggregate_count_and_bytes_equal": true,
+      "approved_unchanged_inaccessible_cache_paths": true,
+      "before": "trace_source_before.json",
+      "before_aggregate": "70104582c414517a38c098bf5db5cdbf9570b3b0187d397a1c80d58d4b396c74",
+      "before_enumeration_error_policy": [
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout",
+          "type": "PermissionError"
+        }
+      ],
+      "enumeration_error_path_type_sets_equal": true,
+      "file_records_equal_ignoring_timestamps": true,
+      "status": "pass",
+      "unchanged": true
+    },
+    {
+      "after": "repository_outside_after.json",
+      "after_aggregate": "1f7a3db03bb0e08498a944ce2fb5edcca82835ba249734f23d415b1c77f72d20",
+      "after_enumeration_error_policy": [
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\.pytest_cache",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache",
+          "type": "PermissionError"
+        }
+      ],
+      "aggregate_count_and_bytes_equal": true,
+      "approved_unchanged_inaccessible_cache_paths": true,
+      "before": "repository_outside_before.json",
+      "before_aggregate": "1f7a3db03bb0e08498a944ce2fb5edcca82835ba249734f23d415b1c77f72d20",
+      "before_enumeration_error_policy": [
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\.pytest_cache",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest-of-arian",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_nvme_sealing_v1\\.pytest_cache",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\build\\baseline_tests\\.pytest_cache",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_cache_audit",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_plot_artifacts",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\experiments\\rankbounds_token_certification_v1\\tmp\\pytest_run_layout",
+          "type": "PermissionError"
+        },
+        {
+          "approved": true,
+          "approved_cache_path": true,
+          "inside_repository": true,
+          "outside_work_dir": true,
+          "path": "c:\\users\\arian\\llm_vram_project\\rankbounds_codex_pack_real_qwen_v2\\.pytest_cache",
+          "type": "PermissionError"
+        }
+      ],
+      "enumeration_error_path_type_sets_equal": true,
+      "file_records_equal_ignoring_timestamps": true,
+      "status": "pass",
+      "unchanged": true
+    }
+  ],
+  "final_verification": true,
+  "integrity_incidents": {
+    "checks": [
+      {
+        "absent_at_verification": true,
+        "index": 0,
+        "inside_repository": true,
+        "outside_work_dir": true,
+        "passed": true,
+        "recorded_removed": true,
+        "repository_relative_path": "v/cache/nodeids",
+        "scientific_impact_none": true
+      }
+    ],
+    "final_content_equality_required": true,
+    "incident_count": 1,
+    "ledger_sha256": "31434531bfa9130a8c89f39442e123205d7edf9029e5197492681fdbf6a23e85",
+    "passed": true
+  },
+  "missing_after_manifests": [],
+  "passed": true,
+  "schema": "rankbounds-candidate-major-operational-control-v1",
+  "source_checkpoint": {
+    "checks": [
+      {
+        "checkpoint": "source_checkpoint_before.json",
+        "committed_paths_outside_work_dir": [],
+        "committed_paths_since_source": [],
+        "committed_paths_touched_outside_work_dir": [],
+        "committed_paths_touched_since_source": [],
+        "passed": true,
+        "preexisting_untracked_paths_outside_work_dir": [
+          "experiments/rankbounds_nvme_sealing_v1/"
+        ],
+        "source_ref_matches": true,
+        "tracked_paths": [],
+        "tracked_paths_outside_work_dir": [],
+        "untracked_paths": [
+          "experiments/rankbounds_candidate_major_direct_pair_v1/",
+          "experiments/rankbounds_nvme_sealing_v1/"
+        ]
+      },
+      {
+        "checkpoint": "source_checkpoint_after.json",
+        "committed_paths_outside_work_dir": [],
+        "committed_paths_since_source": [],
+        "committed_paths_touched_outside_work_dir": [],
+        "committed_paths_touched_since_source": [],
+        "passed": true,
+        "preexisting_untracked_paths_outside_work_dir": [
+          "experiments/rankbounds_nvme_sealing_v1/"
+        ],
+        "source_ref_matches": true,
+        "tracked_paths": [],
+        "tracked_paths_outside_work_dir": [],
+        "untracked_paths": [
+          "experiments/rankbounds_candidate_major_direct_pair_v1/",
+          "experiments/rankbounds_nvme_sealing_v1/"
+        ]
+      },
+      {
+        "after": [
+          "experiments/rankbounds_nvme_sealing_v1/"
+        ],
+        "before": [
+          "experiments/rankbounds_nvme_sealing_v1/"
+        ],
+        "checkpoint": "outside_untracked_comparison",
+        "passed": true,
+        "unchanged_preexisting_only": true
+      }
+    ],
+    "passed": true
+  },
+  "status": "pass"
+}

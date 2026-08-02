@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "status": "recovered_incident",
+  "detected_utc": "2026-07-30T22:14:00Z",
+  "before_snapshot_utc": "2026-07-30T22:12:24.9826122Z",
+  "affected_tree": "experiments/rankbounds_token_certification_v1",
+  "cause": {
+    "kind": "unintended_python_bytecode_generation",
+    "confirmed": true,
+    "executable": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+    "python_version": "3.12.13",
+    "import": "from rankbounds_nvme.gguf import read_gguf",
+    "pythonpath": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\src",
+    "python_dont_write_bytecode_set": false,
+    "python_b_flag_used": false
+  },
+  "added_files": [
+    {
+      "path": "src/rankbounds_nvme/__pycache__/__init__.cpython-312.pyc",
+      "size_bytes": 413,
+      "created_utc": "2026-07-30T22:13:43.6395457Z",
+      "sha256": "053dcebd61ae247d508354751b5d69e5ecd228f362bc53d1ea20c05521c5131e"
+    },
+    {
+      "path": "src/rankbounds_nvme/__pycache__/codecs.cpython-312.pyc",
+      "size_bytes": 11110,
+      "created_utc": "2026-07-30T22:13:43.6447605Z",
+      "sha256": "c29aa94b6162a746e18f638acc62160d2562fd2dd1b0002c808aaf231fe61a59"
+    },
+    {
+      "path": "src/rankbounds_nvme/__pycache__/gguf.cpython-312.pyc",
+      "size_bytes": 38644,
+      "created_utc": "2026-07-30T22:13:43.9176377Z",
+      "sha256": "b2e2ff798bd33a5747722681072ce96df42a98079998e1df04908b8b62836690"
+    }
+  ],
+  "total_added_bytes": 50167,
+  "recovery_attempted": true,
+  "recovery_authorized_by_user": true,
+  "recovery_action": "Deleted exactly the three hash-verified generated .pyc files and their empty __pycache__ directory.",
+  "recovery_deleted_files": 3,
+  "recovery_deleted_bytes": 50167,
+  "recovery_status": "restored_exactly",
+  "blocking_failure_active": false,
+  "resolution": "User explicitly authorized deletion of the three generated files; fresh before manifests were captured only after every readable source and repository-outside file matched the clean tree hashes. Pre-existing ACL-inaccessible cache directories are recorded separately and prevent an unqualified every-file proof.",
+  "recovery_clean_tree_hashes": {
+    "source_tree_sha256": "b3dd765c067ad3e3b72de03946f00a84511b45f2ac7ab3df8155ccbddce3ca04",
+    "trace_source_tree_sha256": "f0e6d01f0714d88f1ef0df16da4e929b66ca64752ade9f8b6636639a335ea8c3",
+    "repository_outside_tree_sha256": "177d65e3b6707cb512aa61d6b483f14dd485d878f053ef88c9d26b2a9222e7c1"
+  },
+  "experimental_execution_stopped_at": "stage_0_then_resumed_after_authorized_recovery",
+  "test_opened": false
+}

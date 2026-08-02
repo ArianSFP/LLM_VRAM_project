@@ -1,0 +1,35 @@
+{
+  "schema": "rankbounds-survivor-environment-v1",
+  "captured_utc": "2026-07-31T19:12:00Z",
+  "operating_system": "Windows 11 10.0.26200",
+  "powershell": "5.1.26100.8875 Desktop",
+  "git": "2.53.0.windows.3",
+  "python": {
+    "implementation": "CPython",
+    "version": "3.12.13",
+    "compiler": "MSC v.1944 64 bit (AMD64)",
+    "executable": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+    "executable_sha256": "5912d0884b23c0343983a864c6064242391e2265536f50b88624857e353882c9"
+  },
+  "packages": [
+    {"name": "colorama", "version": "0.4.6"},
+    {"name": "iniconfig", "version": "2.3.0"},
+    {"name": "numpy", "version": "2.5.1"},
+    {"name": "packaging", "version": "26.2"},
+    {"name": "pandas", "version": "3.0.5"},
+    {"name": "pip", "version": "25.0.1"},
+    {"name": "pluggy", "version": "1.6.0"},
+    {"name": "Pygments", "version": "2.20.0"},
+    {"name": "pytest", "version": "9.1.1"},
+    {"name": "python-dateutil", "version": "2.9.0.post0"},
+    {"name": "six", "version": "1.17.0"},
+    {"name": "tzdata", "version": "2026.3"}
+  ],
+  "package_inventory_sha256": "a352357830b2a23212b859a92bed5e0b3075fd3540aba9f81dff0b3d2d77d997",
+  "determinism": {
+    "python_hash_seed": "0",
+    "python_dont_write_bytecode": true,
+    "experiment_seed": 20260730,
+    "bootstrap_replicates": 2000
+  }
+}

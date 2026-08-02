@@ -1,0 +1,16 @@
+{
+  "schema": "rankbounds-candidate-major-direct-pair-config-v1",
+  "construction_mode": "expert_major_streamed_T_no_persistent_T",
+  "vocabulary_chunk_rows": 8192,
+  "chunk_selection_basis": "one_authenticated_expert throughput benchmark after bitwise-equivalent outward-arithmetic optimization",
+  "operating_point_policy": "minimum p95 coarse logical bytes plus one 4-KiB D6 page per selected expert per p95 survivor among widths with D6 traffic below complete repair",
+  "norm_encodings": ["float64_reference", "float32_upward"],
+  "block_widths": [512, 256, 128, 64, 32, 16, 8, 4, 2, 1],
+  "pilot_a": [{"sequence": "instruction_val_01", "position": 0}],
+  "pilot_b": [
+    {"sequence": "instruction_val_01", "position": 0},
+    {"sequence": "math_val_01", "position": 0},
+    {"sequence": "prose_val_01", "position": 0},
+    {"sequence": "structured_val_01", "position": 0}
+  ]
+}

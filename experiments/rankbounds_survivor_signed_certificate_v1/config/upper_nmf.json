@@ -1,0 +1,12 @@
+{
+  "ranks": [4, 8, 16, 32, 64, 128],
+  "variants": [
+    "expert_specific",
+    "candidate_specific",
+    "candidate_expert_specific",
+    "shared_sparse_positive_correction",
+    "signed_low_rank_plus_nonnegative_tail"
+  ],
+  "soundness": "verified_elementwise_domination",
+  "stop_on_original_size": true
+}

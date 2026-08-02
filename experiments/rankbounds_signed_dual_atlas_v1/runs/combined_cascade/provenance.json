@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-07-31T01:06:16.353048+00:00",
+  "implementation_hash": "1e9015717dc1144abb3e5e7f8c82266db75b803840f4401599cae52d04668240",
+  "input_hashes": {
+    "runs/activation_codebooks/summary.json": "a712481de38886b625f513fe01efdf58f6877c542fa418baf11ac07b0ef42c5a",
+    "runs/activation_codebooks/tables/activation_codebook_results.csv": "e89db2ca6560150daf818718e6a3a0dfc7921375de9ef24462970d32db8b4e6a",
+    "runs/progressive_dual/summary.json": "604090e4f84b3af590ce4be7b11a7147e5985f1ef14d6db05076cd7e56b27c09",
+    "runs/progressive_dual/tables/dual_precision_first_clear.csv": "3170e00fd73940068a6cd95e717650c9d09116a5fd2b9d957dc6275a3adea030",
+    "runs/proof_atlas/summary.json": "183fa75b6377a02ad61a4baf0e93fdcb3aebffe687ba014614bbf01e77fa6045",
+    "runs/proof_atlas/tables/proof_atlas_results.csv": "f982dd53f780336d8f34d797e5e962d88e90cdafbf02ecefec2acb7ea77e19dc",
+    "runs/scalar_lookup/summary.json": "c145788c3c3058e09ed82248d2aac5bb4ce08b5cf20135ae6e58918b0b3ef66b",
+    "runs/scalar_lookup/tables/scalar_lookup_token_results.csv": "af3b886a268a33a3d0a7bddf756a6534588db7297c51eb4c0b602b8d8936af5a",
+    "runs/signed_block_refinement/summary.json": "ebc1032464018622912e8cdaea0c647bff3a0b72314b52babb269c9646849dcc",
+    "runs/signed_block_refinement/tables/oracle_action_regret.csv": "0a7044cd141fe0f151d91067010f150879aa20c112ceb396eba5087ae5a9ddca",
+    "runs/signed_block_refinement/tables/signed_block_tree.csv": "5beeac875aa55bb1007b466439032f002ae9be3a3386bfd93bda6d79df404c6b",
+    "runs/vocabulary_tree/summary.json": "24a706dc0c752be509d81f372054e6682d7d60fe61db3ce7f9b574c2603c4c2a",
+    "runs/vocabulary_tree/tables/vocabulary_tree_page_reads.csv": "77f1a69f3abbb498012138253291d13140cbf21fd9cea66f5e8d6e3cb09b78ba",
+    "runs/vocabulary_tree/tables/vocabulary_tree_results.csv": "248217524c079df5d484dd54acecad2187fabc7babace597e0a33948b2f889b6"
+  },
+  "model_access": "none_tables_only",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "schema": "rankbounds-signed-dual-combined-cascade-v1-provenance",
+  "test_opened": false,
+  "trace_access": "none_tables_only"
+}

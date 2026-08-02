@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img">
+<title>Projected static storage versus proof pages/token</title>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#17212b}.tick{font-size:11px}.label{font-size:13px;font-weight:600}.meta{font-size:11px}.legend{font-size:11px}</style>
+<rect x="0" y="0" width="960" height="720" fill="#ffffff"/>
+<text x="480.00" y="30" text-anchor="middle" font-size="18" font-weight="700">Projected static storage versus proof pages/token</text>
+<metadata>split: aggregate static geometry | evidence grade: not empirical; static projection | sample count: 36 | candidate source: not applicable to static geometry | representation: complete T/direct-D planning formats | precision: 4/8/12/16/32-bit and exact endpoints | full-vocabulary status: complete database geometry projected | static-storage assumption: 4-KiB record-aligned, NVMe unconstrained | test-opened status: closed</metadata>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="82.000" y="512.000" text-anchor="middle">-3.3912146</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="498.000" text-anchor="end">-104.24</text>
+<line x1="293.000" y1="68.000" x2="293.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="293.000" y="512.000" text-anchor="middle">21.098001</text>
+<line x1="82.000" y1="387.500" x2="926.000" y2="387.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="391.500" text-anchor="end">720.88</text>
+<line x1="504.000" y1="68.000" x2="504.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="504.000" y="512.000" text-anchor="middle">45.587216</text>
+<line x1="82.000" y1="281.000" x2="926.000" y2="281.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="285.000" text-anchor="end">1546</text>
+<line x1="715.000" y1="68.000" x2="715.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="715.000" y="512.000" text-anchor="middle">70.076432</text>
+<line x1="82.000" y1="174.500" x2="926.000" y2="174.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="178.500" text-anchor="end">2371.12</text>
+<line x1="926.000" y1="68.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="926.000" y="512.000" text-anchor="middle">94.565648</text>
+<line x1="82.000" y1="68.000" x2="926.000" y2="68.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="72.000" text-anchor="end">3196.24</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<text class="label" x="504.000" y="540.000" text-anchor="middle">total static storage (TiB, 4-KiB record alignment)</text>
+<text class="label" x="20" y="281.000" text-anchor="middle" transform="rotate(-90 20 281.000)">projected 4-KiB pages/token</text>
+<circle cx="113.259" cy="470.994" r="3" fill="#0b6e99"/>
+<circle cx="115.300" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="127.542" cy="472.027" r="3" fill="#0b6e99"/>
+<circle cx="176.512" cy="447.245" r="3" fill="#0b6e99"/>
+<circle cx="241.806" cy="414.202" r="3" fill="#0b6e99"/>
+<circle cx="372.393" cy="348.118" r="3" fill="#0b6e99"/>
+<circle cx="113.259" cy="470.994" r="3" fill="#0b6e99"/>
+<circle cx="115.300" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="127.542" cy="472.027" r="3" fill="#0b6e99"/>
+<circle cx="176.512" cy="447.245" r="3" fill="#0b6e99"/>
+<circle cx="241.806" cy="414.202" r="3" fill="#0b6e99"/>
+<circle cx="372.393" cy="348.118" r="3" fill="#0b6e99"/>
+<circle cx="113.259" cy="470.994" r="3" fill="#0b6e99"/>
+<circle cx="115.300" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="127.542" cy="472.027" r="3" fill="#0b6e99"/>
+<circle cx="176.512" cy="447.245" r="3" fill="#0b6e99"/>
+<circle cx="241.806" cy="414.202" r="3" fill="#0b6e99"/>
+<circle cx="372.393" cy="348.118" r="3" fill="#0b6e99"/>
+<circle cx="113.259" cy="470.994" r="3" fill="#0b6e99"/>
+<circle cx="115.300" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="127.542" cy="472.027" r="3" fill="#0b6e99"/>
+<circle cx="176.512" cy="447.245" r="3" fill="#0b6e99"/>
+<circle cx="241.806" cy="414.202" r="3" fill="#0b6e99"/>
+<circle cx="372.393" cy="348.118" r="3" fill="#0b6e99"/>
+<circle cx="113.259" cy="470.994" r="3" fill="#0b6e99"/>
+<circle cx="115.300" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="127.542" cy="472.027" r="3" fill="#0b6e99"/>
+<circle cx="176.512" cy="447.245" r="3" fill="#0b6e99"/>
+<circle cx="241.806" cy="414.202" r="3" fill="#0b6e99"/>
+<circle cx="372.393" cy="348.118" r="3" fill="#0b6e99"/>
+<circle cx="117.340" cy="452.408" r="3" fill="#0b6e99"/>
+<circle cx="123.461" cy="474.092" r="3" fill="#0b6e99"/>
+<circle cx="160.189" cy="455.506" r="3" fill="#0b6e99"/>
+<circle cx="307.099" cy="381.160" r="3" fill="#0b6e99"/>
+<circle cx="502.980" cy="282.033" r="3" fill="#0b6e99"/>
+<circle cx="894.741" cy="83.778" r="3" fill="#0b6e99"/>
+<line x1="92.000" y1="84.000" x2="112.000" y2="84.000" stroke="#0b6e99" stroke-width="2"/>
+<text class="legend" x="118.000" y="88.000">complete T and direct D planning variants</text>
+<text class="meta" x="24.000" y="572.000">split: aggregate static geometry</text>
+<text class="meta" x="24.000" y="590.000">evidence grade: not empirical; static projection</text>
+<text class="meta" x="24.000" y="608.000">sample count: 36</text>
+<text class="meta" x="24.000" y="626.000">candidate source: not applicable to static geometry</text>
+<text class="meta" x="24.000" y="644.000">representation: complete T/direct-D planning formats</text>
+<text class="meta" x="504.000" y="572.000">precision: 4/8/12/16/32-bit and exact endpoints</text>
+<text class="meta" x="504.000" y="590.000">full-vocabulary status: complete database geometry projected</text>
+<text class="meta" x="504.000" y="608.000">static-storage assumption: 4-KiB record-aligned, NVMe unconstrained</text>
+<text class="meta" x="504.000" y="626.000">test-opened status: closed</text>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#202124}.title{font-size:15px;font-weight:600}.axis{stroke:#333;stroke-width:1.2}</style>
+<text class="title" x="380.0" y="30" text-anchor="middle">Grade B2 · validation · n=64 competitor pairs · rank 64 · oracle geometry</text>
+<line x1="90.00" y1="70" x2="90.00" y2="442" stroke="#e7e7e7"/><text x="90.00" y="464" text-anchor="middle">0</text>
+<line x1="251.25" y1="70" x2="251.25" y2="442" stroke="#e7e7e7"/><text x="251.25" y="464" text-anchor="middle">16.8</text>
+<line x1="412.50" y1="70" x2="412.50" y2="442" stroke="#e7e7e7"/><text x="412.50" y="464" text-anchor="middle">33.6</text>
+<line x1="573.75" y1="70" x2="573.75" y2="442" stroke="#e7e7e7"/><text x="573.75" y="464" text-anchor="middle">50.4</text>
+<line x1="735.00" y1="70" x2="735.00" y2="442" stroke="#e7e7e7"/><text x="735.00" y="464" text-anchor="middle">67.1</text>
+<line x1="90" y1="442.00" x2="735" y2="442.00" stroke="#e7e7e7"/><text x="81" y="446.00" text-anchor="end">0</text>
+<line x1="90" y1="349.00" x2="735" y2="349.00" stroke="#e7e7e7"/><text x="81" y="353.00" text-anchor="end">13</text>
+<line x1="90" y1="256.00" x2="735" y2="256.00" stroke="#e7e7e7"/><text x="81" y="260.00" text-anchor="end">26</text>
+<line x1="90" y1="163.00" x2="735" y2="163.00" stroke="#e7e7e7"/><text x="81" y="167.00" text-anchor="end">39</text>
+<line x1="90" y1="70.00" x2="735" y2="70.00" stroke="#e7e7e7"/><text x="81" y="74.00" text-anchor="end">52</text>
+<line class="axis" x1="90" y1="442" x2="735" y2="442"/><line class="axis" x1="90" y1="70" x2="90" y2="442"/>
+<rect x="91.00" y="70.00" width="33.83" height="372.00" fill="#4b87c5"/>
+<rect x="126.83" y="413.38" width="33.83" height="28.62" fill="#4b87c5"/>
+<rect x="162.67" y="413.38" width="33.83" height="28.62" fill="#4b87c5"/>
+<rect x="198.50" y="434.85" width="33.83" height="7.15" fill="#4b87c5"/>
+<rect x="234.33" y="434.85" width="33.83" height="7.15" fill="#4b87c5"/>
+<rect x="270.17" y="442.00" width="33.83" height="0.00" fill="#4b87c5"/>
+<rect x="306.00" y="442.00" width="33.83" height="0.00" fill="#4b87c5"/>
+<rect x="341.83" y="442.00" width="33.83" height="0.00" fill="#4b87c5"/>
+<rect x="377.67" y="442.00" width="33.83" height="0.00" fill="#4b87c5"/>
+<rect x="413.50" y="442.00" width="33.83" height="0.00" fill="#4b87c5"/>
+<rect x="449.33" y="442.00" width="33.83" height="0.00" fill="#4b87c5"/>
+<rect x="485.17" y="442.00" width="33.83" height="0.00" fill="#4b87c5"/>
+<rect x="521.00" y="434.85" width="33.83" height="7.15" fill="#4b87c5"/>
+<rect x="556.83" y="442.00" width="33.83" height="0.00" fill="#4b87c5"/>
+<rect x="592.67" y="442.00" width="33.83" height="0.00" fill="#4b87c5"/>
+<rect x="628.50" y="442.00" width="33.83" height="0.00" fill="#4b87c5"/>
+<rect x="664.33" y="442.00" width="33.83" height="0.00" fill="#4b87c5"/>
+<rect x="700.17" y="434.85" width="33.83" height="7.15" fill="#4b87c5"/>
+<line x1="111.14" y1="70" x2="111.14" y2="442" stroke="#222" stroke-dasharray="5 4"/>
+<text x="412.5" y="498" text-anchor="middle">cross-expert cancellation G_cancel (display clipped at p99=67.1)</text>
+<text x="18" y="256.0" text-anchor="middle" transform="rotate(-90 18 256.0)">pair count</text>
+</svg>

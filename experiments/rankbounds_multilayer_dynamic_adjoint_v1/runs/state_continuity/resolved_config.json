@@ -1,0 +1,5 @@
+{
+  "depths": [1, 2, 4, 8, 16],
+  "exact_checkpoint_at_chain_start": true,
+  "periodic_replay_is_accounting_only": true
+}

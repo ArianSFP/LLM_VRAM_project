@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Segoe UI,Arial,sans-serif;font-size:12px;fill:#202124}.title{font-size:15px;font-weight:600}.axis{stroke:#333;stroke-width:1.2}</style>
+<text class="title" x="380.0" y="30" text-anchor="middle">Modeled traffic · affine clears 0%, so exact fallback is still required</text>
+<line x1="90" y1="442.00" x2="735" y2="442.00" stroke="#e7e7e7"/><text x="81" y="446.00" text-anchor="end">0</text>
+<line x1="90" y1="349.00" x2="735" y2="349.00" stroke="#e7e7e7"/><text x="81" y="353.00" text-anchor="end">1.74</text>
+<line x1="90" y1="256.00" x2="735" y2="256.00" stroke="#e7e7e7"/><text x="81" y="260.00" text-anchor="end">3.48</text>
+<line x1="90" y1="163.00" x2="735" y2="163.00" stroke="#e7e7e7"/><text x="81" y="167.00" text-anchor="end">5.21</text>
+<line x1="90" y1="70.00" x2="735" y2="70.00" stroke="#e7e7e7"/><text x="81" y="74.00" text-anchor="end">6.95</text>
+<line class="axis" x1="90" y1="442" x2="735" y2="442"/><line class="axis" x1="90" y1="70" x2="90" y2="442"/>
+<rect x="119.03" y="280.67" width="103.20" height="161.33" fill="#4b87c5"/><text x="170.62" y="460" text-anchor="middle">affine 4×4</text>
+<rect x="280.27" y="102.57" width="103.20" height="339.43" fill="#4b87c5"/><text x="331.88" y="460" text-anchor="middle">rank band r64</text>
+<rect x="441.52" y="78.10" width="103.20" height="363.90" fill="#4b87c5"/><text x="493.12" y="460" text-anchor="middle">residual repair</text>
+<rect x="602.77" y="70.00" width="103.20" height="372.00" fill="#4b87c5"/><text x="654.38" y="460" text-anchor="middle">Q8 repair</text>
+<text x="412.5" y="498" text-anchor="middle">configuration</text>
+<text x="18" y="256.0" text-anchor="middle" transform="rotate(-90 18 256.0)">log10(logical bytes/token + 1)</text>
+</svg>

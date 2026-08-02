@@ -1,0 +1,10 @@
+tmp/*
+vendor/source_lfs_checkout/
+__pycache__/
+*.pyc
+databases/**/*.dual
+databases/**/*.partial
+databases/**/*.scalar
+databases/**/*.bin
+runs/*.stdout.log
+runs/*.stderr.log

@@ -1,0 +1,5 @@
+{
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20260730,
+  "test_opened": false
+}

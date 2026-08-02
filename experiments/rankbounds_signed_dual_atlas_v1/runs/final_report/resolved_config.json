@@ -1,0 +1,14 @@
+{
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20260730,
+  "input_scope": "completed WORK_DIR run artifacts only",
+  "missing_stage_policy": "explicit NOT_RUN or BLOCKED; no imputation",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "model_tensors_read": false,
+  "run_id": "final_report",
+  "schema": "rankbounds-signed-dual-final-report-config-v1",
+  "source_branch": "agent/rankbounds-affine-certificate-v1",
+  "source_commit": "34ae6a40dc324236ec9b97fc7a7a88c9338aa351",
+  "test_opened": false,
+  "trace_payloads_read": false
+}

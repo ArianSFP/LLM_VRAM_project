@@ -1,0 +1,9 @@
+{
+  "chunk_index": 30,
+  "chunk_total": 31,
+  "stage": "rank2_width512_complete_vocabulary_scan",
+  "status": "in_progress",
+  "test_opened": false,
+  "vocabulary_start": 245760,
+  "vocabulary_stop": 248320
+}

@@ -1,0 +1,8 @@
+{
+  "command": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe -m pytest C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tests -q -p no:cacheprovider --basetemp C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\tmp\\pytest_root_final_20260730",
+  "failed": 0,
+  "passed": 100,
+  "status": "pass",
+  "test_opened": false,
+  "wall_seconds": 2.98
+}

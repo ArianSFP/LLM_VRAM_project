@@ -1,0 +1,81 @@
+{
+  "schema": "rankbounds-signed-dual-experiment-config-v1",
+  "experiment_id": "rankbounds_signed_dual_atlas_v1",
+  "work_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_signed_dual_atlas_v1",
+  "source_checkpoint": {
+    "branch": "agent/rankbounds-affine-certificate-v1",
+    "commit": "34ae6a40dc324236ec9b97fc7a7a88c9338aa351",
+    "source_experiment": "experiments/rankbounds_affine_certificate_v1",
+    "trace_source_experiment": "experiments/rankbounds_token_certification_v1",
+    "trace_corpus": "experiments/rankbounds_token_certification_v1/traces/pilot_128_q8_contract_20260730",
+    "read_only": true
+  },
+  "model": {
+    "path": "Qwen3.6-35B-A3B-Q8_0.gguf",
+    "sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "verification_status": "verified",
+    "transformer_layers": 40,
+    "routed_experts_per_layer": 256,
+    "selected_experts_per_token": 8,
+    "residual_width": 2048,
+    "expert_intermediate_width": 512,
+    "vocabulary_rows": 248320,
+    "final_layer_down_shape_per_expert": [
+      2048,
+      512
+    ],
+    "output_head_shape": [
+      248320,
+      2048
+    ]
+  },
+  "split": {
+    "train_sequences": 8,
+    "train_positions": 64,
+    "validation_sequences": 4,
+    "validation_positions": 32,
+    "new_method_test_sequences": 4,
+    "new_method_test_positions": 32,
+    "new_method_test_opened": false,
+    "whole_sequence_split_required": true
+  },
+  "approximation_scope": "final_selected_expert_down_only",
+  "continuous_contract": {
+    "folded_head_status": "VALID",
+    "output_bias_present": false,
+    "rmsnorm_denominator_positive": true,
+    "evidence_grade": "GRADE_B_nominal_continuous_dequantized_full_q8"
+  },
+  "determinism": {
+    "seed": 20260730,
+    "bootstrap_replicates": 2000,
+    "python_no_bytecode": true,
+    "python_hash_seed": 0,
+    "temporary_files_below_work_dir": true
+  },
+  "validation_gate": {
+    "containment_failures_max": 0,
+    "false_certificates_max": 0,
+    "top_two_continuous_clearance_rate_min": 0.95,
+    "full_vocabulary_continuous_certification_rate_min": 0.8,
+    "median_logical_proof_bytes_per_token_max": 262144,
+    "p95_logical_proof_bytes_per_token_max": 2097152,
+    "exact_dual_fallback_rate_max": 0.2,
+    "expert_weight_fallback_rate_max": 0.1,
+    "material_savings_before_exact_dual_fallback_required": true
+  },
+  "current_state": {
+    "baseline_reproduction": "pass",
+    "folded_head": "pass",
+    "dual_pilot": "complete_K8_train_validation_plus_one_token_K128_expansion",
+    "activation_codebooks": "complete_reconstruction_and_scalar_lookup_negative",
+    "proof_atlas": "complete_exact_route_validation_negative",
+    "vocabulary_tree": "complete_full_vocabulary_validation_negative",
+    "signed_block_refinement": "complete_validation_top2_only",
+    "combined_cascade": "complete",
+    "validation_gate": "failed_full_vocabulary_and_payload_thresholds",
+    "frozen_operating_point": false,
+    "authoritative_dynamic_q8": "controlled_tests_only_not_yet_justified",
+    "test_opened": false
+  }
+}

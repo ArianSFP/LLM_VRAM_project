@@ -1,0 +1,14 @@
+{
+  "code_tree": {
+    "algorithm": "sha256",
+    "file_count": 52,
+    "sha256": "7e1bfb961f2919df78b8634793d4cb03f60bf59cbc58a0697e4a5cb9bd3a5e7e"
+  },
+  "generated_utc": "2026-08-01T14:56:39.144221+00:00",
+  "note": "config/frozen_operating_point.json is the authoritative operating-point freeze.",
+  "schema": "rankbounds-adaptive-survivor-implementation-freeze-input-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "status": "ready_for_operating_point_freeze",
+  "test_opened": false,
+  "test_payload_reads": 0
+}

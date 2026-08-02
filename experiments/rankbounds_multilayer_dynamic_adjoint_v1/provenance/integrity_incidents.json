@@ -1,0 +1,22 @@
+{
+  "incidents": [
+    {
+      "kind": "procedural_cache_access_denied",
+      "path": "C:/Users/arian/AppData/Local/Temp/pytest-of-arian",
+      "outside_workspace_write": false,
+      "effect": "three pytest fixtures failed before test execution",
+      "remediation": "reran with TEMP, TMP, PYTHONPYCACHEPREFIX, and --basetemp below WORK_DIR; 8/8 tests passed",
+      "scientific_effect": "none"
+    },
+    {
+      "kind": "concurrent_external_untracked_path",
+      "path": "C:/Users/arian/LLM_VRAM_project/infra/",
+      "outside_workspace_write": "not_attributed_to_this_experiment",
+      "effect": "the path was absent from repository_outside_before.json and prevents exact before/after repository-status equality",
+      "remediation": "preserved as potentially user-owned concurrent work; excluded from staging and publication; declared scientific inputs and all tracked files remain subject to independent hash equality",
+      "scientific_effect": "none; procedural repository-cleanliness attestation remains blocked unless the external path is removed by its owner",
+      "blocking": true
+    }
+  ],
+  "schema": "rankbounds-multilayer-dynamic-adjoint-integrity-v1"
+}

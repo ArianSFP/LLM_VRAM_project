@@ -1,0 +1,315 @@
+{
+  "attestation_scope": "reporting metadata and nominal CSV only; this is Grade-B directional-oracle evidence and is not a certificate",
+  "attestor": {
+    "bytes": 53067,
+    "path": "scripts/attest_nominal_run.py",
+    "sha256": "f9996516687ae20ee010b5128e2f0b59aa581abb3d71a003f8d43c15869043a5"
+  },
+  "authoritative_backend_vjp": false,
+  "basis_array_decoded_for_hash_and_shape_only": true,
+  "basis_method": "activation_pca",
+  "basis_training_bytes": 959981,
+  "basis_training_identity": {
+    "available": true,
+    "basis_sha256": "270c2791e7160af35c9e2102374e8989db8580cc8aed74096efd3e540aa6d143",
+    "maximum_orthonormality_error": 8.881784197001252e-16,
+    "method": "activation_pca",
+    "requested_rank": 64,
+    "shape": [
+      512,
+      64
+    ],
+    "supported_rank": 512,
+    "training_samples": 512,
+    "training_sequences": [
+      "code_train_01",
+      "dialogue_train_01",
+      "instruction_train_01",
+      "long_context_train_01",
+      "math_train_01",
+      "prose_train_01",
+      "structured_train_01",
+      "technical_train_01"
+    ]
+  },
+  "basis_training_path": "runs/nominal_validation_top2_corrected_ranks0_64_20260730/basis_training.json",
+  "basis_training_sha256": "dc36c048c31ab90e019ad706f882c08b0a975796974cd3a9a550578f927fe32c",
+  "blocked_records": 0,
+  "certificate_claim": false,
+  "codec": "high2_centered",
+  "coefficient_precision": "int16_row_scaled",
+  "competitor_k": 2,
+  "corrected_source_fragments": [
+    {
+      "line_end": 1166,
+      "line_start": 1165,
+      "lines": [
+        "            signed_actual_linearized += expert_local_error",
+        "            sum_absolute_expert_local += abs(expert_local_error)"
+      ],
+      "name": "signed_expert_aggregation",
+      "snippet_sha256": "1ea4d2bd94216bfe3878d0894d5e8a381872d55cbafbaf1352323238797a5ea6"
+    },
+    {
+      "line_end": 1201,
+      "line_start": 1196,
+      "lines": [
+        "                actual_linearized_local_error=abs(",
+        "                    signed_actual_linearized",
+        "                ),",
+        "                sum_absolute_expert_local_error=(",
+        "                    sum_absolute_expert_local",
+        "                ),"
+      ],
+      "name": "reported_local_error_fields",
+      "snippet_sha256": "4d39c297a8374aaa1e8fee5a75e4664d8e9c4612a52e81cb151a17c7c2d977d9"
+    }
+  ],
+  "created_utc": "2026-07-30T16:15:59.192860+00:00",
+  "csv_records": 448,
+  "csv_schema": [
+    "run_id",
+    "model_sha",
+    "trace_sha",
+    "split",
+    "evidence_grade",
+    "candidate_source",
+    "suffix_depth",
+    "approximation_scope",
+    "codec",
+    "basis",
+    "rank",
+    "coefficient_precision",
+    "competitor_K",
+    "target_dtype",
+    "sequence_id",
+    "token_position",
+    "prompt_domain",
+    "candidate_token",
+    "competitor_token",
+    "nominal_bound",
+    "nominal_tail_bound",
+    "coefficient_contribution",
+    "arithmetic_contribution",
+    "backend_contribution",
+    "actual_linearized_local_error",
+    "sum_absolute_expert_local_error",
+    "actual_whole_suffix_margin_error",
+    "shadow_margin",
+    "would_clear_shadow_margin",
+    "vjp_target_contract"
+  ],
+  "evidence_grade": "nominal_vjp_oracle",
+  "freeze_manifest_path": "config/evaluation_implementation_freeze.json",
+  "freeze_manifest_sha256": "902f5e65a01fb36fd7e3070c83f4cfb6ba4e5dce70d4de5e328b1e5c89d9386c",
+  "implementation_code_tree_sha256": "cb3369a7aa4c6a87605dc9e4e0d565e4a1a5d6b3347fa79fb66d98d4ebe29e37",
+  "metadata_mutations": [
+    {
+      "amended": true,
+      "field": "nominal_local_error_definition",
+      "new_sha256": "caef30b3a74a54efa34ca85174da4db739572ea9495097efcf85257783dddf1a",
+      "original_sha256": "92154f00284b864d98b4d78a34ff6d1fa370bf96afca422d476e7cff7af11ab4",
+      "path": "resolved_config.json",
+      "value": "matched_shadow_local_delta_v2"
+    },
+    {
+      "amended": true,
+      "field": "nominal_local_error_definition",
+      "new_sha256": "fdff7dc6971d89278a4c2f61469e44caf47f20da7e0281d4f7c5d8941d2c6a6e",
+      "original_sha256": "823b86a8a1f39ef17a12c15174ad1ba685b64a3cfcfde7f157f10a32eab1c8e1",
+      "path": "summary.json",
+      "value": "matched_shadow_local_delta_v2"
+    }
+  ],
+  "model_file_read": false,
+  "model_provenance": {
+    "authoritative_model_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+    "authoritative_model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "model_verification_path": "provenance/model_verification.json",
+    "model_verification_sha256": "400c9d71bdd30b5227b89375671cc5e7ae2199078c4f65303fafe85fd525493f"
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "nominal_csv_sha256": "ca2a5002b935f1972ffb095f3e54dd25f84750c87ad9916756d2f1d3b95de483",
+  "nominal_local_error_definition": "matched_shadow_local_delta_v2",
+  "rank_schedule": [
+    0,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "run_id": "nominal_validation_top2_corrected_ranks0_64_20260730",
+  "run_status": "complete",
+  "schema": "rankbounds-token-certification-nominal-run-attestation-precommit-v1",
+  "source_files": {
+    "src/token_certification/cli.py": {
+      "bytes": 35421,
+      "freeze_sha256": "d4bbb425c4a711a1ea1575567819e825f3e1566be4fd1d095bcb213d449fdbe0",
+      "sha256": "d4bbb425c4a711a1ea1575567819e825f3e1566be4fd1d095bcb213d449fdbe0"
+    },
+    "src/token_certification/final_down.py": {
+      "bytes": 45460,
+      "freeze_sha256": "58e014867f45c4193f7dbffeb5d05c65c6b6e62f0b7c2877d9d45cfe9f70e5ae",
+      "sha256": "58e014867f45c4193f7dbffeb5d05c65c6b6e62f0b7c2877d9d45cfe9f70e5ae"
+    }
+  },
+  "split": "validation",
+  "status": "validated_before_metadata_amendment",
+  "tensor_payloads_read": false,
+  "trace_provenance": {
+    "capture_set": {
+      "committed_positions_observed": 128,
+      "corpus_sha256": "7fcdda0cb659f73850b367f17ff76aabdf09834f34e9315344e4c130f6165f40",
+      "split_manifest_sha256": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f"
+    },
+    "capture_set_path": "traces/pilot_128_q8_contract_20260730/capture_set.json",
+    "capture_set_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+    "eval_sequence_ids": [
+      "instruction_val_01",
+      "math_val_01",
+      "prose_val_01",
+      "structured_val_01"
+    ],
+    "eval_trace_records": {
+      "instruction_val_01": {
+        "committed_tokens": 8,
+        "manifest_sha256": "4062eeaad80eba104cb8c8482d194fd78de7237e28c616be9b6526cee8910844",
+        "prompt_domain": "instruction_following"
+      },
+      "math_val_01": {
+        "committed_tokens": 8,
+        "manifest_sha256": "46a3fb5979c4e628e1934b9209ade21c04ceb7073c021c34f1da29f902c3bb9f",
+        "prompt_domain": "mathematical_reasoning"
+      },
+      "prose_val_01": {
+        "committed_tokens": 8,
+        "manifest_sha256": "b0b63ca877fb89d525325783dce94442d760d6d6fa9ef33d2a01fcbe69c6c35f",
+        "prompt_domain": "natural_prose"
+      },
+      "structured_val_01": {
+        "committed_tokens": 8,
+        "manifest_sha256": "d1413b7d023b18003fe068d50f7d998546d31bba9834fe72ad8058aab9af7807",
+        "prompt_domain": "structured_data"
+      }
+    },
+    "split_manifest_path": "corpus/split_manifest.json",
+    "split_manifest_sha256": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f",
+    "trace_artifacts": [
+      {
+        "committed_tokens": 8,
+        "level0_validation_sha256": "d4aae4ac14beb6968c71cee16a7ea5c10c6ad1041acad2edd0828ab7fca9cbc9",
+        "manifest_sha256": "2b566cbb0717b7c834982460e8922031ae1f3435f240f848567a0eb43875708b",
+        "role": "train",
+        "sequence_id": "code_train_01",
+        "trace_directory": "traces/pilot_128_q8_contract_20260730/code_train_01__offset_000"
+      },
+      {
+        "committed_tokens": 8,
+        "level0_validation_sha256": "51412a84a8e0b30a0ccb8c076a063bcd36d6f25c87eaecf60e234806f7de088b",
+        "manifest_sha256": "e5d46aa7731dfa94f8a1b3058a5aeeb98a18789f89648be69b81fe4e9117043f",
+        "role": "train",
+        "sequence_id": "dialogue_train_01",
+        "trace_directory": "traces/pilot_128_q8_contract_20260730/dialogue_train_01__offset_000"
+      },
+      {
+        "committed_tokens": 8,
+        "level0_validation_sha256": "0e450ce0a49a5c5c622b337d6e9519b346394265cc0acc441b704cfe74168bfa",
+        "manifest_sha256": "17c9572877a6252021ec09ef9119d754727cf2af5bc3b4279a70f8adc462f1e4",
+        "role": "train",
+        "sequence_id": "instruction_train_01",
+        "trace_directory": "traces/pilot_128_q8_contract_20260730/instruction_train_01__offset_000"
+      },
+      {
+        "committed_tokens": 8,
+        "level0_validation_sha256": "9cd936a04c58d384255fb7069a9ace7e3eff2ba8fe7de4ed70143f65b30c9d6c",
+        "manifest_sha256": "dd261cd66a73a5deb0be6cf44457072b19ef3277440e410a06c10905792724b2",
+        "role": "train",
+        "sequence_id": "long_context_train_01",
+        "trace_directory": "traces/pilot_128_q8_contract_20260730/long_context_train_01__offset_000"
+      },
+      {
+        "committed_tokens": 8,
+        "level0_validation_sha256": "101eff5d484e286c007947a3c609db46192b6a9f5d601b6a4d857be35b92b7f2",
+        "manifest_sha256": "c313a8605699f52bacf441495b7436ebda8e77183371d55e5ed0af001089cbde",
+        "role": "train",
+        "sequence_id": "math_train_01",
+        "trace_directory": "traces/pilot_128_q8_contract_20260730/math_train_01__offset_000"
+      },
+      {
+        "committed_tokens": 8,
+        "level0_validation_sha256": "76af6096875fd5146e168efe8f3610a4f62e600fae474139377fa332f2e8c7a2",
+        "manifest_sha256": "58c62578b9843a6817df9e08929cb8b3ef985ba7cc008f299efa361ca312992b",
+        "role": "train",
+        "sequence_id": "prose_train_01",
+        "trace_directory": "traces/pilot_128_q8_contract_20260730/prose_train_01__offset_000"
+      },
+      {
+        "committed_tokens": 8,
+        "level0_validation_sha256": "b27ab07348ab8210918f2bf4eff81ac2d16d8a5160bd93cb827e6f0d359d1509",
+        "manifest_sha256": "e3135d22fc109cd4ccfda2d1814c5fffc4a9de4947b6e6d121b040fb7994ea00",
+        "role": "train",
+        "sequence_id": "structured_train_01",
+        "trace_directory": "traces/pilot_128_q8_contract_20260730/structured_train_01__offset_000"
+      },
+      {
+        "committed_tokens": 8,
+        "level0_validation_sha256": "5b29edd2ca69d7b91ca8eafd058171cda80dcccf084b3e2b06dd36bfa565e0e0",
+        "manifest_sha256": "91160989c5dc8ae03e119e889a54412a61fd6d39e7191edc79287dc497667d70",
+        "role": "train",
+        "sequence_id": "technical_train_01",
+        "trace_directory": "traces/pilot_128_q8_contract_20260730/technical_train_01__offset_000"
+      },
+      {
+        "committed_tokens": 8,
+        "level0_validation_sha256": "21c115106a7c2f61ea11333fa46de56c4184967150398522b5c69c34a07b1667",
+        "manifest_sha256": "4062eeaad80eba104cb8c8482d194fd78de7237e28c616be9b6526cee8910844",
+        "role": "eval",
+        "sequence_id": "instruction_val_01",
+        "trace_directory": "traces/pilot_128_q8_contract_20260730/instruction_val_01__offset_000"
+      },
+      {
+        "committed_tokens": 8,
+        "level0_validation_sha256": "e97c91b454a0dca368ca7d3991d49a445786dc589279fda34b489124de1fb443",
+        "manifest_sha256": "46a3fb5979c4e628e1934b9209ade21c04ceb7073c021c34f1da29f902c3bb9f",
+        "role": "eval",
+        "sequence_id": "math_val_01",
+        "trace_directory": "traces/pilot_128_q8_contract_20260730/math_val_01__offset_000"
+      },
+      {
+        "committed_tokens": 8,
+        "level0_validation_sha256": "101759f3ec24c33ec4806d10fbadc328ecc005d8093f7b817f435fd55afb8196",
+        "manifest_sha256": "b0b63ca877fb89d525325783dce94442d760d6d6fa9ef33d2a01fcbe69c6c35f",
+        "role": "eval",
+        "sequence_id": "prose_val_01",
+        "trace_directory": "traces/pilot_128_q8_contract_20260730/prose_val_01__offset_000"
+      },
+      {
+        "committed_tokens": 8,
+        "level0_validation_sha256": "ae827678ae22f92befb23c68c77871026e3bea9528ac727f6f929df93419facc",
+        "manifest_sha256": "d1413b7d023b18003fe068d50f7d998546d31bba9834fe72ad8058aab9af7807",
+        "role": "eval",
+        "sequence_id": "structured_val_01",
+        "trace_directory": "traces/pilot_128_q8_contract_20260730/structured_val_01__offset_000"
+      }
+    ],
+    "train_sequence_ids": [
+      "code_train_01",
+      "dialogue_train_01",
+      "instruction_train_01",
+      "long_context_train_01",
+      "math_train_01",
+      "prose_train_01",
+      "structured_train_01",
+      "technical_train_01"
+    ]
+  },
+  "trace_sha256_values": [
+    "4062eeaad80eba104cb8c8482d194fd78de7237e28c616be9b6526cee8910844",
+    "46a3fb5979c4e628e1934b9209ade21c04ceb7073c021c34f1da29f902c3bb9f",
+    "b0b63ca877fb89d525325783dce94442d760d6d6fa9ef33d2a01fcbe69c6c35f",
+    "d1413b7d023b18003fe068d50f7d998546d31bba9834fe72ad8058aab9af7807"
+  ],
+  "vjp_target_contract": "continuous_float64_rmsnorm_plus_dequantized_q8_real_unembedding_surrogate"
+}

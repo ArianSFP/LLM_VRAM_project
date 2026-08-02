@@ -1,0 +1,6 @@
+{
+  "candidate_set_sizes": [1, 2, 4, 8],
+  "candidate_source": "rank_zero_shadow_order",
+  "target_labels_for_selection": false,
+  "tie_rule": "strict_margin_lowest_token_id"
+}

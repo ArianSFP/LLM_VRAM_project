@@ -1,0 +1,2316 @@
+{
+  "failures": [],
+  "generated_utc": "2026-08-01T17:18:36.454984+00:00",
+  "metadata": {
+    "qwen35moe.block_count": 40,
+    "qwen35moe.embedding_length": 2048,
+    "qwen35moe.expert_count": 256,
+    "qwen35moe.expert_feed_forward_length": 512,
+    "qwen35moe.expert_used_count": 8
+  },
+  "model_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "model_sha_full_file_hashed": true,
+  "output_tensor": {
+    "dimensions": [
+      2048,
+      248320
+    ],
+    "encoded_bytes": 540344320,
+    "ggml_type": "Q8_0",
+    "logical_matrix_shape": [
+      248320,
+      2048
+    ],
+    "status": "pass"
+  },
+  "routed_tensor_count": 120,
+  "routed_tensors": [
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 0,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.0.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 0,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.0.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 0,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.0.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 1,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.1.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 1,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.1.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 1,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.1.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 2,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.2.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 2,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.2.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 2,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.2.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 3,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.3.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 3,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.3.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 3,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.3.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 4,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.4.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 4,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.4.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 4,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.4.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 5,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.5.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 5,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.5.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 5,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.5.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 6,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.6.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 6,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.6.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 6,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.6.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 7,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.7.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 7,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.7.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 7,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.7.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 8,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.8.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 8,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.8.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 8,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.8.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 9,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.9.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 9,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.9.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 9,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.9.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 10,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.10.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 10,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.10.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 10,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.10.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 11,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.11.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 11,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.11.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 11,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.11.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 12,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.12.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 12,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.12.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 12,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.12.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 13,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.13.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 13,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.13.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 13,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.13.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 14,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.14.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 14,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.14.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 14,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.14.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 15,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.15.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 15,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.15.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 15,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.15.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 16,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.16.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 16,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.16.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 16,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.16.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 17,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.17.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 17,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.17.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 17,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.17.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 18,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.18.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 18,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.18.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 18,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.18.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 19,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.19.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 19,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.19.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 19,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.19.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 20,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.20.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 20,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.20.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 20,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.20.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 21,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.21.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 21,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.21.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 21,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.21.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 22,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.22.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 22,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.22.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 22,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.22.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 23,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.23.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 23,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.23.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 23,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.23.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 24,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.24.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 24,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.24.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 24,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.24.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 25,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.25.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 25,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.25.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 25,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.25.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 26,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.26.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 26,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.26.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 26,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.26.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 27,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.27.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 27,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.27.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 27,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.27.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 28,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.28.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 28,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.28.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 28,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.28.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 29,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.29.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 29,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.29.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 29,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.29.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 30,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.30.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 30,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.30.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 30,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.30.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 31,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.31.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 31,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.31.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 31,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.31.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 32,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.32.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 32,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.32.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 32,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.32.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 33,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.33.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 33,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.33.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 33,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.33.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 34,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.34.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 34,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.34.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 34,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.34.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 35,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.35.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 35,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.35.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 35,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.35.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 36,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.36.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 36,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.36.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 36,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.36.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 37,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.37.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 37,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.37.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 37,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.37.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 38,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.38.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 38,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.38.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 38,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.38.ffn_down_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 39,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.39.ffn_gate_exps.weight"
+    },
+    {
+      "dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 39,
+      "logical_matrix_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.39.ffn_up_exps.weight"
+    },
+    {
+      "dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "encoded_bytes_all_experts": 285212672,
+      "encoded_bytes_per_expert": 1114112,
+      "experts": 256,
+      "ggml_type": "Q8_0",
+      "layer": 39,
+      "logical_matrix_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.39.ffn_down_exps.weight"
+    }
+  ],
+  "schema": "rankbounds-multilayer-input-verification-v1",
+  "status": "pass",
+  "tensor_count": 733,
+  "test_opened": false,
+  "trace_aggregate_sha256": "2b84945c9246b6baef6e83f657399f643ea70abb687abf1841320be22e7b37fa",
+  "trace_file_count": 129
+}

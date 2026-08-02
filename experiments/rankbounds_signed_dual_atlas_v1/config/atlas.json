@@ -1,0 +1,49 @@
+{
+  "schema": "rankbounds-proof-atlas-config-v1",
+  "status": "complete_negative_screen",
+  "training_split": "train_only",
+  "validation_role": "evaluation_and_selection_only",
+  "test_access": "forbidden_until_frozen_operating_point",
+  "default_pilot": {
+    "candidate_source": "rank0_shadow_candidate",
+    "competitors_k": 8,
+    "query_block_size": 32,
+    "route_contract": "ordered_expert_ids_and_matching_weighted_activation_blocks",
+    "cell_types": [
+      "global_l2_ball",
+      "blockwise_l2_balls"
+    ],
+    "lookup_is_proposal_only": true,
+    "runtime_exact_containment_check_required": true,
+    "strict_positive_margin_required": true
+  },
+  "planned_variants": [
+    "exact_route_match",
+    "route_cluster",
+    "candidate_only",
+    "activation_codeword"
+  ],
+  "online_cache": {
+    "enabled_in_fixed_train_only_atlas": false,
+    "separate_simulation_only": true,
+    "authoritative_cpu_verification_required_before_insert": true
+  },
+  "scientific_result": {
+    "genuine_cells_built": 64,
+    "valid_train_cells": 63,
+    "validation_tokens_evaluated": 32,
+    "atlas_hit_rate": 0.0,
+    "atlas_interval_containment_rate": 0.0,
+    "atlas_certification_rate": 0.0,
+    "wrong_proposals_rejected": 32,
+    "full_vocabulary_status": "not_covered",
+    "certificate_claim": false,
+    "source_summary": "runs/proof_atlas/summary.json",
+    "source_summary_sha256": "183fa75b6377a02ad61a4baf0e93fdcb3aebffe687ba014614bbf01e77fa6045"
+  },
+  "implementation": {
+    "core_module": "src/proof_atlas.py",
+    "study_module": "src/atlas_study.py",
+    "wrapper": "scripts/build_proof_atlas.ps1"
+  }
+}

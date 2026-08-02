@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img">
+<title>Train-only proof-atlas cell-radius distribution</title>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#17212b}.tick{font-size:11px}.label{font-size:13px;font-weight:600}.meta{font-size:11px}.legend{font-size:11px}</style>
+<rect x="0" y="0" width="960" height="720" fill="#ffffff"/>
+<text x="480.00" y="30" text-anchor="middle" font-size="18" font-weight="700">Train-only proof-atlas cell-radius distribution</text>
+<metadata>split: train cells / validation retrieval | evidence grade: GRADE_B contained top-K atlas; incomplete vocabulary | sample count: 64 | candidate source: shadow rank-0 | representation: exact-route blockwise-L2 inner cells | precision: binary64 interval D | full-vocabulary status: top-8 cells only; wrong proposals fail closed | static-storage assumption: unconstrained static NVMe; runtime traffic primary | test-opened status: closed</metadata>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="82.000" y="512.000" text-anchor="middle">-2.52</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="498.000" text-anchor="end">3.6984708e-13</text>
+<line x1="293.000" y1="68.000" x2="293.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="293.000" y="512.000" text-anchor="middle">14.49</text>
+<line x1="82.000" y1="387.500" x2="926.000" y2="387.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="391.500" text-anchor="end">8.9197175e-13</text>
+<line x1="504.000" y1="68.000" x2="504.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="504.000" y="512.000" text-anchor="middle">31.5</text>
+<line x1="82.000" y1="281.000" x2="926.000" y2="281.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="285.000" text-anchor="end">1.4140964e-12</text>
+<line x1="715.000" y1="68.000" x2="715.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="715.000" y="512.000" text-anchor="middle">48.51</text>
+<line x1="82.000" y1="174.500" x2="926.000" y2="174.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="178.500" text-anchor="end">1.9362211e-12</text>
+<line x1="926.000" y1="68.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="926.000" y="512.000" text-anchor="middle">65.52</text>
+<line x1="82.000" y1="68.000" x2="926.000" y2="68.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="72.000" text-anchor="end">2.4583457e-12</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<text class="label" x="504.000" y="540.000" text-anchor="middle">sorted atlas cell</text>
+<text class="label" x="20" y="281.000" text-anchor="middle" transform="rotate(-90 20 281.000)">maximum block radius</text>
+<polyline points="113.259,478.222 125.664,467.140 138.068,454.637 150.473,450.901 162.877,449.907 175.282,447.904 187.686,442.944 200.091,434.682 212.495,434.214 224.899,431.848 237.304,425.113 249.708,424.590 262.113,422.404 274.517,417.914 286.922,414.293 299.326,413.576 311.731,410.324 324.135,407.765 336.540,407.606 348.944,400.050 361.349,398.782 373.753,398.054 386.158,397.562 398.562,397.104 410.966,395.243 423.371,391.156 435.775,387.383 448.180,387.127 460.584,386.271 472.989,385.684 485.393,384.101 497.798,383.679 510.202,382.217 522.607,381.425 535.011,380.836 547.416,378.935 559.820,378.866 572.225,377.439 584.629,372.696 597.034,367.626 609.438,366.487 621.842,362.849 634.247,361.660 646.651,360.179 659.056,359.220 671.460,358.972 683.865,354.648 696.269,353.177 708.674,351.643 721.078,351.283 733.483,350.297 745.887,349.755 758.292,349.729 770.696,345.781 783.101,336.044 795.505,335.126 807.909,329.696 820.314,316.883 832.718,298.151 845.123,295.525 857.527,281.040 869.932,270.540 882.336,258.807 894.741,83.778" fill="none" stroke="#0b6e99" stroke-width="2"/>
+<circle cx="113.259" cy="478.222" r="3" fill="#0b6e99"/>
+<circle cx="125.664" cy="467.140" r="3" fill="#0b6e99"/>
+<circle cx="138.068" cy="454.637" r="3" fill="#0b6e99"/>
+<circle cx="150.473" cy="450.901" r="3" fill="#0b6e99"/>
+<circle cx="162.877" cy="449.907" r="3" fill="#0b6e99"/>
+<circle cx="175.282" cy="447.904" r="3" fill="#0b6e99"/>
+<circle cx="187.686" cy="442.944" r="3" fill="#0b6e99"/>
+<circle cx="200.091" cy="434.682" r="3" fill="#0b6e99"/>
+<circle cx="212.495" cy="434.214" r="3" fill="#0b6e99"/>
+<circle cx="224.899" cy="431.848" r="3" fill="#0b6e99"/>
+<circle cx="237.304" cy="425.113" r="3" fill="#0b6e99"/>
+<circle cx="249.708" cy="424.590" r="3" fill="#0b6e99"/>
+<circle cx="262.113" cy="422.404" r="3" fill="#0b6e99"/>
+<circle cx="274.517" cy="417.914" r="3" fill="#0b6e99"/>
+<circle cx="286.922" cy="414.293" r="3" fill="#0b6e99"/>
+<circle cx="299.326" cy="413.576" r="3" fill="#0b6e99"/>
+<circle cx="311.731" cy="410.324" r="3" fill="#0b6e99"/>
+<circle cx="324.135" cy="407.765" r="3" fill="#0b6e99"/>
+<circle cx="336.540" cy="407.606" r="3" fill="#0b6e99"/>
+<circle cx="348.944" cy="400.050" r="3" fill="#0b6e99"/>
+<circle cx="361.349" cy="398.782" r="3" fill="#0b6e99"/>
+<circle cx="373.753" cy="398.054" r="3" fill="#0b6e99"/>
+<circle cx="386.158" cy="397.562" r="3" fill="#0b6e99"/>
+<circle cx="398.562" cy="397.104" r="3" fill="#0b6e99"/>
+<circle cx="410.966" cy="395.243" r="3" fill="#0b6e99"/>
+<circle cx="423.371" cy="391.156" r="3" fill="#0b6e99"/>
+<circle cx="435.775" cy="387.383" r="3" fill="#0b6e99"/>
+<circle cx="448.180" cy="387.127" r="3" fill="#0b6e99"/>
+<circle cx="460.584" cy="386.271" r="3" fill="#0b6e99"/>
+<circle cx="472.989" cy="385.684" r="3" fill="#0b6e99"/>
+<circle cx="485.393" cy="384.101" r="3" fill="#0b6e99"/>
+<circle cx="497.798" cy="383.679" r="3" fill="#0b6e99"/>
+<circle cx="510.202" cy="382.217" r="3" fill="#0b6e99"/>
+<circle cx="522.607" cy="381.425" r="3" fill="#0b6e99"/>
+<circle cx="535.011" cy="380.836" r="3" fill="#0b6e99"/>
+<circle cx="547.416" cy="378.935" r="3" fill="#0b6e99"/>
+<circle cx="559.820" cy="378.866" r="3" fill="#0b6e99"/>
+<circle cx="572.225" cy="377.439" r="3" fill="#0b6e99"/>
+<circle cx="584.629" cy="372.696" r="3" fill="#0b6e99"/>
+<circle cx="597.034" cy="367.626" r="3" fill="#0b6e99"/>
+<circle cx="609.438" cy="366.487" r="3" fill="#0b6e99"/>
+<circle cx="621.842" cy="362.849" r="3" fill="#0b6e99"/>
+<circle cx="634.247" cy="361.660" r="3" fill="#0b6e99"/>
+<circle cx="646.651" cy="360.179" r="3" fill="#0b6e99"/>
+<circle cx="659.056" cy="359.220" r="3" fill="#0b6e99"/>
+<circle cx="671.460" cy="358.972" r="3" fill="#0b6e99"/>
+<circle cx="683.865" cy="354.648" r="3" fill="#0b6e99"/>
+<circle cx="696.269" cy="353.177" r="3" fill="#0b6e99"/>
+<circle cx="708.674" cy="351.643" r="3" fill="#0b6e99"/>
+<circle cx="721.078" cy="351.283" r="3" fill="#0b6e99"/>
+<circle cx="733.483" cy="350.297" r="3" fill="#0b6e99"/>
+<circle cx="745.887" cy="349.755" r="3" fill="#0b6e99"/>
+<circle cx="758.292" cy="349.729" r="3" fill="#0b6e99"/>
+<circle cx="770.696" cy="345.781" r="3" fill="#0b6e99"/>
+<circle cx="783.101" cy="336.044" r="3" fill="#0b6e99"/>
+<circle cx="795.505" cy="335.126" r="3" fill="#0b6e99"/>
+<circle cx="807.909" cy="329.696" r="3" fill="#0b6e99"/>
+<circle cx="820.314" cy="316.883" r="3" fill="#0b6e99"/>
+<circle cx="832.718" cy="298.151" r="3" fill="#0b6e99"/>
+<circle cx="845.123" cy="295.525" r="3" fill="#0b6e99"/>
+<circle cx="857.527" cy="281.040" r="3" fill="#0b6e99"/>
+<circle cx="869.932" cy="270.540" r="3" fill="#0b6e99"/>
+<circle cx="882.336" cy="258.807" r="3" fill="#0b6e99"/>
+<circle cx="894.741" cy="83.778" r="3" fill="#0b6e99"/>
+<line x1="92.000" y1="84.000" x2="112.000" y2="84.000" stroke="#0b6e99" stroke-width="2"/>
+<text class="legend" x="118.000" y="88.000">exact-route train-only atlas</text>
+<text class="meta" x="24.000" y="572.000">split: train cells / validation retrieval</text>
+<text class="meta" x="24.000" y="590.000">evidence grade: GRADE_B contained top-K atlas; incomplete vocabulary</text>
+<text class="meta" x="24.000" y="608.000">sample count: 64</text>
+<text class="meta" x="24.000" y="626.000">candidate source: shadow rank-0</text>
+<text class="meta" x="24.000" y="644.000">representation: exact-route blockwise-L2 inner cells</text>
+<text class="meta" x="504.000" y="572.000">precision: binary64 interval D</text>
+<text class="meta" x="504.000" y="590.000">full-vocabulary status: top-8 cells only; wrong proposals fail closed</text>
+<text class="meta" x="504.000" y="608.000">static-storage assumption: unconstrained static NVMe; runtime traffic primary</text>
+<text class="meta" x="504.000" y="626.000">test-opened status: closed</text>
+</svg>

@@ -1,0 +1,563 @@
+{
+  "baseline_gate_passed": true,
+  "facts_failed": 0,
+  "facts_passed": 12,
+  "input_sha256": {
+    "atlas_results": "f982dd53f780336d8f34d797e5e962d88e90cdafbf02ecefec2acb7ea77e19dc",
+    "combined_cascade": "77e251522b705accbfed080cb3537e78f30263e56a953e9170b640662f1f7b19",
+    "combined_soundness": "c8dbca4d2d35c7af2550b0f40ad3bfe82b838aad172d794181d3515b2ca0bdee",
+    "direct_difference_audit": "cb98e406505e74f6a9f3536a206be0227d918e39835c7748ca53d9c1a707abf0",
+    "dual_first_clear": "3170e00fd73940068a6cd95e717650c9d09116a5fd2b9d957dc6275a3adea030",
+    "dual_progressive": "5ef5ac9a5122ef2a03bdc283405627990c307e541570482d896a145480ab42ec",
+    "exact_pair_margins": "6b2845e3d45b2b29ac739415ab05722fec0a255adabb119a9030206d6f6ddc18",
+    "final_soundness": "b94d171fa77d280400fdc9b26ba9bc536b391c4083cc764aae2f0eb05ad42075",
+    "final_summary": "f252bb4b552132386b521d1ffdb80e97a54a305ac22a4b38253cae5ceb5e0f35",
+    "folded_audit": "379388dc42425e61e90bb654e93905b1ca2fdc49631986aa4d589a2def60c009",
+    "frozen_operating_point": "dd5bbeb18e88381883a3256be9682c097bac3b0c45e51aec4481060ae0c3beb9",
+    "implementation_freeze": "d0f6ad778f0dbbf56078bbb08ac26b4c8d8fe708f27853f69b8e957940bccbe2",
+    "model_verification": "9efe0776322294e2a3f99792e4a8601ba6cb6568e550eaa30eb4518190a123b4",
+    "source_split_manifest": "4846b991603874b77ed98c0d7e2e406f78e3baff7f0ad6b9b17f8b98c46dcfa9",
+    "surviving_competitors": "9554621d2d63f81d579f45f034bcb7d27a1c03e907345c656efa1d57acfe31c7",
+    "trace_capture_set": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+    "trace_split_manifest": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f",
+    "tree_page_reads": "77f1a69f3abbb498012138253291d13140cbf21fd9cea66f5e8d6e3cb09b78ba",
+    "tree_results": "248217524c079df5d484dd54acecad2187fabc7babace597e0a33948b2f889b6"
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "run_id": "baseline_reproduction",
+  "run_output_sha256": {
+    "runs/baseline_reproduction/REPORT.md": "798fc53ef2fef2cd07e5997ed24f330c53f669965f10a48befcb09e8b1911bf7",
+    "runs/baseline_reproduction/STATUS.md": "972aa5d8f0c37fd5731fcdc22cfb6e5361d2133ddbcfc1bfba1684b8bda9e80c",
+    "runs/baseline_reproduction/checkpoints/README.md": "e20c9c0b9b99e3f45f1c27cd99636ceb6274af878f3921899329b6980d05ef88",
+    "runs/baseline_reproduction/failures/README.md": "a449239f8fff6eca76c2cbd66ecea378563fc8136113764f939d5ecf2d00c945",
+    "runs/baseline_reproduction/logs/README.md": "e5fbe83adb710445f6877c56edf6a23a8dbade10e7cd3d0156695b6bd49df1fa",
+    "runs/baseline_reproduction/plots/README.md": "aa74ad9cb70fa0df399df074e0805b7cb9553939041ac2b9653871495e2476f6",
+    "runs/baseline_reproduction/provenance.json": "2ecbafa1147933fcc25df51db7a561480bad2230d472bde1b47aee6c9a24702a",
+    "runs/baseline_reproduction/resolved_config.json": "a01516b4ebc3536c506d9c24d1aa9837e5f01cecd872db29f2fead12ee3b7fd7",
+    "runs/baseline_reproduction/summary.json": "294592e0207d0b515631cff4dd7d919be42c3672379a288fc29271200f1da86c",
+    "runs/baseline_reproduction/tables/baseline_metrics.csv": "5798d2a04e6f7e9eb301c4321240604d152487fbf12106f693ffff8aa0e3cc01"
+  },
+  "schema": "rankbounds-folded-mips-baseline-v1",
+  "source_branch": "agent/rankbounds-signed-dual-atlas-v1",
+  "source_commit": "81d8e59a7e20aac008e078aa88a5a02490adb0a1",
+  "status": "pass",
+  "summary": {
+    "baseline_gate_passed": true,
+    "facts": [
+      {
+        "containment_status": "not_applicable",
+        "evidence": [
+          "trace_split_manifest",
+          "trace_capture_set"
+        ],
+        "evidence_grade": "provenance_or_source_reproduction",
+        "expected": {
+          "test": {
+            "positions": 32,
+            "sequences": 4
+          },
+          "total_positions": 128,
+          "total_sequences": 16,
+          "train": {
+            "positions": 64,
+            "sequences": 8
+          },
+          "validation": {
+            "positions": 32,
+            "sequences": 4
+          }
+        },
+        "fact_id": 1,
+        "full_vocabulary_status": "not_applicable",
+        "metric": "corpus_counts",
+        "note": "",
+        "observed": {
+          "test": {
+            "positions": 32,
+            "sequences": 4
+          },
+          "total_positions": 128,
+          "total_sequences": 16,
+          "train": {
+            "positions": 64,
+            "sequences": 8
+          },
+          "validation": {
+            "positions": 32,
+            "sequences": 4
+          }
+        },
+        "reproduction_kind": "authenticated_metadata_reaggregation",
+        "status": "pass"
+      },
+      {
+        "containment_status": "not_applicable",
+        "evidence": [
+          "trace_split_manifest",
+          "trace_capture_set"
+        ],
+        "evidence_grade": "provenance_or_source_reproduction",
+        "expected": {
+          "cross_split_overlap": 0,
+          "sequence_ids_total": 16,
+          "sequence_ids_unique": 16,
+          "split_unit": "whole sequence",
+          "whole_sequence_split": true
+        },
+        "fact_id": 2,
+        "full_vocabulary_status": "not_applicable",
+        "metric": "whole_sequence_split_isolation",
+        "note": "",
+        "observed": {
+          "cross_split_overlap": 0,
+          "sequence_ids_total": 16,
+          "sequence_ids_unique": 16,
+          "split_unit": "whole sequence",
+          "whole_sequence_split": true
+        },
+        "reproduction_kind": "authenticated_metadata_reaggregation",
+        "status": "pass"
+      },
+      {
+        "containment_status": "not_applicable",
+        "evidence": [
+          "trace_split_manifest",
+          "trace_capture_set",
+          "source_split_manifest",
+          "frozen_operating_point",
+          "implementation_freeze",
+          "all_scientific_csv_test_flags"
+        ],
+        "evidence_grade": "provenance_or_source_reproduction",
+        "expected": {
+          "baseline_test_payload_files_read": 0,
+          "csv_test_opened_true": 0,
+          "historical_access_evidence": "provenance_attested_not_historically_provable",
+          "implementation_freeze_test_opened": false,
+          "new_scientific_test_rows_read": 0,
+          "source_frozen_operating_point_test_opened": false,
+          "source_split_test_opened": false,
+          "summary_test_opened_nonfalse_rows": 0,
+          "trace_source_reads": [
+            "corpus/split_manifest.json",
+            "traces/pilot_128_q8_contract_20260730/capture_set.json"
+          ]
+        },
+        "fact_id": 3,
+        "full_vocabulary_status": "not_applicable",
+        "metric": "new_method_test_unopened",
+        "note": "The reproduction proves its own zero test-payload reads and audits persisted source flags; historical non-access remains an attestation.",
+        "observed": {
+          "baseline_test_payload_files_read": 0,
+          "csv_test_opened_true": 0,
+          "historical_access_evidence": "provenance_attested_not_historically_provable",
+          "implementation_freeze_test_opened": false,
+          "new_scientific_test_rows_read": 0,
+          "source_frozen_operating_point_test_opened": false,
+          "source_split_test_opened": false,
+          "summary_test_opened_nonfalse_rows": 0,
+          "trace_source_reads": [
+            "corpus/split_manifest.json",
+            "traces/pilot_128_q8_contract_20260730/capture_set.json"
+          ]
+        },
+        "reproduction_kind": "access_allowlist_plus_provenance_attestation",
+        "status": "pass"
+      },
+      {
+        "containment_status": "not_applicable",
+        "evidence": [
+          "folded_audit"
+        ],
+        "evidence_grade": "GRADE_B_nominal_continuous_full_vocabulary_identity",
+        "expected": {
+          "finite_positive_denominators": 96,
+          "identity_matches": 96,
+          "passed_rows": 96,
+          "tokens": 96,
+          "train": 64,
+          "validation": 32
+        },
+        "fact_id": 4,
+        "full_vocabulary_status": "continuous_full_vocabulary_argmax_identity",
+        "metric": "continuous_folded_head_identity",
+        "note": "",
+        "observed": {
+          "finite_positive_denominators": 96,
+          "identity_matches": 96,
+          "passed_rows": 96,
+          "tokens": 96,
+          "train": 64,
+          "validation": 32
+        },
+        "reproduction_kind": "authenticated_row_level_reaggregation",
+        "status": "pass"
+      },
+      {
+        "containment_status": "not_applicable",
+        "evidence": [
+          "folded_audit"
+        ],
+        "evidence_grade": "GRADE_A_empirical_shadow_agreement",
+        "expected": {
+          "agreed": 31,
+          "tokens": 32
+        },
+        "fact_id": 5,
+        "full_vocabulary_status": "candidate_only_not_certificate",
+        "metric": "rank_zero_shadow_candidate_agreement_validation",
+        "note": "",
+        "observed": {
+          "agreed": 31,
+          "tokens": 32
+        },
+        "reproduction_kind": "authenticated_row_level_reaggregation",
+        "status": "pass"
+      },
+      {
+        "containment_status": "contained_scoped_pairs",
+        "evidence": [
+          "dual_first_clear"
+        ],
+        "evidence_grade": "GRADE_B_nominal_geometry_or_oracle",
+        "expected": {
+          "by_6bit_clears": 31,
+          "candidate_correct": 31,
+          "four_bit_clears": 26,
+          "stage_distribution": {
+            "4": 26,
+            "6": 5,
+            "unresolved": 1
+          },
+          "tokens": 32
+        },
+        "fact_id": 6,
+        "full_vocabulary_status": "incomplete_top8_not_certificate",
+        "metric": "direct_D_scoped_K8_precision_clearance",
+        "note": "",
+        "observed": {
+          "by_6bit_clears": 31,
+          "candidate_correct": 31,
+          "four_bit_clears": 26,
+          "stage_distribution": {
+            "4": 26,
+            "6": 5,
+            "unresolved": 1
+          },
+          "tokens": 32
+        },
+        "reproduction_kind": "authenticated_row_level_reaggregation",
+        "status": "pass"
+      },
+      {
+        "containment_status": "not_applicable",
+        "evidence": [
+          "dual_first_clear"
+        ],
+        "evidence_grade": "GRADE_B_nominal_geometry_or_oracle",
+        "expected": {
+          "maximum_bytes": 100864,
+          "median_bytes": 36864.0,
+          "median_kib": 36.0,
+          "minimum_bytes": 36864,
+          "p95_bytes_linear": 39936.0,
+          "p95_kib_linear": 39.0,
+          "runtime_byte_distribution": {
+            "100864": 1,
+            "36864": 26,
+            "39936": 5
+          },
+          "tokens": 32
+        },
+        "fact_id": 7,
+        "full_vocabulary_status": "incomplete_top8_not_certificate",
+        "metric": "direct_D_K8_logical_payload",
+        "note": "",
+        "observed": {
+          "maximum_bytes": 100864,
+          "median_bytes": 36864.0,
+          "median_kib": 36.0,
+          "minimum_bytes": 36864,
+          "p95_bytes_linear": 39936.0,
+          "p95_kib_linear": 39.0,
+          "runtime_byte_distribution": {
+            "100864": 1,
+            "36864": 26,
+            "39936": 5
+          },
+          "tokens": 32
+        },
+        "reproduction_kind": "authenticated_row_level_reaggregation",
+        "status": "pass"
+      },
+      {
+        "containment_status": "wrong_proposals_failed_closed",
+        "evidence": [
+          "atlas_results"
+        ],
+        "evidence_grade": "GRADE_B_nominal_geometry_or_oracle",
+        "expected": {
+          "certificates": 0,
+          "false_cell_retrievals_failed_closed": 32,
+          "retrieval_hits": 0,
+          "tokens": 32
+        },
+        "fact_id": 8,
+        "full_vocabulary_status": "incomplete_top8_cells_only",
+        "metric": "exact_route_proof_atlas_validation",
+        "note": "",
+        "observed": {
+          "certificates": 0,
+          "false_cell_retrievals_failed_closed": 32,
+          "retrieval_hits": 0,
+          "tokens": 32
+        },
+        "reproduction_kind": "authenticated_row_level_reaggregation",
+        "status": "pass"
+      },
+      {
+        "containment_status": "contained_but_no_elimination",
+        "evidence": [
+          "tree_results",
+          "tree_page_reads",
+          "surviving_competitors"
+        ],
+        "evidence_grade": "GRADE_B_nominal_geometry_or_oracle",
+        "expected": {
+          "all_competitors_accounted_rows": 32,
+          "certificates": 0,
+          "every_token_survivors_248319": 32,
+          "every_token_visited_nodes_1939": 32,
+          "median_logical_bytes": 592142336,
+          "median_logical_mib": 564.7109375,
+          "median_logical_pages_4k": 144566.0,
+          "survivor_range_rows": 31040,
+          "survivor_range_total": 7946208,
+          "tokens": 32
+        },
+        "fact_id": 9,
+        "full_vocabulary_status": "all_competitors_accounted_but_unresolved",
+        "metric": "full_vocabulary_tree_validation",
+        "note": "Every competitor was accounted as a survivor.  The source field complete_vocabulary_covered remains false because no complete certificate was established.",
+        "observed": {
+          "all_competitors_accounted_rows": 32,
+          "certificates": 0,
+          "every_token_survivors_248319": 32,
+          "every_token_visited_nodes_1939": 32,
+          "median_logical_bytes": 592142336,
+          "median_logical_mib": 564.7109375,
+          "median_logical_pages_4k": 144566.0,
+          "survivor_range_rows": 31040,
+          "survivor_range_total": 7946208,
+          "tokens": 32
+        },
+        "reproduction_kind": "authenticated_row_level_reaggregation",
+        "status": "pass"
+      },
+      {
+        "containment_status": "zero_failures",
+        "evidence": [
+          "dual_progressive",
+          "exact_pair_margins",
+          "direct_difference_audit",
+          "tree_results",
+          "combined_soundness",
+          "final_soundness"
+        ],
+        "evidence_grade": "provenance_or_source_reproduction",
+        "expected": {
+          "combined_audit_failures": 0,
+          "combined_audit_rows": 32,
+          "direct_difference_nonoverlap": 0,
+          "direct_difference_rows": 6108,
+          "exact_pair_not_contained": 0,
+          "exact_pair_rows": 1282,
+          "final_summary_failure_count_crosscheck": 0,
+          "final_summary_rows_crosscheck": 30,
+          "progressive_failures": 0,
+          "progressive_rows": 6144,
+          "tree_containment_failures": 0,
+          "tree_rows": 32
+        },
+        "fact_id": 10,
+        "full_vocabulary_status": "not_applicable",
+        "metric": "containment_failures",
+        "note": "The final-report table is secondary; row-level component checks are primary.",
+        "observed": {
+          "combined_audit_failures": 0,
+          "combined_audit_rows": 32,
+          "direct_difference_nonoverlap": 0,
+          "direct_difference_rows": 6108,
+          "exact_pair_not_contained": 0,
+          "exact_pair_rows": 1282,
+          "final_summary_failure_count_crosscheck": 0,
+          "final_summary_rows_crosscheck": 30,
+          "progressive_failures": 0,
+          "progressive_rows": 6144,
+          "tree_containment_failures": 0,
+          "tree_rows": 32
+        },
+        "reproduction_kind": "row_level_reaggregation_with_summary_crosscheck",
+        "status": "pass"
+      },
+      {
+        "containment_status": "zero_false_certificates_but_grade_b2_vacuous",
+        "evidence": [
+          "dual_progressive",
+          "exact_pair_margins",
+          "tree_results",
+          "combined_soundness",
+          "combined_cascade"
+        ],
+        "evidence_grade": "provenance_or_source_reproduction",
+        "expected": {
+          "combined_false_certificates": 0,
+          "combined_rows": 32,
+          "exact_pair_false_certificates": 0,
+          "exact_pair_rows": 1282,
+          "full_vocabulary_certificates_issued": 0,
+          "grade_b2_interpretation": "vacuous_no_grade_b2_certificates_issued",
+          "progressive_false_certificates": 0,
+          "progressive_rows": 6144,
+          "repair_cascade_false_certificates": 0,
+          "repair_cascade_rows": 32
+        },
+        "fact_id": 11,
+        "full_vocabulary_status": "not_applicable",
+        "metric": "false_certificates",
+        "note": "Zero is not an accuracy estimate because no Grade-B2 certificate was issued.",
+        "observed": {
+          "combined_false_certificates": 0,
+          "combined_rows": 32,
+          "exact_pair_false_certificates": 0,
+          "exact_pair_rows": 1282,
+          "full_vocabulary_certificates_issued": 0,
+          "grade_b2_interpretation": "vacuous_no_grade_b2_certificates_issued",
+          "progressive_false_certificates": 0,
+          "progressive_rows": 6144,
+          "repair_cascade_false_certificates": 0,
+          "repair_cascade_rows": 32
+        },
+        "reproduction_kind": "authenticated_row_level_reaggregation",
+        "status": "pass"
+      },
+      {
+        "containment_status": "not_applicable",
+        "evidence": [
+          "tree_results",
+          "combined_cascade",
+          "final_summary"
+        ],
+        "evidence_grade": "GRADE_B2_continuous_full_vocabulary_certificate",
+        "expected": {
+          "cascade_full_vocabulary_certificates": 0,
+          "cascade_tokens": 32,
+          "final_summary_grade_b2_claim": false,
+          "tree_certificates": 0,
+          "tree_grade_b2_claims": 0,
+          "tree_tokens": 32
+        },
+        "fact_id": 12,
+        "full_vocabulary_status": "no_grade_b2_certificate",
+        "metric": "no_grade_b2_full_vocabulary_certificate",
+        "note": "",
+        "observed": {
+          "cascade_full_vocabulary_certificates": 0,
+          "cascade_tokens": 32,
+          "final_summary_grade_b2_claim": false,
+          "tree_certificates": 0,
+          "tree_grade_b2_claims": 0,
+          "tree_tokens": 32
+        },
+        "reproduction_kind": "authenticated_row_level_reaggregation",
+        "status": "pass"
+      }
+    ],
+    "facts_failed": 0,
+    "facts_passed": 12,
+    "finished_utc": "2026-07-31T12:21:30.606367+00:00",
+    "headline": {
+      "containment_failures": 0,
+      "corpus": {
+        "test": {
+          "positions": 32,
+          "sequences": 4
+        },
+        "total_positions": 128,
+        "total_sequences": 16,
+        "train": {
+          "positions": 64,
+          "sequences": 8
+        },
+        "validation": {
+          "positions": 32,
+          "sequences": 4
+        }
+      },
+      "direct_D_K8": {
+        "by_six_bit_clears": 31,
+        "four_bit_clears": 26,
+        "median_logical_bytes": 36864,
+        "p95_logical_bytes": 39936
+      },
+      "false_certificates": 0,
+      "folded_identity": {
+        "matches": 96,
+        "tokens": 96
+      },
+      "grade_b2_certificates": 0,
+      "proof_atlas": {
+        "certificates": 0,
+        "hits": 0,
+        "tokens": 32
+      },
+      "validation_candidate_agreement": {
+        "agreed": 31,
+        "tokens": 32
+      },
+      "vocabulary_tree": {
+        "certificates": 0,
+        "median_mib": 564.7109375,
+        "survivors_per_token": 248319,
+        "tokens": 32,
+        "visited_nodes_per_token": 1939
+      },
+      "whole_sequence_split": true
+    },
+    "interpretation": "All twelve requested source facts reproduce from hash-pinned aggregate metadata and row-level train/validation evidence. Top-K clearance remains Grade B and is not a token certificate. The zero Grade-B2 false-certificate count is vacuous because the source issued no Grade-B2 certificates. Test payloads were not read.",
+    "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "model_verification": {
+      "geometry": {
+        "expert_intermediate_width": 512,
+        "final_layer_down_shape_per_expert": [
+          2048,
+          512
+        ],
+        "output_head_shape": [
+          248320,
+          2048
+        ],
+        "residual_width": 2048,
+        "routed_experts_per_layer": 256,
+        "selected_experts_per_token": 8,
+        "transformer_layers": 40,
+        "vocabulary_rows": 248320
+      },
+      "manifest_sha_match": true,
+      "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+      "status": "verified_from_hash_pinned_manifest"
+    },
+    "run_id": "baseline_reproduction",
+    "schema": "rankbounds-folded-mips-baseline-v1",
+    "source_branch": "agent/rankbounds-signed-dual-atlas-v1",
+    "source_commit": "81d8e59a7e20aac008e078aa88a5a02490adb0a1",
+    "started_utc": "2026-07-31T12:21:30.127664+00:00",
+    "status": "pass",
+    "test_opened": false,
+    "test_payload_files_read": 0,
+    "trace_capture_set_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+  },
+  "test_opened": false,
+  "test_payload_files_read": 0,
+  "trace_capture_set_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+}

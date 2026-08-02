@@ -1,0 +1,8 @@
+{
+  "schema": "rankbounds-adaptive-fixed-widths-v1",
+  "starting_widths": [512, 256, 128, 64, 32],
+  "selection_primary": "minimum_validation_median_complete_proof_bytes",
+  "conditional_certificate_minimum": 0.8,
+  "test_opened": false
+}
+

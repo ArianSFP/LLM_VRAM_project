@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640">
+<metadata>{&quot;block_width&quot;: [&quot;1&quot;, &quot;128&quot;, &quot;16&quot;, &quot;2&quot;, &quot;256&quot;, &quot;32&quot;, &quot;4&quot;, &quot;512&quot;, &quot;64&quot;, &quot;8&quot;], &quot;bound_family&quot;: [&quot;blockwise_direct_pair_l2&quot;, &quot;expert_sum_direct_pair_l2&quot;, &quot;width_one_direct_pair&quot;], &quot;candidate&quot;: [&quot;aggregate&quot;], &quot;candidate_count&quot;: 31, &quot;direct_D_stage&quot;: [&quot;D0&quot;], &quot;evidence_grade&quot;: [&quot;GRADE_B2_deployable_continuous_full_vocabulary_certificate&quot;], &quot;full_vocabulary_status&quot;: [&quot;complete_0_through_248319_exactly_once&quot;], &quot;generated_utc&quot;: &quot;2026-08-01T10:03:17.043709+00:00&quot;, &quot;norm_encoding&quot;: [&quot;float32_upward&quot;], &quot;point_count&quot;: 10, &quot;position_count&quot;: 32, &quot;reason&quot;: &quot;&quot;, &quot;sample_count&quot;: 32, &quot;schema&quot;: &quot;rankbounds-candidate-major-plot-metadata-v1&quot;, &quot;sequence_count&quot;: 4, &quot;source_table_hashes&quot;: {&quot;blockwise_direct_pair.csv&quot;: &quot;31af61369bc67e4f2f565f38a9bda790871b2bb994e134c4864badf484383669&quot;}, &quot;split&quot;: [&quot;validation&quot;], &quot;status&quot;: &quot;reported&quot;, &quot;test_opened&quot;: false}</metadata>
+<rect width="100%" height="100%" fill="#fbfbfa"/>
+<text x="50" y="52" font-family="sans-serif" font-size="26" font-weight="700" fill="#202124">Traffic Pareto frontier</text>
+<text x="50" y="82" font-family="monospace" font-size="12" fill="#5f6368">split=[&#x27;validation&#x27;] | grade=[&#x27;GRADE_B2_deployable_continuous_full_vocabulary_certificate&#x27;] | n=32 | test_opened=false</text>
+<text x="50" y="102" font-family="monospace" font-size="12" fill="#5f6368">sequences=4 | positions=32 | candidates=31 | full_vocabulary=[&#x27;complete_0_through_248319_exactly_once&#x27;]</text>
+<text x="50" y="122" font-family="monospace" font-size="12" fill="#5f6368">bound=[&#x27;blockwise_direct_pair_l2&#x27;, &#x27;expert_sum_direct_pair_l2&#x27;, &#x27;width_one_direct_pair&#x27;] | width=[&#x27;1&#x27;, &#x27;128&#x27;, &#x27;16&#x27;, &#x27;2&#x27;, &#x27;256&#x27;, &#x27;32&#x27;, &#x27;4&#x27;, &#x27;512&#x27;, &#x27;64&#x27;, &#x27;8&#x27;] | encoding=[&#x27;float32_upward&#x27;]</text>
+<line x1="110" y1="520" x2="950" y2="520" stroke="#3c4043"/>
+<line x1="110" y1="155" x2="110" y2="520" stroke="#3c4043"/>
+<text x="530.0" y="590" text-anchor="middle" font-family="sans-serif" font-size="15">logical proof bytes</text>
+<text x="26" y="337.5" transform="rotate(-90 26 337.5)" text-anchor="middle" font-family="sans-serif" font-size="15">conditional certificate rate</text>
+<polyline points="110.00,520.00 111.64,520.00 114.93,520.00 121.51,520.00 134.66,489.58 160.96,489.58 213.56,489.58 318.77,428.75 529.18,307.08 950.00,155.00" fill="none" stroke="#1a73e8" stroke-width="2"/>
+<circle cx="110.00" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="117.00" y="513.00" font-family="monospace" font-size="11" fill="#202124">512: 0.0645161</text>
+<circle cx="111.64" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="118.64" y="513.00" font-family="monospace" font-size="11" fill="#202124">256: 0.0645161</text>
+<circle cx="114.93" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="121.93" y="513.00" font-family="monospace" font-size="11" fill="#202124">128: 0.0645161</text>
+<circle cx="121.51" cy="520.00" r="5" fill="#1a73e8"/>
+<text x="128.51" y="513.00" font-family="monospace" font-size="11" fill="#202124">64: 0.0645161</text>
+<circle cx="134.66" cy="489.58" r="5" fill="#1a73e8"/>
+<text x="141.66" y="482.58" font-family="monospace" font-size="11" fill="#202124">32: 0.0967742</text>
+<circle cx="160.96" cy="489.58" r="5" fill="#1a73e8"/>
+<text x="167.96" y="482.58" font-family="monospace" font-size="11" fill="#202124">16: 0.0967742</text>
+<circle cx="213.56" cy="489.58" r="5" fill="#1a73e8"/>
+<text x="220.56" y="482.58" font-family="monospace" font-size="11" fill="#202124">8: 0.0967742</text>
+<circle cx="318.77" cy="428.75" r="5" fill="#1a73e8"/>
+<text x="325.77" y="421.75" font-family="monospace" font-size="11" fill="#202124">4: 0.16129</text>
+<circle cx="529.18" cy="307.08" r="5" fill="#1a73e8"/>
+<text x="536.18" y="300.08" font-family="monospace" font-size="11" fill="#202124">2: 0.290323</text>
+<circle cx="950.00" cy="155.00" r="5" fill="#1a73e8"/>
+<text x="957.00" y="148.00" font-family="monospace" font-size="11" fill="#202124">1: 0.451613</text>
+<text x="110" y="545" font-family="monospace" font-size="11">1.19193e+07</text>
+<text x="950" y="545" text-anchor="end" font-family="monospace" font-size="11">4.07243e+09</text>
+<text x="102" y="520" text-anchor="end" font-family="monospace" font-size="11">0.0645161</text>
+<text x="102" y="160" text-anchor="end" font-family="monospace" font-size="11">0.451613</text>
+</svg>

@@ -1,0 +1,9 @@
+{
+  "folded_g_sha": "b51a0e348b5a87bd1bbc9896f9583c92797193cdf92f7376043ee3299e0efc6e",
+  "model_sha": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "proof_decision_digest": "6004e1abfd47320bd2409aa276a9de056e2ffd28c1614f0d826020af9707a3cc",
+  "source_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "source_experiments_read_only": true,
+  "summary_sha256": "37e7eaed253e2daedb1fcb6025d8aebe7d70573be147e974957513c07b703a99",
+  "test_opened": false
+}

@@ -1,0 +1,10 @@
+{
+  "competitors_k": 2,
+  "models": [
+    "activation_rpq_b008_k0016_s04_i06_seed20260730",
+    "activation_rpq_b016_k0064_s04_i06_seed20260730"
+  ],
+  "scalar_value_format": "binary64_center_plus_binary64_radius",
+  "schema": "rankbounds-scalar-lookup-genuine-v1",
+  "test_opened": false
+}

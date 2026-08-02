@@ -1,0 +1,41 @@
+{
+  "backend_contract": null,
+  "basis_method": "activation_pca",
+  "chunk_rows": 128,
+  "codec": "high2_centered",
+  "coefficient_precision": 16,
+  "command": "nominal",
+  "competitor_k": 2,
+  "eval_trace": [
+    ".\\traces\\pilot_128_q8_contract_20260730\\instruction_val_01__offset_000",
+    ".\\traces\\pilot_128_q8_contract_20260730\\math_val_01__offset_000",
+    ".\\traces\\pilot_128_q8_contract_20260730\\prose_val_01__offset_000",
+    ".\\traces\\pilot_128_q8_contract_20260730\\structured_val_01__offset_000"
+  ],
+  "model": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "nominal_local_error_definition": "matched_shadow_local_delta_v2",
+  "output": "runs\\nominal_validation_top2_corrected_ranks0_64_20260730",
+  "ranks": [
+    0,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "run_id": "nominal_validation_top2_corrected_ranks0_64_20260730",
+  "seed": 20260730,
+  "split": "validation",
+  "train_trace": [
+    ".\\traces\\pilot_128_q8_contract_20260730\\code_train_01__offset_000",
+    ".\\traces\\pilot_128_q8_contract_20260730\\dialogue_train_01__offset_000",
+    ".\\traces\\pilot_128_q8_contract_20260730\\instruction_train_01__offset_000",
+    ".\\traces\\pilot_128_q8_contract_20260730\\long_context_train_01__offset_000",
+    ".\\traces\\pilot_128_q8_contract_20260730\\math_train_01__offset_000",
+    ".\\traces\\pilot_128_q8_contract_20260730\\prose_train_01__offset_000",
+    ".\\traces\\pilot_128_q8_contract_20260730\\structured_train_01__offset_000",
+    ".\\traces\\pilot_128_q8_contract_20260730\\technical_train_01__offset_000"
+  ],
+  "verification": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\provenance\\model_verification.json"
+}

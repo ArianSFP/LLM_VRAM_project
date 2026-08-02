@@ -1,0 +1,92 @@
+{
+  "checked_utc": "2026-08-01T15:05:16.448399+00:00",
+  "comparisons": [
+    {
+      "after": "source_after.json",
+      "before": "source_before.json",
+      "enumeration_error_sets_equal": true,
+      "enumeration_errors_approved": true,
+      "file_records_equal": true,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "after": "survivor_source_after.json",
+      "before": "survivor_source_before.json",
+      "enumeration_error_sets_equal": true,
+      "enumeration_errors_approved": true,
+      "file_records_equal": true,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "after": "dual_source_after.json",
+      "before": "dual_source_before.json",
+      "enumeration_error_sets_equal": true,
+      "enumeration_errors_approved": true,
+      "file_records_equal": true,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "after": "trace_source_after.json",
+      "before": "trace_source_before.json",
+      "enumeration_error_sets_equal": true,
+      "enumeration_errors_approved": true,
+      "file_records_equal": true,
+      "passed": true,
+      "status": "pass"
+    },
+    {
+      "after": "repository_outside_after.json",
+      "before": "repository_outside_before.json",
+      "enumeration_error_sets_equal": true,
+      "enumeration_errors_approved": true,
+      "file_records_equal": true,
+      "passed": true,
+      "status": "pass"
+    }
+  ],
+  "integrity_incidents": {
+    "checks": [],
+    "incident_count": 0,
+    "ledger_sha256": "b4780df035a3057a5eb7b8b005c041338da2761b37ec1b8f062a44eab044d312",
+    "passed": true
+  },
+  "passed": true,
+  "schema": "rankbounds-adaptive-survivor-operational-control-v1",
+  "source_checkpoint": {
+    "checks": [
+      {
+        "checkpoint": "source_checkpoint_before.json",
+        "committed_paths_outside_work_dir": [],
+        "passed": true,
+        "preexisting_untracked_paths_outside_work_dir": [
+          "experiments/rankbounds_nvme_sealing_v1/"
+        ],
+        "tracked_paths_outside_work_dir": []
+      },
+      {
+        "checkpoint": "source_checkpoint_after.json",
+        "committed_paths_outside_work_dir": [],
+        "passed": true,
+        "preexisting_untracked_paths_outside_work_dir": [
+          "experiments/rankbounds_nvme_sealing_v1/"
+        ],
+        "tracked_paths_outside_work_dir": []
+      },
+      {
+        "after": [
+          "experiments/rankbounds_nvme_sealing_v1/"
+        ],
+        "before": [
+          "experiments/rankbounds_nvme_sealing_v1/"
+        ],
+        "checkpoint": "outside_untracked_comparison",
+        "passed": true
+      }
+    ],
+    "passed": true
+  },
+  "status": "pass"
+}

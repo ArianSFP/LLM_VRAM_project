@@ -1,0 +1,51 @@
+{
+  "dependency_manifest": [
+    {
+      "module_name": "rbm_multilayer_dynamic_adjoint_v1__compact_final_down",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_multilayer_dynamic_adjoint_v1\\src\\compact_final_down.py",
+      "role": "compact_final_down",
+      "sha256": "d8ada0f363deaa0d11921b8b4ae3aa9abae17c82ae3ed04d7eb19e6d088ce768"
+    },
+    {
+      "module_name": "rbm_multilayer_dynamic_adjoint_v1__compact_norms",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\src\\compact_norms.py",
+      "role": "compact_norms",
+      "sha256": "04e41feb6587ed8a9c2d780943656b27baea1ea575d7ec3f6fe65d38bdc6bdf5"
+    },
+    {
+      "module_name": "rbm_multilayer_dynamic_adjoint_v1__progressive_direct_d",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\src\\progressive_direct_d.py",
+      "role": "progressive_direct_d",
+      "sha256": "b10777d359072e7cdbe52187e45d1557c2a529f2455c767f0cdc63c4a320723c"
+    },
+    {
+      "module_name": "rbm_multilayer_dynamic_adjoint_v1__candidate_major_builder",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\src\\candidate_major_builder.py",
+      "role": "candidate_major_builder",
+      "sha256": "51dcbd0a641e75556c5e4b8c7ebf853d879875e9989ca6a6064c072069abf68f"
+    }
+  ],
+  "dependency_manifest_sha256": "adf4c452b4eed4c7f8a53da9d94556296d9ee1a55c170389c73ed794e1ee3320",
+  "schema": "rankbounds-multilayer-heldout-preflight-v1",
+  "source_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "stages": [
+    "DEPENDENCIES",
+    "WIDTH512",
+    "D4",
+    "EMPTY_SPARSE_SCHEDULE",
+    "D6",
+    "DEXACT",
+    "POST_DECISION_AUDIT",
+    "AUTHORIZATION"
+  ],
+  "synthetic_geometry": {
+    "direct_D_width": 512,
+    "selected_experts": 8,
+    "vocabulary_rows": 5
+  },
+  "test_opened": false,
+  "trace_roots_guarded": [
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_multilayer_dynamic_adjoint_v1\\traces"
+  ]
+}

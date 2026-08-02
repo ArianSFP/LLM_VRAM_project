@@ -1,0 +1,9 @@
+{
+  "action_path": "H0:512->D4->D6->DEXACT",
+  "claim_consumed": true,
+  "norm_encoding": "FLOAT32_UPWARD",
+  "page_layout": "expert_major_streams_plus_expert_major_random_rows_cascade",
+  "selected_coarse_width": 512,
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "status": "frozen_identical_to_validation_selection"
+}

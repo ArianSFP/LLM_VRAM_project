@@ -1,0 +1,65 @@
+{
+  "access_state": {
+    "observations": [
+      [
+        "config/split_manifest.json:test_authorized",
+        false
+      ],
+      [
+        "config/split_manifest.json:test_opened",
+        false
+      ],
+      [
+        "config/split_manifest.json:test_payload_reads",
+        0
+      ],
+      [
+        "config/test_access.json:test_authorized",
+        false
+      ],
+      [
+        "config/test_access.json:test_opened",
+        false
+      ],
+      [
+        "config/test_access.json:test_payload_files_read",
+        0
+      ],
+      [
+        "provenance/test_access_ledger.json:authorized",
+        false
+      ],
+      [
+        "provenance/test_access_ledger.json:opened",
+        false
+      ],
+      [
+        "provenance/test_access_ledger.json:payload_reads",
+        0
+      ]
+    ],
+    "test_authorized": false,
+    "test_opened": false,
+    "test_payload_reads": 0
+  },
+  "coarse_summary_sha256": "66e216ef4a647f0d33e5a7dea21fc940ee21e4eaca75471280ac0814ab92ad99",
+  "coarse_table_hashes": {
+    "full_vocabulary_scan.csv": "d083b1d2ae66fb8fb5e05dda9253273a8c79d3b6149087dbc3a49e5e3bdeebde",
+    "full_vocabulary_survivors.csv": "3d31776d365f5e92adbfe2a077b255d2de827abe8abe8f121bc59b57dc16860e"
+  },
+  "driver_sha256": "e36c569fecabb0487ecfa95288dac394b06833763d9dc6c4c5865fb5f20f2d6e",
+  "metric_bounds_sha256": "e85f2626447f0d1870bc2306a45c8ab285e94c445ab50220c1251f74179ec473",
+  "metrics_config_sha256": "f58eb27d75ffb71337ff2fd227f5f0a0c0ade000d06deda6aeb62836dc527521",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-candidate-major-controlled-metric-pilot-v1-provenance",
+  "source_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "table_hashes": {
+    "failure_reproductions.csv": "13edc0e18b269ae8b683ce22aa6e7e1ad4ac582484d9248ac6e62e1707529788",
+    "metric_bound_results.csv": "5331c993b074adc6e94bf959ab17e33adae6f07aace3dc7f2a6e86bedd5c1722",
+    "metric_dictionary.csv": "530e32fa7de9f5d12ccd1d9e0f8ba793411bd73295b2244ea5b4b7ac10a91497",
+    "soundness_audit.csv": "5e97b8b155a57a72d1b5f84ccd39e559eab713473303f3821d3af8d6f9bd2fb6",
+    "storage_accounting.csv": "6546768d0cac49af0ca879f2a9cd0eec03792910b2c17ddd3ff5e1dee9fe467e",
+    "validation_selection.csv": "daab41929e9f89c3b151507ccbeb3441de1b77b37ad14bbd71644122f27e6006"
+  },
+  "test_opened": false
+}

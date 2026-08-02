@@ -1,0 +1,221 @@
+{
+  "completed_utc": "2026-07-31T18:00:20.340110+00:00",
+  "facts": [
+    {
+      "evidence": [
+        "trace_split",
+        "capture_set"
+      ],
+      "evidence_grade": "authenticated_provenance",
+      "expected": {
+        "test": {
+          "positions": 32,
+          "sequences": 4
+        },
+        "train": {
+          "positions": 64,
+          "sequences": 8
+        },
+        "validation": {
+          "positions": 32,
+          "sequences": 4
+        }
+      },
+      "metric": "corpus_counts",
+      "observed": {
+        "test": {
+          "positions": 32,
+          "sequences": 4
+        },
+        "train": {
+          "positions": 64,
+          "sequences": 8
+        },
+        "validation": {
+          "positions": 32,
+          "sequences": 4
+        }
+      },
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "trace_split",
+        "capture_set"
+      ],
+      "evidence_grade": "authenticated_provenance",
+      "expected": {
+        "cross_split_overlap": 0,
+        "sequence_ids": 16,
+        "whole_sequence_split": true
+      },
+      "metric": "whole_sequence_split_isolation",
+      "observed": {
+        "cross_split_overlap": 0,
+        "sequence_ids": 16,
+        "whole_sequence_split": true
+      },
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "aggregate metadata allow-list"
+      ],
+      "evidence_grade": "authenticated_provenance",
+      "expected": {
+        "test_opened": false,
+        "test_payload_files_read": 0
+      },
+      "metric": "new_method_test_unopened",
+      "observed": {
+        "test_opened": false,
+        "test_payload_files_read": 0
+      },
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "source_baseline"
+      ],
+      "evidence_grade": "GRADE_B_oracle_or_incomplete_geometry",
+      "expected": {
+        "matches": 96,
+        "tokens": 96
+      },
+      "metric": "continuous_folded_head_identity",
+      "observed": {
+        "matches": 96,
+        "tokens": 96
+      },
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "source_baseline"
+      ],
+      "evidence_grade": "GRADE_A_empirical_shadow_agreement",
+      "expected": {
+        "correct": 31,
+        "tokens": 32
+      },
+      "metric": "rank_zero_candidate_correctness_validation",
+      "observed": {
+        "correct": 31,
+        "tokens": 32
+      },
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "direct_pair_table"
+      ],
+      "evidence_grade": "GRADE_B_activation_contracted_oracle",
+      "expected": {
+        "certificates": 3,
+        "correct_candidates": 31,
+        "maximum_survivors": 1293,
+        "median_survivors": 4.0,
+        "p95_survivors": 85.59999999999998
+      },
+      "metric": "previous_aggregate_correction_direct_pair_l2",
+      "observed": {
+        "certificates": 3,
+        "correct_candidates": 31,
+        "maximum_survivors": 1293,
+        "median_survivors": 4.0,
+        "p95_survivors": 85.59999999999998
+      },
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "direct_pair_table"
+      ],
+      "evidence_grade": "GRADE_B_activation_contracted_oracle",
+      "expected": {
+        "certificates": 12,
+        "correct_candidates": 31,
+        "maximum_survivors": 95,
+        "median_survivors": 1.0,
+        "p95_survivors": 13.249999999999996
+      },
+      "metric": "previous_aggregate_correction_width_one",
+      "observed": {
+        "certificates": 12,
+        "correct_candidates": 31,
+        "maximum_survivors": 95,
+        "median_survivors": 1.0,
+        "p95_survivors": 13.249999999999996
+      },
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "source_baseline"
+      ],
+      "evidence_grade": "GRADE_B_oracle_or_incomplete_geometry",
+      "expected": {
+        "clear_by_six_bit": 31,
+        "four_bit_clear": 26
+      },
+      "metric": "previous_top8_progressive_direct_D",
+      "observed": {
+        "clear_by_six_bit": 31,
+        "four_bit_clear": 26
+      },
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "factor_summary"
+      ],
+      "evidence_grade": "GRADE_B_activation_contracted_oracle",
+      "expected": {
+        "conditional_clearance": 1.0,
+        "deployable": false
+      },
+      "metric": "exact_activation_contracted_residual_oracle",
+      "observed": {
+        "conditional_clearance": 1.0,
+        "deployable": false
+      },
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "final_soundness"
+      ],
+      "evidence_grade": "authenticated_soundness_audit",
+      "expected": 0,
+      "metric": "containment_failures",
+      "observed": 0,
+      "status": "pass"
+    },
+    {
+      "evidence": [
+        "final_soundness"
+      ],
+      "evidence_grade": "authenticated_soundness_audit",
+      "expected": 0,
+      "metric": "false_certificates",
+      "observed": 0,
+      "status": "pass"
+    }
+  ],
+  "facts_failed": 0,
+  "facts_passed": 11,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "producer_commit_recorded_in_source_rows": "81d8e59a7e20aac008e078aa88a5a02490adb0a1",
+  "run_id": "baseline_reproduction",
+  "schema": "rankbounds-survivor-signed-baseline-v1",
+  "source_branch": "agent/rankbounds-folded-mips-certificate-v1",
+  "source_commit": "ab7572fab6a0e2864c6234dc9199d0aa60c163e8",
+  "status": "pass",
+  "table_hashes": {
+    "baseline_metrics.csv": "8a7b55c256df9263bed76c9aa76007eb36528f320db92c5fd55bbb79c1effff7",
+    "baseline_reproduction.csv": "8a7b55c256df9263bed76c9aa76007eb36528f320db92c5fd55bbb79c1effff7"
+  },
+  "test_opened": false,
+  "test_payload_files_read": 0,
+  "trace_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+}

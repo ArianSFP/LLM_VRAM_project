@@ -1,0 +1,15 @@
+{
+  "schema": "rankbounds-adaptive-norm-encodings-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "reference": "authenticated_FLOAT32_UPWARD_source_norms",
+  "encodings": [
+    {"id": "FLOAT32_UPWARD", "bits_per_value": 32},
+    {"id": "FLOAT16_UPWARD", "bits_per_value": 16, "overflow": "positive_infinity"},
+    {"id": "UINT16_LOG_UPPER", "bits_per_value": 16, "fraction_bits": 5, "subnormal_policy": "round_to_minimum_grid_value"},
+    {"id": "SHARED_EXPONENT_UINT16", "bits_per_value": 16, "group_sizes": [64, 128, 256]},
+    {"id": "BLOCK_SCALE_UINT16", "bits_per_value": 16, "group_sizes": [64, 128, 256]}
+  ],
+  "selection_rule": "minimum_complete_proof_traffic_subject_to_zero_decode_underestimates",
+  "test_opened": false
+}

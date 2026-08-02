@@ -1,0 +1,29 @@
+{
+  "certificate_claim": false,
+  "certification_rate": {
+    "reason": "No valid whole-token certificate is available to race against the authoritative verifier, so time-to-certificate, early emission, and exact-state catch-up cannot be measured without fabricating a certificate event. Existing exact capture timings remain separate low-memory NVMe baseline measurements.",
+    "status": "unavailable"
+  },
+  "evidence_grade": null,
+  "false_certificate_count": {
+    "reason": "the blocked stage issued no certificate decisions",
+    "status": "unavailable"
+  },
+  "preceding_unproved_operations": [
+    "analytical contract for routed per-slot binary32 multiplication and aggregation order",
+    "analytical contract for routed-plus-shared and FFN-plus-residual binary32 additions"
+  ],
+  "first_known_unsupported_final_head_operation": "final RMSNorm binary32 square before double accumulation",
+  "first_unsupported_operation": "preceding final-MoE aggregate/add arithmetic contracts are unproved",
+  "requested_scopes": [
+    "speculative_depth_1",
+    "speculative_depth_2",
+    "speculative_depth_4",
+    "speculative_depth_8"
+  ],
+  "result_rows": 0,
+  "run_id": "20260730T140200Z_cpu_repair_relay_blocked",
+  "schema": "rankbounds-token-certification-blocked-stage-summary-v1",
+  "stage": "cpu-repair-relay",
+  "status": "scientifically_blocked"
+}

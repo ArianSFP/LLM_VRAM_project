@@ -1,0 +1,16 @@
+{
+  "counts": [
+    16,
+    64,
+    256,
+    1024,
+    2048
+  ],
+  "methods": [
+    "nearest_medoid",
+    "farthest_first",
+    "residual_induced",
+    "two_level"
+  ],
+  "training_split_only": true
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "rankbounds-candidate-major-experiment-v1",
+  "source_branch": "agent/rankbounds-survivor-signed-certificate-v1",
+  "source_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "model_path": "C:/Users/arian/LLM_VRAM_project/Qwen3.6-35B-A3B-Q8_0.gguf",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "folded_g_path": "C:/Users/arian/LLM_VRAM_project/experiments/rankbounds_folded_mips_certificate_v1/databases/genuine_factor_validation/G_folded.f64",
+  "folded_g_sha256": "b51a0e348b5a87bd1bbc9896f9583c92797193cdf92f7376043ee3299e0efc6e",
+  "scope": "continuous_dequantized_q8_final_selected_routed_expert_down_only",
+  "test_opened": false
+}

@@ -1,0 +1,959 @@
+{
+  "canonical_tables_not_written": [
+    "approximation_scope_results",
+    "backend_equivalence",
+    "basis_comparison",
+    "bound_tightness",
+    "candidate_agreement",
+    "certificate_slack",
+    "coefficient_precision",
+    "conditional_certification",
+    "cpu_repair_relay",
+    "domain_generalisation",
+    "error_budget",
+    "exact_margin_distribution",
+    "exact_repair_actions",
+    "failure_reproductions",
+    "first_certification_rank",
+    "hard_layers",
+    "hard_routes",
+    "memory_footprint",
+    "nominal_oracle_vs_rigorous",
+    "nvme_io",
+    "oracle_action_regret",
+    "rank_gain_per_byte",
+    "resource_usage",
+    "router_certification",
+    "shadow_margin_distribution",
+    "soundness_audit",
+    "speculative_depth",
+    "suffix_depth_results",
+    "token_certification_by_rank",
+    "trace_coverage",
+    "unconditional_certification",
+    "vocabulary_competitors",
+    "vocabulary_tail"
+  ],
+  "canonical_tables_written": {
+    "confidence_intervals": {
+      "evidence_grades": [
+        "empirical_shadow_agreement"
+      ],
+      "row_count": 142
+    },
+    "hard_tokens": {
+      "evidence_grades": [
+        "empirical_shadow_agreement"
+      ],
+      "row_count": 56
+    },
+    "margin_deciles": {
+      "evidence_grades": [
+        "empirical_shadow_agreement"
+      ],
+      "row_count": 280
+    }
+  },
+  "capture_set_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+  "certificate_contract": {
+    "certificate_tables_written": [],
+    "cpu_relay_available": false,
+    "false_certificate_count": null,
+    "grade_c_rows": 0,
+    "rigorous_certification_metrics_available": false,
+    "router_certificate_available": false,
+    "unavailable_is_not_zero": true
+  },
+  "grade_a_diagnostics": {
+    "candidate_agreement_gain_per_byte": {
+      "test": [
+        {
+          "candidate_agreement_gain_per_kib": 0,
+          "certificate_gain": null,
+          "incremental_candidate_agreement": 0,
+          "mean_incremental_rank_bytes": 139264,
+          "rank_from": 0,
+          "rank_to": 2
+        },
+        {
+          "candidate_agreement_gain_per_kib": 0,
+          "certificate_gain": null,
+          "incremental_candidate_agreement": 0,
+          "mean_incremental_rank_bytes": 73728,
+          "rank_from": 2,
+          "rank_to": 4
+        },
+        {
+          "candidate_agreement_gain_per_kib": 0,
+          "certificate_gain": null,
+          "incremental_candidate_agreement": 0,
+          "mean_incremental_rank_bytes": 147456,
+          "rank_from": 4,
+          "rank_to": 8
+        },
+        {
+          "candidate_agreement_gain_per_kib": 0,
+          "certificate_gain": null,
+          "incremental_candidate_agreement": 0,
+          "mean_incremental_rank_bytes": 294912,
+          "rank_from": 8,
+          "rank_to": 16
+        },
+        {
+          "candidate_agreement_gain_per_kib": 0,
+          "certificate_gain": null,
+          "incremental_candidate_agreement": 0,
+          "mean_incremental_rank_bytes": 589824,
+          "rank_from": 16,
+          "rank_to": 32
+        },
+        {
+          "candidate_agreement_gain_per_kib": 0,
+          "certificate_gain": null,
+          "incremental_candidate_agreement": 0,
+          "mean_incremental_rank_bytes": 1179648,
+          "rank_from": 32,
+          "rank_to": 64
+        }
+      ],
+      "validation": [
+        {
+          "candidate_agreement_gain_per_kib": 0,
+          "certificate_gain": null,
+          "incremental_candidate_agreement": 0,
+          "mean_incremental_rank_bytes": 139264,
+          "rank_from": 0,
+          "rank_to": 2
+        },
+        {
+          "candidate_agreement_gain_per_kib": 0,
+          "certificate_gain": null,
+          "incremental_candidate_agreement": 0,
+          "mean_incremental_rank_bytes": 73728,
+          "rank_from": 2,
+          "rank_to": 4
+        },
+        {
+          "candidate_agreement_gain_per_kib": 0,
+          "certificate_gain": null,
+          "incremental_candidate_agreement": 0,
+          "mean_incremental_rank_bytes": 147456,
+          "rank_from": 4,
+          "rank_to": 8
+        },
+        {
+          "candidate_agreement_gain_per_kib": 0,
+          "certificate_gain": null,
+          "incremental_candidate_agreement": 0,
+          "mean_incremental_rank_bytes": 294912,
+          "rank_from": 8,
+          "rank_to": 16
+        },
+        {
+          "candidate_agreement_gain_per_kib": 0,
+          "certificate_gain": null,
+          "incremental_candidate_agreement": 0,
+          "mean_incremental_rank_bytes": 589824,
+          "rank_from": 16,
+          "rank_to": 32
+        },
+        {
+          "candidate_agreement_gain_per_kib": 0,
+          "certificate_gain": null,
+          "incremental_candidate_agreement": 0,
+          "mean_incremental_rank_bytes": 1179648,
+          "rank_from": 32,
+          "rank_to": 64
+        }
+      ]
+    },
+    "topk_containment": {
+      "test": {
+        "0": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        },
+        "16": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        },
+        "2": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        },
+        "32": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        },
+        "4": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        },
+        "64": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        },
+        "8": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        }
+      },
+      "validation": {
+        "0": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        },
+        "16": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        },
+        "2": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        },
+        "32": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        },
+        "4": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        },
+        "64": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        },
+        "8": {
+          "128": {
+            "count": 32,
+            "rate": 1
+          },
+          "16": {
+            "count": 32,
+            "rate": 1
+          },
+          "2": {
+            "count": 32,
+            "rate": 1
+          },
+          "32": {
+            "count": 32,
+            "rate": 1
+          },
+          "4": {
+            "count": 32,
+            "rate": 1
+          },
+          "64": {
+            "count": 32,
+            "rate": 1
+          },
+          "8": {
+            "count": 32,
+            "rate": 1
+          }
+        }
+      }
+    },
+    "warnings": [
+      "Top-K containment is empirical Grade A, not full-vocabulary elimination.",
+      "Rank gain is candidate-agreement gain, not certification gain.",
+      "Token rows within a sequence are not independent language samples."
+    ]
+  },
+  "grade_b_nominal_diagnostics": {
+    "authoritative_backend_vjp": false,
+    "by_rank": {
+      "0": {
+        "certificate_rate": null,
+        "dominant_available_nominal_component": "nominal_tail_bound",
+        "mean_actual_linearized_local_error": 0.11312834337890172,
+        "mean_actual_whole_suffix_margin_error": 0.11059386022291592,
+        "mean_components": {
+          "arithmetic_contribution": 7.878877302887021e-11,
+          "backend_contribution": 0.00005850559122330113,
+          "coefficient_contribution": 0,
+          "nominal_tail_bound": 7.435814280447343
+        },
+        "mean_nominal_bound": 7.435872786117359,
+        "mean_nominal_over_actual_linearized_ratio": 100.27299221322444,
+        "mean_sum_absolute_expert_local_error": 0.23701543742341222,
+        "nominal_positive_count": 7,
+        "nominal_positive_rate": 0.109375,
+        "rigorous_bound": null,
+        "rows": 64
+      },
+      "16": {
+        "certificate_rate": null,
+        "dominant_available_nominal_component": "nominal_tail_bound",
+        "mean_actual_linearized_local_error": 0.11058098054058137,
+        "mean_actual_whole_suffix_margin_error": 0.10685537647745949,
+        "mean_components": {
+          "arithmetic_contribution": 1.1634178844767996e-10,
+          "backend_contribution": 0.00005991297100350548,
+          "coefficient_contribution": 0.00012618668044600328,
+          "nominal_tail_bound": 7.153462060897787
+        },
+        "mean_nominal_bound": 7.153648160665582,
+        "mean_nominal_over_actual_linearized_ratio": 98.21087181708896,
+        "mean_sum_absolute_expert_local_error": 0.23021401894740925,
+        "nominal_positive_count": 7,
+        "nominal_positive_rate": 0.109375,
+        "rigorous_bound": null,
+        "rows": 64
+      },
+      "2": {
+        "certificate_rate": null,
+        "dominant_available_nominal_component": "nominal_tail_bound",
+        "mean_actual_linearized_local_error": 0.11415737667314368,
+        "mean_actual_whole_suffix_margin_error": 0.11149533202594958,
+        "mean_components": {
+          "arithmetic_contribution": 7.960668719137068e-11,
+          "backend_contribution": 0.00005846462485807318,
+          "coefficient_contribution": 0.000003024748887648131,
+          "nominal_tail_bound": 7.394073040649354
+        },
+        "mean_nominal_bound": 7.39413453010271,
+        "mean_nominal_over_actual_linearized_ratio": 104.68486760211313,
+        "mean_sum_absolute_expert_local_error": 0.23739129102132958,
+        "nominal_positive_count": 8,
+        "nominal_positive_rate": 0.125,
+        "rigorous_bound": null,
+        "rows": 64
+      },
+      "32": {
+        "certificate_rate": null,
+        "dominant_available_nominal_component": "nominal_tail_bound",
+        "mean_actual_linearized_local_error": 0.10390930080411859,
+        "mean_actual_whole_suffix_margin_error": 0.10501237553557785,
+        "mean_components": {
+          "arithmetic_contribution": 2.0373875201248646e-10,
+          "backend_contribution": 0.00005900155698298423,
+          "coefficient_contribution": 0.0002971813152897201,
+          "nominal_tail_bound": 6.697748899575475
+        },
+        "mean_nominal_bound": 6.69810508265149,
+        "mean_nominal_over_actual_linearized_ratio": 199.51051200776044,
+        "mean_sum_absolute_expert_local_error": 0.21918907006393568,
+        "nominal_positive_count": 10,
+        "nominal_positive_rate": 0.15625,
+        "rigorous_bound": null,
+        "rows": 64
+      },
+      "4": {
+        "certificate_rate": null,
+        "dominant_available_nominal_component": "nominal_tail_bound",
+        "mean_actual_linearized_local_error": 0.11353176362806149,
+        "mean_actual_whole_suffix_margin_error": 0.1122428996719072,
+        "mean_components": {
+          "arithmetic_contribution": 8.19667687972856e-11,
+          "backend_contribution": 0.00005850559122330113,
+          "coefficient_contribution": 0.000013366309796056959,
+          "nominal_tail_bound": 7.367041094204501
+        },
+        "mean_nominal_bound": 7.367112966187491,
+        "mean_nominal_over_actual_linearized_ratio": 133.3703118764964,
+        "mean_sum_absolute_expert_local_error": 0.2373320662910339,
+        "nominal_positive_count": 8,
+        "nominal_positive_rate": 0.125,
+        "rigorous_bound": null,
+        "rows": 64
+      },
+      "64": {
+        "certificate_rate": null,
+        "dominant_available_nominal_component": "nominal_tail_bound",
+        "mean_actual_linearized_local_error": 0.1085051166451414,
+        "mean_actual_whole_suffix_margin_error": 0.10927355879406409,
+        "mean_components": {
+          "arithmetic_contribution": 5.031277612551177e-10,
+          "backend_contribution": 0.00005900155698298423,
+          "coefficient_contribution": 0.0006170584868408736,
+          "nominal_tail_bound": 6.118500154684865
+        },
+        "mean_nominal_bound": 6.119176215231819,
+        "mean_nominal_over_actual_linearized_ratio": 169.52628768046966,
+        "mean_sum_absolute_expert_local_error": 0.21901538250391597,
+        "nominal_positive_count": 11,
+        "nominal_positive_rate": 0.171875,
+        "rigorous_bound": null,
+        "rows": 64
+      },
+      "8": {
+        "certificate_rate": null,
+        "dominant_available_nominal_component": "nominal_tail_bound",
+        "mean_actual_linearized_local_error": 0.11264532692728696,
+        "mean_actual_whole_suffix_margin_error": 0.11093295176898349,
+        "mean_components": {
+          "arithmetic_contribution": 8.932557501402434e-11,
+          "backend_contribution": 0.00005850559122330113,
+          "coefficient_contribution": 0.0000456282985070749,
+          "nominal_tail_bound": 7.246399522760512
+        },
+        "mean_nominal_bound": 7.246503656739572,
+        "mean_nominal_over_actual_linearized_ratio": 250.07274449891352,
+        "mean_sum_absolute_expert_local_error": 0.23369018586512816,
+        "nominal_positive_count": 8,
+        "nominal_positive_rate": 0.125,
+        "rigorous_bound": null,
+        "rows": 64
+      }
+    },
+    "competitor_k": 2,
+    "evidence_grade": "nominal_vjp_oracle",
+    "screening_only": true,
+    "split": "validation",
+    "vjp_target_contract": "continuous_float64_rmsnorm_plus_dequantized_q8_real_unembedding_surrogate",
+    "warning": "Continuous-float64 local/suffix surrogate diagnostics only. These are not rigorous bounds over a nonlinear region, not the authoritative Q8 backend VJP, and not token certificates."
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "nominal_source_validation": {
+    "authoritative_backend_vjp": false,
+    "competitor_k": 2,
+    "evidence_grade": "nominal_vjp_oracle",
+    "frozen_full_k32_operating_point": false,
+    "nominal_positive_rate": 0.13169642857142858,
+    "rank_schedule": [
+      0,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "rigorous_comparison_available": false,
+    "row_count": 448,
+    "screening_only": true,
+    "sequence_count": 4,
+    "source_csv": "runs/nominal_validation_top2_corrected_ranks0_64_20260730/nominal_vjp_oracle.csv",
+    "source_csv_sha256": "ca2a5002b935f1972ffb095f3e54dd25f84750c87ad9916756d2f1d3b95de483",
+    "status": "available_screening_nominal_only",
+    "token_count": 32,
+    "vjp_target_contract": "continuous_float64_rmsnorm_plus_dequantized_q8_real_unembedding_surrogate",
+    "warning": "Post-test top-2 genuine validation screen only. The continuous float64 surrogate VJP is not the authoritative Q8 backend VJP, not the frozen full-K=32 operating point, and not a certificate."
+  },
+  "population_decisions": {
+    "approximation_scope_results": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "basis_comparison": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "bound_tightness": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "certificate_slack": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "coefficient_precision": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "conditional_certification": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "confidence_intervals": {
+      "reason": "whole-sequence clustered intervals for empirical top-K containment",
+      "row_count": 142,
+      "status": "enriched_grade_a_descriptive"
+    },
+    "cpu_repair_relay": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "error_budget": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "exact_repair_actions": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "first_certification_rank": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "hard_layers": {
+      "reason": "only final layer 39 was evaluated nominally; no sound cross-layer ambiguity attribution exists",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "hard_routes": {
+      "reason": "the evaluated scope held the authoritative exact route fixed; router uncertainty was not evaluated",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "hard_tokens": {
+      "reason": "empirically wrong shadow candidates plus the lowest exact-margin equal-count decile; no ambiguity, slack, repair, or certificate claim",
+      "row_count": 56,
+      "status": "populated_grade_a_descriptive"
+    },
+    "margin_deciles": {
+      "reason": "exact and shadow margin equal-count deciles; all certificate fields deliberately blank",
+      "row_count": 280,
+      "status": "populated_grade_a_descriptive"
+    },
+    "nominal_oracle_vs_rigorous": {
+      "reason": "corrected-definition nominal diagnostics were already assembled; rigorous comparison fields remain blank",
+      "row_count": 448,
+      "status": "preexisting_grade_b_rows_preserved"
+    },
+    "oracle_action_regret": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "rank_gain_per_byte": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "router_certification": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "speculative_depth": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "suffix_depth_results": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "token_certification_by_rank": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "unconditional_certification": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "vocabulary_competitors": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    },
+    "vocabulary_tail": {
+      "reason": "left header-only: the canonical schema classifies this as a certificate table and rejects evidence grades A/B",
+      "row_count": 0,
+      "status": "left_header_only"
+    }
+  },
+  "protected_table_sha256_before": {
+    "approximation_scope_results": "29005889be963eb50de60eee4e189da0a60a1defb56ae898248709d11da56f93",
+    "backend_equivalence": "ef6c407923ca61fb3ddc7a0b4b94c4b6cf5bb21c31e254e91c75f1e796e59dbb",
+    "basis_comparison": "966151bf22cce89f94061f39ffb5a9f62dd74c1051f1c22c0dfefa80f9abef3e",
+    "bound_tightness": "7fb947a9291396abecc110f72e432bc9abe57b3f5fe805a85f6fead73dac8ac8",
+    "candidate_agreement": "20ae2761820d66351a7c904372e102a1fd6c75f3672f9804b33e9d677ec4718f",
+    "certificate_slack": "632fa6f93f53d776c54e5d5b81e5796df34ee7e698498be4a16274d632c4b6fd",
+    "coefficient_precision": "091051a463f6cb4a6e9f66e5abf47cbcc154e2554b8fc581363a922e5aca416b",
+    "conditional_certification": "0804773a3e6178b024157c04d02535f0de5f699d989c5e9629c736f5a0e0aae7",
+    "cpu_repair_relay": "30b3c2d0182e3762073ae1cab050704ac168842fa316f45e1880c57a6ad2a3ca",
+    "domain_generalisation": "e1507bdd7f1f3f6c5cfaaf018f899037d160f771acf7633725f2048793d4de9e",
+    "error_budget": "b20d8814f8b9d002214eb4db601e36f666462e5503f57f2c70a95b96c1ed0fb4",
+    "exact_margin_distribution": "d97777a715064fcb988a5be58837ed59c5a54e8b6bd0fe23f49aadc803b0e144",
+    "exact_repair_actions": "02b39854c0cce1598e9545751e0d49255eceee3734834f52dd70341f2b882538",
+    "failure_reproductions": "b3661ee8afe67876ade67cc1f540eddd3e1c7f0422c946a33f47b574ea67da86",
+    "first_certification_rank": "9a597e882d76d505a9cf635a2d438c33ebb2b81d82e6cd2396d774757e6f23c5",
+    "hard_layers": "4d603a1ce3f2b7d6d842faec9f014877f0152ab54ebede66b3ba59d485bc6f0c",
+    "hard_routes": "6e82124f13ae9bc6c34c9b7eae80b17924744fcf95b02932201c7696ffa04e4a",
+    "memory_footprint": "934b5644ff41b28a9ca14f6f577305c3138d5731797cf44abeb549a0dbe508a1",
+    "nominal_oracle_vs_rigorous": "1cfda45e7b43d83c818fb47688f1ef2b35e579b67103e30364bf8c687e70206e",
+    "nvme_io": "c2c0c61acd3612fa9f8b899261c1d74c6a284cf1f65c36a8d18949c75bef12c1",
+    "oracle_action_regret": "225816b01fb6eea82d006c5c211b28e4c9f78da2eed27021aff5924b3246cf89",
+    "rank_gain_per_byte": "a38608a95d113b6f2810bb78fd42e1fc5ba85c53d9e1e1a051071848adea5316",
+    "resource_usage": "14fbcdce72d718ef81817cbb6c09dec80d2e661a41daed77b1046d70b067f0a0",
+    "router_certification": "ba73958a51ab0fa74b5aa62a1685fe760574a995e464721c02c5ad49e8b0fbc3",
+    "shadow_margin_distribution": "92ff3b7551bca9e6198de0544755b83e8c94384d347227b77575f20e7a3ac42a",
+    "soundness_audit": "98a5adca0902cc31d9cb2c83f582024426b995c30d1704e4e2745a5d12d7c008",
+    "speculative_depth": "e9966ddc4f76c04b1b7638237bb01afbeddac61d73d21ac64f2fe1328519b0aa",
+    "suffix_depth_results": "38e1c4e4d119de60659a8f559afff94acaa445386c9d3d9d2f606402255803e0",
+    "token_certification_by_rank": "7682774ebecc2b19a05d82fc987e2e50a50830d0e010405d818b051d4133c0aa",
+    "trace_coverage": "e62375dd313d108c975150d2015ca866a0211bde644f378ae6a28b409db4a9bb",
+    "unconditional_certification": "c97b9673f453541f58be22ea5b8a5e20f45b92553f9236c7b9d780d01c1bab7a",
+    "vocabulary_competitors": "6ca319f6f5f9f605ad9e70910bdf75cb54d87a7f4d61cab17617d4a975048df4",
+    "vocabulary_tail": "a7175cd7a280a193ed2c536084efdb310c89ad3b36a3f9a5db1ca8ea259deff7"
+  },
+  "raw_tensor_or_logit_payloads_opened": false,
+  "run_id": "20260730T124800Z_token_certification_pilot",
+  "schema": "rankbounds-token-certification-reporting-enrichment-v1",
+  "sequence_cluster_caveat": "Bootstrap resampling unit is the whole sequence. Each held-out split has only four sequences, so intervals are screening-level.",
+  "single_observed_configuration": {
+    "approximation_scope": "final_selected_expert_down_only",
+    "approximation_scope_comparison_available": false,
+    "basis": "activation_pca",
+    "basis_comparison_available": false,
+    "coefficient_precision": "int16_row_scaled",
+    "coefficient_precision_comparison_available": false,
+    "winner_claim": null
+  },
+  "source_csv_sha256": {
+    "test_grade_a": "eef09273acff979a77b8a6dda2d887b4ad2f845f75c5d5049e3ae7d7136e90ae",
+    "validation_grade_a": "01ec3f1aeaa9935c2edd9b47b087bbf314415835d2217d33ada4cff8a5fcb65d",
+    "validation_grade_b_nominal": "ca2a5002b935f1972ffb095f3e54dd25f84750c87ad9916756d2f1d3b95de483"
+  },
+  "source_rows": {
+    "test_grade_a": 224,
+    "validation_grade_a": 224,
+    "validation_grade_b_nominal": 448
+  },
+  "status": "complete"
+}

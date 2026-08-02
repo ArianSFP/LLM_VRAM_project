@@ -1,0 +1,51 @@
+{
+  "backend_arithmetic_contract": {
+    "contract_id": "llama.cpp-0e4a036-q8_0xq8_0-avx2-fma-rne-single-thread-v1",
+    "cpu_repack_disabled_at_build": true,
+    "floating_point_environment_verified": true,
+    "mxcsr_after": "0x00001f80",
+    "mxcsr_final": "0x00001fbb",
+    "single_thread_execution": true
+  },
+  "callback_result_output_matches_exported_logits": true,
+  "capture_map_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\config\\token_certificate_final_block_capture_map_q8_contract_v1.json",
+  "capture_map_schema": "rankbounds-token-certification-capture-map-q8-contract-v1",
+  "capture_map_sha256": "2eb969a5e5079bc89dc6bb23c15d81e01b47fcf68d788e686ef23161dd1d5b06",
+  "capture_names": 28,
+  "certification_claim": "none_level0_trace_validation_only",
+  "committed_tokens": 8,
+  "evidence_grade": "empirical_capture_backend_certificate",
+  "exact_top_logit_tie_positions": 0,
+  "full_logits_records": 8,
+  "greedy_tie_convention": "pinned llama.cpp CPU greedy scan in vocabulary/token-ID order; replace selected index only on strict greater-than; exact ties therefore select the lowest token ID",
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "payload_checksums_verified": 232,
+  "prompt_domain": "code",
+  "raw_file_checksums_verified": {
+    "final_logits.f32": "09baabb64474eccd714d27fc5a2f119c5e0dfa3d3c208312bffe8336392db6e2",
+    "final_logits.jsonl": "81c980b8edd071b50c965f5fd62c19f574571f5eed2fc68f5757169ae50732e1",
+    "tensors.bin": "54ada341d122e17aa096516940a339c0bf3b3b58f210dee3840417a264bdf5e1",
+    "tensors.jsonl": "d66ade6c730380fe9d237e211e2017afc3df991fd6de7f545caf115564785104"
+  },
+  "role_record_counts": {
+    "aggregate_reference": 8,
+    "diagnostic": 152,
+    "down_reference": 8,
+    "final_logits": 8,
+    "gate_reference": 8,
+    "routing_weights": 8,
+    "selected_experts": 8,
+    "up_reference": 8,
+    "x_down": 8,
+    "x_gu": 8
+  },
+  "schema": "rankbounds-token-certification-level0-validation-v1",
+  "sequence_id": "code_test_01",
+  "soundness_failures": 0,
+  "status": "pass",
+  "tensor_records": 224,
+  "trace_directory": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\code_test_01__offset_000",
+  "trace_manifest_sha256": "a75fa01bdab27ad71b1be45f2c9f445132955cf45a127de025ec30f6378259d3",
+  "vocabulary_size": 248320
+}

@@ -1,0 +1,1 @@
+run_id,model_sha256,trace_sha256,split,evidence_grade,candidate_source,suffix_depth,approximation_scope,codec,basis,rank,coefficient_precision,competitor_k,target_dtype,tokens_evaluated,certified_token_count,slack_min,slack_p10,slack_p25,slack_p50,slack_p75,slack_p90,slack_p99,slack_max,strict_positive_check

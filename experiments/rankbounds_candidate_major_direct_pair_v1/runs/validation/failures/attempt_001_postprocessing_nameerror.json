@@ -1,0 +1,16 @@
+{
+  "schema": "rankbounds-candidate-major-run-failure-v1",
+  "attempt": 1,
+  "stage": "validation",
+  "status": "failed_no_scientific_claim",
+  "failure_phase": "postprocessing_table_assembly",
+  "exception": "NameError",
+  "message": "name 'best' is not defined",
+  "completed_expert_chunks": "107 experts x 31 chunks through vocabulary row 248319",
+  "recoverable_scientific_output": false,
+  "reason_unrecoverable": "the prior progress checkpoint did not persist route accumulator arrays or table rows",
+  "containment_exception_before_failure": false,
+  "test_opened": false,
+  "reproduction_command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts\\run_full_vocabulary_bounds.ps1",
+  "corrective_action": "replace stale table reference best with selected; add final accumulator checkpoint and postprocessing integration coverage before rerun"
+}

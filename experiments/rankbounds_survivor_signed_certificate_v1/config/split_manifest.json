@@ -1,0 +1,9 @@
+{
+  "whole_sequence_isolation": true,
+  "train": {"sequences": 8, "positions": 64},
+  "validation": {"sequences": 4, "positions": 32},
+  "test": {"sequences": 4, "positions": 32},
+  "test_opened": false,
+  "test_payload_files_read": 0,
+  "selection_contract": "train_constructs_validation_selects_test_once_after_gate"
+}

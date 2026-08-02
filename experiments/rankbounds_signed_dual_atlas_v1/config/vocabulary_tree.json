@@ -1,0 +1,43 @@
+{
+  "schema": "rankbounds-vocabulary-tree-config-v1",
+  "status": "complete_negative_screen",
+  "vocabulary_rows": 248320,
+  "candidate_source": "rank0_shadow_candidate",
+  "bound": "centre_dot_query_plus_sum_block_radius_times_query_block_l2_norm",
+  "strict_elimination_rule": "candidate_lower_bound_strictly_greater_than_node_upper_bound",
+  "tie_rule": "lowest_token_id",
+  "default_layout": {
+    "page_alignment_bytes": 4096,
+    "optional_extent_bytes": 65536,
+    "upper_tree_order": "breadth_first",
+    "children": "depth_local",
+    "shards": "immutable_checksummed"
+  },
+  "pilot_variants": [
+    "g_only_with_conservative_expert_tail",
+    "separable_g_plus_per_expert_T",
+    "route_specific",
+    "candidate_specific_pair_difference",
+    "codebook_aware",
+    "page_objective"
+  ],
+  "implementation": {
+    "core_module": "src/vocabulary_tree.py",
+    "genuine_pilot_module": "src/vocabulary_tree_pilot.py",
+    "core_tests": "tests/test_vocabulary_tree.py"
+  },
+  "scientific_result": {
+    "genuine_tree_built": true,
+    "node_count": 1939,
+    "validation_tokens_evaluated": 32,
+    "full_vocabulary_certification_rate": 0.0,
+    "median_nodes_visited": 1939,
+    "median_pages_per_token": 144566,
+    "nodes_eliminated": 0,
+    "surviving_competitors_per_token": 248319,
+    "full_vocabulary_status": "sound_search_complete_zero_certificates",
+    "certificate_claim": false,
+    "source_summary": "runs/vocabulary_tree/summary.json",
+    "source_summary_sha256": "24a706dc0c752be509d81f372054e6682d7d60fe61db3ce7f9b574c2603c4c2a"
+  }
+}

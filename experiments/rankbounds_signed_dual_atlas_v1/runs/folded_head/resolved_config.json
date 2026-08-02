@@ -1,0 +1,44 @@
+{
+  "algebraic_contract_status": "VALID",
+  "claim_scope": "nominal continuous dequantized-full-Q8 RMSNorm/head scan; not contained Grade B2 and not backend-bit-exact Grade C",
+  "contained_proof_database_status": "not_evaluated_grade_b2_reserved_for_contained_full_vocab_db_proof",
+  "continuous_hidden_contract": "captured final_residual_pre_moe + captured shared_expert_gated + sum_slot(captured routing_weight * (source-Q8_0 dequantized final-down matrix @ captured x_down))",
+  "evidence_grade": "grade_b_nominal_continuous_dequantized_full_q8",
+  "final_layer": 39,
+  "folded_contract": "full: output.weight @ (output_norm.weight * h / positive_rms_denominator); folded: (output.weight * output_norm.weight) @ h",
+  "head_chunk_rows": 2048,
+  "high2_centered_shadow_contract": "source Q8_0 high2_centered base @ captured x_down; F32 route multiply; sequential selected-slot F32 adds; F32 shared-expert add; F32 residual add; RMSNorm/head candidate scores constructed without labels",
+  "model_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_method_test_opened": false,
+  "run_id": "folded_head",
+  "schema": "rankbounds-signed-dual-folded-head-audit-v1",
+  "source_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1",
+  "tie_convention": "strict greater-than scan in ascending vocabulary/token-ID order; exact ties select the lowest token ID",
+  "top_k": 129,
+  "top_k_representations": [
+    "continuous_full",
+    "high2_centered_shadow"
+  ],
+  "top_k_table_layout": "long_form_one_representation_per_row",
+  "top_k_token_key_format": "<split>/<sequence_id>/<token_position:03d>",
+  "trace_root": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730",
+  "train_sequence_allowlist": [
+    "code_train_01",
+    "dialogue_train_01",
+    "instruction_train_01",
+    "long_context_train_01",
+    "math_train_01",
+    "prose_train_01",
+    "structured_train_01",
+    "technical_train_01"
+  ],
+  "validation_labels_used_in_candidate_construction": false,
+  "validation_sequence_allowlist": [
+    "instruction_val_01",
+    "math_val_01",
+    "prose_val_01",
+    "structured_val_01"
+  ],
+  "work_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_signed_dual_atlas_v1"
+}

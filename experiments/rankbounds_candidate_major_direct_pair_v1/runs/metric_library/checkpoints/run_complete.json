@@ -1,0 +1,16 @@
+{
+  "provenance_sha256": "080ebb8b6badd658ddc44f2773aec9cc5a5360b55e65af29241cf3c7b07ea1db",
+  "resolved_config_sha256": "0555b090e34e2e64a56e405a1e10273ea273dcbfb73d278724745a7bc15b715b",
+  "schema": "rankbounds-candidate-major-controlled-metric-pilot-v1-checkpoint",
+  "status": "complete",
+  "summary_sha256": "603b1d68c9d718828d4f2199178e72c85de9dbd24a2d9f12d0e01272dbee9464",
+  "table_hashes": {
+    "failure_reproductions.csv": "13edc0e18b269ae8b683ce22aa6e7e1ad4ac582484d9248ac6e62e1707529788",
+    "metric_bound_results.csv": "5331c993b074adc6e94bf959ab17e33adae6f07aace3dc7f2a6e86bedd5c1722",
+    "metric_dictionary.csv": "530e32fa7de9f5d12ccd1d9e0f8ba793411bd73295b2244ea5b4b7ac10a91497",
+    "soundness_audit.csv": "5e97b8b155a57a72d1b5f84ccd39e559eab713473303f3821d3af8d6f9bd2fb6",
+    "storage_accounting.csv": "6546768d0cac49af0ca879f2a9cd0eec03792910b2c17ddd3ff5e1dee9fe467e",
+    "validation_selection.csv": "daab41929e9f89c3b151507ccbeb3441de1b77b37ad14bbd71644122f27e6006"
+  },
+  "test_opened": false
+}

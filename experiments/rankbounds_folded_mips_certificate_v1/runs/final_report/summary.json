@@ -1,0 +1,384 @@
+{
+  "baseline_reproduction": {
+    "facts_failed": 0,
+    "facts_passed": 12,
+    "status": "pass"
+  },
+  "bootstrap": {
+    "cluster_unit": "whole_sequence",
+    "replicates": 2000,
+    "seed": 20260730
+  },
+  "candidate": {
+    "agreement": 0.96875,
+    "correct_candidates": 31,
+    "validation_positions": 32
+  },
+  "corpus": {
+    "test": {
+      "positions": 32,
+      "sequences": 4
+    },
+    "total_positions": 128,
+    "total_sequences": 16,
+    "train": {
+      "positions": 64,
+      "sequences": 8
+    },
+    "validation": {
+      "positions": 32,
+      "sequences": 4
+    }
+  },
+  "direct_d": {
+    "exact_D_fallback_rate": {
+      "reason": "exact-D fallback was not executed",
+      "status": "not_run"
+    },
+    "four_bit_clear_rate": {
+      "reason": "direct-D did not receive full-vocabulary survivors",
+      "status": "not_run"
+    },
+    "six_bit_clear_rate": {
+      "reason": "complete 6-bit direct-D stage was not executed",
+      "status": "not_run"
+    },
+    "sparse_correction_clear_rate": {
+      "reason": "sparse signed correction stage was not executed",
+      "status": "not_run"
+    },
+    "unresolved_after_exact_D": {
+      "reason": "exact-D fallback was not executed",
+      "status": "not_run"
+    }
+  },
+  "economics": {
+    "complete_float64_global_pair_norm_projection": {
+      "bytes": 126287530270720,
+      "extents_64k": 1926994786,
+      "gib": 117614.42783355713,
+      "pages_4k": 30831916570,
+      "status": "projected_not_built",
+      "tib": 114.85783968120813
+    },
+    "deployable_runtime_bytes": {
+      "median": null,
+      "p95": null,
+      "reason": "deployable residual/index/D traffic was not measured",
+      "status": "not_run"
+    },
+    "oracle_runtime_bytes": {
+      "median": 1986560.0,
+      "p95": 1986560.0
+    }
+  },
+  "factorisation": {
+    "deployable_selection": {
+      "block_width": "not_reported",
+      "bound_family": "direct_pair_l2",
+      "candidate": "rank_zero_shadow",
+      "competitor_or_node": "complete_vocabulary",
+      "conditional_certificate_rate": "0.0967741935483871",
+      "containment_status": "contained",
+      "correct_candidates": "31",
+      "d_precision_or_correction_count": "not_reported",
+      "evidence_grade": "GRADE_B2_continuous_full_vocabulary_certificate",
+      "expert": "joint_hidden_residual",
+      "factorisation": "output_head_randomized",
+      "false_certificates": "0",
+      "full_vocabulary_status": "complete",
+      "grade_b2_certificates": "3",
+      "maximum_survivors": "1293",
+      "median_survivors": "4.0",
+      "metric_id": "not_reported",
+      "model_sha": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+      "p95_survivors": "85.59999999999998",
+      "positions": "32",
+      "rank": "4",
+      "reason": "measured_or_authenticated_input",
+      "run_id": "genuine_direct_pair_bounds",
+      "search_method": "complete_sequential_scan",
+      "selected": "False",
+      "sequence": "all_4_sequences",
+      "source_commit": "81d8e59a7e20aac008e078aa88a5a02490adb0a1",
+      "split": "validation",
+      "status": "executed",
+      "test_opened": "False",
+      "token_position": "not_reported",
+      "trace_sha": "validation_manifest_set",
+      "unconditional_certificate_rate": "0.09375",
+      "width1_stop_metric_expansion": "True"
+    },
+    "fastest_measured_p95_centre_error_factorisation": "correction_query_svd_train",
+    "highest_evaluated_rank": 128,
+    "oracle_only": true,
+    "oracle_scan_best_factorisation": "output_head_randomized",
+    "oracle_scan_best_rank": 0,
+    "oracle_scan_bound_family": "exact_activation_contracted_residual_abs_oracle"
+  },
+  "frozen_test": {
+    "authorized": false,
+    "opened": false,
+    "result": "not_run_test_closed"
+  },
+  "full_vocabulary": {
+    "all_competitors_covered_by_oracle_scan": true,
+    "deployable_conditional_certificate_rate": 0.0967741935483871,
+    "deployable_survivors": {
+      "maximum": 1293.0,
+      "median": 4.0,
+      "p95": 85.59999999999998
+    },
+    "deployable_unconditional_certificate_rate": 0.09375,
+    "oracle_conditional_certificate_rate": 1.0,
+    "oracle_survivors": {
+      "maximum": 1.0,
+      "median": 0.0,
+      "p95": 0.0
+    },
+    "oracle_unconditional_certificate_rate": 0.96875
+  },
+  "future_grade_C_justified": false,
+  "generated_utc": "2026-07-31T15:47:04.263863+00:00",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "plot_inventory": {
+    "generated_count": 24,
+    "hashes": {
+      "block_width_vs_bound.svg": "cfb7978875423d0a8fef693931c6fe88baec89318643823e8e43dea5d0b89261",
+      "certificate_rate_vs_logical_bytes.svg": "d0d096e721d3c5d02b874ffc7f1c2763deb6d07896fe2d55502b1a1f04ff10ff",
+      "certificate_rate_vs_pages.svg": "66bc69e2d7ac1348025766dc80f4171dd835430e5cd954f11e798fd2cb1c42ec",
+      "complete_scan_traffic_vs_rank.svg": "0d7ff6b2743f6a696ef471d4ae800cc1171cd635e2a00a1e2b5ee94ff12425c0",
+      "cone_nodes_vs_complete_scan.svg": "6db6ffc7c42bf41a7739dedb62244e47c75e6e4c17b9fec8a4ad219d7495b233",
+      "direct_pair_vs_rowwise_residual_radius.svg": "6b6c500aa70826b8cd383b9d965e2874db26a1201789af14cdfb4aa3ebb1074f",
+      "exact_d_fallback_rate.svg": "a64a4dec153dd739755a7d075f49767ae0d58e465406e3d42de2d96be5ab5608",
+      "factor_singular_spectrum.svg": "8686de60252bb1f604a49ac17aaf781e189aac3f87bce77b194fb3e7e529f7c4",
+      "first_successful_proof_stage.svg": "8721ead527b20811d1f8677d8738dd8f7b31debaeac216ade93bc4c49baac706",
+      "full_vocabulary_certificate_rate_vs_factor_rank.svg": "bcd31f9b8b2cb8ba7e89c146f521e4f9eddcfe1d93e89c2c49f82e34c70798e4",
+      "holder_family_winner_distribution.svg": "038d35c488bbbddc3f7d59200720b322426168153a06422defe47cffbaf917bc",
+      "metric_library_improvement.svg": "add050966b7bdd219fe371c9950e22e6c7f875828bbc3e36da7a27f9d9d5b4b0",
+      "multi_factor_intersection_improvement.svg": "c1d92145366de140ac5d04bc120a8c4daa44164026ebb6de90bbd0f6a1f6e57a",
+      "polyhedral_atlas_coverage.svg": "9bc461a787c9f76b1c6671460a9eac3bc303a7ae61a593236f72fe77eb28755a",
+      "residual_norm_vs_factor_rank.svg": "30d8fcb87cd1af7605812baef3d18f2c05fe9a031f46b0e3025a84a5d191aa14",
+      "signed_centre_error_vs_rank.svg": "3c58700df691cc959a642a77987f711f702902ffca70a5f67345bd4588bd74a0",
+      "sparse_d_corrections_before_clear.svg": "95be6497dae9f701ee0a11f5cf8e12cd71070560ad8162ef792c23b3db5c042a",
+      "survivors_entering_direct_d.svg": "a4f95bed6227f836d04b9d18ceb503e917341b9052f5e41f9cb898ae2d88e77f",
+      "survivors_vs_factor_rank.svg": "478c73acac429cf85561c2db5656d89fcdccbc02051faa21a77d2dc29049e4fd",
+      "survivors_vs_runtime_bytes.svg": "262f6fd0a81724a466eb0d9291d41163964463247d9d03aa73596ac17a2b3c34",
+      "threshold_entries_vs_complete_scan.svg": "eaaa7441b88d540b62480fa74ac0af57df8f4ac66db5cc08e884f6abfc43ab55",
+      "traffic_pareto_frontier.svg": "2b309d44b27307f6ae319400bda4070f38553c62b5abc8715bef582ce8d01f43",
+      "validation_vs_frozen_test.svg": "a921cd5343e2634933d8764cf6f3e67732a0b838be4f141d2ac99a3b52689780",
+      "wand_blocks_vs_complete_scan.svg": "fe4ce31a2f27579e7f5a7c560dccb8efdaa22e0bc0ee34132829c9148259a4f6"
+    },
+    "required_count": 24
+  },
+  "residual_bounds": {
+    "best_deployable_bound_family": "direct_pair_l2",
+    "direct_pair_vs_rowwise": {
+      "median_direct_over_rowwise": 0.7037311696271853,
+      "median_reduction_fraction": 0.2962688303728147,
+      "p95_direct_over_rowwise": 0.7284982975336264,
+      "sample_count": 84
+    },
+    "factor_intersection_benefit": {
+      "reason": "multiple-factor interval intersections were not executed",
+      "status": "not_run"
+    },
+    "oracle_factor_bound": "exact_activation_contracted_residual_abs_oracle"
+  },
+  "run_id": "final_report",
+  "schema": "rankbounds-folded-mips-final-report-v1",
+  "search": {
+    "best_exact_algorithm": "SEQUENTIAL_SCAN_BEST",
+    "complete_scan_oracle_pages": {
+      "maximum": 485.0,
+      "median": 485.0,
+      "p95": 485.0
+    },
+    "indexed_search_pages": {
+      "reason": "Threshold, WAND, cone, and polyhedral searches were not executed",
+      "status": "not_run"
+    }
+  },
+  "soundness": {
+    "containment_failures": 0.0,
+    "false_certificates": 0.0
+  },
+  "source_branch": "agent/rankbounds-signed-dual-atlas-v1",
+  "source_commit": "81d8e59a7e20aac008e078aa88a5a02490adb0a1",
+  "status": "complete_with_not_run_stages",
+  "table_inventory": {
+    "generated_count": 40,
+    "hashes": {
+      "baseline_reproduction.csv": "dce9f87751f0aea10f62af3cc99413fa280db9058484e0872ed7baa6552ff8b5",
+      "blockwise_pair_bounds.csv": "17c209461ac432d750825ccf0ea92e809c830f2ad577c59f7f03b0b24ec69972",
+      "bound_family_selection.csv": "1c6aa58191ee4136725c63c560e994a6e366d10c9e2b0e6e0619b961771079d2",
+      "certification_by_rank.csv": "2ff0e1789774f56b86cb096cc1db3bec2d1c73dbd5cff0a170c59a818e2be4c1",
+      "cone_tree_nodes.csv": "78fcc89c1ae3f0c188512f4826844ddb4af6eb8dcdaf852ef9e5c2ae14fbcc4e",
+      "cone_tree_results.csv": "cfb1d58239b463d204fdb06b77a80c51a26b455dad1c039dcdc8f635bd3e9998",
+      "confidence_intervals.csv": "6c2ab95b55708b4f1347aa60396432a9b5a1ad10ad7173afbd66b7b3c9a80f12",
+      "database_build_cost.csv": "933407386f8ea86b58208bf6f2533f3bf291ba39c360b83f7ad72982b9527902",
+      "direct_d_refinement.csv": "d519a85ab63decffdb5d9f78b01347a70353ab566c25f2b4d2d0ec97d9c6c49e",
+      "direct_pair_vs_rowwise.csv": "21081f7df260e621d6afaac72a383d3d4cecb6e8437e2daa02df0f1003f393b3",
+      "exact_d_fallback.csv": "16074c7c341f7a520600fed906efbbb60bbadf632d206c5bd642229dbc628b7d",
+      "factor_intersections.csv": "de05b390144cbd6233aeb53fad7ac4c7fb6bb18a1d40d182f91ad949005351a7",
+      "factorisation_comparison.csv": "2ff0e1789774f56b86cb096cc1db3bec2d1c73dbd5cff0a170c59a818e2be4c1",
+      "factorisation_inventory.csv": "e776ed3cd79a335d4b411c950a87d886f5e252b1b897308e2c9988bbe1c73834",
+      "factorisation_reconstruction.csv": "143a422e1cb22805171c9315b7a1f9f3d514b87fa0b8e9919a7bee5f9fcd2e9c",
+      "factorisation_spectrum.csv": "1e7d27c236a1c78c3339de2c9792f380061ca5bdd05ef4611eff939e11d8963a",
+      "failure_reproductions.csv": "18782542d75ea54236088e03ac7971ca62262afac79cf6eaffaf6428ebf0add4",
+      "frozen_operating_point.csv": "87949a288d738159b871c3cc529577ef0ed42f0f6a26c0d76e02629f1d3590ea",
+      "full_vocabulary_scan.csv": "87a8814a596aa884d6a6e5c31b2bd364df1d710eece3084ab74310aa0000a0bb",
+      "full_vocabulary_survivors.csv": "165d020359cc085c6b58e5fcad959f54c5a5d340ee89ab7c7f07982f9d621d45",
+      "holder_bounds.csv": "dece83da20f9024470262936f76733271a4dd4a3e79bb9856e194e964d33b335",
+      "maxscore_results.csv": "8ed83e0ed2976680445b02e5e4abab132798c8dfaecd9f87bc6881b3299b1ca5",
+      "metric_bound_results.csv": "722a24d37afb47de0bb797fc852de6bba08812c144ecfb6ac615ec183d5b481b",
+      "metric_dictionary.csv": "0c025c2a96394e61a8092e55f387eadcf55016115d8bb57567a6f5dcbfad6208",
+      "minimax_basis_directions.csv": "5874c6bfbd2b8619653c5ad35996070f405fb0b5770af9b6f637945187948140",
+      "pair_residual_norms.csv": "21081f7df260e621d6afaac72a383d3d4cecb6e8437e2daa02df0f1003f393b3",
+      "polyhedral_atlas_cells.csv": "7fad333f6c98aa7260ef3f00d60b439c63dd04f88311eeca5bc89f242c85328c",
+      "polyhedral_atlas_results.csv": "5a24ecb8da62328044a0891110426fc0a7b76fd17171ddf0484303c880c13563",
+      "proof_cascade.csv": "b34e83ed52868fd45d8a3eb72127006120245b85af5231168ef2e8fb75858501",
+      "resource_usage.csv": "cdc2d7f31b519fef96f36cb150294b11d22e6ff5f355bbc74a38888967a06976",
+      "runtime_traffic.csv": "88f6d3da50e5fd5c7db639ac2745fd745b57ff4a161cd94fe367d9435efc4672",
+      "soundness_audit.csv": "332fd22ccd876c1b32a14f1440686476a3f81533801f7235f51742a0ece0eef7",
+      "sparse_d_corrections.csv": "7a184de507438d296710ac62bddd1296eb5369674ffcc813da73f73aa62ad49f",
+      "storage_accounting.csv": "545ac0ed81e0c5aeb1705936525083f37b21b57cffdc56b431ad8e9357d1f4d7",
+      "test_results.csv": "da4b413dbf7e940661645cfe55bd5863ff5022828fb37c7801e46db5743d2203",
+      "threshold_list_access.csv": "7516aa793e40597d9817f05f24931727efb4de131427887d01a9e3eb2b26799c",
+      "threshold_search.csv": "ebc3a7fa81b145fa1c68311593725a0a2278cf2bf98bbb0bebf681ccf75b3222",
+      "upper_hull_results.csv": "ebc6fab554a79bc43169e1651342e7b29c8038226345da2f9c6e0173e66f9fdb",
+      "validation_selection.csv": "f03a40fbabf71a244f0e5a25623b8d6bc91e9e29ed10a600c3b27dfa7e568a7b",
+      "wand_results.csv": "cc6039ded9b9365925348795d91170d8956b31d1edee3dfdbb45a92e44f93fcc"
+    },
+    "required_count": 40
+  },
+  "test_open_action": "none",
+  "test_opened": false,
+  "test_payload_files_read": 0,
+  "trace_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+  "validation_gate": {
+    "all_competitors_covered": true,
+    "checks": [
+      {
+        "comparison": "eq",
+        "condition": "containment_failures",
+        "observed": 0.0,
+        "passed": true,
+        "reason": "predeclared validation threshold",
+        "status": "pass",
+        "threshold": 0.0
+      },
+      {
+        "comparison": "eq",
+        "condition": "false_certificates",
+        "observed": 0.0,
+        "passed": true,
+        "reason": "predeclared validation threshold",
+        "status": "pass",
+        "threshold": 0.0
+      },
+      {
+        "comparison": "ge",
+        "condition": "conditional_grade_b2_certificate_rate",
+        "observed": 0.0967741935483871,
+        "passed": false,
+        "reason": "predeclared validation threshold",
+        "status": "fail",
+        "threshold": 0.8
+      },
+      {
+        "comparison": "le",
+        "condition": "median_surviving_competitors_before_direct_D",
+        "observed": 4.0,
+        "passed": true,
+        "reason": "predeclared validation threshold",
+        "status": "pass",
+        "threshold": 32.0
+      },
+      {
+        "comparison": "le",
+        "condition": "p95_surviving_competitors_before_direct_D",
+        "observed": 85.59999999999998,
+        "passed": true,
+        "reason": "predeclared validation threshold",
+        "status": "pass",
+        "threshold": 256.0
+      },
+      {
+        "comparison": "le",
+        "condition": "median_runtime_proof_bytes",
+        "observed": null,
+        "passed": false,
+        "reason": "required deployable validation metric is unavailable",
+        "status": "not_run",
+        "threshold": 16777216.0
+      },
+      {
+        "comparison": "le",
+        "condition": "p95_runtime_proof_bytes",
+        "observed": null,
+        "passed": false,
+        "reason": "required deployable validation metric is unavailable",
+        "status": "not_run",
+        "threshold": 67108864.0
+      },
+      {
+        "comparison": "le",
+        "condition": "exact_D_fallback_rate",
+        "observed": null,
+        "passed": false,
+        "reason": "required deployable validation metric is unavailable",
+        "status": "not_run",
+        "threshold": 0.2
+      },
+      {
+        "comparison": "le",
+        "condition": "unresolved_after_exact_D_correct_candidate_rate",
+        "observed": null,
+        "passed": false,
+        "reason": "required deployable validation metric is unavailable",
+        "status": "not_run",
+        "threshold": 0.05
+      }
+    ],
+    "conditional_grade_b2_certificate_rate": 0.0967741935483871,
+    "containment_failures": 0.0,
+    "correct_candidate_positions": 31,
+    "deployable_operating_point_selected": true,
+    "exact_D_fallback_rate": null,
+    "failed_conditions": [
+      "conditional_grade_b2_certificate_rate",
+      "median_runtime_proof_bytes",
+      "p95_runtime_proof_bytes",
+      "exact_D_fallback_rate",
+      "unresolved_after_exact_D_correct_candidate_rate"
+    ],
+    "false_certificates": 0.0,
+    "full_vocabulary_status": "complete",
+    "gate_evaluable": false,
+    "median_runtime_proof_bytes": null,
+    "median_surviving_competitors_before_direct_D": 4.0,
+    "numerical_gate_passed": false,
+    "oracle_only_operating_points_excluded": true,
+    "p95_runtime_proof_bytes": null,
+    "p95_surviving_competitors_before_direct_D": 85.59999999999998,
+    "positions": 32,
+    "reason": "test remains closed: required deployable gate evidence is incomplete or failed",
+    "schema": "rankbounds-folded-mips-validation-gate-v1",
+    "split": "validation",
+    "status": "not_run",
+    "test_open_eligible": false,
+    "test_opened": false,
+    "unresolved_after_exact_D_correct_candidate_rate": null,
+    "validation_gate_passed": false
+  },
+  "verdicts": {
+    "direct_d_refinement": "BLOCKED",
+    "direct_pair_residual_bounds": "INEFFECTIVE",
+    "exact_search": "SEQUENTIAL_SCAN_BEST",
+    "metric_library": "INEFFECTIVE",
+    "primary": "ECONOMICALLY INEFFECTIVE",
+    "shared_vocabulary_factor": "MARGINAL"
+  },
+  "work_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1"
+}

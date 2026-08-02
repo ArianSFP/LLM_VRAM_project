@@ -1,0 +1,798 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="600" viewBox="0 0 980 600">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="490.0" y="34" text-anchor="middle" font-size="23" font-weight="600">Logical versus page-rounded traffic</text>
+<text x="490.0" y="59" text-anchor="middle" font-size="11" fill="#444">split=validation | evidence=Grade B2 unless noted | sequences=4 | positions=32 | starting width=512 | encoding=FLOAT32_UPWARD | layout=expert_major_streams_plus_expert_major_random_rows_cascade | full vocabulary=yes | test opened=true</text>
+<line x1="95" y1="515" x2="945" y2="515" stroke="#222"/>
+<line x1="95" y1="105" x2="95" y2="515" stroke="#222"/>
+<text x="520.0" y="576" text-anchor="middle" font-size="14">logical bytes</text>
+<text x="24" y="310.0" text-anchor="middle" font-size="14" transform="rotate(-90 24 310.0)">page bytes</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="95.00" cy="489.82" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (0, 0)</title></circle>
+<text x="102.00" y="482.82" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="95.34" cy="489.80" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (3136, 8192)</title></circle>
+<text x="102.34" y="482.80" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.34" cy="489.80" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (3136, 8192)</title></circle>
+<text x="102.34" y="482.80" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.34" cy="489.73" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (3136, 32768)</title></circle>
+<text x="102.34" y="482.73" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.34" cy="489.73" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (3136, 32768)</title></circle>
+<text x="102.34" y="482.73" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.34" cy="489.73" r="5" fill="#1769aa"><title>expert_major_random_rows: (3136, 32768)</title></circle>
+<text x="102.34" y="482.73" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.34" cy="489.73" r="5" fill="#1769aa"><title>expert_major_random_rows: (3136, 32768)</title></circle>
+<text x="102.34" y="482.73" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.45" cy="489.79" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (4224, 12288)</title></circle>
+<text x="102.45" y="482.79" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.45" cy="489.79" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (4224, 12288)</title></circle>
+<text x="102.45" y="482.79" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.45" cy="489.78" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (4224, 16384)</title></circle>
+<text x="102.45" y="482.78" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.45" cy="489.78" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (4224, 16384)</title></circle>
+<text x="102.45" y="482.78" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.45" cy="489.78" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (4224, 16384)</title></circle>
+<text x="102.45" y="482.78" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.45" cy="489.78" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (4224, 16384)</title></circle>
+<text x="102.45" y="482.78" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.45" cy="489.69" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (4224, 49152)</title></circle>
+<text x="102.45" y="482.69" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.45" cy="489.69" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (4224, 49152)</title></circle>
+<text x="102.45" y="482.69" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.45" cy="489.68" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (4224, 53248)</title></circle>
+<text x="102.45" y="482.68" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.45" cy="489.68" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (4224, 53248)</title></circle>
+<text x="102.45" y="482.68" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.45" cy="489.67" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (4224, 57344)</title></circle>
+<text x="102.45" y="482.67" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>expert_major_random_rows: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>expert_major_random_rows: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>expert_major_random_rows: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>expert_major_random_rows: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>expert_major_random_rows: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>expert_major_random_rows: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="95.45" cy="489.64" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (4224, 65536)</title></circle>
+<text x="102.45" y="482.64" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="95.45" cy="489.63" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (4224, 69632)</title></circle>
+<text x="102.45" y="482.63" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="95.45" cy="489.63" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (4224, 69632)</title></circle>
+<text x="102.45" y="482.63" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="95.45" cy="489.62" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (4224, 73728)</title></circle>
+<text x="102.45" y="482.62" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="95.45" cy="489.62" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (4224, 73728)</title></circle>
+<text x="102.45" y="482.62" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="95.45" cy="489.62" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (4224, 73728)</title></circle>
+<text x="102.45" y="482.62" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="95.45" cy="489.62" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (4224, 73728)</title></circle>
+<text x="102.45" y="482.62" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="95.67" cy="489.78" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (6272, 16384)</title></circle>
+<text x="102.67" y="482.78" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.67" cy="489.64" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (6272, 65536)</title></circle>
+<text x="102.67" y="482.64" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.67" cy="489.64" r="5" fill="#1769aa"><title>expert_major_random_rows: (6272, 65536)</title></circle>
+<text x="102.67" y="482.64" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.79" cy="489.62" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (7360, 73728)</title></circle>
+<text x="102.79" y="482.62" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="95.79" cy="489.62" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (7360, 73728)</title></circle>
+<text x="102.79" y="482.62" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="95.79" cy="489.55" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (7360, 98304)</title></circle>
+<text x="102.79" y="482.55" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="95.90" cy="489.77" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (8448, 20480)</title></circle>
+<text x="102.90" y="482.77" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="95.90" cy="489.55" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (8448, 98304)</title></circle>
+<text x="102.90" y="482.55" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="95.90" cy="489.46" r="5" fill="#1769aa"><title>expert_major_random_rows: (8448, 131072)</title></circle>
+<text x="102.90" y="482.46" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="95.90" cy="489.46" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (8448, 131072)</title></circle>
+<text x="102.90" y="482.46" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="95.90" cy="489.43" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (8448, 143360)</title></circle>
+<text x="102.90" y="482.43" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="95.90" cy="489.42" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (8448, 147456)</title></circle>
+<text x="102.90" y="482.42" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="96.13" cy="489.73" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (10560, 32768)</title></circle>
+<text x="103.13" y="482.73" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="96.13" cy="489.72" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (10560, 36864)</title></circle>
+<text x="103.13" y="482.72" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="96.13" cy="489.72" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (10560, 36864)</title></circle>
+<text x="103.13" y="482.72" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="96.13" cy="489.45" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (10560, 135168)</title></circle>
+<text x="103.13" y="482.45" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="96.13" cy="489.42" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (10560, 147456)</title></circle>
+<text x="103.13" y="482.42" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="96.13" cy="489.37" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (10560, 163840)</title></circle>
+<text x="103.13" y="482.37" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="96.13" cy="489.37" r="5" fill="#1769aa"><title>expert_major_random_rows: (10560, 163840)</title></circle>
+<text x="103.13" y="482.37" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="96.13" cy="489.37" r="5" fill="#1769aa"><title>expert_major_random_rows: (10560, 163840)</title></circle>
+<text x="103.13" y="482.37" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="96.13" cy="489.37" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (10560, 163840)</title></circle>
+<text x="103.13" y="482.37" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="96.13" cy="489.37" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (10560, 163840)</title></circle>
+<text x="103.13" y="482.37" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="96.13" cy="489.36" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (10560, 167936)</title></circle>
+<text x="103.13" y="482.36" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="96.13" cy="489.35" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (10560, 172032)</title></circle>
+<text x="103.13" y="482.35" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="96.13" cy="489.35" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (10560, 172032)</title></circle>
+<text x="103.13" y="482.35" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="96.13" cy="489.34" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (10560, 176128)</title></circle>
+<text x="103.13" y="482.34" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="96.13" cy="489.32" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (10560, 184320)</title></circle>
+<text x="103.13" y="482.32" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="96.13" cy="489.32" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (10560, 184320)</title></circle>
+<text x="103.13" y="482.32" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="96.13" cy="489.28" r="5" fill="#1769aa"><title>expert_major_random_rows: (10560, 196608)</title></circle>
+<text x="103.13" y="482.28" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="96.13" cy="489.28" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (10560, 196608)</title></circle>
+<text x="103.13" y="482.28" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="96.58" cy="489.69" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (14784, 49152)</title></circle>
+<text x="103.58" y="482.69" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="96.58" cy="489.69" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (14784, 49152)</title></circle>
+<text x="103.58" y="482.69" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="96.58" cy="489.38" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (14784, 159744)</title></circle>
+<text x="103.58" y="482.38" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="96.58" cy="489.30" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (14784, 188416)</title></circle>
+<text x="103.58" y="482.30" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="96.58" cy="489.28" r="5" fill="#1769aa"><title>expert_major_random_rows: (14784, 196608)</title></circle>
+<text x="103.58" y="482.28" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="96.58" cy="489.28" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (14784, 196608)</title></circle>
+<text x="103.58" y="482.28" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="96.58" cy="489.19" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (14784, 229376)</title></circle>
+<text x="103.58" y="482.19" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="96.58" cy="489.19" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (14784, 229376)</title></circle>
+<text x="103.58" y="482.19" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="96.58" cy="489.19" r="5" fill="#1769aa"><title>expert_major_random_rows: (14784, 229376)</title></circle>
+<text x="103.58" y="482.19" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="96.58" cy="489.19" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (14784, 229376)</title></circle>
+<text x="103.58" y="482.19" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="96.58" cy="489.16" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (14784, 241664)</title></circle>
+<text x="103.58" y="482.16" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="96.58" cy="489.15" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (14784, 245760)</title></circle>
+<text x="103.58" y="482.15" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="96.81" cy="489.68" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (16896, 53248)</title></circle>
+<text x="103.81" y="482.68" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="96.81" cy="489.65" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (16896, 61440)</title></circle>
+<text x="103.81" y="482.65" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="96.81" cy="489.28" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (16896, 196608)</title></circle>
+<text x="103.81" y="482.28" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="96.81" cy="489.15" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (16896, 245760)</title></circle>
+<text x="103.81" y="482.15" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="96.81" cy="489.10" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (16896, 262144)</title></circle>
+<text x="103.81" y="482.10" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="96.81" cy="489.10" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (16896, 262144)</title></circle>
+<text x="103.81" y="482.10" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="96.81" cy="489.10" r="5" fill="#1769aa"><title>expert_major_random_rows: (16896, 262144)</title></circle>
+<text x="103.81" y="482.10" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="96.81" cy="489.10" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (16896, 262144)</title></circle>
+<text x="103.81" y="482.10" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="96.81" cy="489.06" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (16896, 278528)</title></circle>
+<text x="103.81" y="482.06" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="96.81" cy="489.04" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (16896, 282624)</title></circle>
+<text x="103.81" y="482.04" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="96.81" cy="489.01" r="5" fill="#1769aa"><title>expert_major_random_rows: (16896, 294912)</title></circle>
+<text x="103.81" y="482.01" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="96.81" cy="489.01" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (16896, 294912)</title></circle>
+<text x="103.81" y="482.01" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="97.26" cy="489.64" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (21120, 65536)</title></circle>
+<text x="104.26" y="482.64" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="97.26" cy="489.03" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (21120, 286720)</title></circle>
+<text x="104.26" y="482.03" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="97.26" cy="488.92" r="5" fill="#1769aa"><title>expert_major_random_rows: (21120, 327680)</title></circle>
+<text x="104.26" y="481.92" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="97.26" cy="488.92" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (21120, 327680)</title></circle>
+<text x="104.26" y="481.92" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="97.26" cy="488.87" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (21120, 344064)</title></circle>
+<text x="104.26" y="481.87" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="97.26" cy="488.81" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (21120, 368640)</title></circle>
+<text x="104.26" y="481.81" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="97.48" cy="489.64" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (23232, 65536)</title></circle>
+<text x="104.48" y="482.64" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="97.48" cy="488.96" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (23232, 311296)</title></circle>
+<text x="104.48" y="481.96" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="97.48" cy="488.83" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (23232, 360448)</title></circle>
+<text x="104.48" y="481.83" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="97.48" cy="488.77" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (23232, 380928)</title></circle>
+<text x="104.48" y="481.77" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="97.48" cy="488.74" r="5" fill="#1769aa"><title>expert_major_random_rows: (23232, 393216)</title></circle>
+<text x="104.48" y="481.74" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="97.48" cy="488.74" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (23232, 393216)</title></circle>
+<text x="104.48" y="481.74" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="97.71" cy="489.61" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (25344, 77824)</title></circle>
+<text x="104.71" y="482.61" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="97.71" cy="488.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (25344, 364544)</title></circle>
+<text x="104.71" y="481.82" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="97.71" cy="488.74" r="5" fill="#1769aa"><title>expert_major_random_rows: (25344, 393216)</title></circle>
+<text x="104.71" y="481.74" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="97.71" cy="488.74" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (25344, 393216)</title></circle>
+<text x="104.71" y="481.74" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="97.71" cy="488.67" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (25344, 417792)</title></circle>
+<text x="104.71" y="481.67" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="97.71" cy="488.60" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (25344, 442368)</title></circle>
+<text x="104.71" y="481.60" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="101.10" cy="489.32" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (57024, 184320)</title></circle>
+<text x="108.10" y="482.32" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="101.10" cy="487.69" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (57024, 774144)</title></circle>
+<text x="108.10" y="480.69" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="101.10" cy="487.38" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (57024, 884736)</title></circle>
+<text x="108.10" y="480.38" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="101.10" cy="487.29" r="5" fill="#1769aa"><title>expert_major_random_rows: (57024, 917504)</title></circle>
+<text x="108.10" y="480.29" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="101.10" cy="487.29" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (57024, 917504)</title></circle>
+<text x="108.10" y="480.29" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="101.10" cy="487.22" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (57024, 942080)</title></circle>
+<text x="108.10" y="480.22" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="102.01" cy="489.63" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (65536, 69632)</title></circle>
+<text x="109.01" y="482.63" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="102.01" cy="489.55" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (65536, 98304)</title></circle>
+<text x="109.01" y="482.55" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="102.01" cy="489.55" r="5" fill="#1769aa"><title>expert_major_random_rows: (65536, 98304)</title></circle>
+<text x="109.01" y="482.55" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="105.17" cy="489.07" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (95040, 274432)</title></circle>
+<text x="112.17" y="482.07" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="105.17" cy="486.26" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (95040, 1.29024e+06)</title></circle>
+<text x="112.17" y="479.26" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="105.17" cy="485.75" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (95040, 1.47456e+06)</title></circle>
+<text x="112.17" y="478.75" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="105.17" cy="485.48" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (95040, 1.57286e+06)</title></circle>
+<text x="112.17" y="478.48" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="105.17" cy="485.39" r="5" fill="#1769aa"><title>expert_major_random_rows: (95040, 1.60563e+06)</title></circle>
+<text x="112.17" y="478.39" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="105.17" cy="485.39" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (95040, 1.60563e+06)</title></circle>
+<text x="112.17" y="478.39" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="107.42" cy="488.96" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (116160, 311296)</title></circle>
+<text x="114.42" y="481.96" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="107.42" cy="488.83" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (116160, 360448)</title></circle>
+<text x="114.42" y="481.83" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="107.42" cy="486.57" r="5" fill="#1769aa"><title>expert_major_random_rows: (116160, 1.17965e+06)</title></circle>
+<text x="114.42" y="479.57" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="107.42" cy="486.57" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (116160, 1.17965e+06)</title></circle>
+<text x="114.42" y="479.57" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="107.42" cy="486.09" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (116160, 1.35168e+06)</title></circle>
+<text x="114.42" y="479.09" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="107.42" cy="485.55" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (116160, 1.54829e+06)</title></circle>
+<text x="114.42" y="478.55" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="107.42" cy="484.94" r="5" fill="#1769aa"><title>expert_major_random_rows: (116160, 1.76947e+06)</title></circle>
+<text x="114.42" y="477.94" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="107.42" cy="484.53" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (116160, 1.91693e+06)</title></circle>
+<text x="114.42" y="477.53" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="107.42" cy="484.22" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (116160, 2.02752e+06)</title></circle>
+<text x="114.42" y="477.22" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="107.76" cy="484.85" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (119296, 1.80224e+06)</title></circle>
+<text x="114.76" y="477.85" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="107.76" cy="484.84" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (119296, 1.80634e+06)</title></circle>
+<text x="114.76" y="477.84" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="107.76" cy="484.56" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (119296, 1.90464e+06)</title></circle>
+<text x="114.76" y="477.56" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="111.26" cy="488.73" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (152064, 397312)</title></circle>
+<text x="118.26" y="481.73" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="111.26" cy="485.66" r="5" fill="#1769aa"><title>expert_major_random_rows: (152064, 1.50733e+06)</title></circle>
+<text x="118.26" y="478.66" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="111.26" cy="485.66" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (152064, 1.50733e+06)</title></circle>
+<text x="118.26" y="478.66" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="111.26" cy="483.31" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (152064, 2.3593e+06)</title></circle>
+<text x="118.26" y="476.31" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="111.26" cy="482.89" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (152064, 2.51085e+06)</title></circle>
+<text x="118.26" y="475.89" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="111.26" cy="482.49" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (152064, 2.65421e+06)</title></circle>
+<text x="118.26" y="475.49" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="118.72" cy="488.06" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (221760, 638976)</title></circle>
+<text x="125.72" y="481.06" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="118.72" cy="480.39" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (221760, 3.41606e+06)</title></circle>
+<text x="125.72" y="473.39" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="118.72" cy="480.32" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (221760, 3.44064e+06)</title></circle>
+<text x="125.72" y="473.32" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="118.72" cy="480.14" r="5" fill="#1769aa"><title>expert_major_random_rows: (221760, 3.50618e+06)</title></circle>
+<text x="125.72" y="473.14" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="118.72" cy="480.14" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (221760, 3.50618e+06)</title></circle>
+<text x="125.72" y="473.14" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="118.72" cy="479.76" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (221760, 3.64544e+06)</title></circle>
+<text x="125.72" y="472.76" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="120.30" cy="487.92" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (236544, 688128)</title></circle>
+<text x="127.30" y="480.92" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="120.30" cy="481.02" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (236544, 3.18669e+06)</title></circle>
+<text x="127.30" y="474.02" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="120.30" cy="479.78" r="5" fill="#1769aa"><title>expert_major_random_rows: (236544, 3.63725e+06)</title></circle>
+<text x="127.30" y="472.78" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="120.30" cy="479.78" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (236544, 3.63725e+06)</title></circle>
+<text x="127.30" y="472.78" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="120.30" cy="479.06" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (236544, 3.8953e+06)</title></circle>
+<text x="127.30" y="472.06" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="120.30" cy="478.42" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (236544, 4.12877e+06)</title></circle>
+<text x="127.30" y="471.42" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="122.11" cy="487.86" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (253440, 712704)</title></circle>
+<text x="129.11" y="480.86" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="122.11" cy="478.96" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (253440, 3.93216e+06)</title></circle>
+<text x="129.11" y="471.96" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="122.11" cy="478.83" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (253440, 3.98131e+06)</title></circle>
+<text x="129.11" y="471.83" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="122.11" cy="478.78" r="5" fill="#1769aa"><title>expert_major_random_rows: (253440, 3.9977e+06)</title></circle>
+<text x="129.11" y="471.78" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="122.11" cy="478.78" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (253440, 3.9977e+06)</title></circle>
+<text x="129.11" y="471.78" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="122.11" cy="478.31" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (253440, 4.16973e+06)</title></circle>
+<text x="129.11" y="471.31" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="141.99" cy="486.34" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (439296, 1.26157e+06)</title></circle>
+<text x="148.99" y="479.34" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="141.99" cy="471.63" r="5" fill="#1769aa"><title>expert_major_random_rows: (439296, 6.58637e+06)</title></circle>
+<text x="148.99" y="464.63" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="141.99" cy="471.03" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (439296, 6.80346e+06)</title></circle>
+<text x="148.99" y="464.03" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="143.12" cy="486.63" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (449856, 1.15507e+06)</title></circle>
+<text x="150.12" y="479.63" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="143.12" cy="476.61" r="5" fill="#1769aa"><title>expert_major_random_rows: (449856, 4.78413e+06)</title></circle>
+<text x="150.12" y="469.61" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="143.12" cy="476.61" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (449856, 4.78413e+06)</title></circle>
+<text x="150.12" y="469.61" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="143.12" cy="473.10" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (449856, 6.05389e+06)</title></circle>
+<text x="150.12" y="466.10" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="143.12" cy="470.55" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (449856, 6.97958e+06)</title></circle>
+<text x="150.12" y="463.55" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="143.12" cy="469.32" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (449856, 7.42195e+06)</title></circle>
+<text x="150.12" y="462.32" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="149.67" cy="471.18" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (511104, 6.75021e+06)</title></circle>
+<text x="156.67" y="464.18" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="149.67" cy="470.82" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (511104, 6.88128e+06)</title></circle>
+<text x="156.67" y="463.82" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="149.67" cy="469.67" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (511104, 7.29498e+06)</title></circle>
+<text x="156.67" y="462.67" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="154.19" cy="485.58" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (553344, 1.536e+06)</title></circle>
+<text x="161.19" y="478.58" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="154.19" cy="469.91" r="5" fill="#1769aa"><title>expert_major_random_rows: (553344, 7.20896e+06)</title></circle>
+<text x="161.19" y="462.91" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="154.19" cy="469.91" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (553344, 7.20896e+06)</title></circle>
+<text x="161.19" y="462.91" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="154.19" cy="469.03" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (553344, 7.52845e+06)</title></circle>
+<text x="161.19" y="462.03" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="154.19" cy="466.11" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (553344, 8.58522e+06)</title></circle>
+<text x="161.19" y="459.11" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="154.19" cy="464.66" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (553344, 9.1095e+06)</title></circle>
+<text x="161.19" y="457.66" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="158.03" cy="485.25" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (589248, 1.65478e+06)</title></circle>
+<text x="165.03" y="478.25" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="158.03" cy="469.24" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (589248, 7.45062e+06)</title></circle>
+<text x="165.03" y="462.24" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="158.03" cy="464.75" r="5" fill="#1769aa"><title>expert_major_random_rows: (589248, 9.07674e+06)</title></circle>
+<text x="165.03" y="457.75" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="158.03" cy="464.75" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (589248, 9.07674e+06)</title></circle>
+<text x="165.03" y="457.75" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="158.03" cy="464.57" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (589248, 9.14227e+06)</title></circle>
+<text x="165.03" y="457.57" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="158.03" cy="462.93" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (589248, 9.73619e+06)</title></circle>
+<text x="165.03" y="455.93" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="519.98" cy="478.84" r="5" fill="#1769aa"><title>interleaved_selected_expert_emulation: (3.97326e+06, 3.97722e+06)</title></circle>
+<text x="526.98" y="471.84" font-size="11" fill="#243447">interleaved_selected_expert_emulation</text>
+<circle cx="519.98" cy="478.84" r="5" fill="#1769aa"><title>interleaved_selected_expert_emulation: (3.97326e+06, 3.97722e+06)</title></circle>
+<text x="526.98" y="471.84" font-size="11" fill="#243447">interleaved_selected_expert_emulation</text>
+<circle cx="520.04" cy="478.78" r="5" fill="#1769aa"><title>expert_major_streams: (3.97387e+06, 3.9977e+06)</title></circle>
+<text x="527.04" y="471.78" font-size="11" fill="#243447">expert_major_streams</text>
+<circle cx="520.04" cy="478.78" r="5" fill="#1769aa"><title>expert_major_streams: (3.97387e+06, 3.9977e+06)</title></circle>
+<text x="527.04" y="471.78" font-size="11" fill="#243447">expert_major_streams</text>
+<circle cx="523.50" cy="478.75" r="5" fill="#1769aa"><title>interleaved_selected_expert_emulation: (4.00625e+06, 4.00998e+06)</title></circle>
+<text x="530.50" y="471.75" font-size="11" fill="#243447">interleaved_selected_expert_emulation</text>
+<circle cx="523.57" cy="478.69" r="5" fill="#1769aa"><title>expert_major_streams: (4.00686e+06, 4.03046e+06)</title></circle>
+<text x="530.57" y="471.69" font-size="11" fill="#243447">expert_major_streams</text>
+<circle cx="526.82" cy="478.67" r="5" fill="#1769aa"><title>interleaved_selected_expert_emulation: (4.03729e+06, 4.03866e+06)</title></circle>
+<text x="533.82" y="471.67" font-size="11" fill="#243447">interleaved_selected_expert_emulation</text>
+<circle cx="526.89" cy="478.60" r="5" fill="#1769aa"><title>expert_major_streams: (4.0379e+06, 4.06323e+06)</title></circle>
+<text x="533.89" y="471.60" font-size="11" fill="#243447">expert_major_streams</text>
+<circle cx="892.87" cy="434.86" r="5" fill="#1769aa"><title>route_bundle_selected_experts: (7.45958e+06, 1.98984e+07)</title></circle>
+<text x="899.87" y="427.86" font-size="11" fill="#243447">route_bundle_selected_experts</text>
+<circle cx="892.87" cy="273.86" r="5" fill="#1769aa"><title>expert_major_random_rows: (7.45958e+06, 7.81844e+07)</title></circle>
+<text x="899.87" y="266.86" font-size="11" fill="#243447">expert_major_random_rows</text>
+<circle cx="892.87" cy="273.86" r="5" fill="#1769aa"><title>expert_major_random_rows_cascade: (7.45958e+06, 7.81844e+07)</title></circle>
+<text x="899.87" y="266.86" font-size="11" fill="#243447">expert_major_random_rows_cascade</text>
+<circle cx="892.87" cy="269.68" r="5" fill="#1769aa"><title>competitor_bundle_all_experts: (7.45958e+06, 7.97e+07)</title></circle>
+<text x="899.87" y="262.68" font-size="11" fill="#243447">competitor_bundle_all_experts</text>
+<circle cx="892.87" cy="150.35" r="5" fill="#1769aa"><title>route_bundle_selected_experts_cascade: (7.45958e+06, 1.229e+08)</title></circle>
+<text x="899.87" y="143.35" font-size="11" fill="#243447">route_bundle_selected_experts_cascade</text>
+<circle cx="892.87" cy="130.18" r="5" fill="#1769aa"><title>competitor_bundle_all_experts_cascade: (7.45958e+06, 1.30204e+08)</title></circle>
+<text x="899.87" y="123.18" font-size="11" fill="#243447">competitor_bundle_all_experts_cascade</text>
+<circle cx="944.93" cy="467.86" r="5" fill="#1769aa"><title>interleaved_selected_expert_emulation: (7.94637e+06, 7.95034e+06)</title></circle>
+<text x="951.93" y="460.86" font-size="11" fill="#243447">interleaved_selected_expert_emulation</text>
+<circle cx="945.00" cy="467.83" r="5" fill="#1769aa"><title>expert_major_streams: (7.94698e+06, 7.96262e+06)</title></circle>
+<text x="952.00" y="460.83" font-size="11" fill="#243447">expert_major_streams</text>
+<text x="945" y="592" text-anchor="end" font-size="10" fill="#666">status=measured</text>
+</svg>

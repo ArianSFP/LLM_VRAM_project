@@ -1,0 +1,323 @@
+{
+  "authentication_kind": "content_addressed_source_aggregate_reproduction",
+  "detail": {
+    "counts": {
+      "test": {
+        "positions": 32,
+        "sequences": 4
+      },
+      "train": {
+        "positions": 64,
+        "sequences": 8
+      },
+      "validation": {
+        "positions": 32,
+        "sequences": 4
+      }
+    },
+    "float16_one_token_pilot": {
+      "decoded_underestimates": 0,
+      "payload_ratio_to_float32": 0.5,
+      "positions": 1,
+      "survivor_increase": 0,
+      "values": 1986560
+    },
+    "float32_width512": {
+      "conditional_certification": 1.0,
+      "containment_failures": 0,
+      "correct_candidates": 31,
+      "exact_D_fallback": 1,
+      "false_certificates": 0,
+      "first_D4": 27,
+      "first_D6": 2,
+      "first_coarse": 2,
+      "first_exact_D": 0,
+      "positions": 32,
+      "unconditional_certification": 0.96875,
+      "unresolved_correct": 0
+    },
+    "source_heldout_ledger": {
+      "operational_payload_read_claims": 1,
+      "runner_exit_code": 1,
+      "scientific_test_payload_materializations": 0,
+      "status": "blocked_pre_payload_import",
+      "test_positions_evaluated": 0
+    },
+    "traffic": {
+      "median_logical_bytes": 7965216.0,
+      "p95_logical_bytes": 8515708.8
+    }
+  },
+  "facts": [
+    {
+      "evidence_grade": "authenticated_source_result",
+      "expected": {
+        "test": {
+          "positions": 32,
+          "sequences": 4
+        },
+        "train": {
+          "positions": 64,
+          "sequences": 8
+        },
+        "validation": {
+          "positions": 32,
+          "sequences": 4
+        }
+      },
+      "metric": "corpus_counts",
+      "observed": {
+        "test": {
+          "positions": 32,
+          "sequences": 4
+        },
+        "train": {
+          "positions": 64,
+          "sequences": 8
+        },
+        "validation": {
+          "positions": 32,
+          "sequences": 4
+        }
+      },
+      "source": "config/split_manifest.json",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "authenticated_source_result",
+      "expected": true,
+      "metric": "whole_sequence_split_isolation",
+      "observed": true,
+      "source": "config/split_manifest.json",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "authenticated_source_result",
+      "expected": {
+        "correct": 31,
+        "positions": 32,
+        "rate": 0.96875
+      },
+      "metric": "validation_candidate_agreement",
+      "observed": {
+        "correct": 31,
+        "positions": 32,
+        "rate": 0.96875
+      },
+      "source": "runs/fixed_widths/summary.json",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "authenticated_source_result",
+      "expected": {
+        "conditional_certification": 1.0,
+        "containment_failures": 0,
+        "correct_candidates": 31,
+        "exact_D_fallback": 1,
+        "false_certificates": 0,
+        "first_D4": 27,
+        "first_D6": 2,
+        "first_coarse": 2,
+        "first_exact_D": 0,
+        "positions": 32,
+        "unconditional_certification": 0.96875,
+        "unresolved_correct": 0
+      },
+      "metric": "float32_width512_complete_cascade",
+      "observed": {
+        "conditional_certification": 1.0,
+        "containment_failures": 0,
+        "correct_candidates": 31,
+        "exact_D_fallback": 1,
+        "false_certificates": 0,
+        "first_D4": 27,
+        "first_D6": 2,
+        "first_coarse": 2,
+        "first_exact_D": 0,
+        "positions": 32,
+        "unconditional_certification": 0.96875,
+        "unresolved_correct": 0
+      },
+      "source": "runs/fixed_widths/summary.json + tables/fixed_width_cascade.csv",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "authenticated_source_result",
+      "expected": {
+        "median": 7965216.0,
+        "p95": 8515708.8
+      },
+      "metric": "float32_width512_logical_traffic",
+      "observed": {
+        "median": 7965216.0,
+        "p95": 8515708.8
+      },
+      "source": "runs/fixed_widths/summary.json",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "authenticated_source_result",
+      "expected": {
+        "complete_q8_bytes": 8912896,
+        "complete_six_bit_residual_bytes": 6291520
+      },
+      "metric": "final_down_transfer_baselines",
+      "observed": {
+        "complete_q8_bytes": 8912896,
+        "complete_six_bit_residual_bytes": 6291520
+      },
+      "source": "runs/proof_byte_audit/tables/exact_repair_baselines.csv",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "authenticated_source_result",
+      "expected": {
+        "decoded_underestimates": 0,
+        "payload_ratio_to_float32": 0.5,
+        "positions": 1,
+        "survivor_increase": 0,
+        "values": 1986560
+      },
+      "metric": "float16_upward_one_token_pilot",
+      "observed": {
+        "decoded_underestimates": 0,
+        "payload_ratio_to_float32": 0.5,
+        "positions": 1,
+        "survivor_increase": 0,
+        "values": 1986560
+      },
+      "source": "runs/norm_encoding_pilot/summary.json + tables/norm_encoding_results.csv",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "authenticated_source_result",
+      "expected": {
+        "operational_payload_read_claims": 1,
+        "runner_exit_code": 1,
+        "scientific_test_payload_materializations": 0,
+        "status": "blocked_pre_payload_import",
+        "test_positions_evaluated": 0
+      },
+      "metric": "source_frozen_heldout_attempt",
+      "observed": {
+        "operational_payload_read_claims": 1,
+        "runner_exit_code": 1,
+        "scientific_test_payload_materializations": 0,
+        "status": "blocked_pre_payload_import",
+        "test_positions_evaluated": 0
+      },
+      "source": "runs/frozen_test/summary.json + tables/test_results.csv",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "authenticated_source_result",
+      "expected": 0,
+      "metric": "containment_failures",
+      "observed": 0,
+      "source": "runs/fixed_widths/summary.json",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "authenticated_source_result",
+      "expected": 0,
+      "metric": "false_certificates",
+      "observed": 0,
+      "source": "runs/fixed_widths/summary.json",
+      "status": "pass"
+    }
+  ],
+  "facts_failed": 0,
+  "facts_passed": 10,
+  "independent_numerical_rerun": false,
+  "inputs": [
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 544,
+      "name": "split_manifest",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/config/split_manifest.json",
+      "sha256": "db358b3ab4530509f75e1f2f11163dfe02ff30377ae481e398aab314f2e0d783",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 15708,
+      "name": "validation_selection",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/final_report/validation_summary.json",
+      "sha256": "f0733548b25316c2b71c8bc94f4741efd40a72ad73fc8d4203662f48741f657a",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 7893,
+      "name": "fixed_width_summary",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/fixed_widths/summary.json",
+      "sha256": "6e7e7d5bbbc5060e705a5df878ee75db8563f540c0872cb7787202413287eff9",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 1350,
+      "name": "fixed_width_table",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/fixed_widths/tables/fixed_width_cascade.csv",
+      "sha256": "b07f0537a3256c045cafad4753516b26e69447c4eab574ab6dd619d1a6604465",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 5147,
+      "name": "repair_baselines",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/proof_byte_audit/tables/exact_repair_baselines.csv",
+      "sha256": "c2e0b060e6507408c5e5cdd609fba84eb615e10328480398f3c2d90b38a180e8",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 9661,
+      "name": "compact_norm_summary",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/norm_encoding_pilot/summary.json",
+      "sha256": "ba9d84fd209b4da9e4c8c5d9488c4a1f7ff198e44a67c576f5b78c2dbf52d691",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 3907,
+      "name": "compact_norm_table",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/norm_encoding_pilot/tables/norm_encoding_results.csv",
+      "sha256": "03c197daa454b8c4d089140f13bad277b4d348e5cc2b420e8ea31b7894d8bbec",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 885,
+      "name": "frozen_test_summary",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/frozen_test/summary.json",
+      "sha256": "44982ee28c32df7e097d77beb3a8d034892f8659a8bbdb2dd2680a8fb8900e2b",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 1007,
+      "name": "frozen_test_table",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/frozen_test/tables/test_results.csv",
+      "sha256": "bfcf1d1081c31e977d0cf2f4b8fa5a6c40e8192bc2601e0ae773e6f4ce5848dd",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    }
+  ],
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_experiment_test_opened": false,
+  "schema": "rankbounds-multilayer-baseline-v1",
+  "source_branch": "agent/rankbounds-adaptive-survivor-refinement-v1",
+  "source_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "status": "pass",
+  "test_payloads_deserialised": 0,
+  "trace_payloads_deserialised": 0
+}

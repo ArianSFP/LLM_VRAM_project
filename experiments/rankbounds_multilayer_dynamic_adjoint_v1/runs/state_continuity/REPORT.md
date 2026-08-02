@@ -1,0 +1,3 @@
+# State continuity
+
+A token decision certificate does not produce an exact hidden or KV state. H=1 can begin from an exact checkpoint once the relevant suffix stage is executed. H>1 is not evaluated rigorously because the corpus lacks multilayer attention/GDN/KV states and no operation-complete recurrent uncertainty transformer exists. The periodic replay table uses the authenticated Stage-A selected median and the 8,912,896-byte complete-Q8 final-down baseline for H in {1,2,4,8,16}. This is final-down-local accounting only, not whole-model/backend performance, rigorous H>1 state propagation, or a measured multilayer suffix saving.

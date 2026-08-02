@@ -1,0 +1,7 @@
+{
+  "existing_corpus": "experiments/rankbounds_token_certification_v1/traces/pilot_128_q8_contract_20260730",
+  "audit_before_extension": true,
+  "capture_stages": [1, 4, 16, 64, 128],
+  "teacher_forcing": true,
+  "new_heldout_required": true
+}

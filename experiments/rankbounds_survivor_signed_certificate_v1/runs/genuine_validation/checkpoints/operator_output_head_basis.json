@@ -1,0 +1,13 @@
+{
+  "active_experts": 131,
+  "method": "output_head_basis",
+  "ranks": [
+    0,
+    4,
+    8,
+    16,
+    32
+  ],
+  "status": "complete",
+  "test_opened": false
+}

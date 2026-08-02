@@ -1,0 +1,12 @@
+{
+  "schema": "rankbounds-folded-mips-split-binding-v1",
+  "source_split_manifest_sha256": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f",
+  "capture_set_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+  "split_unit": "whole_sequence",
+  "train": {"sequences": 8, "positions": 64},
+  "validation": {"sequences": 4, "positions": 32},
+  "test": {"sequences": 4, "positions": 32},
+  "cross_split_sequence_overlap": 0,
+  "new_method_test_opened": false
+}
+

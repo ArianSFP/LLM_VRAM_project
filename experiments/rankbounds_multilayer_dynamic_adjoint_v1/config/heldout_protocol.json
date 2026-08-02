@@ -1,0 +1,28 @@
+{
+  "schema": "rankbounds-multilayer-fresh-heldout-protocol-v1",
+  "protocol_id": "fresh_heldout_multilayer_dynamic_adjoint_v1",
+  "source_ledger_policy": "immutable_and_not_reused",
+  "preferred_payload_policy": "genuinely_new_whole_sequence_set",
+  "fallback_policy": "requires_independent_zero_payload_materialisation_proof_and_new_authorization",
+  "module_loading": "explicit_file_spec_with_experiment_unique_names",
+  "preflight_must_not_discover_traces": true,
+  "preflight_must_not_read_payloads": true,
+  "preflight_stages": [
+    "WIDTH512",
+    "D4",
+    "EMPTY_SPARSE_SCHEDULE",
+    "D6",
+    "DEXACT",
+    "POST_DECISION_AUDIT"
+  ],
+  "authorization_requirements": [
+    "synthetic_preflight_passed",
+    "complete_dependency_manifest_frozen",
+    "applicable_scientific_stage_gates_passed",
+    "fresh_payload_identifier_recorded",
+    "single_use_authorization_record_written"
+  ],
+  "current_authorization_state": "NOT_AUTHORIZED",
+  "heldout_payload_materialized": false,
+  "test_opened": false
+}

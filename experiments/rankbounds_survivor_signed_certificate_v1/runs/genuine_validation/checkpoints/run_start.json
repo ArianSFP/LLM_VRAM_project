@@ -1,0 +1,13 @@
+{
+  "executing_driver_sha256": "9458f15a60923a5ddb9d5e5c9e355c4be75f0b80e009f0ca42861f5a89ed4bf7",
+  "g_cache": {
+    "bytes": 4068474880,
+    "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\databases\\genuine_factor_validation\\G_folded.f64",
+    "sha256": "b51a0e348b5a87bd1bbc9896f9583c92797193cdf92f7376043ee3299e0efc6e"
+  },
+  "requested_stage": "combined_cascade",
+  "source_commit": "ab7572fab6a0e2864c6234dc9199d0aa60c163e8",
+  "started_utc": "2026-07-31T19:08:22.685973+00:00",
+  "status": "in_progress",
+  "test_opened": false
+}

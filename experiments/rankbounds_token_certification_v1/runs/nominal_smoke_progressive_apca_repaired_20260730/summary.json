@@ -1,0 +1,8 @@
+{
+  "certificate_claim": false,
+  "measurement_availability": "unavailable_without_native_summary",
+  "note": "This run produced no accepted measurement result.",
+  "run_id": "nominal_smoke_progressive_apca_repaired_20260730",
+  "schema": "rankbounds-token-certification-layout-summary-v1",
+  "status": "failed"
+}

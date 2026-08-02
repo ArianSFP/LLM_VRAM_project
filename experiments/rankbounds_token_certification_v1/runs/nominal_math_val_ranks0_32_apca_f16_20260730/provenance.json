@@ -1,0 +1,18 @@
+{
+  "native_root_artifacts_before_layout_metadata": {
+    "basis_training.json": {
+      "bytes": 483779,
+      "sha256": "072a327a35195297bd39f5619a0342f94426ef568920e81c15f1033f8dc72d01"
+    },
+    "blocked_records.csv": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "nominal_vjp_oracle.csv": {
+      "bytes": 28192,
+      "sha256": "590be3c73850bc99a7c45996df1b06515b3a0d5f9ad894eb0592491347731381"
+    }
+  },
+  "run_id": "nominal_math_val_ranks0_32_apca_f16_20260730",
+  "schema": "rankbounds-token-certification-layout-provenance-v1"
+}

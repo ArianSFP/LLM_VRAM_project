@@ -1,0 +1,10 @@
+{
+  "inputs": {
+    "gguf_tensor_inventory.csv": "56a1b520a4ea07bda3b36e8f9f5f016024e7ed1e16568a52abf7f35a5d380ec7",
+    "runtime_traffic.csv": "0476e2d8d54968ff129fb777d12b16d80b78edf5affc76c21b605276032fee5c"
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-adaptive-proof-byte-provenance-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "test_payload_reads": 0
+}

@@ -1,0 +1,25 @@
+{
+  "elapsed_seconds": 236.29885070001183,
+  "evidence_grade": "grade_b_contained_topk_atlas_incomplete_vocabulary",
+  "false_cell_retrievals": 32,
+  "full_vocabulary_status": "incomplete_topk_cells_only",
+  "grade_b2_claim": false,
+  "immediate_certifications": 0,
+  "interval_containment_hits": 0,
+  "new_method_test_opened": false,
+  "outputs": {
+    "provenance.json": "ebfd43921fd31ede0174bbd2b90e089998f5eb080239278ecd3fa013c86d0cd3",
+    "resolved_config.json": "17cfa2f388ef7c827e19d27fd049cb31890ab5eb7f9eb7614da2acabf72a5065",
+    "tables/proof_atlas_cells.csv": "2fb92a23fc3cae309a94e0fda2bece83f02b40282cf514171cf101daff53d562",
+    "tables/proof_atlas_failures.csv": "f982dd53f780336d8f34d797e5e962d88e90cdafbf02ecefec2acb7ea77e19dc",
+    "tables/proof_atlas_results.csv": "f982dd53f780336d8f34d797e5e962d88e90cdafbf02ecefec2acb7ea77e19dc"
+  },
+  "retrieval_hits": 0,
+  "run_id": "proof_atlas",
+  "schema": "rankbounds-proof-atlas-genuine-v1",
+  "static_bytes": 3407872,
+  "status": "pass",
+  "train_cells": 64,
+  "valid_train_cells": 63,
+  "validation_tokens": 32
+}

@@ -1,0 +1,6 @@
+policy_id,positions,certification_rate,median_total_bytes,p95_total_bytes,median_regret_bytes,p95_regret_bytes,action_match_rate,containment_failures,false_certificates
+always_D4_immediately,32,0.96875,7965216.0,8515708.8,2080.0,158566.39999999985,0.28125,0,0
+predeclared_survivor_le32,32,0.96875,7965216.0,8915974.4,2080.0,421923.19999999995,0.28125,0,0
+predeclared_survivor_le8,32,0.96875,7964000.0,8915974.4,3936.0,421923.19999999995,0.25,0,0
+predicted_byte_greedy,32,0.96875,7985280.0,8915974.4,23616.0,421923.19999999995,0.0625,0,0
+refine_once_256_then_D4,32,0.96875,7964736.0,8520083.2,2048.0,132316.79999999987,0.0625,0,0

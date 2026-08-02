@@ -1,0 +1,11 @@
+{
+  "schema": "rankbounds-candidate-major-test-access-v1",
+  "test_authorized": false,
+  "test_opened": false,
+  "test_payload_files_read": 0,
+  "allowed_trace_metadata": [
+    "corpus/split_manifest.json",
+    "traces/pilot_128_q8_contract_20260730/capture_set.json"
+  ],
+  "policy": "Baseline authentication may read only the two allow-listed aggregate trace metadata files. Test manifests, tensors, targets, logits, and trace directories remain unopened."
+}

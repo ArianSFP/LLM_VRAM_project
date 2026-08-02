@@ -1,0 +1,293 @@
+{
+  "deterministic_policy": "stable path order; stable column order; no wall-clock timestamp; bootstrap seed 20260730",
+  "inputs": {
+    "action_policy.csv": {
+      "sha256": "9bf0fc3cd6c09a25a553ce75a124c9e913e42fa0686cff3ca2fa0c9445fd6506",
+      "source_files": [
+        "runs/combined_cascade/tables/action_policy.csv",
+        "runs/signed_block_refinement/tables/action_policy.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "activation_codebook_results.csv": {
+      "sha256": "6e63653e3f5c281aa6aeba2b18a609da08545070225313ba3b535ef7ffd27823",
+      "source_files": [
+        "runs/activation_codebooks/tables/activation_codebook_results.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "activation_residual_results.csv": {
+      "sha256": "303ea113e8342d47956a7f58c8278800321a0d58d87b3afdae9e3378b12dd646",
+      "source_files": [
+        "runs/activation_codebooks/tables/activation_residual_results.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "authoritative_head_results.csv": {
+      "sha256": "de1e979433568faea6e08956448076b5094eb7bb620f6cb6d4c263185e6d5b6e",
+      "source_files": [],
+      "status": "BLOCKED"
+    },
+    "baseline_reproduction.csv": {
+      "sha256": "210cecc17fe88f12345e84f58db79fbe1c387bb9fcaf282dbd0e9f4826daa838",
+      "source_files": [
+        "runs/baseline_reproduction/tables/baseline_metrics.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "confidence_intervals.csv": {
+      "sha256": "5fcadd795a491ef338c4c695b38de58a4744d323a21a872b784aa3f5bde2d733",
+      "source_files": [],
+      "status": "AVAILABLE"
+    },
+    "database_build_cost.csv": {
+      "sha256": "3cf524735d595084def0eed70caa8ccee2f9b35e36978ee05a03d73d96ccfc70",
+      "source_files": [
+        "runs/nvme_io/tables/database_build_cost.csv",
+        "runs/storage_accounting/tables/database_build_cost.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "direct_difference_audit.csv": {
+      "sha256": "17612a50c5c6685aab4f3f329dec62e50caa5267b8c2c746673fdb98204da64d",
+      "source_files": [
+        "runs/dual_pilot_k128_validation1/tables/direct_difference_audit.csv",
+        "runs/dual_pilot_k8/tables/direct_difference_audit.csv",
+        "runs/dual_pilot_smoke/tables/direct_difference_audit.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "dual_precision_first_clear.csv": {
+      "sha256": "4575a1425325451db17f17a005fb05620defded37d6c9e3bd8dcc5a9633c6aca",
+      "source_files": [
+        "runs/dual_pilot_k128_validation1/tables/dual_precision_first_clear.csv",
+        "runs/dual_pilot_k8/tables/dual_precision_first_clear.csv",
+        "runs/dual_pilot_smoke/tables/dual_precision_first_clear.csv",
+        "runs/progressive_dual/tables/dual_precision_first_clear.csv",
+        "runs/progressive_dual_smoke_extract/tables/dual_precision_first_clear.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "dual_row_inventory.csv": {
+      "sha256": "369fce4c39094bfe7f433ef424df95690c7cad71763a8c631cf609a908586732",
+      "source_files": [
+        "runs/dual_pilot_k128_validation1/tables/dual_row_inventory.csv",
+        "runs/dual_pilot_k8/tables/dual_row_inventory.csv",
+        "runs/dual_pilot_smoke/tables/dual_row_inventory.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "dual_row_reference_audit.csv": {
+      "sha256": "b6b4c041855732d0760eac58b5084b8616975d4fd3d1c3b22c7a3958b06c2a00",
+      "source_files": [
+        "runs/dual_pilot_k128_validation1/tables/dual_row_reference_audit.csv",
+        "runs/dual_pilot_k8/tables/dual_row_reference_audit.csv",
+        "runs/dual_pilot_smoke/tables/dual_row_reference_audit.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "dual_storage_projection.csv": {
+      "sha256": "d6957f982d43dc899e4779def88f6c8d5d247aded02fddaf8d0e9773df65be52",
+      "source_files": [
+        "runs/storage_accounting/tables/dual_storage_projection.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "dynamic_q8_branching.csv": {
+      "sha256": "43d517347c0a769deacab2720e5706bc3312528037766e03e584a67813b808e9",
+      "source_files": [],
+      "status": "NOT_RUN"
+    },
+    "dynamic_q8_code_stability.csv": {
+      "sha256": "a4715d2a3d63329b76803a548b8ddec3577f80ea1d78cc87df108a363c584f02",
+      "source_files": [],
+      "status": "NOT_RUN"
+    },
+    "exact_dual_fallback.csv": {
+      "sha256": "36c779c7bd9af4b2f183cdfae86d334ff6f27c0098d78ec0439d77cdad64f856",
+      "source_files": [
+        "runs/combined_cascade/tables/exact_dual_fallback.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "expert_weight_fallback.csv": {
+      "sha256": "7e69f3f713c4ac886274d5d1a95e96e0e461baf581597bcce1f692426378fc17",
+      "source_files": [
+        "runs/combined_cascade/tables/expert_weight_fallback.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "failure_reproductions.csv": {
+      "sha256": "495c8460d56c34aedf0c757cdfb29f86c7a6e4d93128a9c610a792da379f6e39",
+      "source_files": [],
+      "status": "NOT_RUN"
+    },
+    "frozen_operating_point.csv": {
+      "sha256": "937a86b2b0ef66bcecec97a3349c8f38d0be2016bbadb2878243e6e99fbbcdb2",
+      "source_files": [],
+      "status": "NOT_RUN"
+    },
+    "mtp_proof_prefetch.csv": {
+      "sha256": "b5111f2149959df0a235055023d105aebf9adb885614406f155a9c70f0a75d4d",
+      "source_files": [
+        "runs/mtp_prefetch_simulation/tables/mtp_proof_prefetch.csv"
+      ],
+      "status": "NOT_RUN"
+    },
+    "nvme_io.csv": {
+      "sha256": "608541e8dcc67a3a5d913a216be4f3967466db7f6c955fad976feaf699a49fd2",
+      "source_files": [
+        "runs/combined_cascade/tables/nvme_io.csv",
+        "runs/nvme_io/tables/nvme_io.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "oracle_action_regret.csv": {
+      "sha256": "66fcf73ea845e04645e0a7e181872237a6e0cffc3a6741655d07719835f1d528",
+      "source_files": [
+        "runs/combined_cascade/tables/oracle_action_regret.csv",
+        "runs/signed_block_refinement/tables/oracle_action_regret.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "output_bias_audit.csv": {
+      "sha256": "7442dc0006634a4893ff113d9a644647ae26e80bd2535255ffa6fc0356c1c867",
+      "source_files": [
+        "runs/folded_head/tables/output_bias_audit.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "progressive_dual_precision.csv": {
+      "sha256": "dc3b0efb66b5add127deefd5edae4534441ba09580153c40ad4e35790b755956",
+      "source_files": [
+        "runs/dual_pilot_k128_validation1/tables/progressive_dual_precision.csv",
+        "runs/dual_pilot_k8/tables/progressive_dual_precision.csv",
+        "runs/dual_pilot_smoke/tables/progressive_dual_precision.csv",
+        "runs/progressive_dual/tables/progressive_dual_precision.csv",
+        "runs/progressive_dual_smoke_extract/tables/progressive_dual_precision.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "proof_atlas_cells.csv": {
+      "sha256": "9404e305a804f9f3f174567fdb6fbe3af8f8754819c7c443fb4f077a56ea031a",
+      "source_files": [
+        "runs/proof_atlas/tables/proof_atlas_cells.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "proof_atlas_failures.csv": {
+      "sha256": "ac63c1ebc525c5558a59d96725974e70927240303d87bd78df217e1ea69b6782",
+      "source_files": [
+        "runs/proof_atlas/tables/proof_atlas_failures.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "proof_atlas_results.csv": {
+      "sha256": "4f0dbdc8346d2590c2b893352de119a13281333049a5cd66ce12b0e8c2bbbe96",
+      "source_files": [
+        "runs/proof_atlas/tables/proof_atlas_results.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "repair_cascade.csv": {
+      "sha256": "696fb753d5ccd39c36a4a24a7d0a2f6be74bfbeefca25f29720b769eab0d71ed",
+      "source_files": [
+        "runs/combined_cascade/tables/repair_cascade.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "residual_vq_progression.csv": {
+      "sha256": "297d8a908a918ace4e0f396b71806c990bdca2022cde2a256b5a250405a24716",
+      "source_files": [
+        "runs/activation_codebooks/tables/residual_vq_progression.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "resource_usage.csv": {
+      "sha256": "9c411e2a37cfd65c2569c07d7e9d9b7b77e02e4d87c9cd81664b8a9c096c61d5",
+      "source_files": [
+        "runs/combined_cascade/tables/resource_usage.csv",
+        "runs/nvme_io/tables/resource_usage.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "rmsnorm_cancellation_audit.csv": {
+      "sha256": "0b8300fb982dd2fcfce15eaaecdd724f97cacbb235d3212fd413afb3b08b055e",
+      "source_files": [
+        "runs/folded_head/tables/rmsnorm_cancellation_audit.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "scalar_lookup_results.csv": {
+      "sha256": "47327f9b80674245459eb28f9bd94297c7c33ef2392e1d636dfc761100ca3cee",
+      "source_files": [
+        "runs/scalar_lookup/tables/scalar_lookup_results.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "signed_block_tree.csv": {
+      "sha256": "bce363c6d7232745d26474331b70788ac6fd3d1cc3e77da9d07030939dd8dd80",
+      "source_files": [
+        "runs/signed_block_refinement/tables/signed_block_tree.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "soundness_audit.csv": {
+      "sha256": "b94d171fa77d280400fdc9b26ba9bc536b391c4083cc764aae2f0eb05ad42075",
+      "source_files": [],
+      "status": "AVAILABLE"
+    },
+    "storage_accounting.csv": {
+      "sha256": "5908a8bbb4db3b904ed4c74611887db85e1a76b1d5e2313d17f362b8cfb7d88d",
+      "source_files": [
+        "runs/storage_accounting/tables/storage_accounting.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "surviving_competitors.csv": {
+      "sha256": "0955ad495667df50f87d7da232edbb6afe5ca35aedb52e9ef236eb6752ba7be9",
+      "source_files": [
+        "runs/vocabulary_tree/tables/surviving_competitors.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "test_results.csv": {
+      "sha256": "ecc477d93aaeb329d5b38510546870e869d55d2302d41e705ff4a36221852bf1",
+      "source_files": [],
+      "status": "NOT_RUN"
+    },
+    "validation_selection.csv": {
+      "sha256": "d4cafd82bf78d6d1919294ff39535624d889bd9473f0ec323bf2e42b1bd55014",
+      "source_files": [
+        "runs/combined_cascade/tables/validation_selection.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "vocabulary_tree_nodes.csv": {
+      "sha256": "6b0fea4fc8aaf1af5b05eb72f66d3fdd5f62ee5bd0077cad6c427caf5bc64d6b",
+      "source_files": [
+        "runs/vocabulary_tree/tables/vocabulary_tree_nodes.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "vocabulary_tree_page_reads.csv": {
+      "sha256": "507f49e9ee8dd7e6bd4dfa2dedfeb751b074f3e0f696ee7659adfd126bd767b9",
+      "source_files": [
+        "runs/vocabulary_tree/tables/vocabulary_tree_page_reads.csv"
+      ],
+      "status": "AVAILABLE"
+    },
+    "vocabulary_tree_results.csv": {
+      "sha256": "498845389424c09fc40f1eb7514ea8820ef0de935754eae5921bb6bf9241b151",
+      "source_files": [
+        "runs/vocabulary_tree/tables/vocabulary_tree_results.csv"
+      ],
+      "status": "AVAILABLE"
+    }
+  },
+  "model_tensors_read": false,
+  "run_id": "final_report",
+  "schema": "rankbounds-signed-dual-final-report-provenance-v1",
+  "test_opened": false,
+  "trace_payloads_read": false
+}

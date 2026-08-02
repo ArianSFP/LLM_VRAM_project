@@ -1,0 +1,14 @@
+{
+  "generated_utc": "2026-08-01T10:03:17.854726+00:00",
+  "schema": "rankbounds-candidate-major-final-report-v1-log",
+  "status": "complete",
+  "unrun_plots": [
+    "bound_tightness_vs_block_width.svg",
+    "validation_vs_frozen_test.svg"
+  ],
+  "unrun_tables": [
+    "holder_direct_pair.csv",
+    "frozen_operating_point.csv",
+    "test_results.csv"
+  ]
+}

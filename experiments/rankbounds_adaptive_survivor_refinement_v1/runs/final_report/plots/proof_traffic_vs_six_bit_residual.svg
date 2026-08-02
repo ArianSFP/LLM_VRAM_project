@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="600" viewBox="0 0 980 600">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="490.0" y="34" text-anchor="middle" font-size="23" font-weight="600">Proof traffic versus complete six-bit residual</text>
+<text x="490.0" y="59" text-anchor="middle" font-size="11" fill="#444">split=validation | evidence=Grade B2 unless noted | sequences=4 | positions=32 | starting width=512 | encoding=FLOAT32_UPWARD | layout=expert_major_streams_plus_expert_major_random_rows_cascade | full vocabulary=yes | test opened=true</text>
+<line x1="95" y1="515" x2="945" y2="515" stroke="#222"/>
+<line x1="95" y1="105" x2="95" y2="515" stroke="#222"/>
+<text x="520.0" y="576" text-anchor="middle" font-size="14">six-bit bytes</text>
+<text x="24" y="310.0" text-anchor="middle" font-size="14" transform="rotate(-90 24 310.0)">selected proof bytes</text>
+<circle cx="520.00" cy="310.00" r="5" fill="#1769aa"><title>selected vs six-bit: (6.29152e+06, 7.96522e+06)</title></circle>
+<text x="527.00" y="303.00" font-size="11" fill="#243447">selected vs six-bit</text>
+<text x="945" y="592" text-anchor="end" font-size="10" fill="#666">status=measured</text>
+</svg>

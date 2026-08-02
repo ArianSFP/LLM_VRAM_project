@@ -1,0 +1,14 @@
+{
+  "events": [
+    {
+      "timestamp_utc": "2026-08-01T18:39:21.7369576Z",
+      "reason": "foreground_tool_wrapper_had_a_two_hour_timeout_below_measured_full_run_projection",
+      "scientific_code_changed": false,
+      "scientific_config_changed": false,
+      "completed_expert_checkpoint_before_restart": 7,
+      "partial_results_used_as_evidence": false,
+      "action": "terminated_exact_stage_B_processes_and_restarted_from_the_beginning_under_a_hidden_logged_process"
+    }
+  ],
+  "test_opened": false
+}

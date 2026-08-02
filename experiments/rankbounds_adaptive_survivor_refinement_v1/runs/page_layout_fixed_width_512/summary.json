@@ -1,0 +1,57 @@
+{
+  "best_cascade_layout": "expert_major_random_rows_cascade",
+  "best_d4_layout": "route_bundle_selected_experts",
+  "cascade_median_page_bytes": {
+    "competitor_bundle_all_experts_cascade": 311296.0,
+    "expert_major_random_rows_cascade": 311296.0,
+    "route_bundle_selected_experts_cascade": 313344.0
+  },
+  "cascade_p95_page_bytes": {
+    "competitor_bundle_all_experts_cascade": 8835891.2,
+    "expert_major_random_rows_cascade": 8049459.199999998,
+    "route_bundle_selected_experts_cascade": 9391513.6
+  },
+  "cascade_selection_rule": "minimum_median_then_minimum_p95_then_layout_ID",
+  "d4_median_page_bytes": {
+    "competitor_bundle_all_experts": 266240.0,
+    "expert_major_random_rows": 311296.0,
+    "route_bundle_selected_experts": 63488.0
+  },
+  "model_sha": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "positions": 32,
+  "route_bundle_is_projection": true,
+  "schema": "rankbounds-adaptive-genuine-page-layout-pilot-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "source_survivor_width": 512,
+  "stage_median_page_bytes": {
+    "D4": {
+      "competitor_bundle_all_experts": 266240.0,
+      "expert_major_random_rows": 311296.0,
+      "route_bundle_selected_experts": 63488.0
+    },
+    "D6": {
+      "competitor_bundle_all_experts": 0.0,
+      "expert_major_random_rows": 0.0,
+      "route_bundle_selected_experts": 0.0
+    },
+    "DEXACT": {
+      "competitor_bundle_all_experts": 0.0,
+      "expert_major_random_rows": 0.0,
+      "route_bundle_selected_experts": 0.0
+    }
+  },
+  "stage_membership": "authenticated_pair_stage_cache",
+  "stage_survivor_ids": {
+    "D4": 5179,
+    "D6": 4,
+    "DEXACT": 1
+  },
+  "status": "complete",
+  "survivor_ids": 5179,
+  "table_hashes": {
+    "page_layouts.csv": "07121109f45fbb0ecc0f5d536c957e91cd21ed2c6ed42a7357bd880d69490389",
+    "page_traffic.csv": "07121109f45fbb0ecc0f5d536c957e91cd21ed2c6ed42a7357bd880d69490389"
+  },
+  "test_opened": false
+}

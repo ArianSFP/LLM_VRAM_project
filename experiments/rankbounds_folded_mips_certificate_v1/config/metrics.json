@@ -1,0 +1,10 @@
+{
+  "schema": "rankbounds-diagonal-metric-library-v1",
+  "dictionary_sizes": [1, 2, 4, 8, 16, 32],
+  "parameterisation": "diag(exp(s))",
+  "gauge": "sum(s)=0",
+  "training_split": "train_only",
+  "runtime_selection_observable": "x",
+  "unknown_exact_residual_dot_used_for_selection": false
+}
+

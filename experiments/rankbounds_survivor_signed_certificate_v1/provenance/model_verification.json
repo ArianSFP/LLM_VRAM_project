@@ -1,0 +1,32 @@
+{
+    "schema":  "rankbounds-survivor-model-verification-v1",
+    "status":  "verified",
+    "path":  "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+    "sha256_expected":  "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "sha256_observed":  "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "sha256_verified":  true,
+    "hash_source":  "fresh_recursive_repository_outside_before_manifest",
+    "file_size_bytes":  36903140320,
+    "last_write_time_utc":  "2026-07-29T10:47:39.0362824Z",
+    "gguf_version":  3,
+    "tensor_count":  733,
+    "routed_tensor_count":  120,
+    "geometry":  {
+                     "transformer_layers":  40,
+                     "routed_experts_per_layer":  256,
+                     "selected_experts_per_token":  8,
+                     "residual_width":  2048,
+                     "expert_intermediate_width":  512,
+                     "vocabulary_rows":  248320,
+                     "final_down_shape":  [
+                                              2048,
+                                              512
+                                          ],
+                     "folded_output_shape":  [
+                                                 248320,
+                                                 2048
+                                             ]
+                 },
+    "geometry_verified":  true,
+    "geometry_report":  "provenance/model_verification_geometry.json"
+}

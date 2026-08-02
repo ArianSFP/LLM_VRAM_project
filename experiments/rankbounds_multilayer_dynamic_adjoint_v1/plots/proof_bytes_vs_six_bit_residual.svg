@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="48" y="48" font-family="Segoe UI, sans-serif" font-size="24" font-weight="600" fill="#17202a">Proof bytes versus six-bit residual</text>
+<text x="48" y="76" font-family="Consolas, monospace" font-size="11" fill="#52606d">evidence=GRADE_B2 | split=validation | sequences=4 | positions=32 | suffix_depth=1 | scope=final_down_residual | storage_budget=as-labelled | basis/rank=as-labelled | complete_vocabulary=complete | test_opened=false</text>
+<line x1="90" y1="425" x2="910" y2="425" stroke="#37474f"/>
+<line x1="90" y1="95" x2="90" y2="425" stroke="#37474f"/>
+<text x="22" y="260.0" transform="rotate(-90 22 260.0)" font-family="Segoe UI, sans-serif" font-size="13" fill="#455a64">logical bytes/token</text>
+<rect x="147.50" y="95.00" width="90.00" height="330.00" fill="#1976d2" opacity="0.82"/>
+<text x="192.50" y="447" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#263238">FLOAT32_UPWARD</text>
+<text x="192.50" y="109.00" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#263238">7.966e+06</text>
+<rect x="352.50" y="259.59" width="90.00" height="165.41" fill="#1976d2" opacity="0.82"/>
+<text x="397.50" y="447" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#263238">FLOAT16_UPWARD</text>
+<text x="397.50" y="253.59" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#263238">3.993e+06</text>
+<rect x="557.50" y="256.94" width="90.00" height="168.06" fill="#1976d2" opacity="0.82"/>
+<text x="602.50" y="447" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#263238">BLOCK_SCALE_UINT16_G128</text>
+<text x="602.50" y="250.94" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#263238">4.057e+06</text>
+<rect x="762.50" y="164.37" width="90.00" height="260.63" fill="#1976d2" opacity="0.82"/>
+<text x="807.50" y="447" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#263238">six_bit_residual</text>
+<text x="807.50" y="158.37" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#263238">6.292e+06</text>
+<text x="48" y="525" font-family="Segoe UI, sans-serif" font-size="11" fill="#607d8b">Generated from authenticated completed-run tables; unavailable stages are not plotted as zero.</text>
+</svg>

@@ -1,0 +1,116 @@
+{
+  "all_competitors_covered": true,
+  "checks": [
+    {
+      "comparison": "eq",
+      "condition": "containment_failures",
+      "observed": 0.0,
+      "passed": true,
+      "reason": "predeclared validation threshold",
+      "status": "pass",
+      "threshold": 0.0
+    },
+    {
+      "comparison": "eq",
+      "condition": "false_certificates",
+      "observed": 0.0,
+      "passed": true,
+      "reason": "predeclared validation threshold",
+      "status": "pass",
+      "threshold": 0.0
+    },
+    {
+      "comparison": "ge",
+      "condition": "conditional_grade_b2_certificate_rate",
+      "observed": 0.0967741935483871,
+      "passed": false,
+      "reason": "predeclared validation threshold",
+      "status": "fail",
+      "threshold": 0.8
+    },
+    {
+      "comparison": "le",
+      "condition": "median_surviving_competitors_before_direct_D",
+      "observed": 4.0,
+      "passed": true,
+      "reason": "predeclared validation threshold",
+      "status": "pass",
+      "threshold": 32.0
+    },
+    {
+      "comparison": "le",
+      "condition": "p95_surviving_competitors_before_direct_D",
+      "observed": 85.59999999999998,
+      "passed": true,
+      "reason": "predeclared validation threshold",
+      "status": "pass",
+      "threshold": 256.0
+    },
+    {
+      "comparison": "le",
+      "condition": "median_runtime_proof_bytes",
+      "observed": null,
+      "passed": false,
+      "reason": "required deployable validation metric is unavailable",
+      "status": "not_run",
+      "threshold": 16777216.0
+    },
+    {
+      "comparison": "le",
+      "condition": "p95_runtime_proof_bytes",
+      "observed": null,
+      "passed": false,
+      "reason": "required deployable validation metric is unavailable",
+      "status": "not_run",
+      "threshold": 67108864.0
+    },
+    {
+      "comparison": "le",
+      "condition": "exact_D_fallback_rate",
+      "observed": null,
+      "passed": false,
+      "reason": "required deployable validation metric is unavailable",
+      "status": "not_run",
+      "threshold": 0.2
+    },
+    {
+      "comparison": "le",
+      "condition": "unresolved_after_exact_D_correct_candidate_rate",
+      "observed": null,
+      "passed": false,
+      "reason": "required deployable validation metric is unavailable",
+      "status": "not_run",
+      "threshold": 0.05
+    }
+  ],
+  "conditional_grade_b2_certificate_rate": 0.0967741935483871,
+  "containment_failures": 0.0,
+  "correct_candidate_positions": 31,
+  "deployable_operating_point_selected": true,
+  "exact_D_fallback_rate": null,
+  "failed_conditions": [
+    "conditional_grade_b2_certificate_rate",
+    "median_runtime_proof_bytes",
+    "p95_runtime_proof_bytes",
+    "exact_D_fallback_rate",
+    "unresolved_after_exact_D_correct_candidate_rate"
+  ],
+  "false_certificates": 0.0,
+  "full_vocabulary_status": "complete",
+  "gate_evaluable": false,
+  "median_runtime_proof_bytes": null,
+  "median_surviving_competitors_before_direct_D": 4.0,
+  "numerical_gate_passed": false,
+  "oracle_only_operating_points_excluded": true,
+  "p95_runtime_proof_bytes": null,
+  "p95_surviving_competitors_before_direct_D": 85.59999999999998,
+  "positions": 32,
+  "reason": "test remains closed: required deployable gate evidence is incomplete or failed",
+  "schema": "rankbounds-folded-mips-validation-gate-v1",
+  "split": "validation",
+  "status": "not_run",
+  "test_open_eligible": false,
+  "test_opened": false,
+  "unresolved_after_exact_D_correct_candidate_rate": null,
+  "validation_gate_passed": false
+}

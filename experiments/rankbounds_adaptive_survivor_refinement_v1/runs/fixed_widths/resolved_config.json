@@ -1,0 +1,32 @@
+{
+  "authenticated_refinement_widths": [
+    512,
+    256,
+    128,
+    64,
+    32,
+    16,
+    8,
+    4,
+    2,
+    1
+  ],
+  "cascade": [
+    "D4",
+    "D6",
+    "DEXACT"
+  ],
+  "coarse_payload": "static_norm_metadata_only; runtime base scores are not re-read",
+  "fixed_widths": [
+    512,
+    256,
+    128,
+    64,
+    32
+  ],
+  "schema": "rankbounds-adaptive-fixed-width-config-v1",
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "sparse_stage": "omitted_after_source_observed_zero_first_certifications",
+  "test_opened": false
+}

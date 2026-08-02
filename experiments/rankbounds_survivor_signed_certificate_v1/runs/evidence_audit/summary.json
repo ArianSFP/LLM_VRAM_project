@@ -1,0 +1,48 @@
+{
+  "completed_utc": "2026-07-31T18:02:15.552799+00:00",
+  "headline": {
+    "affected_primary_table_rows": 2311,
+    "evidence_correction_verdict": "ORACLE_RECLASSIFICATION_REQUIRED",
+    "folded_forbidden_occurrences": 27,
+    "new_grade_b2_test_payload_reads": 0,
+    "reclassified_headlines": {
+      "aggregate_correction_direct_pair_l2": {
+        "conditional": 0.0967741935483871,
+        "maximum_survivors": 1293,
+        "median_survivors": 4.0,
+        "p95_survivors": 85.6,
+        "unconditional": 0.09375
+      },
+      "aggregate_correction_width_one": {
+        "conditional": 0.3870967741935484,
+        "maximum_survivors": 95,
+        "median_survivors": 1.0,
+        "p95_survivors": 13.25,
+        "unconditional": 0.375
+      },
+      "exact_activation_contracted_factor_scan": {
+        "conditional": 1.0,
+        "maximum_survivors": 1,
+        "median_survivors": 0.0,
+        "p95_survivors": 0.0,
+        "unconditional": 0.96875
+      }
+    },
+    "source_occurrences_audited": 50,
+    "test_opened": false
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "producer_commit_recorded_in_source_rows": "81d8e59a7e20aac008e078aa88a5a02490adb0a1",
+  "run_id": "evidence_audit",
+  "schema": "rankbounds-survivor-signed-evidence-audit-v1",
+  "source_branch": "agent/rankbounds-folded-mips-certificate-v1",
+  "source_commit": "ab7572fab6a0e2864c6234dc9199d0aa60c163e8",
+  "status": "pass_with_required_reclassification",
+  "table_hashes": {
+    "deployment_input_audit.csv": "2d4ade47f791079b559bbec7397d07dcdebcfc3c3c8faed0e005e0cef341ade2",
+    "oracle_reclassification.csv": "a95d0330e8d10a9e3f57e547e19354859c538ed3783b7230eaa9a6dc60b0dec6"
+  },
+  "test_opened": false,
+  "test_payload_files_read": 0,
+  "trace_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+}

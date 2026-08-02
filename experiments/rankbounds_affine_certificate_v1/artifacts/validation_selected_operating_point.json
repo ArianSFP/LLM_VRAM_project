@@ -1,0 +1,46 @@
+{
+  "passes_clearance_threshold": false,
+  "passes_containment_threshold": true,
+  "passes_economics_threshold": false,
+  "passes_rank_threshold": true,
+  "reason": "The best outward-safe blockwise oracle cleared 14/32 validation tokens (43.75%), below the predeclared 50% gate, and requires 512 scalar blocks per expert. The shared affine core cleared 0/32 validation tokens at every representative rank pair. No deployable operating point passed both clearance and economics requirements.",
+  "selected": false,
+  "selected_block_structure": null,
+  "selected_coefficient_precision": null,
+  "selected_competitor_count": 2,
+  "selected_generator_structure": null,
+  "selected_method": null,
+  "selected_output_rank": null,
+  "selected_right_rank": null,
+  "stop_rule_outcome": "validation_failed_clearance_and_economics_gate",
+  "test_authorized": false,
+  "validation_diagnostics": {
+    "basis_rank64": {
+      "basis": "activation_pca",
+      "median_bound": 6.29740195643973,
+      "nominal_token_clear_count": 3,
+      "nominal_token_clear_rate": 0.09375,
+      "right_rank": 64,
+      "status": "offline_geometry_oracle"
+    },
+    "best_blockwise": {
+      "basis": "standard_coordinates",
+      "block_size": 1,
+      "median_bound": 3.0970098906631964,
+      "nominal_pair_clear_count": 33,
+      "nominal_pair_clear_rate": 0.515625,
+      "nominal_token_clear_count": 14,
+      "nominal_token_clear_rate": 0.4375,
+      "right_rank": 0,
+      "status": "offline_geometry_oracle"
+    },
+    "best_shared_affine_core": {
+      "median_radius": 282.24526202293407,
+      "nominal_token_clear_count": 0,
+      "nominal_token_clear_rate": 0.0,
+      "output_rank": 4,
+      "right_rank": 4,
+      "status": "offline_geometry_with_deployable_core_shape"
+    }
+  }
+}

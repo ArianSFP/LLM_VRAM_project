@@ -1,0 +1,9 @@
+{
+  "created": false,
+  "mtime_ns_unchanged": true,
+  "record_checksum_sha256": "f6aa6471331f8ebc727237724b71d7ad8d44d4c0b9d886d39484a2a6faf2f7b6",
+  "record_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_signed_dual_atlas_v1\\databases\\dual_pilot_k8\\expert_142\\D\\candidate_000955_competitor_063142.dual",
+  "sha256_unchanged": true,
+  "size_unchanged": true,
+  "status": "pass_existing_identical_checkpoint_reused"
+}

@@ -1,0 +1,19 @@
+{
+  "factorisations": [
+    "output_head_randomized",
+    "correction_query_svd_train",
+    "joint_query_svd_train"
+  ],
+  "max_rank": 128,
+  "ranks": [
+    0,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "seed": 20260730,
+  "test_opened": false
+}

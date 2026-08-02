@@ -1,0 +1,2 @@
+run_id,stage_B_gate_passed,status,teacher_forced,capture_schedule,captured_positions,backend_path,backend_present,corpus_present,test_payload_opened,blocker
+expanded_trace_capture,False,deferred_by_stage_B_gate,True,1;4;16;64;128,unavailable_not_executed,build/llama-ranktrace-multilayer.exe,False,False,False,complete final-MoE gate has not passed

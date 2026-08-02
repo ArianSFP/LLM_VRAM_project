@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "src/frozen_test_runner.py", line 569, in execute
+    namespace = _load_adapted_source_runner(work)
+  File "src/frozen_test_runner.py", line 558, in _load_adapted_source_runner
+    exec(compile(text, str(runner_path), "exec"), namespace)
+  File "SOURCE_DIR/src/frozen_test_runner.py", line 47, in <module>
+    from genuine_survivor_cascade import ...
+  File "SOURCE_DIR/src/genuine_survivor_cascade.py", line 52, in <module>
+    from progressive_direct_d import ...
+ImportError: cannot import name 'DirectDContainmentError' from 'progressive_direct_d' (WORK_DIR/src/progressive_direct_d.py)
+
+Runner exit code: 1.
+The failure occurred before `load_genuine_test_inputs` was installed or invoked.

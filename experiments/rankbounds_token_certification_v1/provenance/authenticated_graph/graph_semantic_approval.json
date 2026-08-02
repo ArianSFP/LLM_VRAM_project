@@ -1,0 +1,8391 @@
+{
+  "approved": {
+    "aggregate_reference": [
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 0,
+        "name": "ffn_moe_out-0",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_91",
+          "ffn_moe_weighted-0 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 1,
+        "name": "ffn_moe_out-1",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_190",
+          "ffn_moe_weighted-1 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 2,
+        "name": "ffn_moe_out-2",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_289",
+          "ffn_moe_weighted-2 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 3,
+        "name": "ffn_moe_out-3",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_369",
+          "ffn_moe_weighted-3 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 4,
+        "name": "ffn_moe_out-4",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_468",
+          "ffn_moe_weighted-4 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 5,
+        "name": "ffn_moe_out-5",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_567",
+          "ffn_moe_weighted-5 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 6,
+        "name": "ffn_moe_out-6",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_666",
+          "ffn_moe_weighted-6 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 7,
+        "name": "ffn_moe_out-7",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_746",
+          "ffn_moe_weighted-7 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 8,
+        "name": "ffn_moe_out-8",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_845",
+          "ffn_moe_weighted-8 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 9,
+        "name": "ffn_moe_out-9",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_944",
+          "ffn_moe_weighted-9 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 10,
+        "name": "ffn_moe_out-10",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_1043",
+          "ffn_moe_weighted-10 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 11,
+        "name": "ffn_moe_out-11",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_1123",
+          "ffn_moe_weighted-11 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 12,
+        "name": "ffn_moe_out-12",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_1222",
+          "ffn_moe_weighted-12 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 13,
+        "name": "ffn_moe_out-13",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_1321",
+          "ffn_moe_weighted-13 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 14,
+        "name": "ffn_moe_out-14",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_1420",
+          "ffn_moe_weighted-14 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 15,
+        "name": "ffn_moe_out-15",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_1500",
+          "ffn_moe_weighted-15 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 16,
+        "name": "ffn_moe_out-16",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_1599",
+          "ffn_moe_weighted-16 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 17,
+        "name": "ffn_moe_out-17",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_1698",
+          "ffn_moe_weighted-17 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 18,
+        "name": "ffn_moe_out-18",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_1797",
+          "ffn_moe_weighted-18 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 19,
+        "name": "ffn_moe_out-19",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_1877",
+          "ffn_moe_weighted-19 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 20,
+        "name": "ffn_moe_out-20",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_1976",
+          "ffn_moe_weighted-20 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 21,
+        "name": "ffn_moe_out-21",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_2075",
+          "ffn_moe_weighted-21 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 22,
+        "name": "ffn_moe_out-22",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_2174",
+          "ffn_moe_weighted-22 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 23,
+        "name": "ffn_moe_out-23",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_2254",
+          "ffn_moe_weighted-23 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 24,
+        "name": "ffn_moe_out-24",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_2353",
+          "ffn_moe_weighted-24 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 25,
+        "name": "ffn_moe_out-25",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_2452",
+          "ffn_moe_weighted-25 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 26,
+        "name": "ffn_moe_out-26",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_2551",
+          "ffn_moe_weighted-26 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 27,
+        "name": "ffn_moe_out-27",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_2631",
+          "ffn_moe_weighted-27 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 28,
+        "name": "ffn_moe_out-28",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_2730",
+          "ffn_moe_weighted-28 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 29,
+        "name": "ffn_moe_out-29",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_2829",
+          "ffn_moe_weighted-29 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 30,
+        "name": "ffn_moe_out-30",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_2928",
+          "ffn_moe_weighted-30 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 31,
+        "name": "ffn_moe_out-31",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_3008",
+          "ffn_moe_weighted-31 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 32,
+        "name": "ffn_moe_out-32",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_3107",
+          "ffn_moe_weighted-32 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 33,
+        "name": "ffn_moe_out-33",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_3206",
+          "ffn_moe_weighted-33 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 34,
+        "name": "ffn_moe_out-34",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_3305",
+          "ffn_moe_weighted-34 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 35,
+        "name": "ffn_moe_out-35",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_3385",
+          "ffn_moe_weighted-35 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 36,
+        "name": "ffn_moe_out-36",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_3484",
+          "ffn_moe_weighted-36 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 37,
+        "name": "ffn_moe_out-37",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_3583",
+          "ffn_moe_weighted-37 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 38,
+        "name": "ffn_moe_out-38",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_3682",
+          "ffn_moe_weighted-38 (view)"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 39,
+        "name": "ffn_moe_out-39",
+        "operation": "ADD",
+        "role": "aggregate_reference",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "node_3762",
+          "ffn_moe_weighted-39 (view)"
+        ]
+      }
+    ],
+    "down_reference": [
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 0,
+        "name": "ffn_moe_down-0",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.0.ffn_down_exps.weight",
+          "ffn_moe_swiglu-0",
+          "ffn_moe_topk-0"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 1,
+        "name": "ffn_moe_down-1",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.1.ffn_down_exps.weight",
+          "ffn_moe_swiglu-1",
+          "ffn_moe_topk-1"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 2,
+        "name": "ffn_moe_down-2",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.2.ffn_down_exps.weight",
+          "ffn_moe_swiglu-2",
+          "ffn_moe_topk-2"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 3,
+        "name": "ffn_moe_down-3",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.3.ffn_down_exps.weight",
+          "ffn_moe_swiglu-3",
+          "ffn_moe_topk-3"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 4,
+        "name": "ffn_moe_down-4",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.4.ffn_down_exps.weight",
+          "ffn_moe_swiglu-4",
+          "ffn_moe_topk-4"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 5,
+        "name": "ffn_moe_down-5",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.5.ffn_down_exps.weight",
+          "ffn_moe_swiglu-5",
+          "ffn_moe_topk-5"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 6,
+        "name": "ffn_moe_down-6",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.6.ffn_down_exps.weight",
+          "ffn_moe_swiglu-6",
+          "ffn_moe_topk-6"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 7,
+        "name": "ffn_moe_down-7",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.7.ffn_down_exps.weight",
+          "ffn_moe_swiglu-7",
+          "ffn_moe_topk-7"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 8,
+        "name": "ffn_moe_down-8",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.8.ffn_down_exps.weight",
+          "ffn_moe_swiglu-8",
+          "ffn_moe_topk-8"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 9,
+        "name": "ffn_moe_down-9",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.9.ffn_down_exps.weight",
+          "ffn_moe_swiglu-9",
+          "ffn_moe_topk-9"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 10,
+        "name": "ffn_moe_down-10",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.10.ffn_down_exps.weight",
+          "ffn_moe_swiglu-10",
+          "ffn_moe_topk-10"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 11,
+        "name": "ffn_moe_down-11",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.11.ffn_down_exps.weight",
+          "ffn_moe_swiglu-11",
+          "ffn_moe_topk-11"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 12,
+        "name": "ffn_moe_down-12",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.12.ffn_down_exps.weight",
+          "ffn_moe_swiglu-12",
+          "ffn_moe_topk-12"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 13,
+        "name": "ffn_moe_down-13",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.13.ffn_down_exps.weight",
+          "ffn_moe_swiglu-13",
+          "ffn_moe_topk-13"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 14,
+        "name": "ffn_moe_down-14",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.14.ffn_down_exps.weight",
+          "ffn_moe_swiglu-14",
+          "ffn_moe_topk-14"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 15,
+        "name": "ffn_moe_down-15",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.15.ffn_down_exps.weight",
+          "ffn_moe_swiglu-15",
+          "ffn_moe_topk-15"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 16,
+        "name": "ffn_moe_down-16",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.16.ffn_down_exps.weight",
+          "ffn_moe_swiglu-16",
+          "ffn_moe_topk-16"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 17,
+        "name": "ffn_moe_down-17",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.17.ffn_down_exps.weight",
+          "ffn_moe_swiglu-17",
+          "ffn_moe_topk-17"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 18,
+        "name": "ffn_moe_down-18",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.18.ffn_down_exps.weight",
+          "ffn_moe_swiglu-18",
+          "ffn_moe_topk-18"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 19,
+        "name": "ffn_moe_down-19",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.19.ffn_down_exps.weight",
+          "ffn_moe_swiglu-19",
+          "ffn_moe_topk-19"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 20,
+        "name": "ffn_moe_down-20",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.20.ffn_down_exps.weight",
+          "ffn_moe_swiglu-20",
+          "ffn_moe_topk-20"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 21,
+        "name": "ffn_moe_down-21",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.21.ffn_down_exps.weight",
+          "ffn_moe_swiglu-21",
+          "ffn_moe_topk-21"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 22,
+        "name": "ffn_moe_down-22",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.22.ffn_down_exps.weight",
+          "ffn_moe_swiglu-22",
+          "ffn_moe_topk-22"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 23,
+        "name": "ffn_moe_down-23",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.23.ffn_down_exps.weight",
+          "ffn_moe_swiglu-23",
+          "ffn_moe_topk-23"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 24,
+        "name": "ffn_moe_down-24",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.24.ffn_down_exps.weight",
+          "ffn_moe_swiglu-24",
+          "ffn_moe_topk-24"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 25,
+        "name": "ffn_moe_down-25",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.25.ffn_down_exps.weight",
+          "ffn_moe_swiglu-25",
+          "ffn_moe_topk-25"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 26,
+        "name": "ffn_moe_down-26",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.26.ffn_down_exps.weight",
+          "ffn_moe_swiglu-26",
+          "ffn_moe_topk-26"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 27,
+        "name": "ffn_moe_down-27",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.27.ffn_down_exps.weight",
+          "ffn_moe_swiglu-27",
+          "ffn_moe_topk-27"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 28,
+        "name": "ffn_moe_down-28",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.28.ffn_down_exps.weight",
+          "ffn_moe_swiglu-28",
+          "ffn_moe_topk-28"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 29,
+        "name": "ffn_moe_down-29",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.29.ffn_down_exps.weight",
+          "ffn_moe_swiglu-29",
+          "ffn_moe_topk-29"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 30,
+        "name": "ffn_moe_down-30",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.30.ffn_down_exps.weight",
+          "ffn_moe_swiglu-30",
+          "ffn_moe_topk-30"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 31,
+        "name": "ffn_moe_down-31",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.31.ffn_down_exps.weight",
+          "ffn_moe_swiglu-31",
+          "ffn_moe_topk-31"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 32,
+        "name": "ffn_moe_down-32",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.32.ffn_down_exps.weight",
+          "ffn_moe_swiglu-32",
+          "ffn_moe_topk-32"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 33,
+        "name": "ffn_moe_down-33",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.33.ffn_down_exps.weight",
+          "ffn_moe_swiglu-33",
+          "ffn_moe_topk-33"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 34,
+        "name": "ffn_moe_down-34",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.34.ffn_down_exps.weight",
+          "ffn_moe_swiglu-34",
+          "ffn_moe_topk-34"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 35,
+        "name": "ffn_moe_down-35",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.35.ffn_down_exps.weight",
+          "ffn_moe_swiglu-35",
+          "ffn_moe_topk-35"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 36,
+        "name": "ffn_moe_down-36",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.36.ffn_down_exps.weight",
+          "ffn_moe_swiglu-36",
+          "ffn_moe_topk-36"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 37,
+        "name": "ffn_moe_down-37",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.37.ffn_down_exps.weight",
+          "ffn_moe_swiglu-37",
+          "ffn_moe_topk-37"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 38,
+        "name": "ffn_moe_down-38",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.38.ffn_down_exps.weight",
+          "ffn_moe_swiglu-38",
+          "ffn_moe_topk-38"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          65536,
+          65536
+        ],
+        "dtype": "f32",
+        "layer": 39,
+        "name": "ffn_moe_down-39",
+        "operation": "MUL_MAT_ID",
+        "role": "down_reference",
+        "shape": [
+          2048,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.39.ffn_down_exps.weight",
+          "ffn_moe_swiglu-39",
+          "ffn_moe_topk-39"
+        ]
+      }
+    ],
+    "gate_reference": [
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 0,
+        "name": "ffn_moe_gate-0",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.0.ffn_gate_exps.weight",
+          "attn_post_norm-0 (reshaped)",
+          "ffn_moe_topk-0"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 1,
+        "name": "ffn_moe_gate-1",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.1.ffn_gate_exps.weight",
+          "attn_post_norm-1 (reshaped)",
+          "ffn_moe_topk-1"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 2,
+        "name": "ffn_moe_gate-2",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.2.ffn_gate_exps.weight",
+          "attn_post_norm-2 (reshaped)",
+          "ffn_moe_topk-2"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 3,
+        "name": "ffn_moe_gate-3",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.3.ffn_gate_exps.weight",
+          "attn_post_norm-3 (reshaped)",
+          "ffn_moe_topk-3"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 4,
+        "name": "ffn_moe_gate-4",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.4.ffn_gate_exps.weight",
+          "attn_post_norm-4 (reshaped)",
+          "ffn_moe_topk-4"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 5,
+        "name": "ffn_moe_gate-5",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.5.ffn_gate_exps.weight",
+          "attn_post_norm-5 (reshaped)",
+          "ffn_moe_topk-5"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 6,
+        "name": "ffn_moe_gate-6",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.6.ffn_gate_exps.weight",
+          "attn_post_norm-6 (reshaped)",
+          "ffn_moe_topk-6"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 7,
+        "name": "ffn_moe_gate-7",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.7.ffn_gate_exps.weight",
+          "attn_post_norm-7 (reshaped)",
+          "ffn_moe_topk-7"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 8,
+        "name": "ffn_moe_gate-8",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.8.ffn_gate_exps.weight",
+          "attn_post_norm-8 (reshaped)",
+          "ffn_moe_topk-8"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 9,
+        "name": "ffn_moe_gate-9",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.9.ffn_gate_exps.weight",
+          "attn_post_norm-9 (reshaped)",
+          "ffn_moe_topk-9"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 10,
+        "name": "ffn_moe_gate-10",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.10.ffn_gate_exps.weight",
+          "attn_post_norm-10 (reshaped)",
+          "ffn_moe_topk-10"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 11,
+        "name": "ffn_moe_gate-11",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.11.ffn_gate_exps.weight",
+          "attn_post_norm-11 (reshaped)",
+          "ffn_moe_topk-11"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 12,
+        "name": "ffn_moe_gate-12",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.12.ffn_gate_exps.weight",
+          "attn_post_norm-12 (reshaped)",
+          "ffn_moe_topk-12"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 13,
+        "name": "ffn_moe_gate-13",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.13.ffn_gate_exps.weight",
+          "attn_post_norm-13 (reshaped)",
+          "ffn_moe_topk-13"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 14,
+        "name": "ffn_moe_gate-14",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.14.ffn_gate_exps.weight",
+          "attn_post_norm-14 (reshaped)",
+          "ffn_moe_topk-14"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 15,
+        "name": "ffn_moe_gate-15",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.15.ffn_gate_exps.weight",
+          "attn_post_norm-15 (reshaped)",
+          "ffn_moe_topk-15"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 16,
+        "name": "ffn_moe_gate-16",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.16.ffn_gate_exps.weight",
+          "attn_post_norm-16 (reshaped)",
+          "ffn_moe_topk-16"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 17,
+        "name": "ffn_moe_gate-17",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.17.ffn_gate_exps.weight",
+          "attn_post_norm-17 (reshaped)",
+          "ffn_moe_topk-17"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 18,
+        "name": "ffn_moe_gate-18",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.18.ffn_gate_exps.weight",
+          "attn_post_norm-18 (reshaped)",
+          "ffn_moe_topk-18"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 19,
+        "name": "ffn_moe_gate-19",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.19.ffn_gate_exps.weight",
+          "attn_post_norm-19 (reshaped)",
+          "ffn_moe_topk-19"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 20,
+        "name": "ffn_moe_gate-20",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.20.ffn_gate_exps.weight",
+          "attn_post_norm-20 (reshaped)",
+          "ffn_moe_topk-20"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 21,
+        "name": "ffn_moe_gate-21",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.21.ffn_gate_exps.weight",
+          "attn_post_norm-21 (reshaped)",
+          "ffn_moe_topk-21"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 22,
+        "name": "ffn_moe_gate-22",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.22.ffn_gate_exps.weight",
+          "attn_post_norm-22 (reshaped)",
+          "ffn_moe_topk-22"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 23,
+        "name": "ffn_moe_gate-23",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.23.ffn_gate_exps.weight",
+          "attn_post_norm-23 (reshaped)",
+          "ffn_moe_topk-23"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 24,
+        "name": "ffn_moe_gate-24",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.24.ffn_gate_exps.weight",
+          "attn_post_norm-24 (reshaped)",
+          "ffn_moe_topk-24"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 25,
+        "name": "ffn_moe_gate-25",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.25.ffn_gate_exps.weight",
+          "attn_post_norm-25 (reshaped)",
+          "ffn_moe_topk-25"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 26,
+        "name": "ffn_moe_gate-26",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.26.ffn_gate_exps.weight",
+          "attn_post_norm-26 (reshaped)",
+          "ffn_moe_topk-26"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 27,
+        "name": "ffn_moe_gate-27",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.27.ffn_gate_exps.weight",
+          "attn_post_norm-27 (reshaped)",
+          "ffn_moe_topk-27"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 28,
+        "name": "ffn_moe_gate-28",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.28.ffn_gate_exps.weight",
+          "attn_post_norm-28 (reshaped)",
+          "ffn_moe_topk-28"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 29,
+        "name": "ffn_moe_gate-29",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.29.ffn_gate_exps.weight",
+          "attn_post_norm-29 (reshaped)",
+          "ffn_moe_topk-29"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 30,
+        "name": "ffn_moe_gate-30",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.30.ffn_gate_exps.weight",
+          "attn_post_norm-30 (reshaped)",
+          "ffn_moe_topk-30"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 31,
+        "name": "ffn_moe_gate-31",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.31.ffn_gate_exps.weight",
+          "attn_post_norm-31 (reshaped)",
+          "ffn_moe_topk-31"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 32,
+        "name": "ffn_moe_gate-32",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.32.ffn_gate_exps.weight",
+          "attn_post_norm-32 (reshaped)",
+          "ffn_moe_topk-32"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 33,
+        "name": "ffn_moe_gate-33",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.33.ffn_gate_exps.weight",
+          "attn_post_norm-33 (reshaped)",
+          "ffn_moe_topk-33"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 34,
+        "name": "ffn_moe_gate-34",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.34.ffn_gate_exps.weight",
+          "attn_post_norm-34 (reshaped)",
+          "ffn_moe_topk-34"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 35,
+        "name": "ffn_moe_gate-35",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.35.ffn_gate_exps.weight",
+          "attn_post_norm-35 (reshaped)",
+          "ffn_moe_topk-35"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 36,
+        "name": "ffn_moe_gate-36",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.36.ffn_gate_exps.weight",
+          "attn_post_norm-36 (reshaped)",
+          "ffn_moe_topk-36"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 37,
+        "name": "ffn_moe_gate-37",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.37.ffn_gate_exps.weight",
+          "attn_post_norm-37 (reshaped)",
+          "ffn_moe_topk-37"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 38,
+        "name": "ffn_moe_gate-38",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.38.ffn_gate_exps.weight",
+          "attn_post_norm-38 (reshaped)",
+          "ffn_moe_topk-38"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 39,
+        "name": "ffn_moe_gate-39",
+        "operation": "MUL_MAT_ID",
+        "role": "gate_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.39.ffn_gate_exps.weight",
+          "attn_post_norm-39 (reshaped)",
+          "ffn_moe_topk-39"
+        ]
+      }
+    ],
+    "routing_weights": [
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 0,
+        "name": "ffn_moe_weights_norm-0",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-0 (reshaped)",
+          "ffn_moe_weights_sum_clamped-0"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 1,
+        "name": "ffn_moe_weights_norm-1",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-1 (reshaped)",
+          "ffn_moe_weights_sum_clamped-1"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 2,
+        "name": "ffn_moe_weights_norm-2",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-2 (reshaped)",
+          "ffn_moe_weights_sum_clamped-2"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 3,
+        "name": "ffn_moe_weights_norm-3",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-3 (reshaped)",
+          "ffn_moe_weights_sum_clamped-3"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 4,
+        "name": "ffn_moe_weights_norm-4",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-4 (reshaped)",
+          "ffn_moe_weights_sum_clamped-4"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 5,
+        "name": "ffn_moe_weights_norm-5",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-5 (reshaped)",
+          "ffn_moe_weights_sum_clamped-5"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 6,
+        "name": "ffn_moe_weights_norm-6",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-6 (reshaped)",
+          "ffn_moe_weights_sum_clamped-6"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 7,
+        "name": "ffn_moe_weights_norm-7",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-7 (reshaped)",
+          "ffn_moe_weights_sum_clamped-7"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 8,
+        "name": "ffn_moe_weights_norm-8",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-8 (reshaped)",
+          "ffn_moe_weights_sum_clamped-8"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 9,
+        "name": "ffn_moe_weights_norm-9",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-9 (reshaped)",
+          "ffn_moe_weights_sum_clamped-9"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 10,
+        "name": "ffn_moe_weights_norm-10",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-10 (reshaped)",
+          "ffn_moe_weights_sum_clamped-10"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 11,
+        "name": "ffn_moe_weights_norm-11",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-11 (reshaped)",
+          "ffn_moe_weights_sum_clamped-11"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 12,
+        "name": "ffn_moe_weights_norm-12",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-12 (reshaped)",
+          "ffn_moe_weights_sum_clamped-12"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 13,
+        "name": "ffn_moe_weights_norm-13",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-13 (reshaped)",
+          "ffn_moe_weights_sum_clamped-13"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 14,
+        "name": "ffn_moe_weights_norm-14",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-14 (reshaped)",
+          "ffn_moe_weights_sum_clamped-14"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 15,
+        "name": "ffn_moe_weights_norm-15",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-15 (reshaped)",
+          "ffn_moe_weights_sum_clamped-15"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 16,
+        "name": "ffn_moe_weights_norm-16",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-16 (reshaped)",
+          "ffn_moe_weights_sum_clamped-16"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 17,
+        "name": "ffn_moe_weights_norm-17",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-17 (reshaped)",
+          "ffn_moe_weights_sum_clamped-17"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 18,
+        "name": "ffn_moe_weights_norm-18",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-18 (reshaped)",
+          "ffn_moe_weights_sum_clamped-18"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 19,
+        "name": "ffn_moe_weights_norm-19",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-19 (reshaped)",
+          "ffn_moe_weights_sum_clamped-19"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 20,
+        "name": "ffn_moe_weights_norm-20",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-20 (reshaped)",
+          "ffn_moe_weights_sum_clamped-20"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 21,
+        "name": "ffn_moe_weights_norm-21",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-21 (reshaped)",
+          "ffn_moe_weights_sum_clamped-21"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 22,
+        "name": "ffn_moe_weights_norm-22",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-22 (reshaped)",
+          "ffn_moe_weights_sum_clamped-22"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 23,
+        "name": "ffn_moe_weights_norm-23",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-23 (reshaped)",
+          "ffn_moe_weights_sum_clamped-23"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 24,
+        "name": "ffn_moe_weights_norm-24",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-24 (reshaped)",
+          "ffn_moe_weights_sum_clamped-24"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 25,
+        "name": "ffn_moe_weights_norm-25",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-25 (reshaped)",
+          "ffn_moe_weights_sum_clamped-25"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 26,
+        "name": "ffn_moe_weights_norm-26",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-26 (reshaped)",
+          "ffn_moe_weights_sum_clamped-26"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 27,
+        "name": "ffn_moe_weights_norm-27",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-27 (reshaped)",
+          "ffn_moe_weights_sum_clamped-27"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 28,
+        "name": "ffn_moe_weights_norm-28",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-28 (reshaped)",
+          "ffn_moe_weights_sum_clamped-28"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 29,
+        "name": "ffn_moe_weights_norm-29",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-29 (reshaped)",
+          "ffn_moe_weights_sum_clamped-29"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 30,
+        "name": "ffn_moe_weights_norm-30",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-30 (reshaped)",
+          "ffn_moe_weights_sum_clamped-30"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 31,
+        "name": "ffn_moe_weights_norm-31",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-31 (reshaped)",
+          "ffn_moe_weights_sum_clamped-31"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 32,
+        "name": "ffn_moe_weights_norm-32",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-32 (reshaped)",
+          "ffn_moe_weights_sum_clamped-32"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 33,
+        "name": "ffn_moe_weights_norm-33",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-33 (reshaped)",
+          "ffn_moe_weights_sum_clamped-33"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 34,
+        "name": "ffn_moe_weights_norm-34",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-34 (reshaped)",
+          "ffn_moe_weights_sum_clamped-34"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 35,
+        "name": "ffn_moe_weights_norm-35",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-35 (reshaped)",
+          "ffn_moe_weights_sum_clamped-35"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 36,
+        "name": "ffn_moe_weights_norm-36",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-36 (reshaped)",
+          "ffn_moe_weights_sum_clamped-36"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 37,
+        "name": "ffn_moe_weights_norm-37",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-37 (reshaped)",
+          "ffn_moe_weights_sum_clamped-37"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 38,
+        "name": "ffn_moe_weights_norm-38",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-38 (reshaped)",
+          "ffn_moe_weights_sum_clamped-38"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          32,
+          32,
+          32
+        ],
+        "dtype": "f32",
+        "layer": 39,
+        "name": "ffn_moe_weights_norm-39",
+        "operation": "DIV",
+        "role": "routing_weights",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_weights-39 (reshaped)",
+          "ffn_moe_weights_sum_clamped-39"
+        ]
+      }
+    ],
+    "selected_experts": [
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 0,
+        "name": "ffn_moe_topk-0",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-0"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 1,
+        "name": "ffn_moe_topk-1",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-1"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 2,
+        "name": "ffn_moe_topk-2",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-2"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 3,
+        "name": "ffn_moe_topk-3",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-3"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 4,
+        "name": "ffn_moe_topk-4",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-4"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 5,
+        "name": "ffn_moe_topk-5",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-5"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 6,
+        "name": "ffn_moe_topk-6",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-6"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 7,
+        "name": "ffn_moe_topk-7",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-7"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 8,
+        "name": "ffn_moe_topk-8",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-8"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 9,
+        "name": "ffn_moe_topk-9",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-9"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 10,
+        "name": "ffn_moe_topk-10",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-10"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 11,
+        "name": "ffn_moe_topk-11",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-11"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 12,
+        "name": "ffn_moe_topk-12",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-12"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 13,
+        "name": "ffn_moe_topk-13",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-13"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 14,
+        "name": "ffn_moe_topk-14",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-14"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 15,
+        "name": "ffn_moe_topk-15",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-15"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 16,
+        "name": "ffn_moe_topk-16",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-16"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 17,
+        "name": "ffn_moe_topk-17",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-17"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 18,
+        "name": "ffn_moe_topk-18",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-18"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 19,
+        "name": "ffn_moe_topk-19",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-19"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 20,
+        "name": "ffn_moe_topk-20",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-20"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 21,
+        "name": "ffn_moe_topk-21",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-21"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 22,
+        "name": "ffn_moe_topk-22",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-22"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 23,
+        "name": "ffn_moe_topk-23",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-23"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 24,
+        "name": "ffn_moe_topk-24",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-24"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 25,
+        "name": "ffn_moe_topk-25",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-25"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 26,
+        "name": "ffn_moe_topk-26",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-26"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 27,
+        "name": "ffn_moe_topk-27",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-27"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 28,
+        "name": "ffn_moe_topk-28",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-28"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 29,
+        "name": "ffn_moe_topk-29",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-29"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 30,
+        "name": "ffn_moe_topk-30",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-30"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 31,
+        "name": "ffn_moe_topk-31",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-31"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 32,
+        "name": "ffn_moe_topk-32",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-32"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 33,
+        "name": "ffn_moe_topk-33",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-33"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 34,
+        "name": "ffn_moe_topk-34",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-34"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 35,
+        "name": "ffn_moe_topk-35",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-35"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 36,
+        "name": "ffn_moe_topk-36",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-36"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 37,
+        "name": "ffn_moe_topk-37",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-37"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 38,
+        "name": "ffn_moe_topk-38",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-38"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          1024,
+          1024,
+          1024
+        ],
+        "dtype": "i32",
+        "layer": 39,
+        "name": "ffn_moe_topk-39",
+        "operation": "VIEW",
+        "role": "selected_experts",
+        "shape": [
+          8,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_argsort-39"
+        ]
+      }
+    ],
+    "swiglu_reference": [
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 0,
+        "name": "ffn_moe_swiglu-0",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-0",
+          "ffn_moe_up-0"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 1,
+        "name": "ffn_moe_swiglu-1",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-1",
+          "ffn_moe_up-1"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 2,
+        "name": "ffn_moe_swiglu-2",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-2",
+          "ffn_moe_up-2"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 3,
+        "name": "ffn_moe_swiglu-3",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-3",
+          "ffn_moe_up-3"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 4,
+        "name": "ffn_moe_swiglu-4",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-4",
+          "ffn_moe_up-4"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 5,
+        "name": "ffn_moe_swiglu-5",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-5",
+          "ffn_moe_up-5"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 6,
+        "name": "ffn_moe_swiglu-6",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-6",
+          "ffn_moe_up-6"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 7,
+        "name": "ffn_moe_swiglu-7",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-7",
+          "ffn_moe_up-7"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 8,
+        "name": "ffn_moe_swiglu-8",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-8",
+          "ffn_moe_up-8"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 9,
+        "name": "ffn_moe_swiglu-9",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-9",
+          "ffn_moe_up-9"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 10,
+        "name": "ffn_moe_swiglu-10",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-10",
+          "ffn_moe_up-10"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 11,
+        "name": "ffn_moe_swiglu-11",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-11",
+          "ffn_moe_up-11"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 12,
+        "name": "ffn_moe_swiglu-12",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-12",
+          "ffn_moe_up-12"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 13,
+        "name": "ffn_moe_swiglu-13",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-13",
+          "ffn_moe_up-13"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 14,
+        "name": "ffn_moe_swiglu-14",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-14",
+          "ffn_moe_up-14"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 15,
+        "name": "ffn_moe_swiglu-15",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-15",
+          "ffn_moe_up-15"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 16,
+        "name": "ffn_moe_swiglu-16",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-16",
+          "ffn_moe_up-16"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 17,
+        "name": "ffn_moe_swiglu-17",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-17",
+          "ffn_moe_up-17"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 18,
+        "name": "ffn_moe_swiglu-18",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-18",
+          "ffn_moe_up-18"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 19,
+        "name": "ffn_moe_swiglu-19",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-19",
+          "ffn_moe_up-19"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 20,
+        "name": "ffn_moe_swiglu-20",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-20",
+          "ffn_moe_up-20"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 21,
+        "name": "ffn_moe_swiglu-21",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-21",
+          "ffn_moe_up-21"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 22,
+        "name": "ffn_moe_swiglu-22",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-22",
+          "ffn_moe_up-22"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 23,
+        "name": "ffn_moe_swiglu-23",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-23",
+          "ffn_moe_up-23"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 24,
+        "name": "ffn_moe_swiglu-24",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-24",
+          "ffn_moe_up-24"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 25,
+        "name": "ffn_moe_swiglu-25",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-25",
+          "ffn_moe_up-25"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 26,
+        "name": "ffn_moe_swiglu-26",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-26",
+          "ffn_moe_up-26"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 27,
+        "name": "ffn_moe_swiglu-27",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-27",
+          "ffn_moe_up-27"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 28,
+        "name": "ffn_moe_swiglu-28",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-28",
+          "ffn_moe_up-28"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 29,
+        "name": "ffn_moe_swiglu-29",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-29",
+          "ffn_moe_up-29"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 30,
+        "name": "ffn_moe_swiglu-30",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-30",
+          "ffn_moe_up-30"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 31,
+        "name": "ffn_moe_swiglu-31",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-31",
+          "ffn_moe_up-31"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 32,
+        "name": "ffn_moe_swiglu-32",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-32",
+          "ffn_moe_up-32"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 33,
+        "name": "ffn_moe_swiglu-33",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-33",
+          "ffn_moe_up-33"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 34,
+        "name": "ffn_moe_swiglu-34",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-34",
+          "ffn_moe_up-34"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 35,
+        "name": "ffn_moe_swiglu-35",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-35",
+          "ffn_moe_up-35"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 36,
+        "name": "ffn_moe_swiglu-36",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-36",
+          "ffn_moe_up-36"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 37,
+        "name": "ffn_moe_swiglu-37",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-37",
+          "ffn_moe_up-37"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 38,
+        "name": "ffn_moe_swiglu-38",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-38",
+          "ffn_moe_up-38"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 39,
+        "name": "ffn_moe_swiglu-39",
+        "operation": "GLU",
+        "role": "swiglu_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-39",
+          "ffn_moe_up-39"
+        ]
+      }
+    ],
+    "up_reference": [
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 0,
+        "name": "ffn_moe_up-0",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.0.ffn_up_exps.weight",
+          "attn_post_norm-0 (reshaped)",
+          "ffn_moe_topk-0"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 1,
+        "name": "ffn_moe_up-1",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.1.ffn_up_exps.weight",
+          "attn_post_norm-1 (reshaped)",
+          "ffn_moe_topk-1"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 2,
+        "name": "ffn_moe_up-2",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.2.ffn_up_exps.weight",
+          "attn_post_norm-2 (reshaped)",
+          "ffn_moe_topk-2"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 3,
+        "name": "ffn_moe_up-3",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.3.ffn_up_exps.weight",
+          "attn_post_norm-3 (reshaped)",
+          "ffn_moe_topk-3"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 4,
+        "name": "ffn_moe_up-4",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.4.ffn_up_exps.weight",
+          "attn_post_norm-4 (reshaped)",
+          "ffn_moe_topk-4"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 5,
+        "name": "ffn_moe_up-5",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.5.ffn_up_exps.weight",
+          "attn_post_norm-5 (reshaped)",
+          "ffn_moe_topk-5"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 6,
+        "name": "ffn_moe_up-6",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.6.ffn_up_exps.weight",
+          "attn_post_norm-6 (reshaped)",
+          "ffn_moe_topk-6"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 7,
+        "name": "ffn_moe_up-7",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.7.ffn_up_exps.weight",
+          "attn_post_norm-7 (reshaped)",
+          "ffn_moe_topk-7"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 8,
+        "name": "ffn_moe_up-8",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.8.ffn_up_exps.weight",
+          "attn_post_norm-8 (reshaped)",
+          "ffn_moe_topk-8"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 9,
+        "name": "ffn_moe_up-9",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.9.ffn_up_exps.weight",
+          "attn_post_norm-9 (reshaped)",
+          "ffn_moe_topk-9"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 10,
+        "name": "ffn_moe_up-10",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.10.ffn_up_exps.weight",
+          "attn_post_norm-10 (reshaped)",
+          "ffn_moe_topk-10"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 11,
+        "name": "ffn_moe_up-11",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.11.ffn_up_exps.weight",
+          "attn_post_norm-11 (reshaped)",
+          "ffn_moe_topk-11"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 12,
+        "name": "ffn_moe_up-12",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.12.ffn_up_exps.weight",
+          "attn_post_norm-12 (reshaped)",
+          "ffn_moe_topk-12"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 13,
+        "name": "ffn_moe_up-13",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.13.ffn_up_exps.weight",
+          "attn_post_norm-13 (reshaped)",
+          "ffn_moe_topk-13"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 14,
+        "name": "ffn_moe_up-14",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.14.ffn_up_exps.weight",
+          "attn_post_norm-14 (reshaped)",
+          "ffn_moe_topk-14"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 15,
+        "name": "ffn_moe_up-15",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.15.ffn_up_exps.weight",
+          "attn_post_norm-15 (reshaped)",
+          "ffn_moe_topk-15"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 16,
+        "name": "ffn_moe_up-16",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.16.ffn_up_exps.weight",
+          "attn_post_norm-16 (reshaped)",
+          "ffn_moe_topk-16"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 17,
+        "name": "ffn_moe_up-17",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.17.ffn_up_exps.weight",
+          "attn_post_norm-17 (reshaped)",
+          "ffn_moe_topk-17"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 18,
+        "name": "ffn_moe_up-18",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.18.ffn_up_exps.weight",
+          "attn_post_norm-18 (reshaped)",
+          "ffn_moe_topk-18"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 19,
+        "name": "ffn_moe_up-19",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.19.ffn_up_exps.weight",
+          "attn_post_norm-19 (reshaped)",
+          "ffn_moe_topk-19"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 20,
+        "name": "ffn_moe_up-20",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.20.ffn_up_exps.weight",
+          "attn_post_norm-20 (reshaped)",
+          "ffn_moe_topk-20"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 21,
+        "name": "ffn_moe_up-21",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.21.ffn_up_exps.weight",
+          "attn_post_norm-21 (reshaped)",
+          "ffn_moe_topk-21"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 22,
+        "name": "ffn_moe_up-22",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.22.ffn_up_exps.weight",
+          "attn_post_norm-22 (reshaped)",
+          "ffn_moe_topk-22"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 23,
+        "name": "ffn_moe_up-23",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.23.ffn_up_exps.weight",
+          "attn_post_norm-23 (reshaped)",
+          "ffn_moe_topk-23"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 24,
+        "name": "ffn_moe_up-24",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.24.ffn_up_exps.weight",
+          "attn_post_norm-24 (reshaped)",
+          "ffn_moe_topk-24"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 25,
+        "name": "ffn_moe_up-25",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.25.ffn_up_exps.weight",
+          "attn_post_norm-25 (reshaped)",
+          "ffn_moe_topk-25"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 26,
+        "name": "ffn_moe_up-26",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.26.ffn_up_exps.weight",
+          "attn_post_norm-26 (reshaped)",
+          "ffn_moe_topk-26"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 27,
+        "name": "ffn_moe_up-27",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.27.ffn_up_exps.weight",
+          "attn_post_norm-27 (reshaped)",
+          "ffn_moe_topk-27"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 28,
+        "name": "ffn_moe_up-28",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.28.ffn_up_exps.weight",
+          "attn_post_norm-28 (reshaped)",
+          "ffn_moe_topk-28"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 29,
+        "name": "ffn_moe_up-29",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.29.ffn_up_exps.weight",
+          "attn_post_norm-29 (reshaped)",
+          "ffn_moe_topk-29"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 30,
+        "name": "ffn_moe_up-30",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.30.ffn_up_exps.weight",
+          "attn_post_norm-30 (reshaped)",
+          "ffn_moe_topk-30"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 31,
+        "name": "ffn_moe_up-31",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.31.ffn_up_exps.weight",
+          "attn_post_norm-31 (reshaped)",
+          "ffn_moe_topk-31"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 32,
+        "name": "ffn_moe_up-32",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.32.ffn_up_exps.weight",
+          "attn_post_norm-32 (reshaped)",
+          "ffn_moe_topk-32"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 33,
+        "name": "ffn_moe_up-33",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.33.ffn_up_exps.weight",
+          "attn_post_norm-33 (reshaped)",
+          "ffn_moe_topk-33"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 34,
+        "name": "ffn_moe_up-34",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.34.ffn_up_exps.weight",
+          "attn_post_norm-34 (reshaped)",
+          "ffn_moe_topk-34"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 35,
+        "name": "ffn_moe_up-35",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.35.ffn_up_exps.weight",
+          "attn_post_norm-35 (reshaped)",
+          "ffn_moe_topk-35"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 36,
+        "name": "ffn_moe_up-36",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.36.ffn_up_exps.weight",
+          "attn_post_norm-36 (reshaped)",
+          "ffn_moe_topk-36"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 37,
+        "name": "ffn_moe_up-37",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.37.ffn_up_exps.weight",
+          "attn_post_norm-37 (reshaped)",
+          "ffn_moe_topk-37"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 38,
+        "name": "ffn_moe_up-38",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.38.ffn_up_exps.weight",
+          "attn_post_norm-38 (reshaped)",
+          "ffn_moe_topk-38"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 39,
+        "name": "ffn_moe_up-39",
+        "operation": "MUL_MAT_ID",
+        "role": "up_reference",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "blk.39.ffn_up_exps.weight",
+          "attn_post_norm-39 (reshaped)",
+          "ffn_moe_topk-39"
+        ]
+      }
+    ],
+    "x_down": [
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 0,
+        "name": "ffn_moe_swiglu-0",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-0",
+          "ffn_moe_up-0"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 1,
+        "name": "ffn_moe_swiglu-1",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-1",
+          "ffn_moe_up-1"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 2,
+        "name": "ffn_moe_swiglu-2",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-2",
+          "ffn_moe_up-2"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 3,
+        "name": "ffn_moe_swiglu-3",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-3",
+          "ffn_moe_up-3"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 4,
+        "name": "ffn_moe_swiglu-4",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-4",
+          "ffn_moe_up-4"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 5,
+        "name": "ffn_moe_swiglu-5",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-5",
+          "ffn_moe_up-5"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 6,
+        "name": "ffn_moe_swiglu-6",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-6",
+          "ffn_moe_up-6"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 7,
+        "name": "ffn_moe_swiglu-7",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-7",
+          "ffn_moe_up-7"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 8,
+        "name": "ffn_moe_swiglu-8",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-8",
+          "ffn_moe_up-8"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 9,
+        "name": "ffn_moe_swiglu-9",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-9",
+          "ffn_moe_up-9"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 10,
+        "name": "ffn_moe_swiglu-10",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-10",
+          "ffn_moe_up-10"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 11,
+        "name": "ffn_moe_swiglu-11",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-11",
+          "ffn_moe_up-11"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 12,
+        "name": "ffn_moe_swiglu-12",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-12",
+          "ffn_moe_up-12"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 13,
+        "name": "ffn_moe_swiglu-13",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-13",
+          "ffn_moe_up-13"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 14,
+        "name": "ffn_moe_swiglu-14",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-14",
+          "ffn_moe_up-14"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 15,
+        "name": "ffn_moe_swiglu-15",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-15",
+          "ffn_moe_up-15"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 16,
+        "name": "ffn_moe_swiglu-16",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-16",
+          "ffn_moe_up-16"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 17,
+        "name": "ffn_moe_swiglu-17",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-17",
+          "ffn_moe_up-17"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 18,
+        "name": "ffn_moe_swiglu-18",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-18",
+          "ffn_moe_up-18"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 19,
+        "name": "ffn_moe_swiglu-19",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-19",
+          "ffn_moe_up-19"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 20,
+        "name": "ffn_moe_swiglu-20",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-20",
+          "ffn_moe_up-20"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 21,
+        "name": "ffn_moe_swiglu-21",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-21",
+          "ffn_moe_up-21"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 22,
+        "name": "ffn_moe_swiglu-22",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-22",
+          "ffn_moe_up-22"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 23,
+        "name": "ffn_moe_swiglu-23",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-23",
+          "ffn_moe_up-23"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 24,
+        "name": "ffn_moe_swiglu-24",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-24",
+          "ffn_moe_up-24"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 25,
+        "name": "ffn_moe_swiglu-25",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-25",
+          "ffn_moe_up-25"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 26,
+        "name": "ffn_moe_swiglu-26",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-26",
+          "ffn_moe_up-26"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 27,
+        "name": "ffn_moe_swiglu-27",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-27",
+          "ffn_moe_up-27"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 28,
+        "name": "ffn_moe_swiglu-28",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-28",
+          "ffn_moe_up-28"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 29,
+        "name": "ffn_moe_swiglu-29",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-29",
+          "ffn_moe_up-29"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 30,
+        "name": "ffn_moe_swiglu-30",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-30",
+          "ffn_moe_up-30"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 31,
+        "name": "ffn_moe_swiglu-31",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-31",
+          "ffn_moe_up-31"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 32,
+        "name": "ffn_moe_swiglu-32",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-32",
+          "ffn_moe_up-32"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 33,
+        "name": "ffn_moe_swiglu-33",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-33",
+          "ffn_moe_up-33"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 34,
+        "name": "ffn_moe_swiglu-34",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-34",
+          "ffn_moe_up-34"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 35,
+        "name": "ffn_moe_swiglu-35",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-35",
+          "ffn_moe_up-35"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 36,
+        "name": "ffn_moe_swiglu-36",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-36",
+          "ffn_moe_up-36"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 37,
+        "name": "ffn_moe_swiglu-37",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-37",
+          "ffn_moe_up-37"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 38,
+        "name": "ffn_moe_swiglu-38",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-38",
+          "ffn_moe_up-38"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          2048,
+          16384,
+          16384
+        ],
+        "dtype": "f32",
+        "layer": 39,
+        "name": "ffn_moe_swiglu-39",
+        "operation": "GLU",
+        "role": "x_down",
+        "shape": [
+          512,
+          8,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "ffn_moe_gate-39",
+          "ffn_moe_up-39"
+        ]
+      }
+    ],
+    "x_gu": [
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 0,
+        "name": "attn_post_norm-0",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-0",
+          "blk.0.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 1,
+        "name": "attn_post_norm-1",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-1",
+          "blk.1.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 2,
+        "name": "attn_post_norm-2",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-2",
+          "blk.2.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 3,
+        "name": "attn_post_norm-3",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-3",
+          "blk.3.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 4,
+        "name": "attn_post_norm-4",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-4",
+          "blk.4.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 5,
+        "name": "attn_post_norm-5",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-5",
+          "blk.5.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 6,
+        "name": "attn_post_norm-6",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-6",
+          "blk.6.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 7,
+        "name": "attn_post_norm-7",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-7",
+          "blk.7.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 8,
+        "name": "attn_post_norm-8",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-8",
+          "blk.8.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 9,
+        "name": "attn_post_norm-9",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-9",
+          "blk.9.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 10,
+        "name": "attn_post_norm-10",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-10",
+          "blk.10.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 11,
+        "name": "attn_post_norm-11",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-11",
+          "blk.11.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 12,
+        "name": "attn_post_norm-12",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-12",
+          "blk.12.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 13,
+        "name": "attn_post_norm-13",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-13",
+          "blk.13.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 14,
+        "name": "attn_post_norm-14",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-14",
+          "blk.14.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 15,
+        "name": "attn_post_norm-15",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-15",
+          "blk.15.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 16,
+        "name": "attn_post_norm-16",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-16",
+          "blk.16.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 17,
+        "name": "attn_post_norm-17",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-17",
+          "blk.17.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 18,
+        "name": "attn_post_norm-18",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-18",
+          "blk.18.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 19,
+        "name": "attn_post_norm-19",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-19",
+          "blk.19.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 20,
+        "name": "attn_post_norm-20",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-20",
+          "blk.20.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 21,
+        "name": "attn_post_norm-21",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-21",
+          "blk.21.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 22,
+        "name": "attn_post_norm-22",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-22",
+          "blk.22.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 23,
+        "name": "attn_post_norm-23",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-23",
+          "blk.23.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 24,
+        "name": "attn_post_norm-24",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-24",
+          "blk.24.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 25,
+        "name": "attn_post_norm-25",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-25",
+          "blk.25.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 26,
+        "name": "attn_post_norm-26",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-26",
+          "blk.26.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 27,
+        "name": "attn_post_norm-27",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-27",
+          "blk.27.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 28,
+        "name": "attn_post_norm-28",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-28",
+          "blk.28.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 29,
+        "name": "attn_post_norm-29",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-29",
+          "blk.29.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 30,
+        "name": "attn_post_norm-30",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-30",
+          "blk.30.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 31,
+        "name": "attn_post_norm-31",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-31",
+          "blk.31.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 32,
+        "name": "attn_post_norm-32",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-32",
+          "blk.32.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 33,
+        "name": "attn_post_norm-33",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-33",
+          "blk.33.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 34,
+        "name": "attn_post_norm-34",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-34",
+          "blk.34.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 35,
+        "name": "attn_post_norm-35",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-35",
+          "blk.35.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 36,
+        "name": "attn_post_norm-36",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-36",
+          "blk.36.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 37,
+        "name": "attn_post_norm-37",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-37",
+          "blk.37.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 38,
+        "name": "attn_post_norm-38",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-38",
+          "blk.38.post_attention_norm.weight"
+        ]
+      },
+      {
+        "byte_strides": [
+          4,
+          8192,
+          8192,
+          8192
+        ],
+        "dtype": "f32",
+        "layer": 39,
+        "name": "attn_post_norm-39",
+        "operation": "MUL",
+        "role": "x_gu",
+        "shape": [
+          2048,
+          1,
+          1,
+          1
+        ],
+        "source_tensors": [
+          "norm-39",
+          "blk.39.post_attention_norm.weight"
+        ]
+      }
+    ]
+  },
+  "enumeration_directory": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_nvme_sealing_v1\\traces\\stage_a_enumeration_prose_train_01_1tok",
+  "enumeration_manifest_sha256": "b5bb8ffb1ce3f95e0953a3a1a3f136ba73404a7851443bd446169efd033beac0",
+  "graph_sha256": "2f9ca94133c1908ae7dc738be23d2f2a2875dde7ab8edc8c7cdeb5433185c852",
+  "layers": 40,
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "records_enumerated": 3777,
+  "schema": "rankbounds-qwen-capture-map-approval-v1",
+  "status": "pass"
+}

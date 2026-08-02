@@ -1,0 +1,15 @@
+{
+  "schema": "rankbounds-adaptive-hierarchical-paths-v1",
+  "paths": {
+    "H0": [512, "D4", "D6", "DEXACT"],
+    "H1": [512, 256, "D4", "D6", "DEXACT"],
+    "H2": [512, 128, "D4", "D6", "DEXACT"],
+    "H3": [512, 64, "D4", "D6", "DEXACT"],
+    "H4": [512, 32, "D4", "D6", "DEXACT"],
+    "H5": [512, 128, 32, "D4", "D6", "DEXACT"],
+    "H6": [512, 256, 128, 64, 32, "D4", "D6", "DEXACT"],
+    "H7": [512, "adaptive"]
+  },
+  "test_opened": false
+}
+

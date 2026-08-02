@@ -1,0 +1,1 @@
+run_id,status,evidence_grade,test_opened,measurement_scope,page_prediction_hit_rate,useful_bytes,wasted_bytes,certificate_latency_without_prefetch_ms,certificate_latency_with_prefetch_ms

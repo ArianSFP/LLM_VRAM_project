@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="600" viewBox="0 0 980 600">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="490.0" y="34" text-anchor="middle" font-size="23" font-weight="600">Upper-factor rank versus domination slack</text>
+<text x="490.0" y="59" text-anchor="middle" font-size="11" fill="#444">split=validation | evidence=Grade B2 unless noted | sequences=4 | positions=32 | starting width=512 | encoding=FLOAT32_UPWARD | layout=expert_major_streams_plus_expert_major_random_rows_cascade | full vocabulary=yes | test opened=true</text>
+<line x1="95" y1="515" x2="945" y2="515" stroke="#222"/>
+<line x1="95" y1="105" x2="95" y2="515" stroke="#222"/>
+<text x="520.0" y="576" text-anchor="middle" font-size="14">rank</text>
+<text x="24" y="310.0" text-anchor="middle" font-size="14" transform="rotate(-90 24 310.0)">p95 inflation/slack</text>
+<circle cx="95.00" cy="404.29" r="5" fill="#1769aa"><title>rank_one: (1, 1.01461)</title></circle>
+<text x="102.00" y="397.29" font-size="11" fill="#243447">rank_one</text>
+<circle cx="95.00" cy="399.74" r="5" fill="#1769aa"><title>rank_one: (1, 1.01538)</title></circle>
+<text x="102.00" y="392.74" font-size="11" fill="#243447">rank_one</text>
+<circle cx="95.00" cy="326.39" r="5" fill="#1769aa"><title>rank_one: (1, 1.02791)</title></circle>
+<text x="102.00" y="319.39" font-size="11" fill="#243447">rank_one</text>
+<circle cx="95.00" cy="130.18" r="5" fill="#1769aa"><title>rank_one: (1, 1.06142)</title></circle>
+<text x="102.00" y="123.18" font-size="11" fill="#243447">rank_one</text>
+<circle cx="216.43" cy="408.55" r="5" fill="#1769aa"><title>multiplicative_nmf: (2, 1.01388)</title></circle>
+<text x="223.43" y="401.55" font-size="11" fill="#243447">multiplicative_nmf</text>
+<circle cx="216.43" cy="404.21" r="5" fill="#1769aa"><title>multiplicative_nmf: (2, 1.01462)</title></circle>
+<text x="223.43" y="397.21" font-size="11" fill="#243447">multiplicative_nmf</text>
+<circle cx="216.43" cy="335.70" r="5" fill="#1769aa"><title>multiplicative_nmf: (2, 1.02632)</title></circle>
+<text x="223.43" y="328.70" font-size="11" fill="#243447">multiplicative_nmf</text>
+<circle cx="216.43" cy="146.82" r="5" fill="#1769aa"><title>multiplicative_nmf: (2, 1.05858)</title></circle>
+<text x="223.43" y="139.82" font-size="11" fill="#243447">multiplicative_nmf</text>
+<circle cx="459.29" cy="417.21" r="5" fill="#1769aa"><title>multiplicative_nmf: (4, 1.0124)</title></circle>
+<text x="466.29" y="410.21" font-size="11" fill="#243447">multiplicative_nmf</text>
+<circle cx="459.29" cy="414.01" r="5" fill="#1769aa"><title>multiplicative_nmf: (4, 1.01295)</title></circle>
+<text x="466.29" y="407.01" font-size="11" fill="#243447">multiplicative_nmf</text>
+<circle cx="459.29" cy="351.50" r="5" fill="#1769aa"><title>multiplicative_nmf: (4, 1.02362)</title></circle>
+<text x="466.29" y="344.50" font-size="11" fill="#243447">multiplicative_nmf</text>
+<circle cx="459.29" cy="203.19" r="5" fill="#1769aa"><title>multiplicative_nmf: (4, 1.04895)</title></circle>
+<text x="466.29" y="196.19" font-size="11" fill="#243447">multiplicative_nmf</text>
+<circle cx="945.00" cy="489.82" r="5" fill="#1769aa"><title>identity: (8, 1)</title></circle>
+<text x="952.00" y="482.82" font-size="11" fill="#243447">identity</text>
+<circle cx="945.00" cy="489.82" r="5" fill="#1769aa"><title>identity: (8, 1)</title></circle>
+<text x="952.00" y="482.82" font-size="11" fill="#243447">identity</text>
+<circle cx="945.00" cy="489.82" r="5" fill="#1769aa"><title>identity: (8, 1)</title></circle>
+<text x="952.00" y="482.82" font-size="11" fill="#243447">identity</text>
+<circle cx="945.00" cy="489.82" r="5" fill="#1769aa"><title>identity: (8, 1)</title></circle>
+<text x="952.00" y="482.82" font-size="11" fill="#243447">identity</text>
+<text x="945" y="592" text-anchor="end" font-size="10" fill="#666">status=measured</text>
+</svg>

@@ -1,0 +1,9 @@
+{
+  "codec": "high2_centered",
+  "competitor_count": 2,
+  "expert_limit": 16,
+  "layer": 39,
+  "projection": "down",
+  "split": "validation",
+  "test_opened": false
+}

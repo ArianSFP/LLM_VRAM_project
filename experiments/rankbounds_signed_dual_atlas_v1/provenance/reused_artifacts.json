@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "status": "complete_read_only_input_inventory",
+  "source_experiment": "experiments/rankbounds_affine_certificate_v1",
+  "trace_source_experiment": "experiments/rankbounds_token_certification_v1",
+  "primary_trace_corpus": "experiments/rankbounds_token_certification_v1/traces/pilot_128_q8_contract_20260730",
+  "authoritative_model": "Qwen3.6-35B-A3B-Q8_0.gguf",
+  "authoritative_model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "experimental_artifacts_reused_read_only": [
+    "PR #3 manifests, configuration, baseline tables, and captured train/validation trace tensors",
+    "parent whole-sequence split manifest and unopened new-method test inventory",
+    "authoritative GGUF Q8 codes, scales, output norm, output head, and final-layer expert-down tensors"
+  ],
+  "upstream_payloads_copied": false,
+  "complete_GGUF_duplicated": false,
+  "all_generated_databases_below_work_dir": true,
+  "test_payloads_read": false
+}

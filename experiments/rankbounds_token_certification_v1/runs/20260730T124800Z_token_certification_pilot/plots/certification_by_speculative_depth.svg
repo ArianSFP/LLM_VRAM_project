@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680">
+<rect width="100%" height="100%" fill="#f7f4ed"/>
+<text x="42.0" y="48.0" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" text-anchor="start" fill="#16202a">Certification by speculative depth</text>
+<text x="42.0" y="78.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#40505f">split: unavailable | evidence: unavailable | sample count: 0 measurement rows</text>
+<text x="42.0" y="100.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#40505f">candidate: unavailable | suffix depth: unavailable | basis: unavailable</text>
+<text x="42.0" y="122.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start" fill="#40505f">rank range: unavailable | coefficients: unavailable | target dtype: unavailable</text>
+<rect x="105" y="180" width="950" height="360" rx="16" fill="#fffaf0" stroke="#c99b35" stroke-width="2"/>
+<text x="550.0" y="330.0" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#8a5b00">UNAVAILABLE</text>
+<text x="550.0" y="372.0" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle" fill="#5f4a20">speculative_depth.csv has no finite speculative_token_depth/unconditional_certification_rate measurement pair.</text>
+<text x="550.0" y="408.0" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="middle" fill="#5f4a20">No missing result has been plotted as zero.</text>
+</svg>

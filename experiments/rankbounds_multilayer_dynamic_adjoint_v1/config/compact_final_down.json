@@ -1,0 +1,6 @@
+{
+  "coarse_width": 512,
+  "encodings": ["FLOAT32_UPWARD", "FLOAT16_UPWARD", "BLOCK_SCALE_UINT16_G128"],
+  "cascade": ["D4", "D6", "DEXACT"],
+  "selection_metric": "complete_proof_bytes"
+}

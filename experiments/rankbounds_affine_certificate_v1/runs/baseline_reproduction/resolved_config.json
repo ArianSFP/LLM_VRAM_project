@@ -1,0 +1,29 @@
+{
+  "artifact_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\artifacts\\baseline_reproduction.json",
+  "expected_model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "float_tolerance": {
+    "absolute": 1e-12,
+    "relative": 1e-12
+  },
+  "rank_schedule": [
+    0,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "run_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\runs\\baseline_reproduction",
+  "run_id": "baseline_reproduction",
+  "schema": "rankbounds-affine-baseline-reproduction-v1",
+  "source_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1",
+  "source_open_policy": "read_only_no_imports_no_writes",
+  "source_snapshot": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1\\provenance\\source_before.json",
+  "source_tree_verification_phases": [
+    "preflight",
+    "postflight"
+  ],
+  "verify_full_source_snapshot": true,
+  "work_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_affine_certificate_v1"
+}

@@ -1,0 +1,20 @@
+{
+  "affected_tables": [
+    "runs/genuine_factor_validation/tables/certification_by_rank.csv",
+    "runs/genuine_factor_validation/tables/factorisation_comparison.csv",
+    "runs/genuine_factor_validation/tables/factorisation_reconstruction.csv",
+    "runs/genuine_factor_validation/tables/full_vocabulary_scan.csv",
+    "runs/genuine_factor_validation/tables/full_vocabulary_survivors.csv",
+    "runs/genuine_factor_validation/tables/soundness_audit.csv",
+    "runs/genuine_direct_pair_bounds/tables/bound_family_selection.csv",
+    "runs/genuine_direct_pair_bounds/tables/direct_pair_vs_rowwise.csv",
+    "runs/genuine_direct_pair_bounds/tables/pair_residual_norms.csv",
+    "runs/genuine_direct_pair_bounds/tables/soundness_audit.csv"
+  ],
+  "corrected_grade": "GRADE_B_activation_contracted_oracle",
+  "source_scope": [
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_signed_dual_atlas_v1"
+  ],
+  "test_opened": false
+}

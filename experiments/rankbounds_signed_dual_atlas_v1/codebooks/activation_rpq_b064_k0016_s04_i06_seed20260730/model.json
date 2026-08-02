@@ -1,0 +1,72 @@
+{
+  "authoritative_model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "block_count": 8,
+  "block_size": 64,
+  "build_seconds": 0.84609590000764,
+  "codebook_sha256": "873f4bdf2f834b0b5c2e6b3e79afcd728a58b5605d70b72bde0974c82cfe6b30",
+  "codebook_size": 16,
+  "dimension": 512,
+  "iterations": 6,
+  "model_id": "activation_rpq_b064_k0016_s04_i06_seed20260730",
+  "representation": "residual_product_vq_binary64_v1",
+  "resumability": "verify metadata, every shard checksum, and codebook SHA",
+  "schema": "residual-product-vq-model-v1",
+  "seed": 20260730,
+  "serialization_seconds": 0.0800116999889724,
+  "stage_count": 4,
+  "stages": [
+    {
+      "bytes": 65536,
+      "dtype": "little_endian_float64",
+      "file": "stage_00.f64",
+      "sha256": "4142b0099ddcc06fce8a0b00e0c25464c4a13db25c8a7b8757f417af3f54e89b",
+      "shape": [
+        8,
+        16,
+        64
+      ],
+      "stage_index": 0
+    },
+    {
+      "bytes": 65536,
+      "dtype": "little_endian_float64",
+      "file": "stage_01.f64",
+      "sha256": "ca40d166047be284c9a0c7c21a5c12e7e97732bfbafc4090df0b594740dcfeaf",
+      "shape": [
+        8,
+        16,
+        64
+      ],
+      "stage_index": 1
+    },
+    {
+      "bytes": 65536,
+      "dtype": "little_endian_float64",
+      "file": "stage_02.f64",
+      "sha256": "b77e2e00b141ef5ec79b78a6b7417b2f59b3f1d0863c5f228047dde626359cae",
+      "shape": [
+        8,
+        16,
+        64
+      ],
+      "stage_index": 2
+    },
+    {
+      "bytes": 65536,
+      "dtype": "little_endian_float64",
+      "file": "stage_03.f64",
+      "sha256": "bd588fb10814b1ee939265a65ae866658a7e0f7e3d77b0e96b8c9471889fb3e9",
+      "shape": [
+        8,
+        16,
+        64
+      ],
+      "stage_index": 3
+    }
+  ],
+  "test_vectors_used": 0,
+  "training_pool_sha256": "6fa516b0ad995cdae12448a554a9e4cc53f94e183150a88482c9f76e85e245dc",
+  "training_split": "train_only",
+  "training_vectors": 512,
+  "validation_vectors_used_for_training": 0
+}

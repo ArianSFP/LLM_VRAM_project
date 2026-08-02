@@ -1,0 +1,17 @@
+{
+  "schema": "rankbounds-exact-searches-v1",
+  "sequential_chunk_rows": 2048,
+  "methods": [
+    "complete_sequential_scan",
+    "threshold",
+    "maxscore",
+    "wand",
+    "block_max_wand",
+    "cone_tree",
+    "polyhedral_atlas"
+  ],
+  "candidate_excluded_after_tie_semantics": true,
+  "strict_termination": true,
+  "index_must_match_or_superset_scan_survivors": true
+}
+

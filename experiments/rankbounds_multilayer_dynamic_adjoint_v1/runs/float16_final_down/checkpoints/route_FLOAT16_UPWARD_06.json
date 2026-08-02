@@ -1,0 +1,9 @@
+{
+  "encoding": "FLOAT16_UPWARD",
+  "radius_sha256": "bd42781a84f4a1f60281a7435b52e2a30fc4a599f885c1027c7b835308e9f1cc",
+  "sequence": "instruction_val_01",
+  "status": "complete",
+  "test_opened": false,
+  "token_index": 6,
+  "token_position": 6
+}

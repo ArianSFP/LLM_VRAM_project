@@ -1,0 +1,88 @@
+{
+  "inputs": [
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 544,
+      "name": "split_manifest",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/config/split_manifest.json",
+      "sha256": "db358b3ab4530509f75e1f2f11163dfe02ff30377ae481e398aab314f2e0d783",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 15708,
+      "name": "validation_selection",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/final_report/validation_summary.json",
+      "sha256": "f0733548b25316c2b71c8bc94f4741efd40a72ad73fc8d4203662f48741f657a",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 7893,
+      "name": "fixed_width_summary",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/fixed_widths/summary.json",
+      "sha256": "6e7e7d5bbbc5060e705a5df878ee75db8563f540c0872cb7787202413287eff9",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 1350,
+      "name": "fixed_width_table",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/fixed_widths/tables/fixed_width_cascade.csv",
+      "sha256": "b07f0537a3256c045cafad4753516b26e69447c4eab574ab6dd619d1a6604465",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 5147,
+      "name": "repair_baselines",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/proof_byte_audit/tables/exact_repair_baselines.csv",
+      "sha256": "c2e0b060e6507408c5e5cdd609fba84eb615e10328480398f3c2d90b38a180e8",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 9661,
+      "name": "compact_norm_summary",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/norm_encoding_pilot/summary.json",
+      "sha256": "ba9d84fd209b4da9e4c8c5d9488c4a1f7ff198e44a67c576f5b78c2dbf52d691",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 3907,
+      "name": "compact_norm_table",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/norm_encoding_pilot/tables/norm_encoding_results.csv",
+      "sha256": "03c197daa454b8c4d089140f13bad277b4d348e5cc2b420e8ea31b7894d8bbec",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 885,
+      "name": "frozen_test_summary",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/frozen_test/summary.json",
+      "sha256": "44982ee28c32df7e097d77beb3a8d034892f8659a8bbdb2dd2680a8fb8900e2b",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    },
+    {
+      "access": "authenticated_aggregate_source_artifact",
+      "bytes": 1007,
+      "name": "frozen_test_table",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/frozen_test/tables/test_results.csv",
+      "sha256": "bfcf1d1081c31e977d0cf2f4b8fa5a6c40e8192bc2601e0ae773e6f4ce5848dd",
+      "test_payload_deserialised": false,
+      "trace_payload_deserialised": false
+    }
+  ],
+  "model_verification_sha256": "8ac3e55f7b590c42b5dff0a6d7f6befce1760e673ce591b56d6d0d8a4565fd06",
+  "schema": "rankbounds-multilayer-baseline-provenance-v1",
+  "test_payload_files_read": 0
+}

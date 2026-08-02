@@ -1,0 +1,17 @@
+{
+  "blocker": "complete final-MoE gate has not passed",
+  "capture_schedule": [
+    1,
+    4,
+    16,
+    64,
+    128
+  ],
+  "captured_positions": "unavailable_not_executed",
+  "generated_utc": "2026-08-01T23:53:09.223454+00:00",
+  "schema": "rankbounds-multilayer-expanded-trace-controller-v1",
+  "stage_B_gate_passed": false,
+  "status": "deferred_by_stage_B_gate",
+  "teacher_forced": true,
+  "test_opened": false
+}

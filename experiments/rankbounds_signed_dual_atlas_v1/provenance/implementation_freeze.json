@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "status": "validation_selection_complete_no_test_freeze",
+  "implementation_hash_for_selected_cascade": "1e9015717dc1144abb3e5e7f8c82266db75b803840f4401599cae52d04668240",
+  "validation_gate_path": "runs/combined_cascade/validation_gate.json",
+  "validation_gate_sha256": "d99aaf3f3695ed764d115f2deb5a4e275c26539c01491436ed008168cf486131",
+  "validation_gate_passed": false,
+  "frozen_operating_point": false,
+  "test_authorized": false,
+  "test_opened": false,
+  "reason": "The full-vocabulary certification rate was 0/32 and the median and p95 proof-payload gates failed."
+}

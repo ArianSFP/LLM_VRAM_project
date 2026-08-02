@@ -1,0 +1,53 @@
+{
+  "containment_failures": 0,
+  "elapsed_seconds": 60.005615800007945,
+  "evidence_grades": [
+    "nominal_vjp_oracle",
+    "nominal_affine_geometry"
+  ],
+  "grade_c_certificate_claim": false,
+  "methods": [
+    "activation_pca",
+    "activation_pca_normalized",
+    "certificate_greedy_dictionary",
+    "deterministic_random_control",
+    "dual_pca_normalized",
+    "dual_pca_raw",
+    "primal_dual_pca_alpha_0.00",
+    "primal_dual_pca_alpha_0.25",
+    "primal_dual_pca_alpha_0.50",
+    "primal_dual_pca_alpha_0.75",
+    "primal_dual_pca_alpha_1.00",
+    "residual_svd_shared"
+  ],
+  "run_id": "basis_screen_20260730",
+  "selection": {
+    "baseline_rank0_median_bound": 7.486836570249189,
+    "baseline_rank0_nominal_token_clear_rate": 0.09375,
+    "basis_expansion_rule": "rank<=32 and (nominal token-clear rate exceeds rank0 or median bound is at least 2x lower than rank0)",
+    "median_bound": 6.297401956440469,
+    "median_bound_reduction_factor": 1.1888770356467817,
+    "passes_basis_expansion_rule": false,
+    "selected_basis_method": "activation_pca",
+    "selected_right_rank": 64,
+    "test_opened": false,
+    "validation_nominal_token_clear_rate": 0.09375,
+    "validation_pair_clear_rate": 0.171875
+  },
+  "status": "complete",
+  "table_hashes": {
+    "basis_comparison.csv": "e694fea950de60b0e4a38996b27591203687a7d82baa0fc3f22315df3df71031",
+    "basis_sample_support.csv": "d585fac9c5891c7a60c87d4b89c87e8ebc1e5c45b37d8cd5da72e985c2e4d7ba",
+    "basis_spectrum.csv": "6364e50c23903ab50567100a181822e9fd6d316f54e55ffea78ffe2b29225ca7",
+    "certificate_greedy_directions.csv": "ede5dedd95275500c590f0906a4f99a51f4852ce4d98a56ad9c940980b76d922",
+    "first_nominal_clear_rank.csv": "33cc51483b294ce04ea7dc49b66342a60a6142f428a5818ec4ab5b99bce546ca",
+    "resource_usage.csv": "b1da3cabbc622ee11b10b370d11f22f805d557cc2edc406b9555091d1a558175",
+    "soundness_audit.csv": "ce62086a251b7505ba6b95e2efe02fb5785ef70e7320ae3fd02be5acc8c5558f",
+    "validation_selection.csv": "b5a5755a504bbfe2aa650bdd5d25b05cf033c0b9ffc004d6639604203ac121b9"
+  },
+  "test_opened": false,
+  "train_sequences": 8,
+  "train_tokens": 64,
+  "validation_sequences": 4,
+  "validation_tokens": 32
+}

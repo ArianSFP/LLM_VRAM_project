@@ -1,0 +1,283 @@
+{
+  "generated_utc": "2026-07-31T21:28:38.241295+00:00",
+  "git_authentication": {
+    "parent_is_ancestor": true,
+    "parent_source_branch": "agent/rankbounds-folded-mips-certificate-v1",
+    "parent_source_commit": "ab7572fab6a0e2864c6234dc9199d0aa60c163e8",
+    "relevant_tracked_trees_clean": true,
+    "source_branch": "agent/rankbounds-survivor-signed-certificate-v1",
+    "source_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+    "source_tree": "3f8ed1a85bc07c557d6d55a31026c28efc6aa1cd"
+  },
+  "inputs": {
+    "capture_set": {
+      "access_class": "aggregate_trace_metadata_only",
+      "bytes": 16297,
+      "expected_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+      "name": "capture_set",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\capture_set.json",
+      "relative_path": "traces/pilot_128_q8_contract_20260730/capture_set.json",
+      "root": "trace",
+      "schema": "rankbounds-token-certification-capture-set-v1",
+      "sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+      "test_payload": false
+    },
+    "direct_pair_summary": {
+      "access_class": "prior_train_validation_result",
+      "bytes": 2252,
+      "expected_sha256": "96a8ebf18c104e577f996280f443879272cddbcfc32e10ff5484306bd7c07627",
+      "name": "direct_pair_summary",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\runs\\genuine_direct_pair_bounds\\summary.json",
+      "relative_path": "runs/genuine_direct_pair_bounds/summary.json",
+      "root": "parent",
+      "schema": "rankbounds-genuine-direct-pair-bounds-v1",
+      "sha256": "96a8ebf18c104e577f996280f443879272cddbcfc32e10ff5484306bd7c07627",
+      "test_payload": false
+    },
+    "direct_pair_table": {
+      "access_class": "prior_train_validation_result",
+      "bytes": 29011,
+      "expected_sha256": "c0a277816cb8f5055d411bb5d3c47c8fe10f230121ed1e7ec42a6a6d41183aa6",
+      "name": "direct_pair_table",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\runs\\genuine_direct_pair_bounds\\tables\\bound_family_selection.csv",
+      "relative_path": "runs/genuine_direct_pair_bounds/tables/bound_family_selection.csv",
+      "root": "parent",
+      "schema": null,
+      "sha256": "c0a277816cb8f5055d411bb5d3c47c8fe10f230121ed1e7ec42a6a6d41183aa6",
+      "test_payload": false
+    },
+    "factor_summary": {
+      "access_class": "prior_train_validation_result",
+      "bytes": 3190,
+      "expected_sha256": "7145a0fb08405e87177eff637598f7049b85cc77cf9d949acf61e211ea0ec266",
+      "name": "factor_summary",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\runs\\genuine_factor_validation\\summary.json",
+      "relative_path": "runs/genuine_factor_validation/summary.json",
+      "root": "parent",
+      "schema": "rankbounds-genuine-factor-validation-v1",
+      "sha256": "7145a0fb08405e87177eff637598f7049b85cc77cf9d949acf61e211ea0ec266",
+      "test_payload": false
+    },
+    "final_soundness": {
+      "access_class": "prior_train_validation_soundness_audit",
+      "bytes": 501489,
+      "expected_sha256": "332fd22ccd876c1b32a14f1440686476a3f81533801f7235f51742a0ece0eef7",
+      "name": "final_soundness",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\runs\\final_report\\tables\\soundness_audit.csv",
+      "relative_path": "runs/final_report/tables/soundness_audit.csv",
+      "root": "parent",
+      "schema": null,
+      "sha256": "332fd22ccd876c1b32a14f1440686476a3f81533801f7235f51742a0ece0eef7",
+      "test_payload": false
+    },
+    "folded_baseline": {
+      "access_class": "prior_train_validation_result",
+      "bytes": 21005,
+      "expected_sha256": "f0dadddf71a71fd19ab2a5928b1c4b44514c1d612cc8bdc76e3d8de6484c766d",
+      "name": "folded_baseline",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\artifacts\\baseline_reproduction.json",
+      "relative_path": "artifacts/baseline_reproduction.json",
+      "root": "parent",
+      "schema": "rankbounds-folded-mips-baseline-v1",
+      "sha256": "f0dadddf71a71fd19ab2a5928b1c4b44514c1d612cc8bdc76e3d8de6484c766d",
+      "test_payload": false
+    },
+    "survivor_baseline": {
+      "access_class": "committed_source_aggregate_result",
+      "bytes": 5939,
+      "expected_sha256": "14f43b2bbf5831406b6479776e1630658dd7582ead6eaadcb07b7a8f52b5f182",
+      "name": "survivor_baseline",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_survivor_signed_certificate_v1\\artifacts\\baseline_reproduction.json",
+      "relative_path": "artifacts/baseline_reproduction.json",
+      "root": "source",
+      "schema": "rankbounds-survivor-signed-baseline-v1",
+      "sha256": "14f43b2bbf5831406b6479776e1630658dd7582ead6eaadcb07b7a8f52b5f182",
+      "test_payload": false
+    },
+    "survivor_baseline_config": {
+      "access_class": "committed_source_provenance",
+      "bytes": 1368,
+      "expected_sha256": "a3a07ef0f41127f0c0c81fd93d6cfb14a160f4221917d35c027a48ed3f771deb",
+      "name": "survivor_baseline_config",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_survivor_signed_certificate_v1\\runs\\baseline_reproduction\\resolved_config.json",
+      "relative_path": "runs/baseline_reproduction/resolved_config.json",
+      "root": "source",
+      "schema": null,
+      "sha256": "a3a07ef0f41127f0c0c81fd93d6cfb14a160f4221917d35c027a48ed3f771deb",
+      "test_payload": false
+    },
+    "survivor_baseline_provenance": {
+      "access_class": "committed_source_provenance",
+      "bytes": 2205,
+      "expected_sha256": "249195b1ce11aee2bfd536e9b9cb30845ac0dcd9fc9ed27b64d59a35eedcfc31",
+      "name": "survivor_baseline_provenance",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_survivor_signed_certificate_v1\\runs\\baseline_reproduction\\provenance.json",
+      "relative_path": "runs/baseline_reproduction/provenance.json",
+      "root": "source",
+      "schema": null,
+      "sha256": "249195b1ce11aee2bfd536e9b9cb30845ac0dcd9fc9ed27b64d59a35eedcfc31",
+      "test_payload": false
+    },
+    "survivor_evidence_correction": {
+      "access_class": "committed_source_interpretation",
+      "bytes": 2498,
+      "expected_sha256": "d20f2066a929c2dbff92abe4b30e90c973216e7c16d1cd3691270e97d2580dab",
+      "name": "survivor_evidence_correction",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_survivor_signed_certificate_v1\\EVIDENCE_CORRECTION.md",
+      "relative_path": "EVIDENCE_CORRECTION.md",
+      "root": "source",
+      "schema": null,
+      "sha256": "d20f2066a929c2dbff92abe4b30e90c973216e7c16d1cd3691270e97d2580dab",
+      "test_payload": false
+    },
+    "survivor_model_verification": {
+      "access_class": "authenticated_model_metadata",
+      "bytes": 1515,
+      "expected_sha256": "b31b8d75e8bd149952db709ceda7a18b94c3a5f81a0d8af85339ad5d85c5abeb",
+      "name": "survivor_model_verification",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_survivor_signed_certificate_v1\\provenance\\model_verification.json",
+      "relative_path": "provenance/model_verification.json",
+      "root": "source",
+      "schema": "rankbounds-survivor-model-verification-v1",
+      "sha256": "b31b8d75e8bd149952db709ceda7a18b94c3a5f81a0d8af85339ad5d85c5abeb",
+      "test_payload": false
+    },
+    "trace_split": {
+      "access_class": "aggregate_trace_metadata_only",
+      "bytes": 2250,
+      "expected_sha256": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f",
+      "name": "trace_split",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\corpus\\split_manifest.json",
+      "relative_path": "corpus/split_manifest.json",
+      "root": "trace",
+      "schema": "rankbounds-token-certification-corpus-v1",
+      "sha256": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f",
+      "test_payload": false
+    }
+  },
+  "reproduction_command": "scripts/reproduce_baseline.ps1",
+  "runtime_access_ledger": [
+    {
+      "access_class": "committed_source_aggregate_result",
+      "bytes": 5939,
+      "name": "survivor_baseline",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_survivor_signed_certificate_v1\\artifacts\\baseline_reproduction.json",
+      "sha256": "14f43b2bbf5831406b6479776e1630658dd7582ead6eaadcb07b7a8f52b5f182",
+      "test_payload": false
+    },
+    {
+      "access_class": "committed_source_provenance",
+      "bytes": 2205,
+      "name": "survivor_baseline_provenance",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_survivor_signed_certificate_v1\\runs\\baseline_reproduction\\provenance.json",
+      "sha256": "249195b1ce11aee2bfd536e9b9cb30845ac0dcd9fc9ed27b64d59a35eedcfc31",
+      "test_payload": false
+    },
+    {
+      "access_class": "committed_source_provenance",
+      "bytes": 1368,
+      "name": "survivor_baseline_config",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_survivor_signed_certificate_v1\\runs\\baseline_reproduction\\resolved_config.json",
+      "sha256": "a3a07ef0f41127f0c0c81fd93d6cfb14a160f4221917d35c027a48ed3f771deb",
+      "test_payload": false
+    },
+    {
+      "access_class": "committed_source_interpretation",
+      "bytes": 2498,
+      "name": "survivor_evidence_correction",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_survivor_signed_certificate_v1\\EVIDENCE_CORRECTION.md",
+      "sha256": "d20f2066a929c2dbff92abe4b30e90c973216e7c16d1cd3691270e97d2580dab",
+      "test_payload": false
+    },
+    {
+      "access_class": "authenticated_model_metadata",
+      "bytes": 1515,
+      "name": "survivor_model_verification",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_survivor_signed_certificate_v1\\provenance\\model_verification.json",
+      "sha256": "b31b8d75e8bd149952db709ceda7a18b94c3a5f81a0d8af85339ad5d85c5abeb",
+      "test_payload": false
+    },
+    {
+      "access_class": "prior_train_validation_result",
+      "bytes": 21005,
+      "name": "folded_baseline",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\artifacts\\baseline_reproduction.json",
+      "sha256": "f0dadddf71a71fd19ab2a5928b1c4b44514c1d612cc8bdc76e3d8de6484c766d",
+      "test_payload": false
+    },
+    {
+      "access_class": "prior_train_validation_result",
+      "bytes": 2252,
+      "name": "direct_pair_summary",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\runs\\genuine_direct_pair_bounds\\summary.json",
+      "sha256": "96a8ebf18c104e577f996280f443879272cddbcfc32e10ff5484306bd7c07627",
+      "test_payload": false
+    },
+    {
+      "access_class": "prior_train_validation_result",
+      "bytes": 29011,
+      "name": "direct_pair_table",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\runs\\genuine_direct_pair_bounds\\tables\\bound_family_selection.csv",
+      "sha256": "c0a277816cb8f5055d411bb5d3c47c8fe10f230121ed1e7ec42a6a6d41183aa6",
+      "test_payload": false
+    },
+    {
+      "access_class": "prior_train_validation_result",
+      "bytes": 3190,
+      "name": "factor_summary",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\runs\\genuine_factor_validation\\summary.json",
+      "sha256": "7145a0fb08405e87177eff637598f7049b85cc77cf9d949acf61e211ea0ec266",
+      "test_payload": false
+    },
+    {
+      "access_class": "prior_train_validation_soundness_audit",
+      "bytes": 501489,
+      "name": "final_soundness",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_folded_mips_certificate_v1\\runs\\final_report\\tables\\soundness_audit.csv",
+      "sha256": "332fd22ccd876c1b32a14f1440686476a3f81533801f7235f51742a0ece0eef7",
+      "test_payload": false
+    },
+    {
+      "access_class": "aggregate_trace_metadata_only",
+      "bytes": 2250,
+      "name": "trace_split",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\corpus\\split_manifest.json",
+      "sha256": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f",
+      "test_payload": false
+    },
+    {
+      "access_class": "aggregate_trace_metadata_only",
+      "bytes": 16297,
+      "name": "capture_set",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces\\pilot_128_q8_contract_20260730\\capture_set.json",
+      "sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+      "test_payload": false
+    },
+    {
+      "access_class": "work_dir_test_access_control",
+      "bytes": 461,
+      "name": "candidate_test_access_config",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\config\\test_access.json",
+      "sha256": "5db7ad2a518bba0d46b38c3381dc0bbb79823033b912842e356434ab70c13898",
+      "test_payload": false
+    }
+  ],
+  "runtime_test_payload_files_read": 0,
+  "schema": "rankbounds-candidate-major-baseline-v1-provenance",
+  "soundness_authentication": {
+    "aggregate_containment_failures": 0,
+    "aggregate_false_certificates": 0,
+    "aggregate_rows": 1,
+    "audited_rows": 673,
+    "containment_failures": 0,
+    "explicit_containment_rows": 672,
+    "explicit_false_certificate_rows": 672,
+    "false_certificates": 0
+  },
+  "source_empty_filter_bug_corrected": true,
+  "test_state": {
+    "test_authorized": false,
+    "test_opened": false,
+    "test_payload_files_read": 0
+  }
+}

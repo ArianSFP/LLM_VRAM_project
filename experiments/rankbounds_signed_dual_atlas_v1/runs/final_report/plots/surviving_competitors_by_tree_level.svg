@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img">
+<title>Surviving competitors by vocabulary-tree level</title>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#17212b}.tick{font-size:11px}.label{font-size:13px;font-weight:600}.meta{font-size:11px}.legend{font-size:11px}</style>
+<rect x="0" y="0" width="960" height="720" fill="#ffffff"/>
+<text x="480.00" y="30" text-anchor="middle" font-size="18" font-weight="700">Surviving competitors by vocabulary-tree level</text>
+<metadata>split: validation | evidence grade: GRADE_B contained full-vocabulary search; incomplete | sample count: 32 | candidate source: shadow rank-0 | representation: folded-g tree plus conservative expert tail | precision: binary64 contained bounds | full-vocabulary status: 248,320 rows covered; zero Grade-B2 certificates | static-storage assumption: unconstrained static NVMe; runtime traffic primary | test-opened status: closed</metadata>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="82.000" y="512.000" text-anchor="middle">-0.4</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="498.000" text-anchor="end">235903.05</text>
+<line x1="293.000" y1="68.000" x2="293.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="293.000" y="512.000" text-anchor="middle">2.3</text>
+<line x1="82.000" y1="387.500" x2="926.000" y2="387.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="391.500" text-anchor="end">242111.02</text>
+<line x1="504.000" y1="68.000" x2="504.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="504.000" y="512.000" text-anchor="middle">5</text>
+<line x1="82.000" y1="281.000" x2="926.000" y2="281.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="285.000" text-anchor="end">248319</text>
+<line x1="715.000" y1="68.000" x2="715.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="715.000" y="512.000" text-anchor="middle">7.7</text>
+<line x1="82.000" y1="174.500" x2="926.000" y2="174.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="178.500" text-anchor="end">254526.98</text>
+<line x1="926.000" y1="68.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="926.000" y="512.000" text-anchor="middle">10.4</text>
+<line x1="82.000" y1="68.000" x2="926.000" y2="68.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="72.000" text-anchor="end">260734.95</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<text class="label" x="504.000" y="540.000" text-anchor="middle">tree level</text>
+<text class="label" x="20" y="281.000" text-anchor="middle" transform="rotate(-90 20 281.000)">competitors not eliminated</text>
+<polyline points="113.259,281.000 191.407,281.000 269.556,281.000 347.704,281.000 425.852,281.000 504.000,281.000 582.148,281.000 660.296,281.000 738.444,281.000 816.593,281.000 894.741,281.000" fill="none" stroke="#0b6e99" stroke-width="2"/>
+<circle cx="113.259" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="191.407" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="269.556" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="347.704" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="425.852" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="504.000" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="582.148" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="660.296" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="738.444" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="816.593" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="894.741" cy="281.000" r="3" fill="#0b6e99"/>
+<line x1="92.000" y1="84.000" x2="112.000" y2="84.000" stroke="#0b6e99" stroke-width="2"/>
+<text class="legend" x="118.000" y="88.000">conservative folded-g tree</text>
+<text class="meta" x="24.000" y="572.000">split: validation</text>
+<text class="meta" x="24.000" y="590.000">evidence grade: GRADE_B contained full-vocabulary search; incomplete</text>
+<text class="meta" x="24.000" y="608.000">sample count: 32</text>
+<text class="meta" x="24.000" y="626.000">candidate source: shadow rank-0</text>
+<text class="meta" x="24.000" y="644.000">representation: folded-g tree plus conservative expert tail</text>
+<text class="meta" x="504.000" y="572.000">precision: binary64 contained bounds</text>
+<text class="meta" x="504.000" y="590.000">full-vocabulary status: 248,320 rows covered; zero Grade-B2 certificates</text>
+<text class="meta" x="504.000" y="608.000">static-storage assumption: unconstrained static NVMe; runtime traffic primary</text>
+<text class="meta" x="504.000" y="626.000">test-opened status: closed</text>
+</svg>

@@ -1,0 +1,36 @@
+{
+  "schema": "rankbounds-token-certification-stage-wall-timing-v1",
+  "timing_label": "low_memory_nvme_experiment_timing",
+  "certificate_claim": false,
+  "measurement_scope": "process wall time observed by the experiment orchestrator",
+  "runs": [
+    {
+      "run_id": "frozen_main_empirical_validation_20260730",
+      "split": "validation",
+      "sequences": 4,
+      "tokens": 32,
+      "rank_token_rows": 224,
+      "rank_schedule": [0, 2, 4, 8, 16, 32, 64],
+      "wall_seconds": 1553.6,
+      "maximum_observed_process_working_set_bytes": 855126016,
+      "status": "complete"
+    },
+    {
+      "run_id": "frozen_main_empirical_test_20260730",
+      "split": "test",
+      "sequences": 4,
+      "tokens": 32,
+      "rank_token_rows": 224,
+      "rank_schedule": [0, 2, 4, 8, 16, 32, 64],
+      "wall_seconds": 1534.0,
+      "maximum_observed_process_working_set_bytes": 855789568,
+      "status": "complete"
+    }
+  ],
+  "limitations": [
+    "These are research-run wall times, not production token throughput.",
+    "They include low-memory mmap and NVMe paging effects on this machine.",
+    "They are shadow-evaluation times, not time to a valid token certificate.",
+    "No trustworthy physical-NVMe byte counter was available."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "rankbounds-candidate-major-frozen-operating-point-v1",
+  "frozen": false,
+  "authorized": false,
+  "test_opened": false,
+  "reason": "not frozen: final validation gate failed median and p95 runtime proof traffic thresholds",
+  "final_validation_gate_passed": false,
+  "selected_validation_operating_point": "top1, blockwise direct-pair width 32, float32 upward norms, D4/DS/D6/DEXACT"
+}

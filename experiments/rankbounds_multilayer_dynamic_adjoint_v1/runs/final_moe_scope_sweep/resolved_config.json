@@ -1,0 +1,45 @@
+{
+  "affine_generator_directional": "unavailable_row_L2_metadata_does_not_encode_shared_generators",
+  "chunk_rows": 4096,
+  "directional_row_batch": 512,
+  "fused_resident_folded_G": "hypothetical_projection_not_gate_eligible",
+  "margin_bound_modes": [
+    "hidden_coordinate_rowwise_scores",
+    "candidate_competitor_scalar_directional",
+    "rowwise_directional_intersection"
+  ],
+  "nonlinear_methods": [
+    "coordinate_interval",
+    "first_order_plus_remainder_intersection"
+  ],
+  "residual_metadata": "FLOAT16_UPWARD_row_L2",
+  "scopes": [
+    "B0",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5"
+  ],
+  "source_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "stage_B_gate_traffic_contract": "low_memory_actual_full_folded_G_interval_pass_plus_metadata_and_refinement",
+  "survivor_direct_D": {
+    "activation_contract": "gate_up_derived_interval_not_exact_x",
+    "coefficient_source": "candidate_major_Rd_transpose_times_Gd_minus_Gj",
+    "compact_D4_D6_status": "not_implemented_not_charged",
+    "comparison_Q8_bytes": 26738688,
+    "conservative_pages_per_expert_stage": 4,
+    "logical_bytes_per_expert_stage": 8192,
+    "max_survivors": 2048,
+    "page_budget_bytes": 18874560,
+    "page_layout": "expert_specific_separate_endpoint_arrays",
+    "record_encoding": "binary64_lower_upper_endpoints_each_stage",
+    "selection_inputs": "runtime_survivor_counts_only",
+    "stages": [
+      "D4",
+      "D6",
+      "DEXACT"
+    ]
+  },
+  "test_opened": false
+}

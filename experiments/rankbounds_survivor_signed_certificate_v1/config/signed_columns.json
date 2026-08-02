@@ -1,0 +1,10 @@
+{
+  "column_counts": [0, 2, 4, 8, 16, 32, 64, 128, 256, 512],
+  "schedulers": [
+    "runtime_abs_weighted_activation_times_static_max_column",
+    "training_mean_reduction_per_byte",
+    "training_p90_reduction_per_byte",
+    "candidate_expert_specific"
+  ],
+  "layout": "column_major_full_vocabulary_then_row_major_direct_d"
+}

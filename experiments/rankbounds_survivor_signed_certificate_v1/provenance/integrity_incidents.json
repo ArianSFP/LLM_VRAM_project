@@ -1,0 +1,25 @@
+{
+  "schema": "rankbounds-survivor-integrity-incidents-v1",
+  "incidents": [
+    {
+      "id": "prefreeze_validation_launch",
+      "status": "quarantined_not_evidence",
+      "started_local": "2026-07-31T19:46:11+01:00",
+      "stopped_local": "2026-07-31T19:52:00+01:00",
+      "reason": "The process loaded genuine_validation.py before final arithmetic-audit fixes and before the implementation hash was frozen.",
+      "extent": "Five validation-token checkpoints, 50 partial survivor arrays, five complete candidate norm caches, and one incomplete candidate norm cache; no authoritative summary.",
+      "disposition": "All partial run, generated, and database paths were moved beneath WORK_DIR/tmp/prefreeze_diagnostic_20260731T194611 and are excluded from every evidence table and proof input.",
+      "accepted_evidence": false
+    },
+    {
+      "id": "transient_source_bytecode",
+      "status": "removed_accessible_inventory_restored_strict_isolation_blocked",
+      "created_utc": "2026-07-31T18:47:32Z",
+      "reason": "A non--B audit import accidentally wrote 16 CPython bytecode cache files inside DUAL_SOURCE_DIR and TRACE_SOURCE_DIR.",
+      "extent": "One new .pyc in DUAL_SOURCE_DIR and fifteen new .pyc files in TRACE_SOURCE_DIR; every path was absent from the before manifests and shared the disclosed creation window.",
+      "disposition": "The 16 exact newly-created paths were removed after manifest and timestamp checks. No pre-existing file was removed. All readable before/after file records and aggregate hashes match, but strict isolation remains blocked by nine inaccessible cache paths.",
+      "protocol_compliance": "unexpected_outside_WORK_DIR_write",
+      "accepted_evidence": false
+    }
+  ]
+}

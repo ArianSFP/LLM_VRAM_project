@@ -1,0 +1,37 @@
+{
+  "candidate_source": "high2_centered_shadow_rank_0_label_free",
+  "dual_inventory_sha256": "32d4c2353152b2822cf7e2c9e3af1f93ff7b7167cf7541d768bea388947c3477",
+  "dual_run_id": "dual_pilot_k8",
+  "dual_summary_sha256": "63440631f4c9ee9b254f7b703eb89f462846302f8f18d84a4def4524deeaa857",
+  "expected_query_dimension": 6144,
+  "full_vocabulary_status": "not_evaluated_identity_only",
+  "model_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "normalization_contract": "captured_ffn_moe_weights_norm_ordered",
+  "route_order_contract": "captured_order_no_sorting",
+  "run_id": "route_query_identity",
+  "schema": "rankbounds-signed-dual-route-query-identity-v1",
+  "source_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1",
+  "test_opened": false,
+  "test_selectable": false,
+  "token_certificate_claim": false,
+  "top129_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_signed_dual_atlas_v1\\runs\\folded_head\\tables\\top129_candidates.csv",
+  "top129_sha256": "450cb21ee9ee0845e0e87eb997296f92bdd8b9ae6734c4c1b5eb529e1b0d11fd",
+  "train_sequence_allowlist": [
+    "code_train_01",
+    "dialogue_train_01",
+    "instruction_train_01",
+    "long_context_train_01",
+    "math_train_01",
+    "prose_train_01",
+    "structured_train_01",
+    "technical_train_01"
+  ],
+  "validation_sequence_allowlist": [
+    "instruction_val_01",
+    "math_val_01",
+    "prose_val_01",
+    "structured_val_01"
+  ],
+  "validation_target_used": false
+}

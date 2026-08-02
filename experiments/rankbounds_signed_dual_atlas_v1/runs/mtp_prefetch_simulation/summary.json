@@ -1,0 +1,9 @@
+{
+  "certificate_claim": false,
+  "evidence_grade": "unavailable",
+  "measurement_rows": 0,
+  "new_method_test_opened": false,
+  "reason": "No genuine MTP depth-one proof-page trace was established inside this experiment; no simulation measurement was made.",
+  "schema": "rankbounds-mtp-proof-prefetch-status-v1",
+  "status": "unavailable"
+}

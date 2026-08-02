@@ -1,0 +1,5 @@
+{
+  "enabled_only_after_fixed_route_suffix_gate": true,
+  "strict_topk_separation": true,
+  "branch_over_routes": false
+}

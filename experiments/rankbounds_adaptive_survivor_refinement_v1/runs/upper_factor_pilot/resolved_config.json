@@ -1,0 +1,16 @@
+{
+  "source_commit": "2258680e8fe888429012ff5741b54bef45ef2144",
+  "source_result_commit": "013917e61d733e1a2dbfd2603b1314a10a47d8a0",
+  "ranks": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "sparse": [
+    0,
+    2,
+    4,
+    8
+  ]
+}

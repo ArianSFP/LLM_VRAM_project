@@ -1,0 +1,8 @@
+{
+  "final_head_backend_gap": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\provenance\\final_head_backend_gap.json",
+  "final_head_backend_gap_sha256": "0a512a1d46b7e79eede807fdbc10ea469f3e4ca9e7d005540dfd5694dbef38c2",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "run_id": "20260730T140100Z_suffix_depth_blocked",
+  "schema": "rankbounds-token-certification-blocked-stage-provenance-v1",
+  "whole_suffix_grade_c_authorized": false
+}

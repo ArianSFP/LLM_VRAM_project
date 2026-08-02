@@ -1,0 +1,59 @@
+{
+  "all_model_layers_covered": false,
+  "capability_rows": 36,
+  "captured_operator_layers": [
+    39
+  ],
+  "conclusion": "The corpus fully supports final-layer down and exact-activation final-MoE audits, but it cannot support genuine K>=2 suffix experiments or dynamic-adjoint training. A trace-producer extension is scientifically required.",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "raw_capture_requires_semantic_assembly": true,
+  "schema": "rankbounds-multilayer-trace-capability-v1",
+  "source_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "stage_readiness": {
+    "all_40_layers": {
+      "reason": "existing corpus is final-layer-only",
+      "trace_support": "blocked"
+    },
+    "stage_A_final_down_complete_validation": {
+      "reason": "final-layer selected experts, weights, exact down inputs, final states and logits are captured",
+      "trace_support": "available"
+    },
+    "stage_B_complete_final_MoE_local_scopes": {
+      "reason": "final-layer gate/up input and outputs, SwiGLU input, down outputs and aggregate are captured",
+      "trace_support": "available_with_attention_input_caveat"
+    },
+    "stage_C_exact_activation_suffix_K1": {
+      "reason": "only layer 39 local expert activations are captured",
+      "trace_support": "available_for_final_MoE_sites"
+    },
+    "stage_C_exact_activation_suffix_K2_plus": {
+      "reason": "no routed-MoE activation coverage exists for layers 0 through 38",
+      "trace_support": "blocked_missing_multilayer_activations"
+    },
+    "stage_D_dynamic_adjoint_training": {
+      "reason": "the corpus contains forward final-layer captures only",
+      "trace_support": "blocked_missing_adjoints_and_multilayer_graph_state"
+    },
+    "stage_E_or_F_rigorous_suffix_K2_plus": {
+      "reason": "trace expansion is required before genuine containment audits",
+      "trace_support": "blocked_missing_multilayer_bound_audit_activations"
+    }
+  },
+  "status": "complete",
+  "test_directories_discovered_by_name": 4,
+  "test_metadata_files_opened": 0,
+  "test_payload_files_opened": 0,
+  "trace_capture_set_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+  "trace_corpus_aggregate_sha256": "2b84945c9246b6baef6e83f657399f643ea70abb687abf1841320be22e7b37fa",
+  "trace_payload_files_opened": 0,
+  "trace_payloads_deserialised": 0,
+  "train": {
+    "positions": 64,
+    "sequences": 8
+  },
+  "train_validation_metadata_files_opened": 24,
+  "validation": {
+    "positions": 32,
+    "sequences": 4
+  }
+}

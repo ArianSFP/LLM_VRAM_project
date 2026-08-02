@@ -1,0 +1,84 @@
+{
+  "schema": "rankbounds-token-certification-progressive-stop-v1",
+  "run_id": "nominal_validation_top2_corrected_ranks0_64_20260730",
+  "evidence_grade": "nominal_vjp_oracle",
+  "certificate_claim": false,
+  "split": "validation",
+  "sequence_count": 4,
+  "token_count": 32,
+  "competitor_k": 2,
+  "basis": "activation_pca",
+  "coefficient_precision": "int16_row_scaled",
+  "vjp_target_contract": "continuous_float64_rmsnorm_plus_dequantized_q8_real_unembedding_surrogate",
+  "rank_results": [
+    {
+      "rank": 0,
+      "tokens_with_both_nominal_top2_inequalities_clear": 3,
+      "fraction": 0.09375,
+      "mean_nominal_bound": 7.435872786117357,
+      "mean_actual_whole_suffix_margin_error": 0.11059386022291592
+    },
+    {
+      "rank": 2,
+      "tokens_with_both_nominal_top2_inequalities_clear": 3,
+      "fraction": 0.09375,
+      "mean_nominal_bound": 7.394134530102712,
+      "mean_actual_whole_suffix_margin_error": 0.11149533202594958
+    },
+    {
+      "rank": 4,
+      "tokens_with_both_nominal_top2_inequalities_clear": 3,
+      "fraction": 0.09375,
+      "mean_nominal_bound": 7.367112966187489,
+      "mean_actual_whole_suffix_margin_error": 0.1122428996719072
+    },
+    {
+      "rank": 8,
+      "tokens_with_both_nominal_top2_inequalities_clear": 3,
+      "fraction": 0.09375,
+      "mean_nominal_bound": 7.246503656739572,
+      "mean_actual_whole_suffix_margin_error": 0.11093295176898349
+    },
+    {
+      "rank": 16,
+      "tokens_with_both_nominal_top2_inequalities_clear": 2,
+      "fraction": 0.0625,
+      "mean_nominal_bound": 7.153648160665581,
+      "mean_actual_whole_suffix_margin_error": 0.10685537647745949
+    },
+    {
+      "rank": 32,
+      "tokens_with_both_nominal_top2_inequalities_clear": 3,
+      "fraction": 0.09375,
+      "mean_nominal_bound": 6.69810508265149,
+      "mean_actual_whole_suffix_margin_error": 0.10501237553557785
+    },
+    {
+      "rank": 64,
+      "tokens_with_both_nominal_top2_inequalities_clear": 3,
+      "fraction": 0.09375,
+      "mean_nominal_bound": 6.119176215231821,
+      "mean_nominal_tail_bound": 6.118500154684865,
+      "mean_coefficient_contribution": 0.0006170584868408736,
+      "mean_actual_linearized_local_error": 0.10850511664514136,
+      "mean_actual_whole_suffix_margin_error": 0.10927355879406409,
+      "mean_shadow_margin": 3.916823964768808
+    }
+  ],
+  "dominant_term": "omitted_residual_tail",
+  "decision": "stop_before_full_competitor_oracle_deeper_suffix_or_codebook",
+  "token_directed_rank_geometry_verdict": "INEFFECTIVE",
+  "reason": "Only 3 of 32 validation tokens cleared both nominal top-2 inequalities at rank 64, with no gain over rank 0; the nominal bound remained dominated by the omitted residual tail.",
+  "timing": {
+    "label": "low_memory_nvme_experiment_timing",
+    "wall_seconds": 1694.7,
+    "maximum_observed_process_working_set_bytes": 838836224,
+    "production_throughput_claim": false
+  },
+  "limitations": [
+    "This is a post-test validation screen, not a frozen held-out test result.",
+    "It covers two important competitors, not the full vocabulary.",
+    "It uses a continuous float64 RMSNorm plus dequantized-Q8-real unembedding surrogate VJP, not the authoritative finite-precision backend VJP.",
+    "It is not a rigorous suffix certificate."
+  ]
+}

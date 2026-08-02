@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="600" viewBox="0 0 980 600">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="490.0" y="34" text-anchor="middle" font-size="23" font-weight="600">Median and p95 bytes versus starting width</text>
+<text x="490.0" y="59" text-anchor="middle" font-size="11" fill="#444">split=validation | evidence=Grade B2 unless noted | sequences=4 | positions=32 | starting width=512 | encoding=FLOAT32_UPWARD | layout=expert_major_streams_plus_expert_major_random_rows_cascade | full vocabulary=yes | test opened=true</text>
+<line x1="95" y1="515" x2="945" y2="515" stroke="#222"/>
+<line x1="95" y1="105" x2="95" y2="515" stroke="#222"/>
+<text x="520.0" y="576" text-anchor="middle" font-size="14">starting width</text>
+<text x="24" y="310.0" text-anchor="middle" font-size="14" transform="rotate(-90 24 310.0)">bytes</text>
+<circle cx="95.00" cy="131.38" r="5" fill="#1769aa"><title>32: (32, 1.27154e+08)</title></circle>
+<text x="102.00" y="124.38" font-size="11" fill="#243447">32</text>
+<circle cx="95.00" cy="130.18" r="5" fill="#1769aa"><title>32: (32, 1.27554e+08)</title></circle>
+<text x="102.00" y="123.18" font-size="11" fill="#243447">32</text>
+<circle cx="151.67" cy="322.55" r="5" fill="#1769aa"><title>64: (64, 6.35855e+07)</title></circle>
+<text x="158.67" y="315.55" font-size="11" fill="#243447">64</text>
+<circle cx="151.67" cy="321.09" r="5" fill="#1769aa"><title>64: (64, 6.40721e+07)</title></circle>
+<text x="158.67" y="314.09" font-size="11" fill="#243447">64</text>
+<circle cx="265.00" cy="418.14" r="5" fill="#1769aa"><title>128: (128, 3.18007e+07)</title></circle>
+<text x="272.00" y="411.14" font-size="11" fill="#243447">128</text>
+<circle cx="265.00" cy="416.59" r="5" fill="#1769aa"><title>128: (128, 3.23159e+07)</title></circle>
+<text x="272.00" y="409.59" font-size="11" fill="#243447">128</text>
+<circle cx="491.67" cy="465.93" r="5" fill="#1769aa"><title>256: (256, 1.59104e+07)</title></circle>
+<text x="498.67" y="458.93" font-size="11" fill="#243447">256</text>
+<circle cx="491.67" cy="464.31" r="5" fill="#1769aa"><title>256: (256, 1.6449e+07)</title></circle>
+<text x="498.67" y="457.31" font-size="11" fill="#243447">256</text>
+<circle cx="945.00" cy="489.82" r="5" fill="#1769aa"><title>512: (512, 7.96522e+06)</title></circle>
+<text x="952.00" y="482.82" font-size="11" fill="#243447">512</text>
+<circle cx="945.00" cy="488.17" r="5" fill="#1769aa"><title>512: (512, 8.51571e+06)</title></circle>
+<text x="952.00" y="481.17" font-size="11" fill="#243447">512</text>
+<text x="945" y="592" text-anchor="end" font-size="10" fill="#666">status=measured</text>
+</svg>

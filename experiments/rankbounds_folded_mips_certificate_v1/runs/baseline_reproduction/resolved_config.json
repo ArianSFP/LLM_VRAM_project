@@ -1,0 +1,136 @@
+{
+  "boolean_contract": "only exact JSON booleans or CSV strings True/False",
+  "evidence_allowlist": {
+    "atlas_results": {
+      "kind": "csv",
+      "relative_path": "runs/proof_atlas/tables/proof_atlas_results.csv",
+      "root": "source",
+      "sha256": "f982dd53f780336d8f34d797e5e962d88e90cdafbf02ecefec2acb7ea77e19dc"
+    },
+    "combined_cascade": {
+      "kind": "csv",
+      "relative_path": "runs/combined_cascade/tables/repair_cascade.csv",
+      "root": "source",
+      "sha256": "77e251522b705accbfed080cb3537e78f30263e56a953e9170b640662f1f7b19"
+    },
+    "combined_soundness": {
+      "kind": "csv",
+      "relative_path": "runs/combined_cascade/tables/soundness_audit.csv",
+      "root": "source",
+      "sha256": "c8dbca4d2d35c7af2550b0f40ad3bfe82b838aad172d794181d3515b2ca0bdee"
+    },
+    "direct_difference_audit": {
+      "kind": "csv",
+      "relative_path": "runs/dual_pilot_k8/tables/direct_difference_audit.csv",
+      "root": "source",
+      "sha256": "cb98e406505e74f6a9f3536a206be0227d918e39835c7748ca53d9c1a707abf0"
+    },
+    "dual_first_clear": {
+      "kind": "csv",
+      "relative_path": "runs/dual_pilot_k8/tables/dual_precision_first_clear.csv",
+      "root": "source",
+      "sha256": "3170e00fd73940068a6cd95e717650c9d09116a5fd2b9d957dc6275a3adea030"
+    },
+    "dual_progressive": {
+      "kind": "csv",
+      "relative_path": "runs/dual_pilot_k8/tables/progressive_dual_precision.csv",
+      "root": "source",
+      "sha256": "5ef5ac9a5122ef2a03bdc283405627990c307e541570482d896a145480ab42ec"
+    },
+    "exact_pair_margins": {
+      "kind": "csv",
+      "relative_path": "runs/dual_pilot_k8/tables/exact_pair_margins.csv",
+      "root": "source",
+      "sha256": "6b2845e3d45b2b29ac739415ab05722fec0a255adabb119a9030206d6f6ddc18"
+    },
+    "final_soundness": {
+      "kind": "csv",
+      "relative_path": "runs/final_report/tables/soundness_audit.csv",
+      "root": "source",
+      "sha256": "b94d171fa77d280400fdc9b26ba9bc536b391c4083cc764aae2f0eb05ad42075"
+    },
+    "final_summary": {
+      "kind": "json",
+      "relative_path": "runs/final_report/summary.json",
+      "root": "source",
+      "sha256": "f252bb4b552132386b521d1ffdb80e97a54a305ac22a4b38253cae5ceb5e0f35"
+    },
+    "folded_audit": {
+      "kind": "csv",
+      "relative_path": "runs/folded_head/tables/rmsnorm_cancellation_audit.csv",
+      "root": "source",
+      "sha256": "379388dc42425e61e90bb654e93905b1ca2fdc49631986aa4d589a2def60c009"
+    },
+    "frozen_operating_point": {
+      "kind": "json",
+      "relative_path": "config/frozen_operating_point.json",
+      "root": "source",
+      "sha256": "dd5bbeb18e88381883a3256be9682c097bac3b0c45e51aec4481060ae0c3beb9"
+    },
+    "implementation_freeze": {
+      "kind": "json",
+      "relative_path": "provenance/implementation_freeze.json",
+      "root": "source",
+      "sha256": "d0f6ad778f0dbbf56078bbb08ac26b4c8d8fe708f27853f69b8e957940bccbe2"
+    },
+    "model_verification": {
+      "kind": "json",
+      "relative_path": "provenance/model_verification.json",
+      "root": "source",
+      "sha256": "9efe0776322294e2a3f99792e4a8601ba6cb6568e550eaa30eb4518190a123b4"
+    },
+    "source_split_manifest": {
+      "kind": "json",
+      "relative_path": "config/split_manifest.json",
+      "root": "source",
+      "sha256": "4846b991603874b77ed98c0d7e2e406f78e3baff7f0ad6b9b17f8b98c46dcfa9"
+    },
+    "surviving_competitors": {
+      "kind": "csv",
+      "relative_path": "runs/vocabulary_tree/tables/surviving_competitors.csv",
+      "root": "source",
+      "sha256": "9554621d2d63f81d579f45f034bcb7d27a1c03e907345c656efa1d57acfe31c7"
+    },
+    "trace_capture_set": {
+      "kind": "json",
+      "relative_path": "traces/pilot_128_q8_contract_20260730/capture_set.json",
+      "root": "trace",
+      "sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0"
+    },
+    "trace_split_manifest": {
+      "kind": "json",
+      "relative_path": "corpus/split_manifest.json",
+      "root": "trace",
+      "sha256": "2a07fc44998ee2ccf967512374aef98d424c822cdc573089c713f681b0e39f9f"
+    },
+    "tree_page_reads": {
+      "kind": "csv",
+      "relative_path": "runs/vocabulary_tree/tables/vocabulary_tree_page_reads.csv",
+      "root": "source",
+      "sha256": "77f1a69f3abbb498012138253291d13140cbf21fd9cea66f5e8d6e3cb09b78ba"
+    },
+    "tree_results": {
+      "kind": "csv",
+      "relative_path": "runs/vocabulary_tree/tables/vocabulary_tree_results.csv",
+      "root": "source",
+      "sha256": "248217524c079df5d484dd54acecad2187fabc7babace597e0a33948b2f889b6"
+    }
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "quantile_contract": "sorted linear interpolation at index (n-1)*q",
+  "run_id": "baseline_reproduction",
+  "schema": "rankbounds-folded-mips-baseline-v1-resolved-config",
+  "source_branch": "agent/rankbounds-signed-dual-atlas-v1",
+  "source_commit": "81d8e59a7e20aac008e078aa88a5a02490adb0a1",
+  "source_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_signed_dual_atlas_v1",
+  "test_access_policy": {
+    "test_payload_files_read": 0,
+    "test_shard_payloads_allowed": false,
+    "trace_source_allowed_paths": [
+      "corpus/split_manifest.json",
+      "traces/pilot_128_q8_contract_20260730/capture_set.json"
+    ]
+  },
+  "trace_capture_set_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+  "trace_source_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1"
+}

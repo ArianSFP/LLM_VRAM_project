@@ -1,0 +1,16 @@
+{
+  "schema": "rankbounds-residual-bound-library-v1",
+  "families": [
+    "global_l2",
+    "direct_pair_l2",
+    "block_l2",
+    "holder",
+    "diagonal_mahalanobis"
+  ],
+  "block_widths": [128, 64, 32, 16, 8, 4, 2, 1],
+  "holder_p": ["1", "4/3", "2", "4", "infinity"],
+  "intersection_rule": "minimum_of_independently_valid_upper_radii",
+  "strict_positive_lower_margin": true,
+  "outward_arithmetic": true
+}
+

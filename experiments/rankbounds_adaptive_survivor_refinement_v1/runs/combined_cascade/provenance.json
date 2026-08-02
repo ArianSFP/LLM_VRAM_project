@@ -1,0 +1,10 @@
+{
+  "source_run_hashes": {
+    "deployable_policy": "9f2eb9030e6baf4cd02f76de57a26c137501479f49b87d5e61cf65bd2e41add8",
+    "fixed_widths": "6e7e7d5bbbc5060e705a5df878ee75db8563f540c0872cb7787202413287eff9",
+    "hierarchical_refinement": "8617724e156a0d10725a23342d2bd6db2187d9619ce1162c102216c1e934ab88",
+    "oracle_policy": "75e1948f4cd5df15f97bd71ad523fc0d7d6ff1c7423ff87cd5e510e7b809107e"
+  },
+  "summary_sha256": "3967d7fa02652add48f57bfe53384af3c50ed39cb1afc05d48d0dd929b193701",
+  "test_opened": false
+}

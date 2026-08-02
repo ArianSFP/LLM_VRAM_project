@@ -1,0 +1,9 @@
+{
+  "copied_table_sha256": {
+    "tables/dual_precision_first_clear.csv": "3170e00fd73940068a6cd95e717650c9d09116a5fd2b9d957dc6275a3adea030",
+    "tables/progressive_dual_precision.csv": "5ef5ac9a5122ef2a03bdc283405627990c307e541570482d896a145480ab42ec"
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-progressive-dual-extraction-provenance-v1",
+  "source_summary_sha256": "63440631f4c9ee9b254f7b703eb89f462846302f8f18d84a4def4524deeaa857"
+}

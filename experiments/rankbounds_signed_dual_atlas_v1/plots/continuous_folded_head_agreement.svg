@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img">
+<title>Continuous folded-head argmax agreement</title>
+<style>text{font-family:Segoe UI,Arial,sans-serif;fill:#17212b}.tick{font-size:11px}.label{font-size:13px;font-weight:600}.meta{font-size:11px}.legend{font-size:11px}</style>
+<rect x="0" y="0" width="960" height="720" fill="#ffffff"/>
+<text x="480.00" y="30" text-anchor="middle" font-size="18" font-weight="700">Continuous folded-head argmax agreement</text>
+<metadata>split: train+validation | evidence grade: GRADE_B nominal continuous oracle | sample count: 96 | candidate source: continuous full-vocabulary argmax | representation: g_j^T h folded head | precision: binary64 diagnostic | full-vocabulary status: nominal full-vocabulary scan; not Grade B2 | static-storage assumption: unconstrained static NVMe; runtime traffic primary | test-opened status: closed</metadata>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="82.000" y="512.000" text-anchor="middle">-3.8</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="498.000" text-anchor="end">0</text>
+<line x1="293.000" y1="68.000" x2="293.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="293.000" y="512.000" text-anchor="middle">21.85</text>
+<line x1="82.000" y1="387.500" x2="926.000" y2="387.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="391.500" text-anchor="end">0.5</text>
+<line x1="504.000" y1="68.000" x2="504.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="504.000" y="512.000" text-anchor="middle">47.5</text>
+<line x1="82.000" y1="281.000" x2="926.000" y2="281.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="285.000" text-anchor="end">1</text>
+<line x1="715.000" y1="68.000" x2="715.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="715.000" y="512.000" text-anchor="middle">73.15</text>
+<line x1="82.000" y1="174.500" x2="926.000" y2="174.500" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="178.500" text-anchor="end">1.5</text>
+<line x1="926.000" y1="68.000" x2="926.000" y2="494.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="926.000" y="512.000" text-anchor="middle">98.8</text>
+<line x1="82.000" y1="68.000" x2="926.000" y2="68.000" stroke="#e5e9ed" stroke-width="1"/>
+<text class="tick" x="72.000" y="72.000" text-anchor="end">2</text>
+<line x1="82.000" y1="494.000" x2="926.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<line x1="82.000" y1="68.000" x2="82.000" y2="494.000" stroke="#17212b" stroke-width="1.4"/>
+<text class="label" x="504.000" y="540.000" text-anchor="middle">genuine train/validation token index</text>
+<text class="label" x="20" y="281.000" text-anchor="middle" transform="rotate(-90 20 281.000)">argmax match (1=yes)</text>
+<polyline points="113.259,281.000 121.485,281.000 129.712,281.000 137.938,281.000 146.164,281.000 154.390,281.000 162.616,281.000 170.842,281.000 179.068,281.000 187.294,281.000 195.520,281.000 203.747,281.000 211.973,281.000 220.199,281.000 228.425,281.000 236.651,281.000 244.877,281.000 253.103,281.000 261.329,281.000 269.556,281.000 277.782,281.000 286.008,281.000 294.234,281.000 302.460,281.000 310.686,281.000 318.912,281.000 327.138,281.000 335.365,281.000 343.591,281.000 351.817,281.000 360.043,281.000 368.269,281.000 376.495,281.000 384.721,281.000 392.947,281.000 401.173,281.000 409.400,281.000 417.626,281.000 425.852,281.000 434.078,281.000 442.304,281.000 450.530,281.000 458.756,281.000 466.982,281.000 475.209,281.000 483.435,281.000 491.661,281.000 499.887,281.000 508.113,281.000 516.339,281.000 524.565,281.000 532.791,281.000 541.018,281.000 549.244,281.000 557.470,281.000 565.696,281.000 573.922,281.000 582.148,281.000 590.374,281.000 598.600,281.000 606.827,281.000 615.053,281.000 623.279,281.000 631.505,281.000 639.731,281.000 647.957,281.000 656.183,281.000 664.409,281.000 672.635,281.000 680.862,281.000 689.088,281.000 697.314,281.000 705.540,281.000 713.766,281.000 721.992,281.000 730.218,281.000 738.444,281.000 746.671,281.000 754.897,281.000 763.123,281.000 771.349,281.000 779.575,281.000 787.801,281.000 796.027,281.000 804.253,281.000 812.480,281.000 820.706,281.000 828.932,281.000 837.158,281.000 845.384,281.000 853.610,281.000 861.836,281.000 870.062,281.000 878.288,281.000 886.515,281.000 894.741,281.000" fill="none" stroke="#0b6e99" stroke-width="2"/>
+<circle cx="113.259" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="121.485" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="129.712" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="137.938" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="146.164" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="154.390" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="162.616" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="170.842" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="179.068" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="187.294" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="195.520" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="203.747" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="211.973" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="220.199" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="228.425" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="236.651" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="244.877" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="253.103" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="261.329" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="269.556" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="277.782" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="286.008" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="294.234" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="302.460" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="310.686" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="318.912" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="327.138" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="335.365" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="343.591" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="351.817" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="360.043" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="368.269" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="376.495" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="384.721" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="392.947" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="401.173" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="409.400" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="417.626" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="425.852" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="434.078" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="442.304" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="450.530" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="458.756" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="466.982" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="475.209" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="483.435" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="491.661" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="499.887" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="508.113" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="516.339" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="524.565" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="532.791" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="541.018" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="549.244" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="557.470" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="565.696" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="573.922" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="582.148" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="590.374" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="598.600" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="606.827" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="615.053" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="623.279" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="631.505" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="639.731" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="647.957" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="656.183" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="664.409" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="672.635" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="680.862" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="689.088" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="697.314" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="705.540" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="713.766" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="721.992" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="730.218" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="738.444" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="746.671" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="754.897" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="763.123" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="771.349" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="779.575" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="787.801" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="796.027" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="804.253" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="812.480" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="820.706" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="828.932" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="837.158" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="845.384" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="853.610" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="861.836" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="870.062" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="878.288" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="886.515" cy="281.000" r="3" fill="#0b6e99"/>
+<circle cx="894.741" cy="281.000" r="3" fill="#0b6e99"/>
+<line x1="92.000" y1="84.000" x2="112.000" y2="84.000" stroke="#0b6e99" stroke-width="2"/>
+<text class="legend" x="118.000" y="88.000">full RMSNorm head vs folded head</text>
+<text class="meta" x="24.000" y="572.000">split: train+validation</text>
+<text class="meta" x="24.000" y="590.000">evidence grade: GRADE_B nominal continuous oracle</text>
+<text class="meta" x="24.000" y="608.000">sample count: 96</text>
+<text class="meta" x="24.000" y="626.000">candidate source: continuous full-vocabulary argmax</text>
+<text class="meta" x="24.000" y="644.000">representation: g_j^T h folded head</text>
+<text class="meta" x="504.000" y="572.000">precision: binary64 diagnostic</text>
+<text class="meta" x="504.000" y="590.000">full-vocabulary status: nominal full-vocabulary scan; not Grade B2</text>
+<text class="meta" x="504.000" y="608.000">static-storage assumption: unconstrained static NVMe; runtime traffic primary</text>
+<text class="meta" x="504.000" y="626.000">test-opened status: closed</text>
+</svg>

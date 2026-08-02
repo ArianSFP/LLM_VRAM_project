@@ -1,0 +1,7 @@
+{
+  "controlled_topk_bound_implemented": true,
+  "numeric_results": false,
+  "schema": "rankbounds-router-stability-capability-v1",
+  "status": "deferred_by_stage_gate",
+  "test_opened": false
+}

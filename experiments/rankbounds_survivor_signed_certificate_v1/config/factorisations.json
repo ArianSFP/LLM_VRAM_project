@@ -1,0 +1,21 @@
+{
+  "methods": [
+    "output_head_basis",
+    "folded_correction_svd",
+    "route_frequency_weighted_folded_svd",
+    "margin_weighted_folded_svd",
+    "minimax_certificate_greedy",
+    "candidate_specific_folded_basis"
+  ],
+  "ranks": [0, 4, 8, 16, 32, 64],
+  "rank_128_gate": "rank64_material_survivor_reduction",
+  "seed": 20260730,
+  "oversampling": 8,
+  "power_iterations": 0,
+  "selection_objective": [
+    "deployable_full_vocabulary_certificate_rate",
+    "survivor_distribution",
+    "proof_traffic",
+    "fallback_frequency"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "atlas": "exact_route_train_only",
+  "block_size": 32,
+  "competitors_k": 8,
+  "retrieval": "nearest_center_proposal_then_exact_metadata_and_interval_check",
+  "run_id": "proof_atlas",
+  "schema": "rankbounds-proof-atlas-genuine-v1",
+  "test_opened": false
+}
