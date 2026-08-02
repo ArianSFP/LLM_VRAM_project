@@ -28,6 +28,7 @@ from src.vjp_authorization import (
     make_controlled_boundary_problems,
     make_controlled_prerequisite_payloads,
     recompute_b1_q_selected,
+    require_runtime_f0_harness_binding,
     run_controlled_authorization_fixture,
     validate_threshold_contract,
     write_vjp_authorization_run,
@@ -79,6 +80,16 @@ def test_controlled_prerequisites_bind_but_cannot_claim_scientific_status() -> N
     with pytest.raises(VJPAuthorizationError) as caught:
         binding.validate(require_scientific=True)
     assert caught.value.code == "prerequisite_seal"
+
+
+def test_a2_harness_must_equal_cache_measured_runtime_f0_harness() -> None:
+    binding = _prerequisites()
+    require_runtime_f0_harness_binding(
+        binding, binding.runtime_f0_harness_binding_sha256
+    )
+    with pytest.raises(VJPAuthorizationError) as caught:
+        require_runtime_f0_harness_binding(binding, "9" * 64)
+    assert caught.value.code == "harness_binding"
 
 
 @pytest.mark.parametrize(

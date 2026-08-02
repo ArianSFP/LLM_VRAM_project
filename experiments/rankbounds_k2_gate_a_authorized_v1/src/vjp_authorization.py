@@ -274,6 +274,7 @@ class PrerequisiteBinding:
     gate_a1_artifact_sha256: str
     cache_alignment_artifact_sha256: str
     cache_authorization_artifact_sha256: str
+    runtime_f0_harness_binding_sha256: str
     cache_edge_contract: str
     scientific: bool
     binding_sha256: str
@@ -297,6 +298,9 @@ class PrerequisiteBinding:
             "cache_alignment_artifact_sha256": self.cache_alignment_artifact_sha256,
             "cache_authorization_artifact_sha256": (
                 self.cache_authorization_artifact_sha256
+            ),
+            "runtime_f0_harness_binding_sha256": (
+                self.runtime_f0_harness_binding_sha256
             ),
             "cache_edge_contract": self.cache_edge_contract,
             "scientific": self.scientific,
@@ -325,6 +329,10 @@ class PrerequisiteBinding:
                 "cache_authorization_artifact_sha256",
                 self.cache_authorization_artifact_sha256,
             ),
+            (
+                "runtime_f0_harness_binding_sha256",
+                self.runtime_f0_harness_binding_sha256,
+            ),
             ("binding_sha256", self.binding_sha256),
         ):
             _sha256_text(value, name=name)
@@ -347,6 +355,22 @@ class PrerequisiteBinding:
             _fail("prerequisite_binding", "prerequisite binding digest changed")
 
 
+def require_runtime_f0_harness_binding(
+    prerequisites: PrerequisiteBinding, observed_binding_sha256: str
+) -> None:
+    """Require A2 to differentiate the exact harness measured as cache F0."""
+
+    prerequisites.validate(require_scientific=prerequisites.scientific)
+    observed = _sha256_text(
+        observed_binding_sha256, name="observed runtime F0 harness binding"
+    )
+    if observed != prerequisites.runtime_f0_harness_binding_sha256:
+        _fail(
+            "harness_binding",
+            "A2 harness is not byte-identical to the runtime F0 harness measured by cache alignment",
+        )
+
+
 def _identity_from_rows(rows: Sequence[Mapping[str, Any]], key: str) -> set[Any]:
     return {row.get(key) for row in rows}
 
@@ -359,7 +383,7 @@ def _validate_prerequisite_payloads(
     cache_authorization: Mapping[str, Any],
     cache_alignment_artifact_sha256: str,
     implementation_commit: str,
-) -> str:
+) -> tuple[str, str]:
     if gate_a0.get("schema") != GATE_A0_SCHEMA or gate_a0.get("gate_a0_pass") is not True:
         _fail("gate_a0_prerequisite", "authenticated Gate A0 artifact did not pass")
     if gate_a0.get("exact_check_failures") not in ([], ()):
@@ -478,6 +502,20 @@ def _validate_prerequisite_payloads(
         _sha256_text(binding.get(key), name=f"cache measurement {key}")
     if not isinstance(binding.get("cache_row_hashes"), Mapping) or not binding["cache_row_hashes"]:
         _fail("cache_alignment_prerequisite", "cache-row hashes are missing")
+    runtime_f0_harness_binding = cache_alignment.get(
+        "runtime_harness_binding_sha256"
+    )
+    _sha256_text(
+        runtime_f0_harness_binding,
+        name="cache runtime F0 harness binding",
+    )
+    if runtime_f0_harness_binding != binding.get(
+        "source_harness_binding_sha256"
+    ):
+        _fail(
+            "cache_alignment_prerequisite",
+            "cache runtime F0 harness binding differs from its sealed measurement binding",
+        )
 
     if (
         cache_authorization.get("schema") != CACHE_AUTHORIZATION_SCHEMA
@@ -525,7 +563,7 @@ def _validate_prerequisite_payloads(
     cache_contract = cache_authorization.get("f0_cache_edge_contract")
     if cache_contract != source_vjp.CACHE_EDGE_CONTRACT:
         _fail("cache_authorization_prerequisite", "authorized F0 contract differs from source VJP")
-    return str(cache_contract)
+    return str(cache_contract), str(runtime_f0_harness_binding)
 
 
 def _make_prerequisite_binding(
@@ -542,7 +580,7 @@ def _make_prerequisite_binding(
     scientific: bool,
 ) -> PrerequisiteBinding:
     implementation_commit = _commit_text(implementation_commit, name="implementation_commit")
-    cache_contract = _validate_prerequisite_payloads(
+    cache_contract, runtime_f0_harness_binding = _validate_prerequisite_payloads(
         gate_a0=gate_a0,
         gate_a1=gate_a1,
         cache_alignment=cache_alignment,
@@ -570,6 +608,7 @@ def _make_prerequisite_binding(
             cache_authorization_sha256,
             name="cache_authorization_artifact_sha256",
         ),
+        runtime_f0_harness_binding_sha256=runtime_f0_harness_binding,
         cache_edge_contract=cache_contract,
         scientific=scientific,
         binding_sha256="0" * 64,
@@ -2029,6 +2068,9 @@ def authorize_genuine_suffix_vjp(
         _fail("harness_binding", "source harness llama.cpp commit differs from prerequisites")
     if harness.evidence_binding.token_position != prerequisites.token_position:
         _fail("harness_binding", "source harness token position differs from prerequisites")
+    require_runtime_f0_harness_binding(
+        prerequisites, harness.evidence_binding.binding_sha256
+    )
     problems, identities, q_bindings = build_genuine_boundary_problems(
         harness=harness,
         result=result,
@@ -2100,6 +2142,9 @@ def make_controlled_prerequisite_payloads(
         "evidence_grade": "GRADE A",
         "scientific_use_authorized": False,
         "heldout_opened": False,
+        "runtime_harness_binding_sha256": measurement_binding[
+            "source_harness_binding_sha256"
+        ],
         "binding": measurement_binding,
         "binding_sha256": canonical_json_sha256(measurement_binding),
         "forward_contracts": {
@@ -2388,6 +2433,7 @@ __all__ = [
     "make_controlled_boundary_problems",
     "make_controlled_prerequisite_payloads",
     "recompute_b1_q_selected",
+    "require_runtime_f0_harness_binding",
     "run_controlled_authorization_fixture",
     "validate_threshold_contract",
     "write_vjp_authorization_run",

@@ -75,6 +75,7 @@ from .vjp_authorization import (
     authenticate_captured_route_weights,
     authenticate_prerequisite_paths,
     build_genuine_boundary_problems,
+    require_runtime_f0_harness_binding,
     validate_threshold_contract,
     write_vjp_authorization_run,
 )
@@ -245,6 +246,15 @@ def _runtime_audit_environment() -> dict[str, Any]:
         "torch_available": torch_available,
         "torch_version": torch_version,
         "python_hash_seed": os.environ.get("PYTHONHASHSEED"),
+        "numeric_thread_controls": {
+            variable: os.environ.get(variable)
+            for variable in (
+                "OPENBLAS_NUM_THREADS",
+                "OMP_NUM_THREADS",
+                "MKL_NUM_THREADS",
+                "NUMEXPR_NUM_THREADS",
+            )
+        },
     }
 
 
@@ -675,6 +685,14 @@ def _assemble_genuine_inputs(
             _fail("environment", f"{variable} must resolve below WORK_DIR/tmp")
     if os.environ.get("PYTHONDONTWRITEBYTECODE") != "1":
         _fail("environment", "PYTHONDONTWRITEBYTECODE must equal 1")
+    for variable in (
+        "OPENBLAS_NUM_THREADS",
+        "OMP_NUM_THREADS",
+        "MKL_NUM_THREADS",
+        "NUMEXPR_NUM_THREADS",
+    ):
+        if os.environ.get(variable) != "1":
+            _fail("environment", f"{variable} must equal 1")
 
     raw_capture = _source_module("raw_capture_assembler")
     replay = _source_module("genuine_two_layer_replay")
@@ -699,6 +717,9 @@ def _assemble_genuine_inputs(
         token_position=0,
         requested_output_rows=(CANDIDATE, COMPETITOR),
         new_experiment_head=prerequisites.implementation_commit,
+    )
+    require_runtime_f0_harness_binding(
+        prerequisites, harness.evidence_binding.binding_sha256
     )
     margin = source_vjp.reverse_margin(
         harness, candidate=CANDIDATE, competitor=COMPETITOR

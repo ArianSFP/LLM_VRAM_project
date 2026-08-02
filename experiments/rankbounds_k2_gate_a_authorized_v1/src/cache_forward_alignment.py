@@ -804,6 +804,200 @@ def _source_module(name: str) -> Any:
     )
 
 
+def _retained_field_class(role: str) -> str:
+    """Classify a pinned tape role; the default is exact-content-required.
+
+    The retained harness was evaluated on Linux, while a local preflight may
+    rebuild the same pinned graph on Windows. BLAS and libm are not required to
+    produce byte-identical float64 intermediates across those environments.
+    Only the arithmetic leaves enumerated here may differ. Every unlisted
+    field—including all model/capture inputs and structural semantics—remains
+    exact by default, so a new source-schema field cannot silently pass.
+    """
+
+    if role in {
+        "suffix.static.attention_static.rope_cosine",
+        "suffix.static.attention_static.rope_sine",
+        "suffix.attention.static.rope_cosine",
+        "suffix.attention.static.rope_sine",
+    }:
+        # These are derived with libm from an authenticated integer position
+        # and frequency payload. Their effect is separately audited at RoPE.
+        return "derived_from_authenticated_rope_position"
+
+    if role in {
+        "suffix.l39_attention_norm",
+        "suffix.l39_attention_residual",
+        "suffix.l39_moe_input",
+        "suffix.final_hidden",
+        "suffix.final_normalized",
+        "suffix.requested_logits",
+    }:
+        return "runtime_derived_arithmetic"
+
+    attention_arithmetic = {
+        "input_value",
+        "joint_q_gate",
+        "query_heads_raw",
+        "query_gate",
+        "query_pre_rope",
+        "query_post_rope",
+        "key_flat",
+        "key_pre_rope",
+        "key_post_rope",
+        "value_current",
+        "active_key_cache",
+        "active_value_cache",
+        "probabilities",
+        "pregate_heads",
+        "gate_sigmoid",
+        "gated_heads",
+        "output",
+    }
+    if role.startswith("suffix.attention.") and role.removeprefix(
+        "suffix.attention."
+    ) in attention_arithmetic:
+        return "runtime_derived_arithmetic"
+
+    moe_arithmetic = {
+        "router_logits",
+        "routing_weights",
+        "continuous_route_weight_sum",
+        "authenticated_route_weight_sum",
+        "route_weight_max_absolute_discrepancy",
+        "route_weight_l2_discrepancy",
+        "authenticated_x_down_max_absolute_discrepancy",
+        "routed_aggregate",
+        "shared_gate_scalar",
+        "shared_gate_output",
+        "shared_up_output",
+        "shared_swiglu_output",
+        "shared_down_output",
+        "shared_gated_output",
+        "output",
+    }
+    for prefix in ("layer38_moe.", "suffix.l39_moe."):
+        if not role.startswith(prefix):
+            continue
+        suffix = role.removeprefix(prefix)
+        if prefix == "suffix.l39_moe." and suffix == "input_value":
+            return "runtime_derived_arithmetic"
+        if suffix in moe_arithmetic:
+            return "runtime_derived_arithmetic"
+        if suffix.startswith("experts[") and suffix.endswith(
+            (".gate_output", ".up_output", ".swiglu_output", ".down_output")
+        ):
+            return "runtime_derived_arithmetic"
+        break
+    return "exact_content_required"
+
+
+def audit_runtime_against_retained_harness_fields(
+    runtime_fields: Sequence[Mapping[str, Any]],
+    retained_fields: Sequence[Mapping[str, Any]],
+) -> dict[str, Any]:
+    """Fail closed on graph/input drift while reporting numerical leaf drift.
+
+    A fresh sealed harness authenticates and re-hashes the trace and GGUF. The
+    retained harness additionally fixes the expected tape inventory and direct
+    scientific-input bytes. Environment-dependent *derived* float64 leaves are
+    measured here but are authorized only by the separately frozen Gate-A1 and
+    VJP checks; their historical byte hashes are never used as a tolerance.
+    """
+
+    def normalized(item: Mapping[str, Any]) -> dict[str, str]:
+        result = {
+            "role": str(item.get("role", "")),
+            "type_tag": str(item.get("type_tag", "")),
+            "content_sha256": str(item.get("content_sha256", "")),
+        }
+        _require(result["role"] != "", "harness tape field role is empty")
+        _require(result["type_tag"] != "", "harness tape field type is empty")
+        _require(
+            len(result["content_sha256"]) == 64
+            and all(
+                character in "0123456789abcdef"
+                for character in result["content_sha256"]
+            ),
+            f"harness tape field hash is invalid for {result['role']}",
+        )
+        return result
+
+    runtime = [normalized(item) for item in runtime_fields]
+    retained = [normalized(item) for item in retained_fields]
+    _require(runtime and retained, "harness tape field inventory is empty")
+    _require(
+        len({item["role"] for item in runtime}) == len(runtime)
+        and len({item["role"] for item in retained}) == len(retained),
+        "harness tape field roles are duplicated",
+    )
+    runtime_inventory = [(item["role"], item["type_tag"]) for item in runtime]
+    retained_inventory = [(item["role"], item["type_tag"]) for item in retained]
+    _require(
+        runtime_inventory == retained_inventory,
+        "runtime harness tape role/type inventory differs from the retained harness",
+    )
+
+    runtime_by_role = {item["role"]: item for item in runtime}
+    retained_by_role = {item["role"]: item for item in retained}
+    classes = {item["role"]: _retained_field_class(item["role"]) for item in runtime}
+    exact_input_roles = [
+        item["role"]
+        for item in runtime
+        if classes[item["role"]] == "exact_content_required"
+    ]
+    _require(
+        exact_input_roles,
+        "retained authenticated-input tape projection is empty",
+    )
+    input_mismatches = [
+        role
+        for role in exact_input_roles
+        if retained_by_role[role]["content_sha256"]
+        != runtime_by_role[role]["content_sha256"]
+    ]
+    _require(
+        not input_mismatches,
+        "runtime harness authenticated input fields differ from the retained "
+        f"harness: {input_mismatches[:8]}",
+    )
+    numerical_mismatches = [
+        item["role"]
+        for item in runtime
+        if item["content_sha256"]
+        != retained_by_role[item["role"]]["content_sha256"]
+    ]
+    exact_input_role_set = set(exact_input_roles)
+    derived_mismatches = [
+        role for role in numerical_mismatches if role not in exact_input_role_set
+    ]
+    _require(
+        len(derived_mismatches) == len(numerical_mismatches),
+        "an authenticated input mismatch was misclassified as derived numerical drift",
+    )
+    return {
+        "field_count": len(runtime),
+        "field_inventory_exact": True,
+        "exact_content_required_field_count": len(exact_input_roles),
+        "exact_content_required_fields_exact": True,
+        "field_class_counts": {
+            name: sum(field_class == name for field_class in classes.values())
+            for name in (
+                "exact_content_required",
+                "derived_from_authenticated_rope_position",
+                "runtime_derived_arithmetic",
+            )
+        },
+        "all_numerical_leaf_fields_byte_exact": not numerical_mismatches,
+        "derived_numerical_leaf_mismatch_count": len(derived_mismatches),
+        "derived_numerical_leaf_mismatch_roles": derived_mismatches,
+        "derived_numerical_leaf_byte_equality_required": False,
+        "derived_numerical_authorization": (
+            "separate_prefrozen_gate_a1_cache_alignment_and_gate_a2"
+        ),
+    }
+
+
 def _active_mask(attention: Any) -> np.ndarray:
     static = attention.static
     active = np.asarray(static.active_cache_indices, dtype=np.int64)
@@ -1086,9 +1280,8 @@ def build_genuine_alignment_from_sealed_objects(
         if not str(item.get("type_tag", "")).startswith("dataclass:")
     ]
     runtime_dependencies = [asdict(item) for item in evidence.dependency_hashes]
-    _require(
-        runtime_fields == retained_fields,
-        "runtime harness leaf tape fields differ from the retained sealed harness",
+    retained_field_audit = audit_runtime_against_retained_harness_fields(
+        runtime_fields, retained_fields
     )
     _require(
         runtime_dependencies == source_binding.get("dependency_hashes"),
@@ -1161,7 +1354,12 @@ def build_genuine_alignment_from_sealed_objects(
     artifact["retained_harness_binding_sha256"] = source_binding.get(
         "binding_sha256"
     )
-    artifact["runtime_and_retained_tape_fields_exact"] = True
+    artifact["runtime_retained_harness_field_audit"] = retained_field_audit
+    artifact["runtime_and_retained_tape_field_inventory_exact"] = True
+    artifact["runtime_and_retained_exact_required_fields_exact"] = True
+    artifact["runtime_and_retained_all_numerical_leaf_fields_byte_exact"] = (
+        retained_field_audit["all_numerical_leaf_fields_byte_exact"]
+    )
     artifact["runtime_and_retained_dependencies_exact"] = True
     artifact["artifact_content_sha256"] = canonical_json_sha256(artifact)
     return artifact
@@ -1227,6 +1425,7 @@ __all__ = [
     "REQUIRED_BOUNDARIES",
     "SCHEMA",
     "array_record",
+    "audit_runtime_against_retained_harness_fields",
     "authenticate_genuine_source_metadata",
     "build_alignment_artifact",
     "build_genuine_alignment_from_reader",

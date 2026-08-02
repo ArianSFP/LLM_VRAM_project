@@ -8,6 +8,14 @@ RUN_DIR="$WORK_DIR/runs/runpod_one_token_authorization/$RUN_ID"
 PYTHON_BIN="${RANKBOUNDS_PYTHON:-python3}"
 EXPECTED_COMMIT="${RANKBOUNDS_EXPECTED_IMPLEMENTATION_COMMIT:?RANKBOUNDS_EXPECTED_IMPLEMENTATION_COMMIT is required}"
 
+export PYTHONDONTWRITEBYTECODE=1
+export PYTHONHASHSEED=0
+export PYTHONNOUSERSITE=1
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+export NUMEXPR_NUM_THREADS=1
+
 mkdir -p "$RUN_DIR"/{tables,plots,checkpoints,logs,failures}
 
 initialize_pipeline_run() {

@@ -354,3 +354,96 @@ def test_artifact_binds_every_forward_array() -> None:
     content = dict(artifact)
     observed = content.pop("artifact_content_sha256")
     assert observed == canonical_json_sha256(content)
+
+
+def _field(
+    role: str, digest_character: str, type_tag: str = "ndarray:<f8:1d"
+) -> dict[str, str]:
+    return {
+        "role": role,
+        "type_tag": type_tag,
+        "content_sha256": digest_character * 64,
+    }
+
+
+def test_retained_harness_audit_allows_only_enumerated_derived_byte_drift() -> None:
+    runtime = [
+        _field("suffix.l38_output", "1"),
+        _field("suffix.static.final_norm_weight", "2"),
+        _field("suffix.attention.output", "3"),
+    ]
+    retained = copy.deepcopy(runtime)
+    retained[2]["content_sha256"] = "4" * 64
+    audit = alignment.audit_runtime_against_retained_harness_fields(
+        runtime, retained
+    )
+    assert audit["field_inventory_exact"] is True
+    assert audit["exact_content_required_fields_exact"] is True
+    assert audit["all_numerical_leaf_fields_byte_exact"] is False
+    assert audit["derived_numerical_leaf_mismatch_roles"] == [
+        "suffix.attention.output"
+    ]
+    assert audit["derived_numerical_leaf_byte_equality_required"] is False
+
+
+@pytest.mark.parametrize(
+    "role",
+    (
+        "suffix.l38_output",
+        "suffix.static.attention_static.captured_key_cache_after",
+        "suffix.static.attention_static.additive_mask",
+        "suffix.static.l39_authenticated_route_weights",
+        "suffix.static.l39_authenticated_x_down",
+        "suffix.static.l39_moe_weights.selected_experts[0].expert_id",
+        "layer38_moe.experts[0].authenticated_x_down",
+        "layer38_moe.route_order_expert_ids[0]",
+    ),
+)
+def test_retained_harness_audit_rejects_direct_or_structural_drift(
+    role: str,
+) -> None:
+    runtime = [
+        _field("suffix.static.final_norm_weight", "1"),
+        _field(role, "2"),
+    ]
+    retained = copy.deepcopy(runtime)
+    retained[1]["content_sha256"] = "3" * 64
+    with pytest.raises(ContractError, match="authenticated input fields differ"):
+        alignment.audit_runtime_against_retained_harness_fields(runtime, retained)
+
+
+def test_retained_harness_audit_defaults_unknown_role_to_exact_required() -> None:
+    runtime = [
+        _field("suffix.l38_output", "1"),
+        _field("suffix.future_unreviewed_field", "2"),
+    ]
+    retained = copy.deepcopy(runtime)
+    retained[1]["content_sha256"] = "3" * 64
+    with pytest.raises(ContractError, match="authenticated input fields differ"):
+        alignment.audit_runtime_against_retained_harness_fields(runtime, retained)
+
+
+def test_retained_harness_audit_rejects_role_or_dtype_inventory_drift() -> None:
+    runtime = [
+        _field("suffix.l38_output", "1"),
+        _field("suffix.static.final_norm_weight", "2"),
+    ]
+    retained = copy.deepcopy(runtime)
+    retained[1]["type_tag"] = "ndarray:<f4:1d"
+    with pytest.raises(ContractError, match="role/type inventory differs"):
+        alignment.audit_runtime_against_retained_harness_fields(runtime, retained)
+
+
+def test_retained_harness_audit_rejects_missing_or_duplicate_roles() -> None:
+    runtime = [
+        _field("suffix.l38_output", "1"),
+        _field("suffix.static.final_norm_weight", "2"),
+    ]
+    with pytest.raises(ContractError, match="role/type inventory differs"):
+        alignment.audit_runtime_against_retained_harness_fields(
+            runtime, runtime[:-1]
+        )
+    with pytest.raises(ContractError, match="roles are duplicated"):
+        alignment.audit_runtime_against_retained_harness_fields(
+            runtime + [copy.deepcopy(runtime[-1])], runtime
+        )

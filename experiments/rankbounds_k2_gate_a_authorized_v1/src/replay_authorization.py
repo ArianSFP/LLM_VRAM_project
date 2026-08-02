@@ -12,6 +12,7 @@ import argparse
 import json
 import math
 import os
+import platform
 from pathlib import Path
 from typing import Any, Mapping, Sequence
 
@@ -63,6 +64,12 @@ except ImportError:
 
 CACHE_FREEZE_SCHEMA = "rankbounds-k2-cache-forward-decision-freeze-v1"
 CACHE_DECISION_SCHEMA = "rankbounds-k2-cache-forward-vjp-authorization-decision-v1"
+NUMERIC_THREAD_VARIABLES = (
+    "OPENBLAS_NUM_THREADS",
+    "OMP_NUM_THREADS",
+    "MKL_NUM_THREADS",
+    "NUMEXPR_NUM_THREADS",
+)
 CACHE_FREEZE_PATH = WORK_DIR / "provenance" / "cache_alignment_freeze.json"
 MEASUREMENT_PATH = WORK_DIR / "artifacts" / "cache_forward_alignment.json"
 DECISION_PATH = WORK_DIR / "artifacts" / "cache_forward_vjp_authorization.json"
@@ -360,6 +367,13 @@ def authorize_cache_alignment(
 
 
 def run_genuine_cache_measurement(*, run_id: str) -> dict[str, Any]:
+    thread_controls = {
+        variable: os.environ.get(variable) for variable in NUMERIC_THREAD_VARIABLES
+    }
+    _require(
+        all(value == "1" for value in thread_controls.values()),
+        "cache F0/F1/F2 measurement requires single-threaded BLAS/OpenMP controls",
+    )
     freeze = read_json(CACHE_FREEZE_PATH)
     verify_cache_freeze(freeze)
     _require(
@@ -376,6 +390,14 @@ def run_genuine_cache_measurement(*, run_id: str) -> dict[str, Any]:
         competitor=1528,
         new_experiment_head=freeze["implementation_commit"],
     )
+    measurement.pop("artifact_content_sha256", None)
+    measurement["runtime_numeric_environment"] = {
+        "platform": platform.platform(),
+        "python": platform.python_version(),
+        "numpy": cache.np.__version__,
+        "thread_controls": thread_controls,
+    }
+    measurement["artifact_content_sha256"] = canonical_json_sha256(measurement)
     write_json(MEASUREMENT_PATH, measurement)
     decision = authorize_cache_alignment(MEASUREMENT_PATH, CACHE_FREEZE_PATH)
     write_json(DECISION_PATH, decision)

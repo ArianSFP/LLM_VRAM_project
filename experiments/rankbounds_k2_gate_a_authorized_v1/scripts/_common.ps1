@@ -28,6 +28,10 @@ function Set-ExperimentEnvironment {
     $env:PYTHONDONTWRITEBYTECODE = '1'
     $env:PYTHONHASHSEED = '0'
     $env:PYTHONNOUSERSITE = '1'
+    $env:OPENBLAS_NUM_THREADS = '1'
+    $env:OMP_NUM_THREADS = '1'
+    $env:MKL_NUM_THREADS = '1'
+    $env:NUMEXPR_NUM_THREADS = '1'
     $env:PYTHONPATH = $script:WorkDir + [IO.Path]::PathSeparator + (Join-Path $script:WorkDir 'src')
     $env:TEMP = Join-Path $cacheRoot 'temp'
     $env:TMP = $env:TEMP
