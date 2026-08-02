@@ -71,11 +71,38 @@ def _aggregate(records: list[dict[str, Any]]) -> str:
     return digest.hexdigest()
 
 
+def _declared_path(path: Path) -> str:
+    """Use a repository-relative name when possible, otherwise an absolute path.
+
+    The retained RunPod volume stores the authenticated GGUF outside the checkout.
+    Its identity remains bound by byte size and a full SHA-256; no copy or symlink
+    into the repository is needed.
+    """
+
+    resolved = path.resolve()
+    try:
+        return resolved.relative_to(REPO_ROOT.resolve()).as_posix()
+    except ValueError:
+        return resolved.as_posix()
+
+
 def verify(*, phase: str, hash_model: bool) -> dict[str, Any]:
     failures: list[str] = []
     source_commit = run_git("rev-parse", "agent/rankbounds-k2-signed-directional-v1").stdout.strip()
     head = run_git("rev-parse", "HEAD").stdout.strip()
     tested_kind = run_git("cat-file", "-t", EXPECTED_TESTED_COMMIT).stdout.strip()
+    source_is_head_ancestor = (
+        run_git("merge-base", "--is-ancestor", RESOLVED_SOURCE_COMMIT, head, check=False).returncode
+        == 0
+    )
+    committed_paths = run_git(
+        "diff", "--name-only", f"{RESOLVED_SOURCE_COMMIT}..{head}"
+    ).stdout.splitlines()
+    committed_outside_work_dir = [
+        path
+        for path in committed_paths
+        if not path.startswith("experiments/rankbounds_k2_gate_a_authorized_v1/")
+    ]
     tracked_status = run_git("status", "--porcelain=v1", "--untracked-files=no").stdout.splitlines()
     source_pathspecs = [
         "experiments/rankbounds_k2_signed_directional_v1",
@@ -87,11 +114,16 @@ def verify(*, phase: str, hash_model: bool) -> dict[str, Any]:
     ).stdout.splitlines()
     for name, observed, expected in (
         ("source branch", source_commit, RESOLVED_SOURCE_COMMIT),
-        ("active HEAD", head, RESOLVED_SOURCE_COMMIT),
         ("expected tested object type", tested_kind, "commit"),
     ):
         if observed != expected:
             failures.append(f"{name}: observed {observed!r}, expected {expected!r}")
+    if not source_is_head_ancestor:
+        failures.append("active implementation HEAD does not descend from resolved source commit")
+    if committed_outside_work_dir:
+        failures.append(
+            f"committed paths outside WORK_DIR since source commit: {committed_outside_work_dir!r}"
+        )
     outside_tracked = [
         line for line in tracked_status if "experiments/rankbounds_k2_gate_a_authorized_v1" not in line
     ]
@@ -178,7 +210,7 @@ def verify(*, phase: str, hash_model: bool) -> dict[str, Any]:
     declared_records.append(
         {
             "name": "authoritative_model",
-            "relative_path": MODEL_PATH.relative_to(REPO_ROOT).as_posix(),
+            "relative_path": _declared_path(MODEL_PATH),
             "bytes": MODEL_BYTES,
             "sha256": model_record["observed_sha256"] or MODEL_SHA256,
             "access": "read_only_full_file_hash" if hash_model else "read_only_size_and_prior_hash",
@@ -207,6 +239,9 @@ def verify(*, phase: str, hash_model: bool) -> dict[str, Any]:
         ).returncode
         == 0,
         "active_head": head,
+        "source_commit_is_active_head_ancestor": source_is_head_ancestor,
+        "committed_paths_since_source": committed_paths,
+        "committed_paths_outside_work_dir_since_source": committed_outside_work_dir,
         "tracked_status": tracked_status,
         "outside_work_dir_tracked_status": outside_tracked,
         "source_experiment_status": source_status,

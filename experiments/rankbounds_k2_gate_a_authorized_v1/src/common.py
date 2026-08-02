@@ -23,7 +23,15 @@ MULTILAYER_SOURCE_DIR = (
 FINAL_DOWN_SOURCE_DIR = (
     REPO_ROOT / "experiments" / "rankbounds_adaptive_survivor_refinement_v1"
 )
-MODEL_PATH = REPO_ROOT / "Qwen3.6-35B-A3B-Q8_0.gguf"
+_DEFAULT_MODEL_PATH = REPO_ROOT / "Qwen3.6-35B-A3B-Q8_0.gguf"
+_MODEL_PATH_OVERRIDE = os.environ.get("RANKBOUNDS_MODEL_PATH")
+if _MODEL_PATH_OVERRIDE:
+    _override_path = Path(_MODEL_PATH_OVERRIDE)
+    if not _override_path.is_absolute():
+        raise RuntimeError("RANKBOUNDS_MODEL_PATH must be an absolute path")
+    MODEL_PATH = _override_path.resolve()
+else:
+    MODEL_PATH = _DEFAULT_MODEL_PATH
 TRACE_DIR = (
     SOURCE_DIR
     / "traces"
@@ -165,7 +173,7 @@ def scientific_row_defaults() -> dict[str, Any]:
         "model_sha": MODEL_SHA256,
         "trace_sha": TRACE_MANIFEST_SHA256,
         "split_or_diagnostic_status": "not_applicable",
-        "sequence_id": "replay-inputs-20260802-01",
+        "sequence_id": "k2-smoke-replay-inputs-20260802-01",
         "token_position": 0,
         "candidate": "not_applicable",
         "competitor": "not_applicable",
@@ -207,4 +215,3 @@ def environment_record() -> dict[str, Any]:
         "tmp": os.environ.get("TMP"),
         "pytest_addopts": os.environ.get("PYTEST_ADDOPTS"),
     }
-

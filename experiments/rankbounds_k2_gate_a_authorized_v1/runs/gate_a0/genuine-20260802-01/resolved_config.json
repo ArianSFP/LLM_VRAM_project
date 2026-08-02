@@ -1,0 +1,8 @@
+{
+  "decision": "all_required_exact_checks_pass_and_all_negative_controls_fail",
+  "held_out_status": "closed",
+  "model_path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "run_id": "gate-a0-genuine-20260802-01",
+  "schema": "rankbounds-k2-gate-a0-run-config-v1",
+  "trace_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_signed_directional_v1\\traces\\k2_smoke\\replay-inputs-20260802-01\\enabled"
+}

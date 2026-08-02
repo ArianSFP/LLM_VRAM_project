@@ -5,5 +5,19 @@
     "F1": "authenticated_prior_fp16_cache_current_kv_rounded_fp16_offline_replay",
     "F2": "captured_empirical_backend"
   },
-  "vjp_derivative_contract": "F0_only_no_cast_derivative_no_straight_through_estimator"
+  "vjp_derivative_contract": "F0_only_no_cast_derivative_no_straight_through_estimator",
+  "decision_artifacts": {
+    "measurement": "non_authorizing_grade_a_f0_f1_f2_decomposition",
+    "materiality_decision": "separate_prefrozen_cache_forward_vjp_authorization"
+  },
+  "prefrozen_rule": {
+    "all_f0_minus_f1_boundaries": "within_mapped_gate_a1_operation_envelope",
+    "all_f1_minus_f2_boundaries": "within_mapped_gate_a1_operation_envelope",
+    "selected_margin_f0_minus_f1": "absolute_effect_le_0.01_times_max_1_abs_f1_margin_and_sign_preserved",
+    "decomposition": "all_11_boundaries_pass",
+    "nonfinite_count": 0
+  },
+  "authorization_scope": "nominal_continuous_surrogate_vjp_geometry_only",
+  "backend_certificate_authorized": false,
+  "held_out": "closed"
 }

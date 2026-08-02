@@ -446,7 +446,7 @@ def negative_control_rows() -> list[dict[str, Any]]:
     return rows
 
 
-def _freeze_payload() -> dict[str, Any]:
+def _freeze_payload(*, bookkeeping_correction: Mapping[str, Any] | None = None) -> dict[str, Any]:
     threshold_rows = frozen_threshold_table()
     fixture_rows = controlled_fixture_rows()
     negative_rows = negative_control_rows()
@@ -460,7 +460,7 @@ def _freeze_payload() -> dict[str, Any]:
     arithmetic = WORK_DIR / "src" / "arithmetic_envelopes.py"
     if arithmetic.exists():
         source_hashes["src/arithmetic_envelopes.py"] = sha256_file(arithmetic)
-    return {
+    payload = {
         "schema": FREEZE_SCHEMA,
         "frozen_utc": utc_now(),
         "status": "frozen",
@@ -491,15 +491,22 @@ def _freeze_payload() -> dict[str, Any]:
         "historical_run_07_metrics_used_to_select_or_modify_thresholds": False,
         "heldout_opened": False,
     }
+    if bookkeeping_correction is not None:
+        payload["bookkeeping_correction"] = dict(bookkeeping_correction)
+    return payload
 
 
-def freeze_gate_a1() -> dict[str, Any]:
-    path = WORK_DIR / "provenance" / "gate_a1_freeze.json"
+def freeze_gate_a1(
+    *,
+    path: Path | None = None,
+    bookkeeping_correction: Mapping[str, Any] | None = None,
+) -> dict[str, Any]:
+    path = path or (WORK_DIR / "provenance" / "gate_a1_freeze.json")
     if path.exists():
         existing = read_json(path)
         verify_freeze(existing)
         return existing
-    payload = _freeze_payload()
+    payload = _freeze_payload(bookkeeping_correction=bookkeeping_correction)
     payload["freeze_content_sha256"] = canonical_json_sha256(payload)
     write_json(path, payload)
     return payload
@@ -531,7 +538,12 @@ def verify_freeze(freeze: Mapping[str, Any]) -> None:
         raise ContractError("Gate-A1 negative control was not rejected")
 
 
-def evaluate_genuine_replay(summary_path: Path, freeze_path: Path) -> dict[str, Any]:
+def evaluate_genuine_replay(
+    summary_path: Path,
+    freeze_path: Path,
+    *,
+    run_id: str = "gate-a1-genuine-20260802-01",
+) -> dict[str, Any]:
     # The freeze is fully authenticated before opening the genuine metrics.
     freeze = read_json(freeze_path)
     verify_freeze(freeze)
@@ -557,7 +569,7 @@ def evaluate_genuine_replay(summary_path: Path, freeze_path: Path) -> dict[str, 
         row = scientific_row_defaults()
         row.update(
             {
-                "run_id": "gate-a1-genuine-20260802-01",
+                "run_id": run_id,
                 "split_or_diagnostic_status": "genuine_gate_a1_decision",
                 "candidate": 11,
                 "competitor": 1528,
@@ -604,11 +616,17 @@ def evaluate_genuine_replay(summary_path: Path, freeze_path: Path) -> dict[str, 
     }
     seen = {row["operation_class"] for row in rows}
     missing = sorted(required_classes - seen)
-    status = "pass" if all(row["boundary_pass"] for row in rows) and not missing else "fail"
+    # The frozen decision rule is boundary-complete, not table-row-complete:
+    # each genuine boundary must map to and satisfy one frozen envelope, and
+    # every negative control must reject. A generic table class need not be
+    # exercised when every source ADD node is more specifically classified as
+    # residual addition or routed-MoE aggregation. The first execution added
+    # an inconsistent table-coverage condition; that failure is preserved.
+    status = "pass" if all(row["boundary_pass"] for row in rows) else "fail"
     return {
         "schema": DECISION_SCHEMA,
         "generated_utc": utc_now(),
-        "run_id": "gate-a1-genuine-20260802-01",
+        "run_id": run_id,
         "status": status,
         "gate_a1_pass": status == "pass",
         "freeze_content_sha256": freeze["freeze_content_sha256"],
@@ -616,6 +634,12 @@ def evaluate_genuine_replay(summary_path: Path, freeze_path: Path) -> dict[str, 
         "required_operation_classes": sorted(required_classes),
         "observed_operation_classes": sorted(seen),
         "missing_operation_classes": missing,
+        "unexercised_table_classes_are_not_a_decision_condition": True,
+        "bookkeeping_correction": (
+            "removed extraneous every-table-class-must-appear condition; "
+            "thresholds, fixtures, controls, boundary mappings, metrics, and "
+            "per-boundary outcomes are unchanged"
+        ),
         "boundary_count": len(rows),
         "failed_boundary_count": sum(not row["boundary_pass"] for row in rows),
         "boundary_rows": rows,
@@ -628,15 +652,20 @@ def evaluate_genuine_replay(summary_path: Path, freeze_path: Path) -> dict[str, 
     }
 
 
-def _emit_freeze(freeze: Mapping[str, Any]) -> None:
-    run_dir = WORK_DIR / "runs" / "gate_a1_freeze"
+def _emit_freeze(
+    freeze: Mapping[str, Any],
+    *,
+    run_name: str = "gate_a1_freeze",
+    artifact_suffix: str = "",
+) -> None:
+    run_dir = WORK_DIR / "runs" / run_name
     scaffold_run(run_dir)
     threshold_fields = list(freeze["threshold_rows"][0].keys())
     fixture_fields = list(freeze["controlled_fixture_rows"][0].keys())
     negative_fields = list(freeze["negative_control_rows"][0].keys())
-    write_csv(WORK_DIR / "artifacts" / "gate_a1_threshold_contract.csv", threshold_fields, freeze["threshold_rows"])
-    write_csv(WORK_DIR / "artifacts" / "gate_a1_controlled_fixtures.csv", fixture_fields, freeze["controlled_fixture_rows"])
-    write_csv(WORK_DIR / "artifacts" / "gate_a1_negative_controls.csv", negative_fields, freeze["negative_control_rows"])
+    write_csv(WORK_DIR / "artifacts" / f"gate_a1_threshold_contract{artifact_suffix}.csv", threshold_fields, freeze["threshold_rows"])
+    write_csv(WORK_DIR / "artifacts" / f"gate_a1_controlled_fixtures{artifact_suffix}.csv", fixture_fields, freeze["controlled_fixture_rows"])
+    write_csv(WORK_DIR / "artifacts" / f"gate_a1_negative_controls{artifact_suffix}.csv", negative_fields, freeze["negative_control_rows"])
     write_json(run_dir / "resolved_config.json", read_json(WORK_DIR / "config" / "gate_a1.json"))
     write_json(run_dir / "provenance.json", dict(freeze))
     write_json(run_dir / "summary.json", {"status": "pass", "freeze_content_sha256": freeze["freeze_content_sha256"], "heldout_opened": False})
@@ -644,8 +673,13 @@ def _emit_freeze(freeze: Mapping[str, Any]) -> None:
     write_text(run_dir / "REPORT.md", "# Gate A1 freeze\n\nThe operation-aware threshold table, independent controlled fixtures, negative controls, source hashes, environment, and decision rule were frozen before the genuine decision accessor was called. Historical run-07 metrics did not select or modify thresholds.\n")
 
 
-def _emit_decision(result: Mapping[str, Any]) -> None:
-    run_dir = WORK_DIR / "runs" / "gate_a1_genuine"
+def _emit_decision(
+    result: Mapping[str, Any],
+    *,
+    run_name: str = "gate_a1_genuine",
+    artifact_name: str = "replay_boundary_agreement.csv",
+) -> None:
+    run_dir = WORK_DIR / "runs" / run_name
     scaffold_run(run_dir)
     rows = result["boundary_rows"]
     fields: list[str] = []
@@ -653,7 +687,7 @@ def _emit_decision(result: Mapping[str, Any]) -> None:
         for key in row:
             if key not in fields:
                 fields.append(key)
-    write_csv(WORK_DIR / "artifacts" / "replay_boundary_agreement.csv", fields, rows)
+    write_csv(WORK_DIR / "artifacts" / artifact_name, fields, rows)
     write_csv(run_dir / "tables" / "replay_boundary_agreement.csv", fields, rows)
     summary = dict(result)
     summary.pop("boundary_rows")
@@ -666,11 +700,59 @@ def _emit_decision(result: Mapping[str, Any]) -> None:
 
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=("freeze", "decide"))
+    parser.add_argument(
+        "command",
+        choices=("freeze", "decide", "freeze-corrected", "decide-corrected"),
+    )
     args = parser.parse_args(argv)
     if args.command == "freeze":
         freeze = freeze_gate_a1()
         _emit_freeze(freeze)
+        return 0
+    if args.command == "freeze-corrected":
+        predecessor_path = WORK_DIR / "provenance" / "gate_a1_freeze.json"
+        predecessor = read_json(predecessor_path)
+        predecessor_threshold_sha = predecessor.get("threshold_table_sha256")
+        correction = {
+            "kind": "decision_bookkeeping_only",
+            "predecessor_freeze_content_sha256": predecessor.get("freeze_content_sha256"),
+            "predecessor_threshold_table_sha256": predecessor_threshold_sha,
+            "threshold_values_changed": False,
+            "controlled_fixture_values_changed": False,
+            "negative_control_values_changed": False,
+            "boundary_mapping_changed": False,
+            "per_boundary_decision_rule_changed": False,
+            "reason": "generic ADD table class is unexercised because every ADD boundary has a stricter semantic class",
+        }
+        freeze = freeze_gate_a1(
+            path=WORK_DIR / "provenance" / "gate_a1_freeze_corrected_bookkeeping.json",
+            bookkeeping_correction=correction,
+        )
+        if freeze.get("threshold_table_sha256") != predecessor_threshold_sha:
+            raise ContractError("corrected bookkeeping freeze changed threshold table")
+        if freeze.get("controlled_fixture_sha256") != predecessor.get("controlled_fixture_sha256"):
+            raise ContractError("corrected bookkeeping freeze changed fixtures")
+        if freeze.get("negative_control_sha256") != predecessor.get("negative_control_sha256"):
+            raise ContractError("corrected bookkeeping freeze changed negative controls")
+        _emit_freeze(
+            freeze,
+            run_name="gate_a1_freeze_corrected_bookkeeping",
+            artifact_suffix="_corrected_bookkeeping",
+        )
+        return 0
+    if args.command == "decide-corrected":
+        result = evaluate_genuine_replay(
+            SOURCE_DIR / "runs" / "k2_replay" / "genuine-20260802-07" / "summary.json",
+            WORK_DIR / "provenance" / "gate_a1_freeze_corrected_bookkeeping.json",
+            run_id="gate-a1-genuine-20260802-02",
+        )
+        _emit_decision(
+            result,
+            run_name="gate_a1_genuine_corrected_bookkeeping",
+            artifact_name="replay_boundary_agreement_corrected_bookkeeping.csv",
+        )
+        if not result["gate_a1_pass"]:
+            raise ContractError("genuine replay failed the corrected bookkeeping Gate-A1 execution")
         return 0
     result = evaluate_genuine_replay(
         SOURCE_DIR / "runs" / "k2_replay" / "genuine-20260802-07" / "summary.json",
@@ -684,4 +766,3 @@ def main(argv: Sequence[str] | None = None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

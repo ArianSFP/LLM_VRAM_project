@@ -1,0 +1,41 @@
+{
+  "evidence_grade": "not_applicable_gate_only",
+  "exact_check_count": 30,
+  "exact_check_failures": [],
+  "gate_a0_pass": true,
+  "generated_utc": "2026-08-02T11:20:57.358289+00:00",
+  "held_out_status": "closed",
+  "layer39_order_audit": {
+    "captured": [
+      250,
+      248,
+      9,
+      246,
+      1,
+      92,
+      75,
+      241
+    ],
+    "continuous_ranking": [
+      250,
+      9,
+      248,
+      246,
+      1,
+      92,
+      75,
+      241
+    ]
+  },
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "negative_control_count": 10,
+  "negative_control_failures": [],
+  "route_audit_count": 2,
+  "route_audit_failures": [],
+  "run_id": "gate-a0-genuine-20260802-01",
+  "schema": "rankbounds-k2-gate-a0-v1",
+  "semantic_fixture_passed": true,
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+}

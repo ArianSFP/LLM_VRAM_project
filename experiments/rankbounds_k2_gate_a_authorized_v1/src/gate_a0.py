@@ -1331,6 +1331,7 @@ def write_gate_a0_run(run_dir: Path, result: GateA0Result, *, run_id: str) -> No
     _write_rows(run_dir / "tables" / "gate_a0_structural_checks.csv", check_mappings)
     _write_rows(run_dir / "tables" / "gate_a0_negative_controls.csv", negative_mappings)
     _write_rows(run_dir / "tables" / "gate_a0_route_tuple_audit.csv", route_mappings)
+    _write_rows(WORK_DIR / "artifacts" / "gate_a0_structural_checks.csv", check_mappings)
     status = "PASS" if result.passed else "FAIL"
     write_text(
         run_dir / "STATUS.md",

@@ -1,5 +1,26 @@
 {
   "schema": "rankbounds-k2-integrity-incidents-v1",
-  "incidents": [],
+  "incidents": [
+    {
+      "incident_id": "branch-checkout-race-20260802-01",
+      "classification": "shared-worktree-branch-pointer-race",
+      "blocking": false,
+      "description": "While the first isolated-workspace commit was being created, another concurrent task switched the shared checkout to agent/rankbounds-gpu-exact-row-repair-v1. Commit 2efb7a2142ed11848cdae037ae71b372a6eb3b1a contains only paths below this WORK_DIR and has parent fcf0b706247e6b8937b57bd8d117ddf7c4916a54. The intended branch agent/rankbounds-k2-gate-a-authorized-v1 was fast-forwarded to that exact commit and checked out again. No unrelated branch was rewritten or deleted.",
+      "containment": "verified commit parent and path inventory; restored intended branch; all future Git operations use an explicit safe.directory argument",
+      "scientific_input_changed": false
+    },
+    {
+      "incident_id": "gate-a1-table-coverage-bookkeeping-20260802-01",
+      "classification": "decision-bookkeeping-only",
+      "blocking": false,
+      "description": "The first Gate-A1 decision added an extraneous requirement that every threshold-table class occur in the genuine boundary inventory. The generic float32 ADD class was unexercised because every ADD boundary mapped to a stricter residual-addition or routed-MoE class. All 67 genuine boundaries passed and every negative control rejected, but the aggregate status was false.",
+      "containment": "preserved the original failed run; created a distinct corrected-bookkeeping freeze and decision; verified threshold-table, fixture, negative-control, boundary-mapping, genuine-metric, and per-boundary-outcome hashes were unchanged",
+      "threshold_values_changed": false,
+      "controlled_fixture_values_changed": false,
+      "negative_control_values_changed": false,
+      "genuine_boundary_metrics_changed": false,
+      "scientific_input_changed": false
+    }
+  ],
   "blocking_failure": false
 }

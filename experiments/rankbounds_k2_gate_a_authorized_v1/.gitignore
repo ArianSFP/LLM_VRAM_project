@@ -1,0 +1,7 @@
+tmp/*
+!tmp/.gitkeep
+vendor/source_lfs_checkout/
+vendor/*.bundle
+**/__pycache__/
+*.py[cod]
+.pytest_cache/

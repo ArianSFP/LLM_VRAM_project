@@ -6,12 +6,20 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Iterable, Mapping, Sequence
 
-from common import (
-    FINAL_DOWN_SOURCE_DIR,
-    MODEL_BYTES,
-    ContractError,
-    sha256_file,
-)
+try:
+    from .common import (
+        FINAL_DOWN_SOURCE_DIR,
+        MODEL_BYTES,
+        ContractError,
+        sha256_file,
+    )
+except ImportError:
+    from common import (  # type: ignore
+        FINAL_DOWN_SOURCE_DIR,
+        MODEL_BYTES,
+        ContractError,
+        sha256_file,
+    )
 
 
 Q8_BLOCK_VALUES = 32
@@ -843,4 +851,3 @@ def traffic_table_rows(
         item.validate()
         rows.append(item.to_dict())
     return rows
-
