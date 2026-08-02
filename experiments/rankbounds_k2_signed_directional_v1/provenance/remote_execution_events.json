@@ -109,6 +109,57 @@
       "warnings": 0,
       "scientific_use_authorized": false,
       "reason": "controlled fixture validation only; external Gate-A replay agreement remains false"
+    },
+    {
+      "event": "sealed_genuine_suffix_vjp_packaging_blocked",
+      "pod_id": "ybg590yz3srvx5",
+      "run_id": "genuine-pre-gate-a-20260802-01",
+      "implementation_head": "4d4191a189ffb6ee0c36842da91574b192eae1b5",
+      "tmux_session": "k2-vjp-pre-gate-a",
+      "failure_reason": "the CSV writer accepted list records but the genuine dataclass mapping retained a tuple",
+      "sealed_factory_completed": true,
+      "finite_difference_step_records_computed": 12,
+      "scientific_use_authorized": false
+    },
+    {
+      "event": "sealed_genuine_suffix_vjp_diagnostic_completed",
+      "pod_id": "ybg590yz3srvx5",
+      "run_id": "genuine-pre-gate-a-20260802-02",
+      "implementation_head": "ae5a9b045c56b1c15688aa7bb64c6414aa2582fa",
+      "tmux_session": "k2-vjp-pre-gate-a-02",
+      "candidate": 11,
+      "competitor": 1528,
+      "finite_difference_step_records": 12,
+      "status": "pre_gate_a_diagnostic_complete_science_blocked",
+      "audit_pass_decision": null,
+      "thresholds_enabled": false,
+      "gate_a_replay_agreement_passed": false,
+      "scientific_use_authorized": false,
+      "heldout_opened": false
+    },
+    {
+      "event": "compact_vjp_runs_retrieved",
+      "pod_id": "ybg590yz3srvx5",
+      "run_ids": [
+        "genuine-pre-gate-a-20260802-01",
+        "genuine-pre-gate-a-20260802-02"
+      ],
+      "transfer_method": "scp",
+      "wsl_rsync_unavailable": true,
+      "remote_only_artifacts_after_retrieval": []
+    },
+    {
+      "event": "rtx_fallback_stopped_after_compact_result_retrieval",
+      "pod_id": "ybg590yz3srvx5",
+      "status": "EXITED",
+      "verified_exited_utc": "2026-08-02T09:11:01Z",
+      "gpu_billing_active_after_event": false,
+      "pod_deleted": false,
+      "network_volume_id": "cywrify8o4",
+      "network_volume_retained": true,
+      "network_volume_deleted": false,
+      "billing_snapshot_is_final": false,
+      "billing_snapshot_note": "RunPod billing ingestion had not yet returned the final partial hour"
     }
   ],
   "schema": "rankbounds-remote-execution-events-v1"

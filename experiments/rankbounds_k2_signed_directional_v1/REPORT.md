@@ -7,7 +7,9 @@ one-token layer-38-to-39 trace. Callback instrumentation is exactly equivalent
 to the callback-disabled execution. A continuous dequantized-Q8 float64 suffix
 implementation completed a partial-output-head semantic diagnostic, but no
 scale-aware Gate-A replay threshold was selected and scientific replay use is
-disabled. Consequently, no genuine VJP, K=2 oracle, certificate, or held-out
+disabled. A sealed authenticated suffix-VJP diagnostic subsequently completed
+12 finite-difference step records with thresholds disabled and no pass
+decision. Consequently, no Grade-B VJP, K=2 oracle, certificate, or held-out
 statistic is claimed.
 
 ## Provenance
@@ -16,19 +18,19 @@ statistic is claimed.
   `f957a5f78faa1cf66cfbec487daf4590e0b1956b`
 - `source_experiment_head`:
   `39206f5afaf96474f6edb5bbb7c2bc831c4e88ac`
-- `new_experiment_head`: not yet distinct at this audit point; branch
-  `agent/rankbounds-k2-signed-directional-v1` still points to
-  `39206f5afaf96474f6edb5bbb7c2bc831c4e88ac`
+- `new_experiment_head` (tested implementation freeze and sealed execution):
+  `ae5a9b045c56b1c15688aa7bb64c6414aa2582fa`
 
 The source experiment is exactly one commit ahead of the parent scientific
 checkpoint, with the parent as merge base. This is the expected parent-child
 relationship, not an integrity failure. No commit was reset, rewritten, or
 force-updated.
 
-The start-of-experiment integrity snapshot passed. The required completion
-`source_after`, `final_down_source_after`, `trace_source_after`, and
-`repository_outside_after` snapshots are not yet present, so final unchanged-
-input confirmation remains pending and is not claimed here.
+The start-of-experiment and completion integrity snapshots passed. Required
+`source_after`, `final_down_source_after`, `trace_source_after`,
+`repository_outside_after`, declared-input, environment, and model snapshots
+are present. The final isolation comparison reports zero failures, zero
+warnings, and no committed path outside WORK_DIR.
 
 The authoritative model is 36,903,140,320 bytes and verifies locally and
 remotely as
@@ -84,8 +86,8 @@ a route certificate.
 
 ## Implementation validation
 
-The local suite completed with 279 passes, two explicit skips, zero failures,
-and zero errors in 38.73 seconds. One skip required PyTorch, so the identical
+The local suite completed with 294 passes, two explicit skips, zero failures,
+and zero errors in 51.34 seconds. One skip required PyTorch, so the identical
 hash-bound test was executed on the approved RunPod and passed independently
 against PyTorch 2.8.0 float64 autograd: one pass, zero failures or warnings, in
 3.15 seconds. `CUDA_VISIBLE_DEVICES` was empty, so this was a remote CPU test,
@@ -99,6 +101,32 @@ float16 cache state and an unrounded continuous current K/V edge. A dedicated,
 authenticated cache-forward alignment artifact is still required before any
 empirical Gate-A replay result could be reused for this VJP forward contract.
 
+## Sealed pre-Gate-A suffix-VJP diagnostic
+
+The corrected sealed run `genuine-pre-gate-a-20260802-02` used the authenticated
+one-token capture, full-logit lowest-token-ID tie rule, authoritative GGUF, and
+implementation freeze `ae5a9b0...`. It selected candidate 11 and competitor
+1528 with nominal margin `2.0349301567681906`, emitted the required layer-38
+and layer-39 MoE/output adjoints, and completed 12 finite-difference step
+records in about 124 seconds on RunPod.
+
+For the selected best steps, the reported maximum suffix-coordinate absolute
+and relative errors were `4.581978026163558e-11` and
+`5.019861901622943e-09`; the suffix-directional values were
+`5.887462739551097e-11` and `9.699879591217868e-10`. The layer-38 MoE-input
+coordinate values were `2.357697370669598e-13` and
+`4.9778806695587535e-11`; the directional values were
+`1.9047593363685777e-12` and `3.7767655260951807e-10`. The worst recorded
+operation was `suffix_l38_output_to_margin`, with maximum step sensitivity
+`1.0066022095717164e-09`.
+
+These numbers are implementation diagnostics, not a scientific VJP pass.
+Gate A is false, the empirical-float16 versus unrounded-current cache-forward
+alignment artifact is absent, validation thresholds are disabled, and
+`audit_pass_decision` is null. The first attempt is preserved separately as a
+failure reproduction: its computation completed, but CSV packaging rejected a
+genuine tuple until a tested list/tuple interface fix was committed.
+
 ## Direct answers to the required scientific questions
 
 1. **Was a genuine replayable layer-38-to-39 trace captured?** Yes, for one
@@ -110,9 +138,12 @@ empirical Gate-A replay result could be reused for this VJP forward contract.
 3. **Can the two-layer suffix be replayed offline?** It executes as a partial
    eight-row continuous semantic diagnostic, but is not yet a
    Gate-A-authorized scientific replay.
-4. **Do analytical VJPs agree with finite differences?** Controlled tests,
-   including independent PyTorch float64 autograd, pass. A genuine captured-
-   activation VJP and finite-difference audit is unavailable.
+4. **Do analytical VJPs agree with finite differences?** No pass decision was
+   evaluated. The sealed one-token pre-Gate-A diagnostic observed small
+   discrepancies: its 12 step records have best-step relative errors no larger
+   than `5.019861901622943e-09` across the tested suffix/layer-38 checks.
+   Thresholds were disabled, Gate A is false, and cache-forward alignment is
+   unresolved, so this is not a Grade-B agreement result.
 5. **What is the K=2 down-only exact-activation proof/residual ratio?**
    Unavailable; the genuine Grade-B1 oracle has not run.
 6. **Does D4/D6 signed refinement still work across two layers?** Unavailable.
@@ -146,11 +177,11 @@ empirical Gate-A replay result could be reused for this VJP forward contract.
     was attempted.
 24. **Is the result validation-only or genuinely held out?** Pre-Gate-A
     validation/diagnostic only. Held-out data remains unopened.
-25. **What is the single most fruitful following experiment?** Freeze an
-    a-priori scale- and operation-aware Gate-A replay agreement contract,
-    produce the dedicated empirical-float16 versus unrounded-current cache-
-    forward alignment artifact, and only after those pass run the genuine VJP
-    finite-difference audit and Grade-B1 K=2 down oracle.
+25. **What is the single most fruitful following experiment?** Freeze and
+    test an a-priori scale- and operation-aware Gate-A replay agreement
+    contract together with the empirical-float16 versus unrounded-current
+    cache-forward alignment artifact; only after both pass promote/rerun the
+    genuine VJP audit and proceed to the Grade-B1 K=2 down oracle.
 
 ## Verdicts
 
@@ -168,11 +199,17 @@ Proof bytes, proof/residual and proof/Q8 ratios, certification rates,
 route-certificate rates, containment failures, false certificates, and
 held-out statistics are unavailable rather than numeric zero.
 
-## RunPod billing state at audit time
+## RunPod stop and billing state
 
-The approved fallback Pod `ybg590yz3srvx5` was running at audit time with one
-NVIDIA RTX PRO 6000 Blackwell Server Edition GPU at $1.99/hour, a 30 GB
-container disk, and the retained 600 GB network volume `cywrify8o4` mounted at
-`/workspace`. It must be stopped before completion to end GPU billing. This
-section must be replaced by the root agent with a freshly verified final
-stop/billing state; the persistent volume must remain intact.
+Approved fallback Pod `ybg590yz3srvx5` used one NVIDIA RTX PRO 6000 Blackwell
+Server Edition GPU at $1.99/hour, a 30 GB container disk, and retained 600 GB
+network volume `cywrify8o4` mounted at `/workspace`. After both compact VJP
+runs were retrieved, the official RunPod control plane reported the Pod
+`EXITED`; GPU billing is inactive. The Pod was not deleted, and the network
+volume was neither deleted nor resized.
+
+The immediate three-hour Pod billing query returned `$0.8751184511929751` for
+the fallback and `$0.9700084524229169` across both Pods, but the final partial
+hour had not yet appeared. These are billing snapshots, not asserted final
+lifetime costs. The current partial-day network-volume query returned
+`$0.5250000022351742`; persistent storage billing intentionally continues.

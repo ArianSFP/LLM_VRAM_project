@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 from hashlib import sha256
 from html import escape
 import json
+import math
 import os
 from pathlib import Path
 import shutil
@@ -25,6 +26,12 @@ SOURCE_PARENT_COMMIT = "f957a5f78faa1cf66cfbec487daf4590e0b1956b"
 SOURCE_EXPERIMENT_HEAD = "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac"
 MODEL_SHA256 = "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59"
 TRACE_SHA256 = "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+VJP_RUN_ID = "genuine-pre-gate-a-20260802-02"
+VJP_IMPLEMENTATION_HEAD = "ae5a9b045c56b1c15688aa7bb64c6414aa2582fa"
+VJP_FIRST_SUMMARY_SHA256 = "d93a247484478a36260a96b7fc0dc5b511e72a7488973287f2238d523f54dd1a"
+VJP_SUMMARY_SHA256 = "2cb68acc956b19e4bc0251f02eac7949dc17624121d0d914638f0ccf5afbfe44"
+VJP_FINITE_DIFFERENCE_SHA256 = "3a7f49ba6d669a24470e5519a099b8c15a460097bdec1c4352f14f478bb4a1ac"
+REMOTE_GENUINE_VJP_PROVENANCE_SHA256 = "803b5d51306c4e900100a5119d861f74762d1267059c0c346c7de848111dd5c5"
 RUN_ID = "final-report-20260802"
 EXPECTED_BRANCH = "agent/rankbounds-k2-signed-directional-v1"
 BLOCK_REASON = (
@@ -101,6 +108,7 @@ IDENTITY_FIELDS: tuple[str, ...] = (
     "source_parent_commit",
     "source_experiment_head",
     "new_experiment_head",
+    "report_input_head",
     "model_sha",
     "trace_sha",
     "split",
@@ -122,6 +130,58 @@ IDENTITY_FIELDS: tuple[str, ...] = (
     "containment_status",
     "heldout_opened_status",
 )
+
+VJP_CSV_FIELDS: tuple[str, ...] = (
+    "run_id",
+    "token_position",
+    "candidate",
+    "competitor",
+    "evidence_grade",
+    "scientific_use_authorized",
+    "gate_a_replay_agreement_passed",
+    "thresholds_enabled",
+    "pass_status",
+    "operation",
+    "check_kind",
+    "sample_index",
+    "coordinate",
+    "step",
+    "numeric_derivative",
+    "analytic_derivative",
+    "absolute_error",
+    "true_relative_error",
+    "true_relative_defined",
+    "selected_best_step",
+    "selected_worst_step",
+    "step_sensitivity_absolute",
+)
+
+REQUIRED_TRACE_CAPABILITIES: frozenset[str] = frozenset({
+    "residual_stream_input",
+    "pre_attention_or_gdn_norm_input",
+    "attention_or_gdn_input",
+    "every_recurrent_or_ssm_state",
+    "attention_or_gdn_output",
+    "residual_additions",
+    "pre_moe_norm_input",
+    "normalized_moe_input",
+    "router_logits",
+    "selected_expert_ids",
+    "routing_weights",
+    "gate_up_input",
+    "gate_output",
+    "up_output",
+    "materialized_swiglu_down_input",
+    "individual_down_outputs",
+    "routed_aggregate",
+    "moe_output",
+    "layer_output",
+    "final_rmsnorm_input_output",
+    "final_logits",
+    "exact_target_token",
+    "complete_offline_replay_state",
+    "reverse_vjp_representation",
+})
 
 
 class FinalizationError(RuntimeError):
@@ -211,6 +271,15 @@ def _require_equal(actual: Any, expected: Any, label: str) -> None:
         raise FinalizationError(f"authenticated evidence differs for {label}: {actual!r}")
 
 
+def _read_pinned_json(path: Path, expected_sha256: str, label: str) -> Mapping[str, Any]:
+    payload = path.read_bytes()
+    _require_equal(sha256(payload).hexdigest(), expected_sha256, f"{label} SHA-256")
+    value = json.loads(payload.decode("utf-8-sig"))
+    if not isinstance(value, dict):
+        raise FinalizationError(f"expected JSON object: {path}")
+    return value
+
+
 def _validated_evidence(work_dir: Path) -> dict[str, Any]:
     baseline = _read_json(work_dir / "artifacts" / "baseline_reproduction.json")
     _require_equal(baseline.get("status"), "pass", "baseline status")
@@ -240,10 +309,16 @@ def _validated_evidence(work_dir: Path) -> dict[str, Any]:
         encoding="utf-8-sig", newline=""
     ) as stream:
         trace_capability = list(csv.DictReader(stream))
-    if not trace_capability or {row.get("layer") for row in trace_capability} != {
-        "38", "39", "final_head"
-    }:
+    if not trace_capability or {row.get("layer") for row in trace_capability} != {"38", "39"}:
         raise FinalizationError("source trace capability matrix has unexpected layer coverage")
+    for layer in ("38", "39"):
+        capabilities = {
+            row.get("capability") for row in trace_capability if row.get("layer") == layer
+        }
+        if capabilities != REQUIRED_TRACE_CAPABILITIES:
+            raise FinalizationError(
+                f"source trace capability matrix has incomplete layer-{layer} capability coverage"
+            )
 
     instrumentation = _read_json(work_dir / "artifacts" / "instrumentation_equivalence.json")
     for key, expected in (
@@ -339,6 +414,170 @@ def _validated_evidence(work_dir: Path) -> dict[str, Any]:
         raise FinalizationError("run07 contains a failed semantic sentinel")
     _require_equal(len(replay.get("requested_output_rows", [])), 8, "run07 output rows")
 
+    vjp_root = work_dir / "runs" / "k2_vjp"
+    vjp_first = _read_pinned_json(
+        vjp_root / "genuine-pre-gate-a-20260802-01" / "summary.json",
+        VJP_FIRST_SUMMARY_SHA256,
+        "first pre-Gate-A VJP summary",
+    )
+    for key, expected in (
+        ("status", "pre_gate_a_diagnostic_blocked"),
+        ("evidence_grade", "not_applicable_pre_gate_a_nominal_vjp_diagnostic"),
+        ("gate_a_replay_agreement_passed", False),
+        ("thresholds_enabled", False),
+        ("scientific_use_authorized", False),
+        ("heldout_opened", False),
+    ):
+        _require_equal(vjp_first.get(key), expected, f"first VJP attempt {key}")
+
+    vjp_summary = _read_pinned_json(
+        vjp_root / VJP_RUN_ID / "summary.json",
+        VJP_SUMMARY_SHA256,
+        "corrected pre-Gate-A VJP summary",
+    )
+    for key, expected in (
+        ("run_id", VJP_RUN_ID),
+        ("status", "pre_gate_a_diagnostic_complete_science_blocked"),
+        ("model_sha256", MODEL_SHA256),
+        ("capture_manifest_sha256", TRACE_SHA256),
+        ("new_experiment_head", VJP_IMPLEMENTATION_HEAD),
+        ("candidate", 11),
+        ("competitor", 1528),
+        ("token_position", 0),
+        ("evidence_grade", "not_applicable_pre_gate_a_nominal_vjp_diagnostic"),
+        ("pass_status", "not_evaluated_thresholds_disabled"),
+        ("audit_pass_decision", None),
+        ("empirical_gate_a_reuse_authorized", False),
+        ("gate_a_replay_agreement_passed", False),
+        ("thresholds_enabled", False),
+        ("scientific_use_authorized", False),
+        ("stage_gate_claimed", False),
+        ("certificate_claimed", False),
+        ("operating_point_frozen", False),
+        ("heldout_opened", False),
+    ):
+        _require_equal(vjp_summary.get(key), expected, f"corrected VJP summary {key}")
+
+    vjp_csv_path = vjp_root / VJP_RUN_ID / "tables" / "vjp_finite_difference_audit.csv"
+    vjp_csv_bytes = vjp_csv_path.read_bytes()
+    _require_equal(
+        sha256(vjp_csv_bytes).hexdigest(),
+        VJP_FINITE_DIFFERENCE_SHA256,
+        "corrected VJP finite-difference CSV SHA-256",
+    )
+    with vjp_csv_path.open(encoding="utf-8-sig", newline="") as stream:
+        reader = csv.DictReader(stream)
+        _require_equal(reader.fieldnames, list(VJP_CSV_FIELDS), "corrected VJP CSV schema")
+        vjp_rows = list(reader)
+    if len(vjp_rows) != 12:
+        raise FinalizationError("corrected VJP audit does not contain exactly 12 rows")
+    group_counts: dict[tuple[str, str], int] = {}
+    for index, row in enumerate(vjp_rows):
+        for key, expected in (
+            ("run_id", VJP_RUN_ID),
+            ("token_position", "0"),
+            ("candidate", "11"),
+            ("competitor", "1528"),
+            ("evidence_grade", "not_applicable_pre_gate_a_nominal_vjp_diagnostic"),
+            ("scientific_use_authorized", "False"),
+            ("gate_a_replay_agreement_passed", "False"),
+            ("thresholds_enabled", "False"),
+            ("pass_status", "not_evaluated_thresholds_disabled"),
+        ):
+            _require_equal(row.get(key), expected, f"corrected VJP row {index} {key}")
+        if row.get("operation") not in {
+            "suffix_l38_output_to_margin",
+            "layer38_moe_input_to_local_scalar",
+        }:
+            raise FinalizationError(f"corrected VJP row {index} has an unexpected operation")
+        if row.get("check_kind") not in {"random_direction", "sampled_coordinate"}:
+            raise FinalizationError(f"corrected VJP row {index} has an unexpected check kind")
+        for field in (
+            "step",
+            "numeric_derivative",
+            "analytic_derivative",
+            "absolute_error",
+            "true_relative_error",
+            "step_sensitivity_absolute",
+        ):
+            try:
+                finite = math.isfinite(float(row[field]))
+            except (KeyError, TypeError, ValueError) as error:
+                raise FinalizationError(
+                    f"corrected VJP row {index} has invalid numeric field {field}"
+                ) from error
+            if not finite:
+                raise FinalizationError(
+                    f"corrected VJP row {index} has non-finite numeric field {field}"
+                )
+        group = (row["operation"], row["check_kind"])
+        group_counts[group] = group_counts.get(group, 0) + 1
+    if set(group_counts.values()) != {3} or len(group_counts) != 4:
+        raise FinalizationError("corrected VJP audit lacks the four expected three-step groups")
+
+    remote_genuine_vjp = _read_pinned_json(
+        work_dir / "provenance" / "remote_genuine_vjp_diagnostic_20260802.json",
+        REMOTE_GENUINE_VJP_PROVENANCE_SHA256,
+        "remote genuine VJP provenance",
+    )
+    _require_equal(
+        remote_genuine_vjp.get("schema"),
+        "rankbounds-remote-genuine-vjp-diagnostic-v1",
+        "remote genuine VJP provenance schema",
+    )
+    host = remote_genuine_vjp.get("execution_host", {})
+    for key, expected in (
+        ("pod_id", "ybg590yz3srvx5"),
+        ("gpu", "NVIDIA RTX PRO 6000 Blackwell Server Edition"),
+        ("gpu_memory_mib", 97887),
+    ):
+        _require_equal(host.get(key), expected, f"remote genuine VJP host {key}")
+    first_attempt = remote_genuine_vjp.get("first_attempt", {})
+    for key, expected in (
+        ("run_id", "genuine-pre-gate-a-20260802-01"),
+        ("status", vjp_first["status"]),
+        ("scientific_use_authorized", False),
+    ):
+        _require_equal(first_attempt.get(key), expected, f"remote first VJP attempt {key}")
+    corrected_attempt = remote_genuine_vjp.get("corrected_attempt", {})
+    for key, expected in (
+        ("run_id", VJP_RUN_ID),
+        ("implementation_head", VJP_IMPLEMENTATION_HEAD),
+        ("status", vjp_summary["status"]),
+        ("candidate", vjp_summary["candidate"]),
+        ("competitor", vjp_summary["competitor"]),
+        ("finite_difference_step_records", 12),
+        ("finite_difference_csv_sha256", VJP_FINITE_DIFFERENCE_SHA256),
+        ("audit_pass_decision", None),
+        ("thresholds_enabled", False),
+        ("gate_a_replay_agreement_passed", False),
+        ("scientific_use_authorized", False),
+        ("certificate_claimed", False),
+        ("heldout_opened", False),
+    ):
+        _require_equal(corrected_attempt.get(key), expected, f"remote corrected VJP attempt {key}")
+    resource_sample = remote_genuine_vjp.get("live_resource_sample", {})
+    resource_fields = (
+        "vm_peak_kib",
+        "vm_high_water_kib",
+        "vm_rss_kib",
+        "logical_read_characters",
+        "logical_write_characters",
+        "read_syscalls",
+        "write_syscalls",
+        "observed_storage_read_bytes",
+        "observed_storage_write_bytes",
+        "minor_page_faults",
+        "major_page_faults",
+    )
+    if any(
+        not isinstance(resource_sample.get(field), int) or resource_sample[field] < 0
+        for field in resource_fields
+    ):
+        raise FinalizationError("remote genuine VJP resource sample is incomplete or invalid")
+    if not isinstance(corrected_attempt.get("approximate_wall_seconds"), (int, float)):
+        raise FinalizationError("remote genuine VJP wall time is unavailable")
+
     local_tests = _read_json(work_dir / "provenance" / "local_test_execution_20260802.json")
     _require_equal(local_tests.get("result", {}).get("failed"), 0, "local test failures")
     _require_equal(local_tests.get("result", {}).get("errors"), 0, "local test errors")
@@ -374,15 +613,20 @@ def _validated_evidence(work_dir: Path) -> dict[str, Any]:
         "remote_vjp": remote_vjp,
         "launch": launch,
         "replay_runs": replay_runs,
+        "vjp_first": vjp_first,
+        "vjp_summary": vjp_summary,
+        "vjp_rows": vjp_rows,
+        "remote_genuine_vjp": remote_genuine_vjp,
     }
 
 
-def _identity(new_head: str, **overrides: Any) -> dict[str, Any]:
+def _identity(report_input_head: str, **overrides: Any) -> dict[str, Any]:
     row: dict[str, Any] = {
         "run_id": RUN_ID,
         "source_parent_commit": SOURCE_PARENT_COMMIT,
         "source_experiment_head": SOURCE_EXPERIMENT_HEAD,
-        "new_experiment_head": new_head,
+        "new_experiment_head": VJP_IMPLEMENTATION_HEAD,
+        "report_input_head": report_input_head,
         "model_sha": MODEL_SHA256,
         "trace_sha": TRACE_SHA256,
         "split": "smoke",
@@ -411,7 +655,7 @@ def _identity(new_head: str, **overrides: Any) -> dict[str, Any]:
     return row
 
 
-def _blocked_row(new_head: str, table_name: str) -> dict[str, Any]:
+def _blocked_row(report_input_head: str, table_name: str) -> dict[str, Any]:
     stem = table_name.removesuffix(".csv")
     overrides: dict[str, Any] = {"method": stem}
     if stem.startswith("final_moe_"):
@@ -447,7 +691,7 @@ def _blocked_row(new_head: str, table_name: str) -> dict[str, Any]:
     elif stem.startswith("k2_"):
         overrides.update(projection="down", evidence_grade="GRADE_B1_not_entered")
     return {
-        **_identity(new_head, **overrides),
+        **_identity(report_input_head, **overrides),
         "availability": "unavailable",
         "metric": "stage_result",
         "value": "",
@@ -467,7 +711,7 @@ def _write_csv(path: Path, rows: Sequence[Mapping[str, Any]]) -> None:
         writer.writerows(rows)
 
 
-def _actual_rows(new_head: str, evidence: Mapping[str, Any]) -> dict[str, list[dict[str, Any]]]:
+def _actual_rows(report_input_head: str, evidence: Mapping[str, Any]) -> dict[str, list[dict[str, Any]]]:
     facts = evidence["facts"]
     agreement = facts["float16_validation_candidate_agreement"]
     proof = facts["float16_logical_proof_bytes"]
@@ -493,7 +737,7 @@ def _actual_rows(new_head: str, evidence: Mapping[str, Any]) -> dict[str, list[d
     baseline_rows = [
         {
             **_identity(
-                new_head,
+                report_input_head,
                 split="source_validation_aggregate",
                 sequence="authenticated_source_aggregate",
                 token_position="aggregate",
@@ -517,7 +761,7 @@ def _actual_rows(new_head: str, evidence: Mapping[str, Any]) -> dict[str, list[d
     sidecars = manifest["replay_input_capture"]
     trace_summary_rows = [
         {
-            **_identity(new_head, method="authenticated_smoke_trace", projection="trace"),
+            **_identity(report_input_head, method="authenticated_smoke_trace", projection="trace"),
             "availability": "available",
             "metric": metric,
             "value": value,
@@ -537,7 +781,7 @@ def _actual_rows(new_head: str, evidence: Mapping[str, Any]) -> dict[str, list[d
     trace_capability_rows = [
         {
             **_identity(
-                new_head,
+                report_input_head,
                 trace_sha=evidence["source_trace_sha"],
                 split="source_trace_metadata",
                 sequence="pilot_128_q8_contract_20260730",
@@ -559,7 +803,7 @@ def _actual_rows(new_head: str, evidence: Mapping[str, Any]) -> dict[str, list[d
     for entry in evidence["capture_entries"]:
         trace_coverage_rows.append({
             **_identity(
-                new_head,
+                report_input_head,
                 layer=str(entry["layer"]),
                 projection="trace_tensor",
                 method="authenticated_capture_map",
@@ -580,7 +824,7 @@ def _actual_rows(new_head: str, evidence: Mapping[str, Any]) -> dict[str, list[d
     for role in sidecars["semantic_roles"]:
         trace_coverage_rows.append({
             **_identity(
-                new_head,
+                report_input_head,
                 projection="trace_sidecar",
                 method="authenticated_replay_input_sidecar",
                 precision="raw_contract_dtype",
@@ -602,7 +846,7 @@ def _actual_rows(new_head: str, evidence: Mapping[str, Any]) -> dict[str, list[d
     for comparison in instrumentation["comparisons"]:
         instrumentation_rows.append({
             **_identity(
-                new_head,
+                report_input_head,
                 method="callback_disabled_vs_enabled",
                 projection="trace_instrumentation",
                 evidence_grade="instrumentation_equivalence",
@@ -620,7 +864,7 @@ def _actual_rows(new_head: str, evidence: Mapping[str, Any]) -> dict[str, list[d
     absolute_worst = max(audits, key=lambda item: item["absolute_error_max"])
     replay_rows = [
         {
-            **_identity(new_head, method="genuine_partial_head_replay_run07"),
+            **_identity(report_input_head, method="genuine_partial_head_replay_run07"),
             "availability": "diagnostic_only",
             "metric": metric,
             "value": value,
@@ -640,6 +884,53 @@ def _actual_rows(new_head: str, evidence: Mapping[str, Any]) -> dict[str, list[d
             ("scientific_use_authorized", replay["scientific_use_authorized"]),
         )
     ]
+    vjp_summary = evidence["vjp_summary"]
+    vjp_rows = []
+    for source in evidence["vjp_rows"]:
+        layer = "38-39" if source["operation"] == "suffix_l38_output_to_margin" else "38"
+        vjp_rows.append({
+            **_identity(
+                report_input_head,
+                run_id=VJP_RUN_ID,
+                token_position=source["token_position"],
+                evidence_grade=source["evidence_grade"],
+                layer=layer,
+                projection="nominal_margin_vjp",
+                candidate=source["candidate"],
+                competitor=source["competitor"],
+                competitor_count=1,
+                method=source["check_kind"],
+                complete_vocabulary_status="not_applicable_single_margin_pair_diagnostic",
+                route_status="not_certified_nominal_route_only",
+                containment_status="not_applicable_diagnostic_only",
+            ),
+            "availability": "diagnostic_only",
+            "diagnostic_implementation_head": vjp_summary["new_experiment_head"],
+            "scientific_use_authorized": False,
+            "gate_a_replay_agreement_passed": False,
+            "thresholds_enabled": False,
+            "stage_gate_claimed": False,
+            "certificate_claimed": False,
+            "pass_status": source["pass_status"],
+            "audit_pass_decision": "not_evaluated",
+            "operation": source["operation"],
+            "check_kind": source["check_kind"],
+            "sample_index": source["sample_index"],
+            "coordinate": source["coordinate"],
+            "step": source["step"],
+            "numeric_derivative": source["numeric_derivative"],
+            "analytic_derivative": source["analytic_derivative"],
+            "absolute_error": source["absolute_error"],
+            "true_relative_error": source["true_relative_error"],
+            "true_relative_defined": source["true_relative_defined"],
+            "selected_best_step": source["selected_best_step"],
+            "selected_worst_step": source["selected_worst_step"],
+            "step_sensitivity_absolute": source["step_sensitivity_absolute"],
+            "reason": (
+                "authenticated finite-difference diagnostic only; Gate A false, thresholds "
+                "disabled, and no audit pass decision"
+            ),
+        })
     local_result = evidence["local_tests"]["result"]
     remote_result = evidence["remote_vjp"]["result"]
     resource_metrics = (
@@ -665,7 +956,7 @@ def _actual_rows(new_head: str, evidence: Mapping[str, Any]) -> dict[str, list[d
             availability = "unavailable"
             value = ""
         resource_rows.append({
-            **_identity(new_head, method="measured_execution_resource", projection="resource"),
+            **_identity(report_input_head, method="measured_execution_resource", projection="resource"),
             "availability": availability,
             "metric": metric,
             "value": value,
@@ -675,11 +966,45 @@ def _actual_rows(new_head: str, evidence: Mapping[str, Any]) -> dict[str, list[d
                 else "the execution path did not record this counter; no numeric zero is substituted"
             ),
         })
+    remote_genuine_vjp = evidence["remote_genuine_vjp"]
+    corrected_attempt = remote_genuine_vjp["corrected_attempt"]
+    remote_sample = remote_genuine_vjp["live_resource_sample"]
+    remote_vjp_metrics = (
+        ("remote_vjp_approximate_wall_seconds", corrected_attempt["approximate_wall_seconds"]),
+        ("remote_vjp_vm_peak_kib", remote_sample["vm_peak_kib"]),
+        ("remote_vjp_vm_high_water_kib", remote_sample["vm_high_water_kib"]),
+        ("remote_vjp_vm_rss_kib", remote_sample["vm_rss_kib"]),
+        ("remote_vjp_logical_read_characters", remote_sample["logical_read_characters"]),
+        ("remote_vjp_logical_write_characters", remote_sample["logical_write_characters"]),
+        ("remote_vjp_read_syscalls", remote_sample["read_syscalls"]),
+        ("remote_vjp_write_syscalls", remote_sample["write_syscalls"]),
+        ("remote_vjp_observed_storage_read_bytes", remote_sample["observed_storage_read_bytes"]),
+        ("remote_vjp_observed_storage_write_bytes", remote_sample["observed_storage_write_bytes"]),
+        ("remote_vjp_minor_page_faults", remote_sample["minor_page_faults"]),
+        ("remote_vjp_major_page_faults", remote_sample["major_page_faults"]),
+    )
+    for metric, value in remote_vjp_metrics:
+        resource_rows.append({
+            **_identity(
+                report_input_head,
+                run_id=VJP_RUN_ID,
+                evidence_grade="not_applicable_pre_gate_a_nominal_vjp_diagnostic",
+                projection="resource",
+                method="remote_vjp_resource_sample",
+                complete_vocabulary_status="not_applicable",
+                route_status="not_applicable",
+                containment_status="not_applicable",
+            ),
+            "availability": "diagnostic_only",
+            "metric": metric,
+            "value": value,
+            "reason": remote_sample["sample_scope"],
+        })
     failure_rows = []
     for index, run in enumerate(evidence["replay_runs"], start=1):
         state = run.get("state") or run.get("status") or "unknown"
         failure_rows.append({
-            **_identity(new_head, run_id=f"genuine-20260802-{index:02d}", method="fail_closed_replay_progression"),
+            **_identity(report_input_head, run_id=f"genuine-20260802-{index:02d}", method="fail_closed_replay_progression"),
             "availability": "available",
             "metric": "run_state",
             "value": state,
@@ -687,16 +1012,50 @@ def _actual_rows(new_head: str, evidence: Mapping[str, Any]) -> dict[str, list[d
             "exit_code": run.get("tmux_exit_code", 0 if index >= 6 else "unavailable"),
             "reason": "durable reproduction of replay development and its fail-closed boundary",
         })
+    remote_first = remote_genuine_vjp["first_attempt"]
+    for run_id, run, failure_class, reason in (
+        (
+            remote_first["run_id"],
+            evidence["vjp_first"],
+            remote_first["failure_stage"],
+            remote_first["failure_reason"],
+        ),
+        (
+            VJP_RUN_ID,
+            evidence["vjp_summary"],
+            "not_applicable_completed_diagnostic",
+            evidence["vjp_summary"]["blocker"],
+        ),
+    ):
+        failure_rows.append({
+            **_identity(
+                report_input_head,
+                run_id=run_id,
+                evidence_grade="not_applicable_pre_gate_a_nominal_vjp_diagnostic",
+                projection="nominal_margin_vjp",
+                method="fail_closed_vjp_progression",
+                complete_vocabulary_status="not_applicable_single_margin_pair_diagnostic",
+                route_status="not_certified_nominal_route_only",
+                containment_status="not_applicable_diagnostic_only",
+            ),
+            "availability": "available",
+            "metric": "run_state",
+            "value": run["status"],
+            "failure_class": failure_class,
+            "exit_code": "unavailable",
+            "reason": reason,
+        })
     return {
         "baseline_reproduction.csv": baseline_rows,
         "trace_capability_matrix.csv": trace_capability_rows,
         "trace_coverage.csv": trace_coverage_rows,
         "instrumentation_equivalence.csv": instrumentation_rows,
         "replay_boundary_agreement.csv": replay_rows,
+        "vjp_finite_difference_audit.csv": vjp_rows,
         "resource_usage.csv": resource_rows,
         "failure_reproductions.csv": failure_rows,
         "soundness_audit.csv": [{
-            **_identity(new_head, method="soundness_boundary_audit"),
+            **_identity(report_input_head, method="soundness_boundary_audit"),
             "availability": "not_evaluated",
             "metric": metric,
             "value": "",
@@ -722,10 +1081,12 @@ def _blocked_svg(title: str) -> str:
 def finalize(work_dir: Path) -> Path:
     work_dir = work_dir.resolve(strict=True)
     repository = work_dir.parents[1]
-    new_head = _authenticate_current_head(repository, work_dir)
-    if len(new_head) != 40 or any(char not in "0123456789abcdef" for char in new_head):
-        raise FinalizationError("new experiment head is not a lowercase Git commit")
-    if new_head == SOURCE_EXPERIMENT_HEAD:
+    report_input_head = _authenticate_current_head(repository, work_dir)
+    if len(report_input_head) != 40 or any(
+        char not in "0123456789abcdef" for char in report_input_head
+    ):
+        raise FinalizationError("report input head is not a lowercase Git commit")
+    if report_input_head == SOURCE_EXPERIMENT_HEAD:
         raise FinalizationError("a committed new experiment head is required")
     replay_path = work_dir / "runs" / "k2_replay" / "genuine-20260802-07" / "summary.json"
     evidence = _validated_evidence(work_dir)
@@ -736,9 +1097,12 @@ def finalize(work_dir: Path) -> Path:
     for child in ("tables", "plots", "checkpoints", "logs", "failures"):
         (output / child).mkdir(parents=True, exist_ok=False)
     try:
-        actual = _actual_rows(new_head, evidence)
+        actual = _actual_rows(report_input_head, evidence)
         for name in REQUIRED_TABLES:
-            _write_csv(output / "tables" / name, actual.get(name, [_blocked_row(new_head, name)]))
+            _write_csv(
+                output / "tables" / name,
+                actual.get(name, [_blocked_row(report_input_head, name)]),
+            )
         for name, title in REQUIRED_PLOTS:
             (output / "plots" / name).write_text(_blocked_svg(title), encoding="utf-8", newline="\n")
 
@@ -760,7 +1124,8 @@ def finalize(work_dir: Path) -> Path:
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "source_parent_commit": SOURCE_PARENT_COMMIT,
         "source_experiment_head": SOURCE_EXPERIMENT_HEAD,
-        "new_experiment_head": new_head,
+        "new_experiment_head": VJP_IMPLEMENTATION_HEAD,
+        "report_input_head": report_input_head,
         "model_sha256": MODEL_SHA256,
         "trace_manifest_sha256": TRACE_SHA256,
         "status": "complete_fail_closed_at_gate_a",
@@ -793,7 +1158,8 @@ def finalize(work_dir: Path) -> Path:
         "schema": "rankbounds-k2-final-report-provenance-v1",
         "source_parent_commit": SOURCE_PARENT_COMMIT,
         "source_experiment_head": SOURCE_EXPERIMENT_HEAD,
-        "new_experiment_head": new_head,
+        "new_experiment_head": VJP_IMPLEMENTATION_HEAD,
+        "report_input_head": report_input_head,
         "model_sha256": MODEL_SHA256,
         "trace_manifest_sha256": TRACE_SHA256,
         "source_replay_summary": replay_path.relative_to(work_dir).as_posix(),

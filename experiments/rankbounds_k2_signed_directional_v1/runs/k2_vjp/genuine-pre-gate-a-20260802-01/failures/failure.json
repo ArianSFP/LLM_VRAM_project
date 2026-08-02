@@ -1,0 +1,12 @@
+{
+  "error_type": "DiagnosticError",
+  "evidence_grade": "not_applicable_pre_gate_a_nominal_vjp_diagnostic",
+  "gate_a_replay_agreement_passed": false,
+  "generated_utc": "2026-08-02T08:55:14.231546+00:00",
+  "heldout_opened": false,
+  "reason": "audit has no finite-difference records",
+  "schema": "rankbounds-k2-genuine-suffix-vjp-diagnostic-failure-v1",
+  "scientific_use_authorized": false,
+  "status": "pre_gate_a_diagnostic_blocked",
+  "thresholds_enabled": false
+}

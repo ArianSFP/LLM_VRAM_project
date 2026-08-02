@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "PYTHONDONTWRITEBYTECODE": true,
+    "PYTHONPYCACHEPREFIX_below_work_dir": true,
+    "TEMP_below_work_dir": true,
+    "TMPDIR_below_work_dir": true,
+    "TMP_below_work_dir": true,
+    "python_B_flag": true
+  },
+  "environment_paths": {
+    "PYTHONPYCACHEPREFIX": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_signed_directional_v1\\tmp\\verify_isolation\\pycache",
+    "TEMP": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_signed_directional_v1\\tmp\\verify_isolation",
+    "TMP": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_signed_directional_v1\\tmp\\verify_isolation",
+    "TMPDIR": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_signed_directional_v1\\tmp\\verify_isolation"
+  },
+  "generated_utc": "2026-08-02T09:18:39.450341+00:00",
+  "phase": "after",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+  "schema": "rankbounds-k2-environment-v1",
+  "status": "pass",
+  "sys_dont_write_bytecode": true
+}

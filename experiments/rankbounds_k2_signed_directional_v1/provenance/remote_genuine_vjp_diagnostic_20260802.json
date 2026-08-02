@@ -1,0 +1,100 @@
+{
+  "schema": "rankbounds-remote-genuine-vjp-diagnostic-v1",
+  "execution_host": {
+    "pod_id": "ybg590yz3srvx5",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_memory_mib": 97887,
+    "approved_hourly_gpu_price_usd": 1.99,
+    "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+    "container_disk_gb": 30,
+    "network_volume_id": "cywrify8o4",
+    "network_volume_size_gb": 600,
+    "network_volume_mount": "/workspace",
+    "tmux_sessions": [
+      "k2-vjp-pre-gate-a",
+      "k2-vjp-pre-gate-a-02"
+    ]
+  },
+  "first_attempt": {
+    "run_id": "genuine-pre-gate-a-20260802-01",
+    "implementation_head": "4d4191a189ffb6ee0c36842da91574b192eae1b5",
+    "implementation_freeze_sha256": "04d044687a89ecc17a1843dcbcbca12e6ffdb4875e4d519b473636c0daf8f5a9",
+    "status": "pre_gate_a_diagnostic_blocked",
+    "failure_stage": "CSV packaging after the sealed factory and finite-difference calculations",
+    "failure_reason": "the CSV writer accepted list records but the genuine dataclass mapping retained a tuple",
+    "scientific_use_authorized": false
+  },
+  "corrected_attempt": {
+    "run_id": "genuine-pre-gate-a-20260802-02",
+    "implementation_head": "ae5a9b045c56b1c15688aa7bb64c6414aa2582fa",
+    "implementation_freeze_sha256": "fe18be7091fc04ce43300ff00b6b1a89378118f5d232759b42c9d444452b7575",
+    "started_utc": "2026-08-02T09:04:03Z",
+    "completed_utc": "2026-08-02T09:06:06.997340Z",
+    "approximate_wall_seconds": 124,
+    "status": "pre_gate_a_diagnostic_complete_science_blocked",
+    "candidate": 11,
+    "competitor": 1528,
+    "nominal_margin": 2.0349301567681906,
+    "finite_difference_step_records": 12,
+    "finite_difference_csv_sha256": "3a7f49ba6d669a24470e5519a099b8c15a460097bdec1c4352f14f478bb4a1ac",
+    "suffix_coordinate_max_absolute_error": 4.581978026163558e-11,
+    "suffix_coordinate_max_relative_error": 5.019861901622943e-09,
+    "suffix_directional_max_absolute_error": 5.887462739551097e-11,
+    "suffix_directional_max_relative_error": 9.699879591217868e-10,
+    "layer38_moe_coordinate_max_absolute_error": 2.357697370669598e-13,
+    "layer38_moe_coordinate_max_relative_error": 4.9778806695587535e-11,
+    "layer38_moe_directional_max_absolute_error": 1.9047593363685777e-12,
+    "layer38_moe_directional_max_relative_error": 3.7767655260951807e-10,
+    "maximum_step_sensitivity_absolute": 1.0066022095717164e-09,
+    "worst_operation": "suffix_l38_output_to_margin",
+    "worst_step": 1e-05,
+    "audit_pass_decision": null,
+    "thresholds_enabled": false,
+    "gate_a_replay_agreement_passed": false,
+    "scientific_use_authorized": false,
+    "certificate_claimed": false,
+    "heldout_opened": false
+  },
+  "live_resource_sample": {
+    "sample_scope": "Linux /proc counters observed before process completion; VmHWM is a high-water mark only through the sample and I/O counters are not final totals",
+    "vm_peak_kib": 38710004,
+    "vm_high_water_kib": 1606352,
+    "vm_rss_kib": 1394208,
+    "logical_read_characters": 73925982965,
+    "logical_write_characters": 4757286,
+    "read_syscalls": 394921,
+    "write_syscalls": 428,
+    "observed_storage_read_bytes": 0,
+    "observed_storage_write_bytes": 0,
+    "minor_page_faults": 712482,
+    "major_page_faults": 2
+  },
+  "retrieval": {
+    "method": "scp",
+    "reason": "WSL is not installed, so WSL rsync is unavailable",
+    "remote_only_artifacts_after_retrieval": [],
+    "corrected_run_local_tree_file_count_after_scaffold": 13,
+    "corrected_run_local_tree_bytes_after_scaffold": 123130,
+    "corrected_run_local_tree_manifest_sha256": "97c24cc6193dbf89fdd32d5cbf7e49d90fd300c918b6be70f5327c3234f869cf"
+  },
+  "stop_state": {
+    "pod_status": "EXITED",
+    "verified_exited_utc": "2026-08-02T09:11:01Z",
+    "gpu_billing_active": false,
+    "pod_deleted": false,
+    "network_volume_deleted": false,
+    "network_volume_retained": true
+  },
+  "billing_snapshot": {
+    "query_scope": "pods",
+    "query_window_utc": "2026-08-02T07:00:00Z/2026-08-02T10:00:00Z",
+    "fallback_pod_amount_returned_usd": 0.8751184511929751,
+    "all_pods_amount_returned_usd": 0.9700084524229169,
+    "warning": "RunPod billing ingestion can lag; the returned buckets did not yet include a final 09:00-10:00 item, so this is not asserted as final lifetime cost"
+  },
+  "network_volume_billing_snapshot": {
+    "query_scope": "networkvolumes",
+    "current_partial_day_amount_returned_usd": 0.5250000022351742,
+    "storage_billing_continues": true
+  }
+}

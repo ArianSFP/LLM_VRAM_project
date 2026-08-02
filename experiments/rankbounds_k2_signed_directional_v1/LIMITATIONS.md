@@ -20,9 +20,11 @@
   use different arithmetic contracts. Finite observed discrepancies cannot be
   promoted to universal error bounds.
 - The manual suffix VJP passes deterministic controlled tests, including an
-  independent remote PyTorch float64 autograd test. The remote test ran on the
-  CPU with `CUDA_VISIBLE_DEVICES` empty, used no genuine captured activation,
-  and is not a genuine VJP or finite-difference result.
+  independent remote PyTorch float64 autograd test. A sealed authenticated
+  one-token diagnostic also produced 12 genuine-capture finite-difference
+  records, with thresholds disabled and no pass decision. Because Gate A and
+  the dedicated cache-forward alignment remain false/absent, this is not a
+  scientific Grade-B VJP result.
 - The VJP forward treats authenticated prior K/V cache rows as float16
   constants and the current K/V row as an unrounded continuous edge. A
   dedicated empirical-float16 versus unrounded-current cache-forward alignment
@@ -38,25 +40,25 @@
 - Fixed-route Grade B2_FR conditions on the route. Deployable Grade B2 also
   requires a layer-39 route certificate, complete-vocabulary coverage, and
   strict tie handling.
-- No genuine VJP/finite-difference audit, K=2 oracle statistic, asymmetric
-  final-MoE sweep, signed-SwiGLU scientific result, dynamic-adjoint result,
-  rigorous suffix propagation, route certificate, or complete-vocabulary
-  certificate exists yet.
+- No scientifically authorized, thresholded Grade-B VJP pass, K=2 oracle
+  statistic, asymmetric final-MoE sweep, signed-SwiGLU scientific result,
+  dynamic-adjoint result, rigorous suffix propagation, route certificate, or
+  complete-vocabulary certificate exists yet. The authenticated one-token
+  finite-difference run is pre-Gate-A diagnostic evidence only.
 - Proof bytes, proof ratios, certification rates, containment failures, and
   false certificates are not evaluated. They are unavailable, not zero.
-- The local suite passed 279 tests and explicitly skipped two: the identical
+- The local suite passed 294 tests and explicitly skipped two: the identical
   PyTorch-dependent test passed remotely, while this Windows account could not
   create the symlink fixture. The symlink/reparse rejection remains
   implemented, but that fixture path was not exercised locally.
 - No artifact is currently remote-only. The authoritative model and complete
   one-token trace exist locally; persistent mirrors remain on the 600 GB
   network volume.
-- The start-of-experiment isolation snapshot passed, but the required
-  completion `*_after.json` snapshots have not yet been generated. Final
-  unchanged-input confirmation remains pending.
-- At audit time, approved fallback Pod `ybg590yz3srvx5` was still running at
-  $1.99/hour and must be stopped before completion. Persistent storage must be
-  retained.
+- The start and completion isolation snapshots passed. The final comparison
+  found zero failures, zero warnings, and no committed path outside WORK_DIR.
+- Approved fallback Pod `ybg590yz3srvx5` is stopped (`EXITED`), so GPU billing
+  is inactive. The 600 GB network volume is intentionally retained and its
+  storage billing continues.
 - Dynamic-Q8 Grade C, all-40-layer uncertainty, sampling, production CUDA
   kernels, PCIe scheduling, and production token-rate claims are out of scope.
 - The held-out payload is closed until code and one validation operating point

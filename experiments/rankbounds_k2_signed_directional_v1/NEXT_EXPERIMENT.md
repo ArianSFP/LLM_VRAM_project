@@ -13,15 +13,15 @@ Proceed in this order:
 2. Build and authenticate the dedicated empirical-float16 versus unrounded-
    current K/V cache-forward alignment artifact required by the suffix-VJP
    contract.
-3. Create an actual new-experiment commit descended from
-   `39206f5afaf96474f6edb5bbb7c2bc831c4e88ac`, then record its distinct
-   `new_experiment_head`. Do not alter the parent or source experiment commits.
-4. Invoke the sealed genuine suffix-VJP factory with authenticated capture and
-   model identities. It must continue to fail closed until Gate A and the cache-
-   forward alignment both pass.
-5. Run the genuine captured-activation analytical-VJP versus finite-difference
-   audit. Controlled PyTorch validation alone is insufficient.
-6. Only after Gate A and the genuine VJP audit pass, capture four independent
+3. After both contracts are frozen and pass, rerun the already sealed genuine
+   suffix-VJP factory at implementation head
+   `ae5a9b045c56b1c15688aa7bb64c6414aa2582fa` or a separately frozen tested
+   descendant. The current 12-record result is diagnostic only because its
+   thresholds were deliberately disabled.
+4. Run the genuine captured-activation analytical-VJP versus finite-difference
+   audit under the authorized Gate-A/cache-forward contracts. Controlled and
+   pre-Gate-A validation alone are insufficient.
+5. Only after Gate A and the genuine VJP audit pass, capture four independent
    calibration positions and run the Grade-B1 K=2 down-only exact-activation
    oracle.
 
@@ -30,6 +30,6 @@ failures, or false certificates as zero. Any run expected to exceed two hours
 must be presented with its exact tmux command, estimated duration,
 checkpoints, and billable context for explicit approval.
 
-The fallback compute Pod was still running at audit time and must be stopped
-before completion to end GPU billing. Retain network volume `cywrify8o4` so
-future approved experiments can resume from `/workspace`.
+The fallback compute Pod is stopped and GPU billing is inactive. Retain network
+volume `cywrify8o4` so future approved experiments can resume from
+`/workspace`; storage billing continues while it is retained.

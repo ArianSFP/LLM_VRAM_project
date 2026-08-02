@@ -1,5 +1,5 @@
 {
-  "access_state": "persistent_volume_present_but_compute_unavailable_until_account_is_funded",
+  "access_state": "fallback_pod_stopped_persistent_volume_retained",
   "remote_only_artifacts": [],
   "persistent_remote_mirrors": [
     {
@@ -32,7 +32,10 @@
     "runs/k2_replay/genuine-20260802-03",
     "runs/k2_replay/genuine-20260802-04",
     "runs/k2_replay/genuine-20260802-05",
-    "runs/k2_replay/genuine-20260802-06"
+    "runs/k2_replay/genuine-20260802-06",
+    "runs/k2_replay/genuine-20260802-07",
+    "runs/k2_vjp/genuine-pre-gate-a-20260802-01",
+    "runs/k2_vjp/genuine-pre-gate-a-20260802-02"
   ],
   "network_volume": {
     "data_center": "EU-RO-1",
@@ -41,7 +44,7 @@
     "name": "overwhelming_copper_possum_volume",
     "size_gb": 600,
     "type": "STANDARD",
-    "verification_status": "present_after_transient_pod_disappeared"
+    "verification_status": "present_and_retained_after_fallback_pod_stop"
   },
   "schema": "rankbounds-remote-only-artifact-manifest-v1"
 }

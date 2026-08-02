@@ -1,0 +1,81 @@
+{
+  "blocker": "external authenticated Gate-A replay evidence has not passed; the unrounded-current VJP cache forward has no dedicated matching artifact to the empirical float16-cache replay; VJP pass thresholds remain disabled",
+  "cache_edge_contract": "authenticated_prior_f16_rows_are_constants;current_kv_row_is_unrounded_continuous_float64;not_literal_f16_cast_derivative;no_ste",
+  "cache_forward_alignment_artifact_sha256": null,
+  "candidate": 11,
+  "competitor": 1528,
+  "empirical_cache_forward_contract": "authenticated_float16_cache_after_including_current_kv_row;empirical_replay_forward;not_the_unrounded_current_vjp_forward",
+  "empirical_gate_a_reuse_authorized": false,
+  "evidence_grade": "not_applicable_pre_gate_a_nominal_vjp_diagnostic",
+  "gate_a_replay_agreement_passed": false,
+  "harness_binding_sha256": "730aa01fa68d0b949ac93a0689ed49545d5359b15248d93159f930ea8957c762",
+  "harness_factory_kind": "sealed_authenticated_factory",
+  "layer38_q_moe_aggregate": {
+    "content_sha256": "f557b7b3278d7677c704e565a417bbadc52a10c9c777a3ac27b915f1d7663b7b",
+    "l2_norm": 3.4072960650281767,
+    "shape": [
+      2048
+    ]
+  },
+  "layer38_q_selected_down_output": {
+    "content_sha256": "b4c655a05aaca295a588be06ab0156b61ab3f882a7688b0c1d902bf19026b803",
+    "l2_norm": 1.2607668559111709,
+    "shape": [
+      8,
+      2048
+    ]
+  },
+  "layer39_q_moe_aggregate": {
+    "content_sha256": "78a70d22332ecf5c0af13ea93ee301c76aaf08d106204d788ea5e0f8caf60d53",
+    "l2_norm": 9.403804035693566,
+    "shape": [
+      2048
+    ]
+  },
+  "layer39_q_selected_down_output": {
+    "content_sha256": "5e0c11facb827abc6d2a273a891992546fe0af46296c7af3de20017a08ffb023",
+    "l2_norm": 3.401892544529956,
+    "shape": [
+      8,
+      2048
+    ]
+  },
+  "margin": 2.0349301567681906,
+  "q_layer38_layer_output": {
+    "content_sha256": "f557b7b3278d7677c704e565a417bbadc52a10c9c777a3ac27b915f1d7663b7b",
+    "l2_norm": 3.4072960650281767,
+    "shape": [
+      2048
+    ]
+  },
+  "q_layer38_moe_input": {
+    "content_sha256": "dcb39e9f2ff6a1b306cb96b9a0ecff11cbd19c5134c760ffc8f8f234f23a1658",
+    "l2_norm": 0.18358330117932445,
+    "shape": [
+      2048
+    ]
+  },
+  "q_layer38_moe_output": {
+    "content_sha256": "f557b7b3278d7677c704e565a417bbadc52a10c9c777a3ac27b915f1d7663b7b",
+    "l2_norm": 3.4072960650281767,
+    "shape": [
+      2048
+    ]
+  },
+  "q_layer39_moe_input": {
+    "content_sha256": "3ab176d5d7300573cf387e7e45fa8fb221fb71c9e5b0327b57fec9e90a13b79b",
+    "l2_norm": 1.616377165526969,
+    "shape": [
+      2048
+    ]
+  },
+  "q_layer39_moe_output": {
+    "content_sha256": "78a70d22332ecf5c0af13ea93ee301c76aaf08d106204d788ea5e0f8caf60d53",
+    "l2_norm": 9.403804035693566,
+    "shape": [
+      2048
+    ]
+  },
+  "schema": "rankbounds-suffix-margin-vjp-v2",
+  "scientific_use_authorized": false
+}

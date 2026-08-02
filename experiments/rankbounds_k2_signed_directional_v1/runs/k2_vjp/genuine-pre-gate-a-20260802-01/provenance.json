@@ -1,0 +1,72 @@
+{
+  "candidate": 11,
+  "candidate_selection": "authenticated_full_logits_descending_then_lowest_token_id",
+  "capture_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+  "capture_map_sha256": "2c91822a951bbc7d5f54a83e0d6b7257320724c64e061a7d2e1c9a819b43045b",
+  "commit_triad": {
+    "new_experiment_ahead_by": 1,
+    "new_experiment_behind_by": 0,
+    "new_experiment_head": "4d4191a189ffb6ee0c36842da91574b192eae1b5",
+    "new_source_merge_base": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+    "parent_source_ahead_by": 1,
+    "parent_source_behind_by": 0,
+    "parent_source_merge_base": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+    "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+    "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b"
+  },
+  "competitor": 1528,
+  "evidence_grade": "not_applicable_pre_gate_a_nominal_vjp_diagnostic",
+  "gate_a_replay_agreement_passed": false,
+  "generated_utc": "2026-08-02T08:55:13.871418+00:00",
+  "graph_sha256": "0710daae69e4065fc41a54040b2e8bd79377b22af68b754272062941f2d0560d",
+  "heldout_opened": false,
+  "implementation_freeze_sha256": "04d044687a89ecc17a1843dcbcbca12e6ffdb4875e4d519b473636c0daf8f5a9",
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_experiment_head": "4d4191a189ffb6ee0c36842da91574b192eae1b5",
+  "run_id": "genuine-pre-gate-a-20260802-01",
+  "schema": "rankbounds-k2-genuine-suffix-vjp-diagnostic-provenance-v1",
+  "scientific_use_authorized": false,
+  "sealed_dependencies": [
+    {
+      "content_sha256": "4e6d182af2d6e83874994ff319a4582bbc1a3fc0032ddf28685a72fdf7897dcf",
+      "relative_path": "experiments/rankbounds_k2_signed_directional_v1/src/genuine_suffix_vjp.py"
+    },
+    {
+      "content_sha256": "c688d27fb53484ba072dc162bea94738a5c37bde4259392bbe9d46e053efe354",
+      "relative_path": "experiments/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py"
+    },
+    {
+      "content_sha256": "178b1d9e720b390f2b2698ad37fcea4ba0f167daf313e93e548c438d7628bffd",
+      "relative_path": "experiments/rankbounds_k2_signed_directional_v1/src/gguf_tensor_reader.py"
+    },
+    {
+      "content_sha256": "b156421081138ad90fed8e6f5d7ddba38a513bffdf1454c7bb4cfe419f52f4ae",
+      "relative_path": "experiments/rankbounds_k2_signed_directional_v1/src/interval_arithmetic.py"
+    },
+    {
+      "content_sha256": "d740bbc1673fdb765a2db1cf55119b3667b8329f39d4476c40ef09cfa98f3631",
+      "relative_path": "experiments/rankbounds_k2_signed_directional_v1/src/k2_trace_adapter.py"
+    },
+    {
+      "content_sha256": "3a51f417f7f7ee23f81d2f3fc2e0f206ca194c507f39f04b7183fbfdd7e077da",
+      "relative_path": "experiments/rankbounds_k2_signed_directional_v1/src/raw_capture_assembler.py"
+    },
+    {
+      "content_sha256": "9e9fe1a3d29395c2ffd33f1bfd25c65d6cbcf7ab0afaebaa611ef8349b858bc1",
+      "relative_path": "experiments/rankbounds_k2_signed_directional_v1/src/reverse_vjp.py"
+    },
+    {
+      "content_sha256": "20ca8ce2d1d37e63b72ad5a8e3a5ee1478e30ececb519e18a8a79b5ab51be587",
+      "relative_path": "experiments/rankbounds_k2_signed_directional_v1/src/swiglu_remainder.py"
+    },
+    {
+      "content_sha256": "ddb5d3c7ac8c8bea500db253d8adac47107785566c18ce335489a221087c44d6",
+      "relative_path": "experiments/rankbounds_k2_signed_directional_v1/src/two_layer_replay.py"
+    }
+  ],
+  "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "thresholds_enabled": false,
+  "token_position": 0
+}

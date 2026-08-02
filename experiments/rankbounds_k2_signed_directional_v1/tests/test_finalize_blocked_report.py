@@ -47,11 +47,11 @@ def _fixture(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, *, gate_a: bool = 
     with (baseline / "trace_capability_matrix.csv").open("w", encoding="utf-8", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=("layer", "capability", "status"))
         writer.writeheader()
-        writer.writerows([
-            {"layer": "38", "capability": "complete_layer_input", "status": "captured"},
-            {"layer": "39", "capability": "complete_layer_input", "status": "captured"},
-            {"layer": "final_head", "capability": "partial_logits", "status": "partial"},
-        ])
+        writer.writerows(
+            {"layer": layer, "capability": capability, "status": "absent"}
+            for layer in ("38", "39")
+            for capability in sorted(finalizer.REQUIRED_TRACE_CAPABILITIES)
+        )
     comparisons = [{
         "comparison": f"callback_pair_{index:02d}",
         "values_compared": 1,
@@ -144,6 +144,134 @@ def _fixture(tmp_path: Path, monkeypatch: pytest.MonkeyPatch, *, gate_a: bool = 
     }), encoding="utf-8")
     provenance = work / "provenance"
     provenance.mkdir()
+    vjp_root = work / "runs" / "k2_vjp"
+    vjp_first = vjp_root / "genuine-pre-gate-a-20260802-01"
+    vjp_corrected = vjp_root / finalizer.VJP_RUN_ID
+    vjp_first.mkdir(parents=True)
+    (vjp_corrected / "tables").mkdir(parents=True)
+    first_summary_bytes = json.dumps({
+        "status": "pre_gate_a_diagnostic_blocked",
+        "evidence_grade": "not_applicable_pre_gate_a_nominal_vjp_diagnostic",
+        "gate_a_replay_agreement_passed": False,
+        "thresholds_enabled": False,
+        "scientific_use_authorized": False,
+        "heldout_opened": False,
+    }).encode("utf-8")
+    (vjp_first / "summary.json").write_bytes(first_summary_bytes)
+    monkeypatch.setattr(finalizer, "VJP_FIRST_SUMMARY_SHA256", sha256(first_summary_bytes).hexdigest())
+    corrected_summary_bytes = json.dumps({
+        "run_id": finalizer.VJP_RUN_ID,
+        "status": "pre_gate_a_diagnostic_complete_science_blocked",
+        "model_sha256": finalizer.MODEL_SHA256,
+        "capture_manifest_sha256": finalizer.TRACE_SHA256,
+        "new_experiment_head": finalizer.VJP_IMPLEMENTATION_HEAD,
+        "candidate": 11,
+        "competitor": 1528,
+        "token_position": 0,
+        "evidence_grade": "not_applicable_pre_gate_a_nominal_vjp_diagnostic",
+        "pass_status": "not_evaluated_thresholds_disabled",
+        "audit_pass_decision": None,
+        "empirical_gate_a_reuse_authorized": False,
+        "gate_a_replay_agreement_passed": False,
+        "thresholds_enabled": False,
+        "scientific_use_authorized": False,
+        "stage_gate_claimed": False,
+        "certificate_claimed": False,
+        "operating_point_frozen": False,
+        "heldout_opened": False,
+        "blocker": "Gate A false; thresholds disabled; no pass decision",
+    }).encode("utf-8")
+    (vjp_corrected / "summary.json").write_bytes(corrected_summary_bytes)
+    monkeypatch.setattr(finalizer, "VJP_SUMMARY_SHA256", sha256(corrected_summary_bytes).hexdigest())
+    vjp_csv_path = vjp_corrected / "tables" / "vjp_finite_difference_audit.csv"
+    with vjp_csv_path.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=finalizer.VJP_CSV_FIELDS, lineterminator="\n")
+        writer.writeheader()
+        row_index = 0
+        for operation in (
+            "suffix_l38_output_to_margin",
+            "layer38_moe_input_to_local_scalar",
+        ):
+            for check_kind in ("random_direction", "sampled_coordinate"):
+                for step_index, step in enumerate(("0.0001", "3e-05", "1e-05")):
+                    row_index += 1
+                    writer.writerow({
+                        "run_id": finalizer.VJP_RUN_ID,
+                        "token_position": 0,
+                        "candidate": 11,
+                        "competitor": 1528,
+                        "evidence_grade": "not_applicable_pre_gate_a_nominal_vjp_diagnostic",
+                        "scientific_use_authorized": False,
+                        "gate_a_replay_agreement_passed": False,
+                        "thresholds_enabled": False,
+                        "pass_status": "not_evaluated_thresholds_disabled",
+                        "operation": operation,
+                        "check_kind": check_kind,
+                        "sample_index": 0,
+                        "coordinate": "" if check_kind == "random_direction" else 163,
+                        "step": step,
+                        "numeric_derivative": 0.01 + row_index / 1000,
+                        "analytic_derivative": 0.01 + row_index / 1000 + 1e-10,
+                        "absolute_error": row_index * 1e-11,
+                        "true_relative_error": row_index * 1e-9,
+                        "true_relative_defined": True,
+                        "selected_best_step": step_index == 0,
+                        "selected_worst_step": step_index == 2,
+                        "step_sensitivity_absolute": row_index * 1e-10,
+                    })
+    vjp_csv_hash = sha256(vjp_csv_path.read_bytes()).hexdigest()
+    monkeypatch.setattr(finalizer, "VJP_FINITE_DIFFERENCE_SHA256", vjp_csv_hash)
+    remote_vjp_bytes = json.dumps({
+        "schema": "rankbounds-remote-genuine-vjp-diagnostic-v1",
+        "execution_host": {
+            "pod_id": "ybg590yz3srvx5",
+            "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+            "gpu_memory_mib": 97887,
+        },
+        "first_attempt": {
+            "run_id": "genuine-pre-gate-a-20260802-01",
+            "status": "pre_gate_a_diagnostic_blocked",
+            "failure_stage": "CSV packaging",
+            "failure_reason": "tuple record was rejected",
+            "scientific_use_authorized": False,
+        },
+        "corrected_attempt": {
+            "run_id": finalizer.VJP_RUN_ID,
+            "implementation_head": finalizer.VJP_IMPLEMENTATION_HEAD,
+            "status": "pre_gate_a_diagnostic_complete_science_blocked",
+            "candidate": 11,
+            "competitor": 1528,
+            "finite_difference_step_records": 12,
+            "finite_difference_csv_sha256": vjp_csv_hash,
+            "approximate_wall_seconds": 124,
+            "audit_pass_decision": None,
+            "thresholds_enabled": False,
+            "gate_a_replay_agreement_passed": False,
+            "scientific_use_authorized": False,
+            "certificate_claimed": False,
+            "heldout_opened": False,
+        },
+        "live_resource_sample": {
+            "sample_scope": "sample observed before process completion; counters are not final totals",
+            "vm_peak_kib": 38710004,
+            "vm_high_water_kib": 1606352,
+            "vm_rss_kib": 1394208,
+            "logical_read_characters": 73925982965,
+            "logical_write_characters": 4757286,
+            "read_syscalls": 394921,
+            "write_syscalls": 428,
+            "observed_storage_read_bytes": 0,
+            "observed_storage_write_bytes": 0,
+            "minor_page_faults": 712482,
+            "major_page_faults": 2,
+        },
+    }).encode("utf-8")
+    (provenance / "remote_genuine_vjp_diagnostic_20260802.json").write_bytes(remote_vjp_bytes)
+    monkeypatch.setattr(
+        finalizer,
+        "REMOTE_GENUINE_VJP_PROVENANCE_SHA256",
+        sha256(remote_vjp_bytes).hexdigest(),
+    )
     (provenance / "local_test_execution_20260802.json").write_text(json.dumps({"result": {"passed": 1, "skipped": 0, "failed": 0, "errors": 0}}), encoding="utf-8")
     (provenance / "remote_vjp_autograd_validation.json").write_text(json.dumps({"result": {"status": "pass", "passed": 1}, "scientific_use_authorized": False}), encoding="utf-8")
     (provenance / "remote_model_sha256_20260802.json").write_text(json.dumps({"status": "pass", "sha256": finalizer.MODEL_SHA256}), encoding="utf-8")
@@ -168,6 +296,9 @@ def test_finalizer_writes_complete_fail_closed_bundle(tmp_path: Path, monkeypatc
     assert summary["verdicts"]["primary"] == "SCIENTIFICALLY BLOCKED"
     assert summary["proof_bytes"] is None
     assert summary["containment_failures"] is None
+    assert summary["new_experiment_head"] == finalizer.VJP_IMPLEMENTATION_HEAD
+    assert summary["report_input_head"] == "a" * 40
+    assert summary["new_experiment_head"] != summary["report_input_head"]
     with (output / "tables" / "k2_down_oracle.csv").open(encoding="utf-8", newline="") as stream:
         row = next(csv.DictReader(stream))
     assert row["availability"] == "unavailable"
@@ -187,8 +318,8 @@ def test_finalizer_writes_complete_fail_closed_bundle(tmp_path: Path, monkeypatc
                     assert emitted.get("value", "") == "", table_path.name
 
     assert summary["required_table_files_written"] == len(REQUIRED_TABLES)
-    assert summary["tables_with_measured_or_authenticated_rows"] == 8
-    assert summary["not_evaluated_table_placeholders"] == len(REQUIRED_TABLES) - 8
+    assert summary["tables_with_measured_or_authenticated_rows"] == 9
+    assert summary["not_evaluated_table_placeholders"] == len(REQUIRED_TABLES) - 9
     assert summary["scientific_plot_files_written"] == 0
     assert summary["not_evaluated_plot_notices_written"] == len(REQUIRED_PLOTS)
     for plot_path in (output / "plots").glob("*.svg"):
@@ -199,6 +330,38 @@ def test_finalizer_writes_complete_fail_closed_bundle(tmp_path: Path, monkeypatc
     assert missing_counter["availability"] == "unavailable"
     assert missing_counter["value"] == ""
     assert "no numeric zero" in missing_counter["reason"]
+    assert resources["remote_vjp_approximate_wall_seconds"]["value"] == "124"
+    assert resources["remote_vjp_vm_high_water_kib"]["value"] == "1606352"
+    assert resources["remote_vjp_observed_storage_read_bytes"]["value"] == "0"
+
+    with (output / "tables" / "vjp_finite_difference_audit.csv").open(
+        encoding="utf-8", newline=""
+    ) as stream:
+        vjp_rows = list(csv.DictReader(stream))
+    assert len(vjp_rows) == 12
+    assert {row["availability"] for row in vjp_rows} == {"diagnostic_only"}
+    assert {row["evidence_grade"] for row in vjp_rows} == {
+        "not_applicable_pre_gate_a_nominal_vjp_diagnostic"
+    }
+    assert {row["scientific_use_authorized"] for row in vjp_rows} == {"False"}
+    assert {row["gate_a_replay_agreement_passed"] for row in vjp_rows} == {"False"}
+    assert {row["thresholds_enabled"] for row in vjp_rows} == {"False"}
+    assert {row["audit_pass_decision"] for row in vjp_rows} == {"not_evaluated"}
+    assert {row["new_experiment_head"] for row in vjp_rows} == {
+        finalizer.VJP_IMPLEMENTATION_HEAD
+    }
+    assert {row["report_input_head"] for row in vjp_rows} == {"a" * 40}
+
+    with (output / "tables" / "failure_reproductions.csv").open(
+        encoding="utf-8", newline=""
+    ) as stream:
+        failures = {row["run_id"]: row for row in csv.DictReader(stream)}
+    assert failures["genuine-pre-gate-a-20260802-01"]["value"] == (
+        "pre_gate_a_diagnostic_blocked"
+    )
+    assert failures[finalizer.VJP_RUN_ID]["value"] == (
+        "pre_gate_a_diagnostic_complete_science_blocked"
+    )
 
 
 def test_finalizer_refuses_source_head_and_overwrite(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:

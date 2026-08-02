@@ -1,5 +1,17 @@
 {
   "schema": "rankbounds-k2-integrity-incidents-v1",
+  "generated_utc": "2026-08-02T09:24:25.531665+00:00",
+  "blocking_incidents": [],
+  "recorded_nonblocking_incidents": [
+    "remote_model_resume_hash_mismatch_20260802"
+  ],
+  "completion_status": {
+    "status": "pass_with_resolved_nonblocking_incident",
+    "blocking_incident_count": 0,
+    "resolved_nonblocking_incident_count": 1,
+    "declared_scientific_inputs_unchanged": true,
+    "model_replacement_verified": true
+  },
   "incidents": [
     {
       "incident_id": "remote_model_resume_hash_mismatch_20260802",

@@ -1,0 +1,77 @@
+{
+  "ahead_behind": {
+    "source_experiment_only": 1,
+    "source_parent_only": 0
+  },
+  "checks": {
+    "config_source_experiment_head": true,
+    "config_source_parent_commit": true,
+    "expected_new_experiment_branch": true,
+    "final_down_source_tracked_tree_matches_source_experiment_head": true,
+    "resolved_source_experiment_head": true,
+    "resolved_source_parent_commit": true,
+    "source_experiment_is_ancestor_of_new_head": true,
+    "source_parent_is_merge_base": true,
+    "source_relationship_left_count_zero": true,
+    "source_relationship_right_count_one": true,
+    "source_tracked_tree_matches_source_experiment_head": true,
+    "trace_source_tracked_tree_matches_source_experiment_head": true,
+    "tracked_status_outside_work_dir_clean": true
+  },
+  "generated_utc": "2026-08-02T09:18:41.534455+00:00",
+  "merge_base": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "new_experiment_branch": "agent/rankbounds-k2-signed-directional-v1",
+  "new_experiment_head": "ae5a9b045c56b1c15688aa7bb64c6414aa2582fa",
+  "phase": "after",
+  "schema": "rankbounds-k2-repository-outside-snapshot-v1",
+  "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "status": "pass",
+  "tracked_status_outside_work_dir": [],
+  "untracked_outside_work_dir": {
+    "all_file_count": 18872,
+    "all_path_list_sha256": "f5ca71871fa9bb77519e44d6688e2f13f81182bd80a5ec297652064796ce220d",
+    "allowed_groups": [
+      {
+        "classification": "pre_existing_user_owned_tolerated",
+        "file_count": 15,
+        "path_list_sha256": "21b186a668be96bd999ec9e7542e437a4c428960d583e2cdfc7739b20afeaecc",
+        "root": "infra",
+        "sample": [
+          "infra/runpod-control/.gitignore",
+          "infra/runpod-control/Connect-RunPodMcp.ps1",
+          "infra/runpod-control/Get-RemoteExperimentStatus.ps1",
+          "infra/runpod-control/Initialize-ResearchPod.ps1",
+          "infra/runpod-control/New-ResearchPod.ps1",
+          "infra/runpod-control/README.md",
+          "infra/runpod-control/Receive-Results.ps1",
+          "infra/runpod-control/Remove-ResearchPod.ps1",
+          "infra/runpod-control/RunPodControl.psm1",
+          "infra/runpod-control/Send-Model.ps1"
+        ]
+      },
+      {
+        "classification": "pre_existing_user_owned_tolerated",
+        "file_count": 18857,
+        "path_list_sha256": "30e5f9b66f8aa91fd69182e7c2e02647f91511a0371c86ce824c59af2b5d5eca",
+        "root": "experiments/rankbounds_nvme_sealing_v1",
+        "sample": [
+          "experiments/rankbounds_nvme_sealing_v1/provenance/environment.json.tmp.16816",
+          "experiments/rankbounds_nvme_sealing_v1/provenance/environment.json.tmp.16908",
+          "experiments/rankbounds_nvme_sealing_v1/runs/20260729T143400Z_weight_validation/BLOCKED_REAL_QWEN.md",
+          "experiments/rankbounds_nvme_sealing_v1/runs/20260729T143400Z_weight_validation/config_resolved.yaml",
+          "experiments/rankbounds_nvme_sealing_v1/runs/20260729T143400Z_weight_validation/environment.json",
+          "experiments/rankbounds_nvme_sealing_v1/runs/20260729T143400Z_weight_validation/hard_cases.csv",
+          "experiments/rankbounds_nvme_sealing_v1/runs/20260729T143400Z_weight_validation/logs_console.txt",
+          "experiments/rankbounds_nvme_sealing_v1/runs/20260729T143400Z_weight_validation/model_inventory.csv",
+          "experiments/rankbounds_nvme_sealing_v1/runs/20260729T143400Z_weight_validation/REPORT.md",
+          "experiments/rankbounds_nvme_sealing_v1/runs/20260729T143400Z_weight_validation/soundness_failures.csv"
+        ]
+      }
+    ],
+    "unexpected_file_count": 0,
+    "unexpected_path_list_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "unexpected_sample": []
+  },
+  "work_dir": "experiments/rankbounds_k2_signed_directional_v1"
+}

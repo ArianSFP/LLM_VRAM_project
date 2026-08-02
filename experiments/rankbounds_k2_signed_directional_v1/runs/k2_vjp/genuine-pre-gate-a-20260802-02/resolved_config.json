@@ -1,0 +1,25 @@
+{
+  "capture_directory": "/workspace/projects/rankbounds_k2_signed_directional_v1/traces/k2_smoke/replay-inputs-20260802-01/enabled",
+  "evidence_grade": "not_applicable_pre_gate_a_nominal_vjp_diagnostic",
+  "expected_candidate": 11,
+  "expected_competitor": 1528,
+  "gate_a_replay_agreement_passed": false,
+  "implementation_freeze": "/workspace/projects/LLM_VRAM_project/experiments/rankbounds_k2_signed_directional_v1/provenance/implementation_freeze.json",
+  "manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+  "model": "/workspace/models/Qwen3.6-35B-A3B-Q8_0.gguf",
+  "output_directory": "/workspace/projects/LLM_VRAM_project/experiments/rankbounds_k2_signed_directional_v1/runs/k2_vjp/genuine-pre-gate-a-20260802-02",
+  "random_direction_count": 1,
+  "run_id": "genuine-pre-gate-a-20260802-02",
+  "sampled_coordinate_count": 1,
+  "schema": "rankbounds-k2-genuine-suffix-vjp-diagnostic-v1",
+  "scientific_use_authorized": false,
+  "seed": 20260730,
+  "steps": [
+    0.0001,
+    3e-05,
+    1e-05
+  ],
+  "thresholds_enabled": false,
+  "token_position": 0,
+  "work_dir": "/workspace/projects/LLM_VRAM_project/experiments/rankbounds_k2_signed_directional_v1"
+}

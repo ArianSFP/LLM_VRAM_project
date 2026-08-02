@@ -20,10 +20,10 @@ authorized.
 
 The parent scientific checkpoint
 `f957a5f78faa1cf66cfbec487daf4590e0b1956b`, the immediate read-only source
-experiment `39206f5afaf96474f6edb5bbb7c2bc831c4e88ac`, and any future distinct
-`new_experiment_head` are separate identities. At this audit point, the new
-branch still points to the source experiment head; no distinct new experiment
-commit is invented.
+experiment `39206f5afaf96474f6edb5bbb7c2bc831c4e88ac`, and the tested implementation
+head `ae5a9b045c56b1c15688aa7bb64c6414aa2582fa` are separate identities. The
+new head is a strict two-commit descendant of the source experiment; neither
+source commit was rewritten.
 
 The authoritative model identity is
 `d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59`.
@@ -62,9 +62,19 @@ certificate.
 ## VJP boundary
 
 The manual suffix VJP has deterministic controlled validation, including one
-independent PyTorch 2.8.0 float64 autograd test on the remote CPU. That test
-passed but used no genuine captured activation. It is controlled implementation
-evidence only and does not establish a genuine Grade-B VJP or pass Gate A.
+independent PyTorch 2.8.0 float64 autograd test on the remote CPU. The sealed
+factory also ran on the authenticated one-token capture and produced 12
+finite-difference step records for candidate 11 versus competitor 1528. Its
+best-step maximum relative errors were `5.019861901622943e-09` for a sampled
+suffix coordinate and `9.699879591217868e-10` for a suffix direction. Those
+are pre-Gate-A nominal diagnostics only: thresholds were disabled, no pass
+decision was made, and scientific use remained false. They do not establish a
+Grade-B VJP or pass Gate A.
+
+The retrieved run CSV is preserved byte-for-byte as authenticated raw remote
+evidence. The canonical final-report copy adds the required provenance,
+split, layer, projection, route, containment, and held-out identity columns
+without changing any diagnostic numeric field.
 
 The VJP contract holds authenticated prior cache rows as float16 constants but
 treats the current K/V edge as unrounded continuous float64. This differs from
@@ -94,10 +104,11 @@ Its current result can only be
 `controlled_fixture_complete_science_blocked`.
 
 This oracle limitation is distinct from the sealed genuine suffix-VJP factory.
-The VJP factory is intentionally blocked until a committed descendant head,
-external Gate-A replay evidence, authenticated inputs, and the dedicated cache-
-forward alignment artifact are all present. Neither component supplies a
-genuine K=2 result today.
+The factory may execute in explicitly pre-Gate-A diagnostic mode, as the
+sealed 12-record run did. Scientific authorization or promotion to Grade B is
+blocked until external Gate-A replay evidence, authenticated inputs, and the
+dedicated cache-forward alignment artifact are all present. Neither component
+supplies a genuine K=2 result today.
 
 Symmetric joint two-layer controlled refinement cannot measure adaptive layer
 traffic dominance. An apparent 50/50 split is not a measurement and is never

@@ -12,10 +12,11 @@ The source identities are deliberately separate:
 - `source_experiment_head` is
   `39206f5afaf96474f6edb5bbb7c2bc831c4e88ac`, the completed multilayer
   experiment and immediate read-only source.
-- At this audit point, the new branch
-  `agent/rankbounds-k2-signed-directional-v1` still points to the source
-  experiment head. A distinct `new_experiment_head` must be recorded only
-  after an actual new-experiment commit exists.
+- `new_experiment_head` is
+  `ae5a9b045c56b1c15688aa7bb64c6414aa2582fa`, the tested implementation
+  freeze used by the corrected sealed VJP diagnostic. It is a strict
+  two-commit descendant of the source experiment head on
+  `agent/rankbounds-k2-signed-directional-v1`.
 
 The authoritative 36,903,140,320-byte model independently verifies as
 `d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59`.
@@ -28,9 +29,15 @@ float64 suffix replay diagnostic for eight requested output-head rows. Replay
 run `genuine-20260802-07` authenticated all inputs, reverified the model, and
 passed 67 gross semantic sentinels. No scale-aware Gate-A threshold was
 selected, Gate A remains false, and the run is not a scientific replay result,
-VJP result, K=2 statistic, or certificate.
+Grade-B VJP result, K=2 statistic, or certificate. A subsequent sealed
+pre-Gate-A VJP diagnostic produced 12 finite-difference records for candidate
+11 versus competitor 1528, but thresholds and scientific use remained
+disabled because Gate A and the cache-forward alignment contract have not
+passed.
 
-All completed source experiments and declared scientific inputs are read-only.
+All completed source experiments and declared scientific inputs remained
+read-only; the completion isolation comparison passed with zero failures and
+zero warnings.
 New code, traces, caches, databases, runs, tables, plots, checkpoints, and
 temporary files belong below this directory. No artifact is currently
 remote-only: the authoritative model and complete trace are present locally,
