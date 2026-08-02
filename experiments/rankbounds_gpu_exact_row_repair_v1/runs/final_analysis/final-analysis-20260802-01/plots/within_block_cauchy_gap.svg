@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="plot-title plot-desc">
+<title id="plot-title">Within-block Cauchy gap</title>
+<desc id="plot-desc">Post-hoc exact signed diagnostic; never used to shrink deployment bounds.</desc>
+<rect x="0" y="0" width="1200" height="720" fill="#ffffff"/>
+<text x="60" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" fill="#172033">Within-block Cauchy gap</text>
+<text x="60" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4d5b73">Evidence: GRADE B diagnostic oracle (not deployable) | split=smoke | sequences/tokens=1/1 | layers=38,39 only</text>
+<text x="60" y="97" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4d5b73">block width=sweep 512..1 | target dtype=float32 | stage=R0 cancellation decomposition | heldout_opened=false</text>
+<line x1="100.0" y1="150.0" x2="100.0" y2="610.0" stroke="#526078" stroke-width="1"/>
+<line x1="100.0" y1="610.0" x2="1130.0" y2="610.0" stroke="#526078" stroke-width="1"/>
+<line x1="100.0" y1="610.00" x2="1130.0" y2="610.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="615.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">-2.933</text>
+<line x1="100.0" y1="518.00" x2="1130.0" y2="518.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="523.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">4.107</text>
+<line x1="100.0" y1="426.00" x2="1130.0" y2="426.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="431.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">11.15</text>
+<line x1="100.0" y1="334.00" x2="1130.0" y2="334.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="339.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">18.19</text>
+<line x1="100.0" y1="242.00" x2="1130.0" y2="242.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="247.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">25.23</text>
+<line x1="100.0" y1="150.00" x2="1130.0" y2="150.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="155.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">32.27</text>
+<text x="100.00" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">512</text>
+<text x="214.44" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">256</text>
+<text x="328.89" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">128</text>
+<text x="443.33" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">64</text>
+<text x="557.78" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">32</text>
+<text x="672.22" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">16</text>
+<text x="786.67" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">8</text>
+<text x="901.11" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">4</text>
+<text x="1015.56" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">2</text>
+<text x="1130.00" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">1</text>
+<polyline points="100.00,189.64 214.44,306.24 328.89,384.87 443.33,440.54 557.78,480.27 672.22,507.92 786.67,527.37 901.11,541.29 1015.56,551.31 1130.00,558.60" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="100.00" cy="189.64" r="5" fill="#2563eb"><title>layer 38: 29.232374</title></circle>
+<circle cx="214.44" cy="306.24" r="5" fill="#2563eb"><title>layer 38: 20.310339</title></circle>
+<circle cx="328.89" cy="384.87" r="5" fill="#2563eb"><title>layer 38: 14.293193</title></circle>
+<circle cx="443.33" cy="440.54" r="5" fill="#2563eb"><title>layer 38: 10.033369</title></circle>
+<circle cx="557.78" cy="480.27" r="5" fill="#2563eb"><title>layer 38: 6.9935294</title></circle>
+<circle cx="672.22" cy="507.92" r="5" fill="#2563eb"><title>layer 38: 4.8775316</title></circle>
+<circle cx="786.67" cy="527.37" r="5" fill="#2563eb"><title>layer 38: 3.3892386</title></circle>
+<circle cx="901.11" cy="541.29" r="5" fill="#2563eb"><title>layer 38: 2.3241836</title></circle>
+<circle cx="1015.56" cy="551.31" r="5" fill="#2563eb"><title>layer 38: 1.5575995</title></circle>
+<circle cx="1130.00" cy="558.60" r="5" fill="#2563eb"><title>layer 38: 1</title></circle>
+<polyline points="100.00,188.33 214.44,306.78 328.89,386.18 443.33,441.82 557.78,480.62 672.22,507.81 786.67,527.24 901.11,541.17 1015.56,551.26 1130.00,558.60" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="100.00" cy="188.33" r="5" fill="#dc2626"><title>layer 39: 29.332149</title></circle>
+<circle cx="214.44" cy="306.78" r="5" fill="#dc2626"><title>layer 39: 20.269058</title></circle>
+<circle cx="328.89" cy="386.18" r="5" fill="#dc2626"><title>layer 39: 14.193454</title></circle>
+<circle cx="443.33" cy="441.82" r="5" fill="#dc2626"><title>layer 39: 9.9355139</title></circle>
+<circle cx="557.78" cy="480.62" r="5" fill="#dc2626"><title>layer 39: 6.9666576</title></circle>
+<circle cx="672.22" cy="507.81" r="5" fill="#dc2626"><title>layer 39: 4.886086</title></circle>
+<circle cx="786.67" cy="527.24" r="5" fill="#dc2626"><title>layer 39: 3.399716</title></circle>
+<circle cx="901.11" cy="541.17" r="5" fill="#dc2626"><title>layer 39: 2.3336224</title></circle>
+<circle cx="1015.56" cy="551.26" r="5" fill="#dc2626"><title>layer 39: 1.5618576</title></circle>
+<circle cx="1130.00" cy="558.60" r="5" fill="#dc2626"><title>layer 39: 1</title></circle>
+<line x1="105.0" y1="690.0" x2="129.0" y2="690.0" stroke="#2563eb" stroke-width="4"/>
+<text x="136.0" y="695.0" font-family="Segoe UI, Arial" font-size="13" fill="#344258">layer 38</text>
+<line x1="255.0" y1="690.0" x2="279.0" y2="690.0" stroke="#dc2626" stroke-width="4"/>
+<text x="286.0" y="695.0" font-family="Segoe UI, Arial" font-size="13" fill="#344258">layer 39</text>
+<text x="22" y="380.0" transform="rotate(-90 22 380.0)" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" fill="#344258">gain ratio ×</text>
+</svg>

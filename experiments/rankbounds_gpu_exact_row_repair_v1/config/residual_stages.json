@@ -1,0 +1,61 @@
+{
+  "schema": "rankbounds-high2-centered-residual-stages-v1",
+  "status": "source_code_decomposition_frozen",
+  "source_codec": "high2_centered",
+  "source_q8_0_block": {
+    "coefficients": 32,
+    "scale": "binary16 source bits reused at every stage",
+    "codes": "32 signed int8 source codes",
+    "bytes": 34
+  },
+  "raw_code_rule": "raw = uint8 bit-pattern of source int8 q",
+  "resident_p2": {
+    "symbol": "raw >> 6",
+    "signed_cell_start": "prefix*64 when prefix<2 else prefix*64-256",
+    "centre_units": "signed_cell_start + 31.5",
+    "remaining_radius_units": 31.5,
+    "stored_bits_per_coefficient": 2
+  },
+  "stages": [
+    {
+      "name": "R0",
+      "cumulative_precision": "P2",
+      "new_band": "none",
+      "new_bits_per_coefficient": 0,
+      "remaining_radius_units": 31.5
+    },
+    {
+      "name": "D4",
+      "cumulative_precision": "P4",
+      "new_band": "raw bits 5:4",
+      "signed_centre_increment_units": "16*band_54 - 24, one of {-24,-8,8,24}",
+      "new_bits_per_coefficient": 2,
+      "new_payload_bytes_per_512_coefficient_expert_row": 128,
+      "remaining_radius_units": 7.5
+    },
+    {
+      "name": "D6",
+      "cumulative_precision": "P6",
+      "new_band": "raw bits 3:2",
+      "signed_centre_increment_units": "4*band_32 - 6, one of {-6,-2,2,6}",
+      "new_bits_per_coefficient": 2,
+      "new_payload_bytes_per_512_coefficient_expert_row": 128,
+      "remaining_radius_units": 1.5
+    },
+    {
+      "name": "Q8",
+      "cumulative_precision": "P8",
+      "new_band": "raw bits 1:0",
+      "signed_centre_increment_units": "band_10 - 1.5, one of {-1.5,-0.5,0.5,1.5}",
+      "new_bits_per_coefficient": 2,
+      "new_payload_bytes_per_512_coefficient_expert_row": 128,
+      "remaining_radius_units": 0.0,
+      "required_operation": "reconstruct original int8 code and rerun authoritative Q8_0 row dot; do not add separately rounded base and residual dots"
+    }
+  ],
+  "complete_residual_payload_bytes_per_expert_row": 384,
+  "standalone_q8_0_bytes_per_expert_row": 544,
+  "negative_code_rule": "bands are unsigned cell selectors; signed centre increments are applied only after signed-quadrant interpretation",
+  "carry_rule": "no arithmetic carry is inferred between bands; concatenating P2 and all three source bands reconstructs the original byte exactly",
+  "saturation": "none; all 256 source int8 patterns are representable exactly"
+}

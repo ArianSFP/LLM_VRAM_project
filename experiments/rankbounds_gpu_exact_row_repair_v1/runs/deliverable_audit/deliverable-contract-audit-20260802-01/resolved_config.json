@@ -1,0 +1,11 @@
+{
+  "heldout_opened": false,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "reason": "final_REPORT_and_post_execution_isolation_snapshots_pending",
+  "run_id": "deliverable-contract-audit-20260802-01",
+  "schema": "rankbounds-unavailable-stage-config-v1",
+  "source_branch": "agent/rankbounds-k2-signed-directional-v1",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "stage": "DELIVERABLE_INVENTORY_FINALIZATION",
+  "status": "UNAVAILABLE_NOT_RUN"
+}

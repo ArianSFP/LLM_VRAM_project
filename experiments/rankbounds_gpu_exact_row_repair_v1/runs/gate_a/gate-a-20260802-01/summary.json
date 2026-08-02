@@ -1,0 +1,35 @@
+{
+  "authorized_scope": [
+    "authenticated materialized routed down inputs",
+    "authenticated selected expert IDs in captured order",
+    "authenticated routing weights",
+    "authenticated pre-routed-add residual and shared-expert components",
+    "authenticated routed DOWN aggregate",
+    "authenticated post-add FP32 hidden words",
+    "continuous replay quantities at the declared local boundaries"
+  ],
+  "backend_order_audit": "PASS",
+  "boundary_audits": 67,
+  "cache_forward_alignment": "PASS",
+  "complete_output_head": false,
+  "complete_output_head_required_by_scope": false,
+  "decision": "PASS",
+  "failing_boundary_audits": 0,
+  "gate_a_replay_agreement_passed": true,
+  "heldout_opened": false,
+  "instrumentation_equivalence": "PASS",
+  "not_authorized": [
+    "complete vocabulary replay",
+    "downstream VJP correctness",
+    "authoritative sparse-Q8 row-kernel equality",
+    "Grade B2 row sealing",
+    "Grade C row sealing",
+    "held-out access"
+  ],
+  "passing_boundary_audits": 67,
+  "run_id": "gate-a-20260802-01",
+  "schema": "rankbounds-gpu-exact-row-gate-a-summary-v1",
+  "status": "pass",
+  "target_stored_dtype": "float32",
+  "trace_authentication": "PASS"
+}

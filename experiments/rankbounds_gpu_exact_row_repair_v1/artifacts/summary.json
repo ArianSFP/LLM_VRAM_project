@@ -1,0 +1,97 @@
+{
+  "schema": "rankbounds-gpu-exact-row-final-summary-v1",
+  "run_id": "final-analysis-20260802-01",
+  "source_branch": "agent/rankbounds-k2-signed-directional-v1",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "experiment_branch_ref": "agent/rankbounds-gpu-exact-row-repair-v1",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+  "gate_a": "PASS",
+  "cache_forward_alignment": "PASS",
+  "target_stored_dtype": "float32",
+  "observed_layers": [38, 39],
+  "observed_sequences": 1,
+  "observed_tokens": 1,
+  "best_screening_point": {
+    "block_width": 512,
+    "norm_encoding": "float16_upward",
+    "ambiguity_fraction": {
+      "expert_R0": 1.0,
+      "routed_aggregate_R0": 1.0,
+      "post_residual_R0": 1.0,
+      "D4": 1.0,
+      "D6": 1.0,
+      "after_Q8_fallback": 0.0
+    },
+    "fallback_rows_per_layer": 2048,
+    "zero_repair_layer_rate": 0.0,
+    "logical_bytes_per_layer": 6348880,
+    "physical_page_bytes_per_layer": 6352896,
+    "ratio_to_six_bit": 1.009117033721581,
+    "ratio_to_complete_q8": 0.7123251522288603,
+    "static_gib": 10.66436767578125
+  },
+  "two_layer_totals": {
+    "logical_bytes": 12697760,
+    "physical_page_bytes": 12705792,
+    "fallback_rows": 4096
+  },
+  "six_bit_baseline": {
+    "bytes_per_layer": 6291520,
+    "bytes_40_layers": 251660800
+  },
+  "complete_q8_baseline": {
+    "bytes_per_layer": 8912896,
+    "bytes_40_layers": 356515840
+  },
+  "soundness": {
+    "containment_failures": 0,
+    "continuous_false_seals": 0,
+    "continuous_mixed_vector_mismatches": 0,
+    "backend_row_coordinates_exact": 32768,
+    "backend_row_coordinates_total": 32768
+  },
+  "gate_b_continuous": "PASS",
+  "gate_c_k2_continuity": "BLOCKED",
+  "all_layer_screen": "UNAVAILABLE_NOT_RUN_STOP_RULE",
+  "codebooks": "UNAVAILABLE_NOT_RUN_STOP_RULE",
+  "validation_operating_point_frozen": false,
+  "heldout_opened": false,
+  "gpu_pilot": {
+    "status": "COMPLETE_DIAGNOSTIC",
+    "evidence_grade": "GRADE A GPU numerical diagnostic",
+    "hardware": "NVIDIA A100-SXM4-80GB",
+    "torch": "2.8.0+cu128",
+    "elapsed_seconds": 0.9900205135345459,
+    "h2d_ms": 295.67040875554085,
+    "scale_decode_ms": 2.3205759525299072,
+    "q8_exact_continuous_fallback_ms": 26.94927978515625,
+    "cpu_expert_matrix_arithmetic": false,
+    "numpy_expert_matrix_arithmetic": false,
+    "directed_bound_validated": false,
+    "mixed_vector_mismatches_against_nominal_continuous_reference": 0,
+    "expert_word_mismatches_against_captured_backend": 32767,
+    "aggregate_word_mismatches_against_captured_backend": 4096,
+    "hidden_word_mismatches_against_captured_backend": 4096
+  },
+  "gpu_grade_c": "BLOCKED",
+  "local_two_layer_verdict": "ECONOMICALLY_INEFFECTIVE",
+  "primary_verdict": "SCIENTIFICALLY_BLOCKED",
+  "integrity": {
+    "declared_source_trees_unchanged": true,
+    "local_model_unchanged": true,
+    "remote_model_unchanged": true,
+    "authenticated_trace_unchanged": true,
+    "repository_outside_work_dir_unchanged": false,
+    "repository_outside_status": "BLOCKING_FAILURE_CONCURRENT_SIBLING_ACTIVITY",
+    "outside_change_scope": "experiments/rankbounds_k2_gate_a_authorized_v1"
+  },
+  "tests": "71 passed",
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 20260802,
+    "cluster_unit": "whole_sequence",
+    "cluster_count": 1,
+    "degenerate": true
+  }
+}

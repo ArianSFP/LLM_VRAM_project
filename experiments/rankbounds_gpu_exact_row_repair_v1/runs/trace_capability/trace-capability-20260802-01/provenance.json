@@ -1,0 +1,9 @@
+{
+  "generated_utc": "2026-08-02T11:57:26.721050+00:00",
+  "heldout_opened": false,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-gpu-exact-row-trace-capability-provenance-v1",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "trace_authentication_sha256": "8d10593e2bf44a8ce73c01f7ab2de466e45aeb245571b8584d94e929bec64bae",
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+}

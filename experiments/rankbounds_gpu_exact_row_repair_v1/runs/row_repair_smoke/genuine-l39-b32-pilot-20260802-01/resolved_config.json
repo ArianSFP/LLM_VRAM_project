@@ -1,0 +1,22 @@
+{
+  "block_widths": [
+    32
+  ],
+  "layers": [
+    39
+  ],
+  "norm_encodings": [
+    "float64_reference",
+    "float32_upward",
+    "float16_upward"
+  ],
+  "python_dont_write_bytecode": "1",
+  "run_id": "genuine-l39-b32-pilot-20260802-01",
+  "target_contract": {
+    "daz": false,
+    "dtype": "float32",
+    "exact_real_zero_stores_positive": true,
+    "ftz": false,
+    "rounding_mode": "nearest_ties_to_even"
+  }
+}

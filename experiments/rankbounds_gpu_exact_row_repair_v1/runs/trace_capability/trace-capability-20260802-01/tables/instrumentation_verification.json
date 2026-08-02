@@ -1,0 +1,52 @@
+{
+  "artifact_sha256": "daa2f1bdb0e130b62700f8b149fe0e66ced56dcf53c99c62147f6ef66259b7d9",
+  "comparison_count": 15,
+  "disabled_arm_raw_payloads_locally_available": false,
+  "disabled_arm_verification": "authenticated source-run artifact and four queue records; raw disabled payloads are not present in this checkout",
+  "dropped_records": 0,
+  "evidence_boundary": "instrumentation equivalence only; not replay agreement",
+  "exact_comparison_count": 15,
+  "maximum_absolute_error": 0.0,
+  "maximum_relative_error": 0.0,
+  "maximum_ulp": 0,
+  "raw_payload_comparisons_recomputed": 7,
+  "raw_payload_recomputed": [
+    {
+      "comparison": "enabled_retained_vs_enabled_callback",
+      "exact": true,
+      "semantic_role": "layer38_recurrent_state_before"
+    },
+    {
+      "comparison": "enabled_retained_vs_enabled_callback",
+      "exact": true,
+      "semantic_role": "layer38_recurrent_state_after"
+    },
+    {
+      "comparison": "enabled_retained_vs_enabled_callback",
+      "exact": true,
+      "semantic_role": "layer38_routed_aggregate"
+    },
+    {
+      "comparison": "enabled_retained_vs_enabled_callback",
+      "exact": true,
+      "semantic_role": "layer39_routed_aggregate"
+    },
+    {
+      "comparison": "enabled_retained_vs_enabled_callback",
+      "exact": true,
+      "semantic_role": "final_hidden_state"
+    },
+    {
+      "comparison": "enabled_retained_vs_enabled_callback",
+      "exact": true,
+      "semantic_role": "final_logits"
+    },
+    {
+      "comparison": "enabled_direct_vs_enabled_retained",
+      "exact": true,
+      "semantic_role": "final_logits"
+    }
+  ],
+  "schema": "rankbounds-gpu-exact-row-instrumentation-verification-v1",
+  "status": "pass"
+}

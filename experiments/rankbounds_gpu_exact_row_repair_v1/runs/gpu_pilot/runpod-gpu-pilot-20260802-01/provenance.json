@@ -1,0 +1,65 @@
+{
+  "block_widths": [
+    512,
+    256,
+    128,
+    64,
+    32,
+    16,
+    8,
+    4,
+    2,
+    1
+  ],
+  "containment_failures": 0,
+  "cpu_expert_matrix_arithmetic": false,
+  "cuda_compute_capability": [
+    8,
+    0
+  ],
+  "cuda_device": "NVIDIA A100-SXM4-80GB",
+  "cuda_device_total_memory": 85093777408,
+  "cuda_runtime": "12.8",
+  "elapsed_seconds": 0.9900205135345459,
+  "evidence_grade": "GRADE A GPU numerical diagnostic",
+  "false_seals": 0,
+  "h2d_ms": 295.67040875554085,
+  "h2d_staging": "pinned host buffers with nonblocking CUDA copies",
+  "heldout_opened": false,
+  "input_npz_sha256": "5c3e2b036fa27640dd96060a7429fb0d0493dbbd9a22973228d61836075d2b82",
+  "intended_runtime_host_work": [
+    "authenticate static pack",
+    "H2D submission",
+    "receive masks/counters",
+    "serialize diagnostics"
+  ],
+  "layers": [
+    38,
+    39
+  ],
+  "mixed_vector_mismatches": 0,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "numpy_expert_matrix_arithmetic": false,
+  "nvidia_smi": "NVIDIA A100-SXM4-80GB, GPU-c0aafabd-49ad-d980-c65f-8496ffcb073d, 580.159.03, 81920 MiB, 00000000:8A:00.0",
+  "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.39",
+  "q8_continuous_vs_captured_backend_aggregate_word_mismatches": 4096,
+  "q8_continuous_vs_captured_backend_expert_word_mismatches": 32767,
+  "q8_continuous_vs_captured_backend_word_mismatches": 4096,
+  "q8_exact_continuous_fallback_ms": 26.94927978515625,
+  "run_id": "runpod-gpu-pilot-20260802-01",
+  "scale_decode_ms": 2.3205759525299072,
+  "schema": "rankbounds-gpu-exact-row-pytorch-pilot-v1",
+  "scientific_limitation": "CUDA float64 norm reductions plus one final nextafter are not directed-rounding certificates",
+  "source_code_residency_limitation": "bounded pilot stages complete Q8 source codes once; D4/D6 access is logically gated but DMA traffic is not simulated",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "stages": [
+    "R0",
+    "D4",
+    "D6"
+  ],
+  "status": "complete_diagnostic",
+  "target_dtype": "float32",
+  "throughput_limitation": "PyTorch multi-kernel prototype timings are not production kernel timings",
+  "torch_version": "2.8.0+cu128",
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+}

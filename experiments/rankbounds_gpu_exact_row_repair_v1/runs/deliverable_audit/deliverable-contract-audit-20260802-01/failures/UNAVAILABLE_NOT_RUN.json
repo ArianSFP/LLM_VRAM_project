@@ -1,0 +1,11 @@
+{
+  "decision": "BLOCKED",
+  "heldout_opened": false,
+  "numeric_zero_imputed": false,
+  "reason": "final_REPORT_and_post_execution_isolation_snapshots_pending",
+  "run_id": "deliverable-contract-audit-20260802-01",
+  "schema": "rankbounds-unavailable-stage-summary-v1",
+  "scientific_result_claimed": false,
+  "stage": "DELIVERABLE_INVENTORY_FINALIZATION",
+  "status": "UNAVAILABLE_NOT_RUN"
+}

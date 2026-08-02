@@ -1,0 +1,18 @@
+{
+  "schema": "rankbounds-row-repair-trace-plan-v1",
+  "status": "inventory_existing_before_capture",
+  "capture_order": [
+    {"capture": 1, "scope": "one authenticated layer-39 smoke token"},
+    {"capture": 2, "scope": "one authenticated layer-38-to-39 K=2 token"},
+    {"capture": 3, "scope": "four independent calibration positions"},
+    {"capture": 4, "scope": "sixteen positions across at least four sequences and all 40 layers"},
+    {"capture": 5, "scope": "sixty-four positions across at least eight sequences"},
+    {"capture": 6, "scope": "256 or more positions only after promising geometry"}
+  ],
+  "teacher_forcing": true,
+  "split_unit": "whole sequence",
+  "required_domains": ["prose", "code", "mathematics", "dialogue", "technical_text", "structured_data", "long_context_continuation"],
+  "compact_record": ["z_l", "x_l_e", "expert_ids_in_order", "routing_weights", "authoritative_post_down_or_post_add_output", "target_dtype", "operation_order_metadata"],
+  "do_not_infer_missing_quantities": true,
+  "new_capture_authorized": false
+}

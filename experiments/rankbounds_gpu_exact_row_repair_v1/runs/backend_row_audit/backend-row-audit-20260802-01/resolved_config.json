@@ -1,0 +1,9 @@
+{
+  "layers": [
+    38,
+    39
+  ],
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "run_id": "backend-row-audit-20260802-01",
+  "target_dtype": "float32"
+}

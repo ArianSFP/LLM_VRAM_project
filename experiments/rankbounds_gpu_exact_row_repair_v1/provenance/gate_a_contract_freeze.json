@@ -1,0 +1,8 @@
+{
+  "already_frozen": false,
+  "frozen_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_gpu_exact_row_repair_v1\\artifacts\\gate_a_contract_frozen.json",
+  "frozen_sha256": "a3ed2ba4e4afbe56445fb2220b3099b18236d8491ed551d6a39a4d346fcfabb8",
+  "frozen_utc": "2026-08-02T11:52:16.079150+00:00",
+  "status": "pass",
+  "template_sha256": "8147b770498e65ead2a4e01173181d4cd047ed78227a4281f2617e1aeaabbc60"
+}

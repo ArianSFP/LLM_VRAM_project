@@ -1,0 +1,33 @@
+{
+  "schema": "rankbounds-runpod-gpu-pilot-launch-v1",
+  "status": "complete_diagnostic_retrieved",
+  "executed_endpoint": "213.173.102.5:19184",
+  "executed_hostname": "5fd8f7e254b0",
+  "remote_work_dir": "/workspace/projects/rankbounds_gpu_exact_row_repair_v1",
+  "input_npz": "artifacts/gpu_pilot/l38_l39_selected_q8.npz",
+  "input_manifest": "artifacts/gpu_pilot/l38_l39_selected_q8.manifest.json",
+  "staging_manifest": "artifacts/gpu_pilot/staging_manifest.json",
+  "runner": "scripts/run_runpod_gpu_pilot.sh",
+  "staging_script": "scripts/stage_runpod_gpu_pilot.ps1",
+  "retrieval_script": "scripts/retrieve_runpod_gpu_pilot.ps1",
+  "tmux_session": "gpu-exact-row-pilot",
+  "exact_launch_command": "tmux new-session -d -s gpu-exact-row-pilot 'bash /workspace/projects/rankbounds_gpu_exact_row_repair_v1/scripts/run_runpod_gpu_pilot.sh runpod-gpu-pilot-20260802-01'",
+  "exact_status_command": "tmux has-session -t gpu-exact-row-pilot 2>/dev/null && tmux capture-pane -pt gpu-exact-row-pilot -S -100 || test -s /workspace/projects/rankbounds_gpu_exact_row_repair_v1/runs/gpu_pilot/runpod-gpu-pilot-20260802-01/summary.json",
+  "exact_retrieval_command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/retrieve_runpod_gpu_pilot.ps1 -RunId runpod-gpu-pilot-20260802-01",
+  "estimated_duration_minutes": 10,
+  "paid_compute_over_two_hours": false,
+  "executed_hardware": "NVIDIA A100-SXM4-80GB, 81920 MiB, driver 580.159.03",
+  "executed_torch": "2.8.0+cu128",
+  "executed_cuda_runtime": "12.8",
+  "elapsed_seconds": 0.9900205135345459,
+  "price_context": "not queried; pilot used the user-provided already-deployed pod and completed far below two hours",
+  "checkpoint_plan": [
+    "authenticated compact NPZ and manifest survive before launch",
+    "stdout/stderr stream to the run logs directory",
+    "tables, masks, summary, and provenance are written atomically at completion"
+  ],
+  "evidence_grade": "GRADE A GPU numerical diagnostic",
+  "directed_bound_validated": false,
+  "production_timing_claim_allowed": false,
+  "heldout_opened": false
+}

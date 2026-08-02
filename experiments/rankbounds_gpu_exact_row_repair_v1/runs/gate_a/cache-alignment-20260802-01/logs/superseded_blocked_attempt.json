@@ -1,0 +1,27 @@
+{
+  "archived_utc": "2026-08-02T12:02:42.859860+00:00",
+  "attempts": {
+    "global_blocked_marker": {
+      "decision": "BLOCKED",
+      "heldout_opened": false,
+      "reason": "GenuineSuffixVJPError: requested new experiment head differs from checked-out HEAD",
+      "run_id": "cache-alignment-20260802-01",
+      "schema": "rankbounds-cache-forward-alignment-summary-v1",
+      "status": "blocked"
+    },
+    "run_failure": {
+      "decision": "BLOCKED",
+      "heldout_opened": false,
+      "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+      "reason": "GenuineSuffixVJPError: requested new experiment head differs from checked-out HEAD",
+      "reproduction_command": "scripts/build_cache_alignment.ps1",
+      "run_id": "cache-alignment-20260802-01",
+      "schema": "rankbounds-cache-forward-alignment-summary-v1",
+      "status": "blocked",
+      "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_gpu_exact_row_repair_v1/src/cache_alignment.py\", line 459, in main\n    result = build_alignment(model_path=arguments.model, contract_path=arguments.contract, run_id=arguments.run_id)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_gpu_exact_row_repair_v1/src/cache_alignment.py\", line 244, in build_alignment\n    harness = api[\"vjp\"].build_genuine_suffix_vjp_harness(\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_signed_directional_v1\\src\\genuine_suffix_vjp.py\", line 2408, in build_genuine_suffix_vjp_harness\n    commit_triad = _authenticate_commit_triad(new_experiment_head)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_signed_directional_v1\\src\\genuine_suffix_vjp.py\", line 2241, in _authenticate_commit_triad\n    _require(requested == actual_head, \"requested new experiment head differs from checked-out HEAD\")\n  File \"C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_signed_directional_v1\\src\\genuine_suffix_vjp.py\", line 98, in _require\n    raise GenuineSuffixVJPError(message)\nsrc.genuine_suffix_vjp.GenuineSuffixVJPError: requested new experiment head differs from checked-out HEAD\n"
+    }
+  },
+  "schema": "rankbounds-superseded-preflight-attempt-v1",
+  "superseded_by": "successful_authenticated_cache_alignment"
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "rankbounds-upward-norm-encodings-v1",
+  "status": "candidate_encodings_predeclared_validation_not_run",
+  "underestimation_is_blocking": true,
+  "encodings": [
+    {
+      "name": "float64_reference",
+      "bytes_per_norm": 8,
+      "deployment_candidate": false,
+      "role": "offline Grade-B reference",
+      "decode_rule": "IEEE binary64 value used to construct the outward reference"
+    },
+    {
+      "name": "float32_upward",
+      "bytes_per_norm": 4,
+      "deployment_candidate": true,
+      "decode_rule": "cast reference to binary32; if decoded value is below reference, advance one binary32 value toward +infinity"
+    },
+    {
+      "name": "float16_upward",
+      "bytes_per_norm": 2,
+      "deployment_candidate": true,
+      "decode_rule": "cast reference to binary16; if decoded value is below reference, advance one binary16 value toward +infinity"
+    },
+    {
+      "name": "uint16_shared_exponent",
+      "bytes_per_norm": 2,
+      "deployment_candidate": false,
+      "optional": true,
+      "decode_rule": "ceil nonnegative mantissa at the declared shared exponent; exhaustive no-underestimate audit required"
+    },
+    {
+      "name": "uint16_log_upward",
+      "bytes_per_norm": 2,
+      "deployment_candidate": false,
+      "optional": true,
+      "decode_rule": "ceil in log domain followed by an outward binary32 decode; exhaustive no-underestimate audit required"
+    }
+  ]
+}

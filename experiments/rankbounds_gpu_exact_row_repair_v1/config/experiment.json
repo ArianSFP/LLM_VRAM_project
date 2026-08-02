@@ -1,0 +1,10 @@
+{
+  "schema": "rankbounds-gpu-exact-row-repair-config-v1",
+  "source_branch": "agent/rankbounds-k2-signed-directional-v1",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "model": "../../Qwen3.6-35B-A3B-Q8_0.gguf",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "evidence_grades": ["A", "B", "B1", "B2", "C"],
+  "heldout_opened": false,
+  "bootstrap_seed": 20260802
+}

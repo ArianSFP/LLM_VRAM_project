@@ -1,0 +1,21 @@
+run_id,layer,block_width,d6_fallback_rows,logical_complete_q8_row_bytes,all_rows_accounted,mixed_vector_mismatches,sparse_fallback_mismatches,sparse_fallback_ms,q8_exact_continuous_fallback_device,evidence_grade,heldout_opened
+runpod-gpu-pilot-20260802-01,38,512,2048,8912896,True,0,0,0.6537600159645081,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,39,512,2048,8912896,True,0,0,0.4971199929714203,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,38,256,2048,8912896,True,0,0,0.4859519898891449,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,39,256,2048,8912896,True,0,0,0.483487993478775,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,38,128,2048,8912896,True,0,0,0.48848000168800354,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,39,128,2048,8912896,True,0,0,0.48096001148223877,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,38,64,2048,8912896,True,0,0,0.4872640073299408,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,39,64,2048,8912896,True,0,0,0.48339200019836426,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,38,32,2048,8912896,True,0,0,0.483487993478775,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,39,32,2048,8912896,True,0,0,0.4809280037879944,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,38,16,2048,8912896,True,0,0,0.48559999465942383,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,39,16,2048,8912896,True,0,0,0.4816319942474365,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,38,8,2048,8912896,True,0,0,0.4882879853248596,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,39,8,2048,8912896,True,0,0,0.48159998655319214,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,38,4,2048,8912896,True,0,0,0.4824320077896118,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,39,4,2048,8912896,True,0,0,0.4827199876308441,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,38,2,2048,8912896,True,0,0,0.48476800322532654,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,39,2,2048,8912896,True,0,0,0.4811840057373047,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,38,1,2048,8912896,True,0,0,0.46009600162506104,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False
+runpod-gpu-pilot-20260802-01,39,1,2048,8912896,True,0,0,0.4922879934310913,cuda:0,GRADE A GPU numerical diagnostic against a nominal continuous construction,False

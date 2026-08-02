@@ -1,0 +1,36 @@
+{
+  "schema": "rankbounds-runpod-staging-manifest-v1",
+  "status": "prepared_not_uploaded",
+  "remote_work_dir": "/workspace/projects/rankbounds_gpu_exact_row_repair_v1",
+  "files": [
+    {
+      "path": "src/runpod_gpu_pilot.py",
+      "bytes": 26999,
+      "sha256": "bdc997cb481ee2d6bb4abbebfda53be431b70f1b77820a77ae650bbbfde9d262"
+    },
+    {
+      "path": "scripts/run_runpod_gpu_pilot.sh",
+      "bytes": 703,
+      "sha256": "b132bea4b7254425afbd0cc0a83f539aa32adf9565dc93b2077fa60161b526a9"
+    },
+    {
+      "path": "artifacts/gpu_pilot/l38_l39_selected_q8.npz",
+      "bytes": 18058104,
+      "sha256": "5c3e2b036fa27640dd96060a7429fb0d0493dbbd9a22973228d61836075d2b82"
+    },
+    {
+      "path": "artifacts/gpu_pilot/l38_l39_selected_q8.manifest.json",
+      "bytes": 9314,
+      "sha256": "a38bcfb721d3a73b12ae0a8d8aab7b08dcc536b280b8a2e4b483bf29f21d251e"
+    }
+  ],
+  "required_remote_directories": [
+    "src",
+    "scripts",
+    "artifacts/gpu_pilot",
+    "runs/gpu_pilot",
+    "tmp"
+  ],
+  "network_action_performed": false,
+  "scientific_result": false
+}

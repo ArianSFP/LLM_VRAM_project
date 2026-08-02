@@ -1,0 +1,19 @@
+{
+  "backend_order_audit": "pass",
+  "callback_payload_bytes": 21111260,
+  "callback_tensor_records": 174,
+  "heldout_opened": false,
+  "instrumentation_comparisons": 15,
+  "legacy_corpus_policy": "metadata_only_not_promoted",
+  "matrix_rows": 70,
+  "replay_input_payload_bytes": 5152,
+  "replay_input_records": 5,
+  "run_id": "trace-capability-20260802-01",
+  "schema": "rankbounds-gpu-exact-row-trace-capability-summary-v1",
+  "smoke_layers_with_local_down_inputs": [
+    38,
+    39
+  ],
+  "status": "pass",
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+}

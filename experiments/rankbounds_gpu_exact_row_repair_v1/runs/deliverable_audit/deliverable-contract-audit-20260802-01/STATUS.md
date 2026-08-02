@@ -1,0 +1,5 @@
+# DELIVERABLE_INVENTORY_FINALIZATION
+
+Status: `UNAVAILABLE_NOT_RUN`
+
+Reason: final_REPORT_and_post_execution_isolation_snapshots_pending

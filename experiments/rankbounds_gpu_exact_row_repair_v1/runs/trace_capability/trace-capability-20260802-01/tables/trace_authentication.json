@@ -1,0 +1,64 @@
+{
+  "authenticated_utc": "2026-08-02T11:57:26.590942+00:00",
+  "callback_payload_bytes": 21111260,
+  "callback_tensor_records": 174,
+  "capture_map_sha256": "2c91822a951bbc7d5f54a83e0d6b7257320724c64e061a7d2e1c9a819b43045b",
+  "dropped_records": 0,
+  "evidence_grade": "GRADE A \u2014 empirical_backend_diagnostic",
+  "final_logit_payload_bytes": 993280,
+  "final_logit_records": 1,
+  "graph_sha256": "0710daae69e4065fc41a54040b2e8bd79377b22af68b754272062941f2d0560d",
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "raw_files": {
+    "final_logits.f32": {
+      "bytes": 993280,
+      "path": "final_logits.f32",
+      "sha256": "5f42b25b7a77259553e95640ce5b973fda8ef20163c0a2c96adf46587876458c"
+    },
+    "final_logits.jsonl": {
+      "bytes": 372,
+      "path": "final_logits.jsonl",
+      "sha256": "c8e28b9051752edfa50ccc21e9f74962caa29ce2c6b398c555218e2381545ce6"
+    },
+    "replay_inputs.bin": {
+      "bytes": 5152,
+      "path": "replay_inputs.bin",
+      "sha256": "d8a2b4179c1f0242c50a6eb9e48807632c99df495d5af7faa84c73737412cefe"
+    },
+    "replay_inputs.jsonl": {
+      "bytes": 6425,
+      "path": "replay_inputs.jsonl",
+      "sha256": "fd04e19f1578f9bc7f9cfe94a6276c7f97aab191281bf35e7eda9cb48bf3757c"
+    },
+    "retained_reference/tensors.bin": {
+      "bytes": 5212160,
+      "path": "retained_reference/tensors.bin",
+      "sha256": "77a5e48c8a468381979c1c6ea89b70adf0ea25f45c2524355e75e71c18603f36"
+    },
+    "retained_reference/tensors.jsonl": {
+      "bytes": 6480,
+      "path": "retained_reference/tensors.jsonl",
+      "sha256": "ade44b1957dbc8425edc9ae36db4d499ba4aef49192fd88938b6cd48d65a462d"
+    },
+    "tensors.bin": {
+      "bytes": 21111260,
+      "path": "tensors.bin",
+      "sha256": "7cdc5f7e769769f5732753bb4b8bd1ef14b2dc00860055c894c4994de927f3e1"
+    },
+    "tensors.jsonl": {
+      "bytes": 182861,
+      "path": "tensors.jsonl",
+      "sha256": "790edb73bca299a725de710fe8b13325674e93023f62fc8f3c78fab29bbd2257"
+    }
+  },
+  "replay_input_payload_bytes": 5152,
+  "replay_input_records": 5,
+  "retained_payload_bytes": 5212160,
+  "retained_records": 6,
+  "schema": "rankbounds-gpu-exact-row-trace-authentication-v1",
+  "scientific_payload_opened": true,
+  "status": "pass",
+  "trace_root": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_signed_directional_v1\\traces\\k2_smoke\\replay-inputs-20260802-01\\enabled"
+}

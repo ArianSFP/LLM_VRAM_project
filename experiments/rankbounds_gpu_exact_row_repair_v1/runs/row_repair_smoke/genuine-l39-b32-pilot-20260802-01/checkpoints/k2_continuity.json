@@ -1,0 +1,10 @@
+{
+  "backend_hidden_substitution_possible_when_exact": false,
+  "both_layers_independently_exact_continuous_after_fallback": false,
+  "continuity_gate": "BLOCKED",
+  "layer39_forward_reexecuted_from_repaired_layer38": false,
+  "reason": "Both local DOWN repairs are audited independently, but the trace does not expose a callable layer-39 forward replay that consumes the produced layer-38 mixed vector. Bit-identical substitution is recorded, not promoted to an executed K=2 propagation claim.",
+  "requested_layers": [
+    39
+  ]
+}

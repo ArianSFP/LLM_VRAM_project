@@ -1,0 +1,12 @@
+{
+  "best_screening_encoding": "float16_upward",
+  "best_screening_width": 512,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20260802,
+  "exact_block_run_id": "genuine-l39-b32-exact-block-full-20260802-01",
+  "heldout_opened": false,
+  "plot_format": "SVG",
+  "run_id": "final-analysis-20260802-01",
+  "schema": "rankbounds-final-analysis-resolved-config-v1",
+  "smoke_run_id": "genuine-k2-all-widths-20260802-01"
+}

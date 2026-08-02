@@ -1,0 +1,20 @@
+{
+  "incidents": [
+    {
+      "classification": "non_scientific_build_cache_write",
+      "description": "The first native llama.cpp helper build allowed ccache to place 24 cache-miss objects in the pre-existing user ccache directory outside WORK_DIR.",
+      "impact": "No source, model, trace, authenticated manifest, or tracked repository file was modified. The shared cache was not deleted or rewritten by cleanup.",
+      "remediation": "The build wrapper now sets CCACHE_DIR and CCACHE_TEMPDIR below WORK_DIR and configures GGML_CCACHE=OFF; a clean rebuild used the corrected contract.",
+      "status": "recorded_non_scientific_isolation_incident"
+    },
+    {
+      "classification": "blocking_repository_outside_change_from_concurrent_sibling",
+      "description": "The final tracked-repository comparison found added and changed paths outside WORK_DIR, all confined to experiments/rankbounds_k2_gate_a_authorized_v1 while a concurrent sibling task was active.",
+      "impact": "The user-required whole-repository isolation gate fails closed. The four declared immutable source trees, model, and trace independently remain byte-identical.",
+      "evidence": "provenance/isolation_comparison.json",
+      "remediation": "Do not rewrite the before-snapshot or alter the sibling work. Preserve the failure and distinguish protected-input PASS from whole-repository FAIL.",
+      "status": "blocking_global_isolation_failure"
+    }
+  ],
+  "schema": "rankbounds-integrity-incidents-v1"
+}

@@ -1,0 +1,17 @@
+{
+  "captured_utc": "2026-08-02T11:45:50.088351+00:00",
+  "executable": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+  "git_branch": "agent/rankbounds-k2-gate-a-authorized-v1",
+  "git_head": "2efb7a2142ed11848cdae037ae71b372a6eb3b1a",
+  "machine": "AMD64",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 23 Model 8 Stepping 2, AuthenticAMD",
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "python_dont_write_bytecode": "1",
+  "python_pycache_prefix": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_gpu_exact_row_repair_v1\\tmp\\pycache",
+  "repo_root": "C:\\Users\\arian\\LLM_VRAM_project",
+  "schema": "rankbounds-gpu-exact-row-environment-v1",
+  "temp": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_gpu_exact_row_repair_v1\\tmp",
+  "tmp": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_gpu_exact_row_repair_v1\\tmp",
+  "work_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_gpu_exact_row_repair_v1"
+}

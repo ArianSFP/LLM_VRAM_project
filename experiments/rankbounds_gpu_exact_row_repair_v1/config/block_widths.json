@@ -1,0 +1,16 @@
+{
+  "schema": "rankbounds-block-width-sweep-v1",
+  "status": "frozen_before_row_sealing_measurements",
+  "input_width": 512,
+  "widths": [512, 256, 128, 64, 32, 16, 8, 4, 2, 1],
+  "block_count_formula": "512 / block_width",
+  "bound": "sum_e abs(rho_e) * sum_b l2_norm(R_e_i_b) * l2_norm(x_e_b)",
+  "width_one_bound": "sum_e abs(rho_e) * sum_k abs(R_e_i_k) * abs(x_e_k)",
+  "selection_metric": "metadata logical and physical bytes + D4/D6 refinement bytes + exact-row logical and physical bytes",
+  "ambiguity_fraction_alone_may_select": false,
+  "stop_rules": [
+    "metadata bytes exceed exact-row bytes saved",
+    "ambiguity reduction is negligible",
+    "4-KiB or 64-KiB amplification dominates"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "gpu_execution_contract_valid": true,
+  "gpu_proof_of_concept_executed": false,
+  "heldout_opened": false,
+  "required_tables": 38,
+  "schema": "rankbounds-systems-accounting-summary-v1",
+  "scientific_result_claimed": false,
+  "status": "contracts_and_geometry_only_scientific_runs_not_executed",
+  "table_scaffolds_written": 38,
+  "traffic_baseline": {
+    "all_down_static": {
+      "one_two_bit_band_bytes": 2684436480,
+      "q2_resident_bytes": 3355525120,
+      "q8_down_bytes": 11408506880,
+      "resident_prefix_payload_bytes": 2684354560,
+      "resident_scale_bytes": 671088640,
+      "residual_six_bit_monolithic_bytes": 8053145600,
+      "residual_three_split_bands_bytes": 8053309440
+    },
+    "geometry": {
+      "input_columns": 512,
+      "layers": 40,
+      "output_rows": 2048,
+      "routed_experts_per_layer": 256,
+      "selected_experts": 8
+    },
+    "nested_row_bytes_per_expert": {
+      "D4_incremental": 128,
+      "D6_incremental": 128,
+      "Q8_incremental_final_band": 128,
+      "complete_six_bit_residual": 384,
+      "standalone_q8_0": 544
+    },
+    "per_layer": {
+      "coefficient_only_six_bit_per_layer_bytes": 6291456,
+      "complete_q8_all_layers_bytes": 356515840,
+      "complete_q8_per_layer_bytes": 8912896,
+      "complete_six_bit_residual_all_layers_bytes": 251660800,
+      "complete_six_bit_residual_per_layer_bytes": 6291520,
+      "q2_resident_per_layer_bytes": 2621504,
+      "split_three_band_residual_per_layer_bytes": 6291648,
+      "stream_header_six_bit_per_layer_bytes": 64
+    },
+    "q8_0": {
+      "code_bytes_per_block": 32,
+      "coefficients_per_block": 32,
+      "scale_bytes_per_block": 2,
+      "total_bytes_per_block": 34
+    },
+    "schema": "rankbounds-down-traffic-baseline-v1",
+    "status": "derived_from_authenticated_geometry_not_runtime_measurement"
+  }
+}

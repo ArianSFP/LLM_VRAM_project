@@ -1,0 +1,10 @@
+{
+  "artifact_sha256": "a4514f28ce29a2a1512425f33e2aa73d4152f925d0175d8a0dd29badf0ffe7e8",
+  "frozen_contract_sha256": "a3ed2ba4e4afbe56445fb2220b3099b18236d8491ed551d6a39a4d346fcfabb8",
+  "generated_utc": "2026-08-02T11:57:09.229222+00:00",
+  "heldout_opened": false,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-cache-forward-alignment-provenance-v1",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+}

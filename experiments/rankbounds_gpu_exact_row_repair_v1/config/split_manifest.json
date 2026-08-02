@@ -1,0 +1,12 @@
+{
+  "schema": "rankbounds-whole-sequence-splits-v1",
+  "status": "not_populated",
+  "seed": 20260802,
+  "split_unit": "whole_sequence",
+  "training_sequences": [],
+  "validation_sequences": [],
+  "heldout_sequences": [],
+  "consumed_source_ledgers": [],
+  "heldout_opened": false,
+  "leakage_audit": "pending_trace_inventory"
+}

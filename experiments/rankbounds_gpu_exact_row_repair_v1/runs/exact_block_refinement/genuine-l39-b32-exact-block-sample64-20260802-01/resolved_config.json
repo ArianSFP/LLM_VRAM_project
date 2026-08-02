@@ -1,0 +1,15 @@
+{
+  "block_width": 32,
+  "bytes_per_block": 24,
+  "layer": 39,
+  "max_minutes": 20.0,
+  "policies": [
+    "largest_bound_contribution",
+    "expert_major_contiguous",
+    "block_major_contiguous",
+    "byte_normalized_greedy",
+    "oracle_signed_diagnostic"
+  ],
+  "row_count": 64,
+  "run_id": "genuine-l39-b32-exact-block-sample64-20260802-01"
+}

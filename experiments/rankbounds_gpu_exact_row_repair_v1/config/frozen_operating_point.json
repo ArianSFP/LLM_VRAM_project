@@ -1,0 +1,20 @@
+{
+  "schema": "rankbounds-frozen-operating-point-v1",
+  "status": "NOT_FROZEN",
+  "frozen": false,
+  "freeze_sha256": null,
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "code_tree_sha256": null,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "trace_sha256s": [],
+  "arithmetic_contract_sha256": null,
+  "block_width": null,
+  "norm_encoding": null,
+  "d4_d6_representation": "high2_centered_nested_two_bit_bands_v1",
+  "refinement_policy": null,
+  "row_layout": null,
+  "exact_row_kernel_contract": null,
+  "validation_table_sha256s": [],
+  "heldout_opened": false,
+  "reason": "validation operating point has not been selected"
+}

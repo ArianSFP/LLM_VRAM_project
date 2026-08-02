@@ -1,0 +1,12 @@
+{
+  "artifact_sha256": "a4514f28ce29a2a1512425f33e2aa73d4152f925d0175d8a0dd29badf0ffe7e8",
+  "boundaries": 7,
+  "cache_store_key_exact": true,
+  "cache_store_value_exact": true,
+  "decision": "PASS",
+  "heldout_opened": false,
+  "passing_boundaries": 7,
+  "run_id": "cache-alignment-20260802-01",
+  "schema": "rankbounds-cache-forward-alignment-summary-v1",
+  "status": "pass"
+}

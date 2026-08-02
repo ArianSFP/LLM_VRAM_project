@@ -1,0 +1,391 @@
+{
+  "captured_utc": "2026-08-02T12:59:02.784500+00:00",
+  "file_count": 76,
+  "files": [
+    {
+      "bytes": 3517,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/00_PROJECT_BRIEF.md",
+      "sha256": "930d468d0aeabe59b90a30a62baf00409b82fa21f1d9ba4e04ac67fd9452b62d"
+    },
+    {
+      "bytes": 4535,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/01_MATH_SPEC.md",
+      "sha256": "5c01b9451b1c5db519b34b71c62fd740ab8d9001c1cc6c2b64ea4593fc1b9958"
+    },
+    {
+      "bytes": 3559,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/02_TREE_AND_TRAINING_SPEC.md",
+      "sha256": "387d3c73da8b1a8f2b8b605a92f612f810753b423d19559e73ad15e82a81f36a"
+    },
+    {
+      "bytes": 3917,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/03_DATA_EXPERIMENTS_AND_TESTS.md",
+      "sha256": "eb51ea5f131721a44a359ed329f2c5d67c92a965256d91cbc8559626c1b50b7d"
+    },
+    {
+      "bytes": 3776,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/04_REAL_QWEN_WORKFLOW.md",
+      "sha256": "258298013d0870f5ac6968b58487e281979ca6f28f56dddc521d341da25c5573"
+    },
+    {
+      "bytes": 9823,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/05_DIAGNOSTIC_TABLES.md",
+      "sha256": "59f4700be331c255b3df756ddf7b3ca2faa86f6ed378cb8d70a852e9db8428ec"
+    },
+    {
+      "bytes": 4150,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/AGENTS.md",
+      "sha256": "a08035ead227d5ea05e82824f14e0707ba2e7ded01e659e8f4e81f8facd3046f"
+    },
+    {
+      "bytes": 3270,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/BLOCKED_REAL_QWEN.md",
+      "sha256": "e62e4cdaa71f29790e737cdc5b2e313262f7eeba5d88ed67b992c1c9fcd00cdb"
+    },
+    {
+      "bytes": 7500,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/DESIGN_DECISIONS.md",
+      "sha256": "8f2c1e01ec28fcb519e5d726010de7224bd5361c13d5c74d3fb85e8170037420"
+    },
+    {
+      "bytes": 7883,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/PROMPT_TO_CODEX.md",
+      "sha256": "1c036c75539464860654002021fec571bcb3ea9bb3ee453598232b58bc1cccbe"
+    },
+    {
+      "bytes": 1857,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/README.md",
+      "sha256": "4d278ea176ad6bdf558bd46b358ec6204e51284670a777678cfd9ed78e158076"
+    },
+    {
+      "bytes": 1824,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/REPRODUCE.md",
+      "sha256": "a8b314a8ccee40328c2e90c3b6e54713198202244e4dca0516afe57ad7442778"
+    },
+    {
+      "bytes": 6553,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/STATUS.md",
+      "sha256": "5aa181031bfb8e066aac9675abffa1614c3a2be9d639933bb7e1c95479fe2c14"
+    },
+    {
+      "bytes": 3477,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/TRACE_CAPTURE.md",
+      "sha256": "e585894bd7fdf93730f13b9b03a38aed40933bbdea2bcf247727e1e3b484429f"
+    },
+    {
+      "bytes": 303,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/config/model.json",
+      "sha256": "029d1b1ea8772b42d35ebc73fbcd291762107cd5c2d18d763b058b130bee5380"
+    },
+    {
+      "bytes": 423,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/pyproject.toml",
+      "sha256": "37d84bed8c5ee644179ab52964f15e14f415051f93d2ea8f682e955f9b998886"
+    },
+    {
+      "bytes": 167,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/__init__.py",
+      "sha256": "9b06c71b6eede3b9dae760a75bde82e1b9945c4469a6a3ddc6a9ee71a208f7f1"
+    },
+    {
+      "bytes": 49,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/__main__.py",
+      "sha256": "76fa916e93e0ae1a6c1bb51dcc0bcf289c014e9f760a47165f8a84401ccf41d7"
+    },
+    {
+      "bytes": 5297,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/bases.py",
+      "sha256": "d3ca56b6a5e5c6d788406b853b8849c91118e990e62a0a037ef0314613e2f24d"
+    },
+    {
+      "bytes": 23854,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/bounds.py",
+      "sha256": "dbf459cb0b6863e236afb235f1009d14f958bd27d5a65323cca7ecff0be041b4"
+    },
+    {
+      "bytes": 5228,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/cli.py",
+      "sha256": "451aedb59fdc6af3c11f8bf53bd56b953a05604cf1d93e8b548a813a3b954055"
+    },
+    {
+      "bytes": 6499,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/codecs.py",
+      "sha256": "39d2699badc280aadd865c370de5f4d1a87682ef0e71083e0cd75f4e52b0ef4b"
+    },
+    {
+      "bytes": 21949,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/diagnostics.py",
+      "sha256": "d12bfead7322a830a29d8334a7b463142d132fe64d935db20347746d0b2f1d32"
+    },
+    {
+      "bytes": 11612,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/evaluation.py",
+      "sha256": "6d32fa552ce4c48711d74e59552e494508ec176ad634360c5cb71d990fc7de7f"
+    },
+    {
+      "bytes": 29671,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/gguf.py",
+      "sha256": "3abb76dc25d8a1a94a2baf326691d3df86a3bfe28096dae4ae948b543062325f"
+    },
+    {
+      "bytes": 8795,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/provenance.py",
+      "sha256": "0485175e39438958fa5344cb6bcca029c3cc0d99e084a7f8412dd7e48fd66bfd"
+    },
+    {
+      "bytes": 12447,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/q8_store.py",
+      "sha256": "83147a47ce980ead1c5d8f574763fdb55b32d27e7a5eacdb1fb71baeb76d02cc"
+    },
+    {
+      "bytes": 7975,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/report.py",
+      "sha256": "ceb3e679e00d9f4b8436ee7c65333ab9a4c5f3ed3ac582f207663a1be6129d17"
+    },
+    {
+      "bytes": 7585,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/rounding.py",
+      "sha256": "808a35a7cfa19759cf73c2f253ac1d3ad378ec42a2e9071f0b54c1cd0fcfcec5"
+    },
+    {
+      "bytes": 27154,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/tables.py",
+      "sha256": "b15f726193c6472191842b211d14c170dc90b59aa9c11c06fdf8b393f10f9664"
+    },
+    {
+      "bytes": 17171,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/traces.py",
+      "sha256": "2c29c62404345932224e05a4baf2aa7a227f5eaad6955e2143c33ca02103418b"
+    },
+    {
+      "bytes": 52230,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/training.py",
+      "sha256": "b12a564a2807961087d3dcb5565abc53476675c2995b6cb2a30635aec88bd220"
+    },
+    {
+      "bytes": 12434,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/rankbounds/workflow.py",
+      "sha256": "48423fb37e54508ed5e9d3f8671e5b3aa80ed18ba88aed2a3c706a718f5e509b"
+    },
+    {
+      "bytes": 3270,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/BLOCKED_REAL_QWEN.md",
+      "sha256": "e62e4cdaa71f29790e737cdc5b2e313262f7eeba5d88ed67b992c1c9fcd00cdb"
+    },
+    {
+      "bytes": 12437,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/REPORT.md",
+      "sha256": "bbe901ae64b3e99a4665debc5e1236071fb886229c9ce51e9bd93dcf0fcc3b90"
+    },
+    {
+      "bytes": 962,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/config_resolved.yaml",
+      "sha256": "ce60e8cfa7d648125891ba497d2bc07e1ef0c547ea72f3553805e898174f382e"
+    },
+    {
+      "bytes": 1681,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/environment.json",
+      "sha256": "bf5f8eab6de02debc071e9ade3bdfeeef8ed8f857168817f481da55c04922d50"
+    },
+    {
+      "bytes": 271,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/hard_cases.csv",
+      "sha256": "ee996fafaa8ac6d7a39eb171118a6d9c71ec604143e36433fb4a8eb33715c406"
+    },
+    {
+      "bytes": 4776756,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/model_inventory.csv",
+      "sha256": "3c192863fd795f35ec1bb2d5ca84ffa3494481d11623ad5d80a22ead3bed1257"
+    },
+    {
+      "bytes": 90,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/soundness_failures.csv",
+      "sha256": "d3a2f7488675189fa3ce7993e3fe6601f98987e35a7dac63df4b3b61f440b898"
+    },
+    {
+      "bytes": 985,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/summary.json",
+      "sha256": "20b184ff7f326f50ebfa0c136f3bc271da03a160870a111b455db20fdd64fc51"
+    },
+    {
+      "bytes": 711,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T00_environment.csv",
+      "sha256": "dd05a1615788043fa9fb4248710e2746b24bd7c5b3f388a60fe2790730c9929a"
+    },
+    {
+      "bytes": 4776756,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T01_tensor_inventory.csv",
+      "sha256": "3c192863fd795f35ec1bb2d5ca84ffa3494481d11623ad5d80a22ead3bed1257"
+    },
+    {
+      "bytes": 53848,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T02_base_residual_validation.csv",
+      "sha256": "e633bcad104afe54ec52ae65a695e6e35e73660cfb842d2d780ce9ab5ead4737"
+    },
+    {
+      "bytes": 278,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T03_trace_coverage.csv",
+      "sha256": "e91399a34ac90e3a571b731f1c5e8d7505b0c6ca9c05c28358bd1582fa14e8f6"
+    },
+    {
+      "bytes": 153,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T04_reference_validation.csv",
+      "sha256": "4751c3dd64c72d3d9eca346944b271b1dc5524a70b3226c2b32a9b4b6d060e0d"
+    },
+    {
+      "bytes": 326,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T05_basis_quality.csv",
+      "sha256": "b1fdd1741e7d21db82d247c1571147b0f8ac84afec7223dd194d5fc8aa2e82de"
+    },
+    {
+      "bytes": 281,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T06_unresolved_by_rank_precision.csv",
+      "sha256": "55526b443e9f02f9d8204f41350cb546343e630e8655aa545b769497ffb2a2e7"
+    },
+    {
+      "bytes": 99,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T07_first_seal_stage.csv",
+      "sha256": "e0ee18f44422939be53cd3f02810f8335b59db08ca3f12256179b3e02d5f0f58"
+    },
+    {
+      "bytes": 190,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T08_complete_seal_rates.csv",
+      "sha256": "b3be8ee2057095bf5ac4b4e1a46593397ea1dd98b8bb3ab75a28ef28a3ec0ce7"
+    },
+    {
+      "bytes": 248,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T09_layer_difficulty.csv",
+      "sha256": "bd65068c0058ff1d5bd6490d648915975c74fb6ed02627484c1807bbbc0a8777"
+    },
+    {
+      "bytes": 148,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T10_expert_difficulty.csv",
+      "sha256": "7eb3c0633620edc318fa2f6ab99b99b59edc7674f743caf846edad5c300ef035"
+    },
+    {
+      "bytes": 302,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T11_error_budget.csv",
+      "sha256": "97c50a7ec79b9d1f6912f2fa2b40f268fa08faaa68d0a4edfb04dc36f385ef22"
+    },
+    {
+      "bytes": 157,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T12_branch_occupancy.csv",
+      "sha256": "ac8426a4f96cea5c959c7e574274860b790b2f93e254b8ee866dd7d2722f071d"
+    },
+    {
+      "bytes": 184,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T13_selector_regret.csv",
+      "sha256": "13f9a3d274472c7df5dbbd8b07974e023e685ecac92ec7f55432c8a4cff3090d"
+    },
+    {
+      "bytes": 214,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T14_fallback_distribution.csv",
+      "sha256": "908fe1244406016864a7950dd5d52e3a07b5897dd680b9392d9f1eabf09416f5"
+    },
+    {
+      "bytes": 327,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T15_traffic_pcie.csv",
+      "sha256": "725466859652bfdf0a78ecae4e8838ca803de131d0b3fbd42f22d9e3d72de5ea"
+    },
+    {
+      "bytes": 364,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T16_compute_timing.csv",
+      "sha256": "57c21863bcc1f3687d7601b9fa3a2fc265c448c072780634c3d3c94b2ca2894f"
+    },
+    {
+      "bytes": 221,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T17_action_break_even.csv",
+      "sha256": "b4497c11d541bed2b8e319dfddf14cdea790509c14de95b054078a0a3485cc63"
+    },
+    {
+      "bytes": 802,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T18_memory_footprint.csv",
+      "sha256": "4e9072b01bdaa4739844ea8b8af1a13d28198d6a2cc576c0d67be2d2690c77bf"
+    },
+    {
+      "bytes": 250,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T19_throughput_projection.csv",
+      "sha256": "ea503d4d6a4423fabc9954d2930062845ee5a9813b8ef66b2c452d5ce762665a"
+    },
+    {
+      "bytes": 2574,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T20_soundness_audit.csv",
+      "sha256": "63c7e863bf9988dd7c5b33c051edc58f7a8642ce496209a8daec990a426fb40e"
+    },
+    {
+      "bytes": 271,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T21_hard_cases.csv",
+      "sha256": "ee996fafaa8ac6d7a39eb171118a6d9c71ec604143e36433fb4a8eb33715c406"
+    },
+    {
+      "bytes": 192,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/tables/T22_generalization.csv",
+      "sha256": "6c4a4f0809d28232d893f63562d304ba5ae029ea8689f5e73bd4c76b8943dee5"
+    },
+    {
+      "bytes": 278,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/runs/real_qwen_weight_pilot/trace_coverage.csv",
+      "sha256": "e91399a34ac90e3a571b731f1c5e8d7505b0c6ca9c05c28358bd1582fa14e8f6"
+    },
+    {
+      "bytes": 30,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/tests/__init__.py",
+      "sha256": "e0a077e563645038801ad3cf036351820ac2f011c98c69d9fc76598437eee421"
+    },
+    {
+      "bytes": 1642,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/tests/test_bases.py",
+      "sha256": "0b1d345f3dbee3685ffb966635c716121ee2429acb4cd3d8b0e2c62367c1d9ea"
+    },
+    {
+      "bytes": 11438,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/tests/test_bounds.py",
+      "sha256": "e8efb391dbf907ab0780aebf841a66e63f450019bd4b89eb976419c435ecdab1"
+    },
+    {
+      "bytes": 2485,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/tests/test_codecs.py",
+      "sha256": "70a0755d69208fe4f0978fc6fbe4fffd002d51cef9bf3f0296b6e63242ee5e94"
+    },
+    {
+      "bytes": 989,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/tests/test_diagnostics.py",
+      "sha256": "6d52f605a9221f8d7999b2042e96ac3b31e605494ee0b07ff4b235175cbfde05"
+    },
+    {
+      "bytes": 5920,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/tests/test_evaluation.py",
+      "sha256": "9658695dc8ae986ee220ac7199203813e68271297f8f6cbf3d83234489e63026"
+    },
+    {
+      "bytes": 11260,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/tests/test_gguf_q8.py",
+      "sha256": "a0774a41b6cc51e244f550ab02a3f2291559d7bff36358ea88d19553e7f4f364"
+    },
+    {
+      "bytes": 2353,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/tests/test_rounding.py",
+      "sha256": "b43e3403332770721c31b6a5faab0b61bf6c79b1bd0acdee34be45907ae5c902"
+    },
+    {
+      "bytes": 20014,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/tests/test_tables.py",
+      "sha256": "14b1966125f66956f0372b08ef9654a392a523c25a419eeb8b65d2c7889a7273"
+    },
+    {
+      "bytes": 6564,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/tests/test_traces.py",
+      "sha256": "3b1ef9263c7e447d1f11c698fe0cc7e65f77efb2f570060958c721d2bd5b9c5e"
+    },
+    {
+      "bytes": 9215,
+      "relative_path": "rankbounds_codex_pack_real_qwen_v2/tests/test_training.py",
+      "sha256": "34d963a908087fbcd133ca6cec569b7257f66c8911566a984d48360e85964f95"
+    }
+  ],
+  "root": "rankbounds_codex_pack_real_qwen_v2",
+  "schema": "rankbounds-gpu-exact-row-source-snapshot-v1",
+  "scope": "git_tracked_regular_files; declared scientific payloads are authenticated separately",
+  "total_bytes": 10024020,
+  "tree_sha256": "89f30b763f21c2cfdc6e1cdd914183baa0be1ae4bdf8f6f05fc5b212be3abd87"
+}

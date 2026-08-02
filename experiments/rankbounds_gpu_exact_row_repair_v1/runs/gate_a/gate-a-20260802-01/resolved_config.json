@@ -1,0 +1,10 @@
+{
+  "cache_forward_alignment_sha256": "a4514f28ce29a2a1512425f33e2aa73d4152f925d0175d8a0dd29badf0ffe7e8",
+  "frozen_contract": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_gpu_exact_row_repair_v1\\artifacts\\gate_a_contract_frozen.json",
+  "frozen_contract_sha256": "a3ed2ba4e4afbe56445fb2220b3099b18236d8491ed551d6a39a4d346fcfabb8",
+  "heldout_opened": false,
+  "run_id": "gate-a-20260802-01",
+  "schema": "rankbounds-gpu-exact-row-gate-a-resolved-config-v1",
+  "source_replay": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_signed_directional_v1\\runs\\k2_replay\\genuine-20260802-07",
+  "source_replay_summary_sha256": "8d652f89d11524b35682a0b94e66b98f3b35f4cadc2ecdd86beaa2352012a089"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "rankbounds-activation-codebooks-v1",
+  "enabled": false,
+  "status": "conditional_stage_not_authorized",
+  "run_only_if": [
+    "exact-block or D4/D6 signed information sharply reduces ambiguity",
+    "row streaming remains too expensive after page accounting"
+  ],
+  "codebook_sizes": [16, 64, 256],
+  "block_widths": [64, 32, 16],
+  "methods": ["product_quantization", "residual_vector_quantization", "additive_residual_stages"],
+  "correctness_source": "exact codeword residual plus upward row norm, never nearest-codeword selection",
+  "split_policy": "train on whole training sequences; select on whole validation sequences; never train on held-out"
+}

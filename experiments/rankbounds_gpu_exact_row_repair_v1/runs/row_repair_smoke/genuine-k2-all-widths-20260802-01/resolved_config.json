@@ -1,0 +1,32 @@
+{
+  "block_widths": [
+    512,
+    256,
+    128,
+    64,
+    32,
+    16,
+    8,
+    4,
+    2,
+    1
+  ],
+  "layers": [
+    39,
+    38
+  ],
+  "norm_encodings": [
+    "float64_reference",
+    "float32_upward",
+    "float16_upward"
+  ],
+  "python_dont_write_bytecode": "1",
+  "run_id": "genuine-k2-all-widths-20260802-01",
+  "target_contract": {
+    "daz": false,
+    "dtype": "float32",
+    "exact_real_zero_stores_positive": true,
+    "ftz": false,
+    "rounding_mode": "nearest_ties_to_even"
+  }
+}

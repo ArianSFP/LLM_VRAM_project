@@ -1,0 +1,10 @@
+{
+  "captured_utc": "2026-08-02T12:21:52.395083+00:00",
+  "heldout_opened": false,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-unavailable-stage-provenance-v1",
+  "scientific_arithmetic_executed": false,
+  "scientific_inputs_opened": false,
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "trace_sha256": "UNAVAILABLE"
+}

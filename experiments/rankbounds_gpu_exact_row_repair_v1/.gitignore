@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/*
+!build/.gitkeep
+tmp/*
+!tmp/.gitkeep
+vendor/source_lfs_checkout/
+vendor/llama.cpp/
+runs/*/checkpoints/*.tmp

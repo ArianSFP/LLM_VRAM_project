@@ -1,0 +1,132 @@
+{
+  "mean_ambiguity_fraction_D4": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 1.0,
+    "lower_95": 1.0,
+    "replicate_sha256": "9c7d87294de0610ce1ba95775bb9e8ae510ec6e3b29772fa9d31f0a01fa99de3",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 1.0
+  },
+  "mean_ambiguity_fraction_D6": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 1.0,
+    "lower_95": 1.0,
+    "replicate_sha256": "9c7d87294de0610ce1ba95775bb9e8ae510ec6e3b29772fa9d31f0a01fa99de3",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 1.0
+  },
+  "mean_ambiguity_fraction_R0": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 1.0,
+    "lower_95": 1.0,
+    "replicate_sha256": "9c7d87294de0610ce1ba95775bb9e8ae510ec6e3b29772fa9d31f0a01fa99de3",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 1.0
+  },
+  "mean_cross_block_gain_B32": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 3.856110326736957,
+    "lower_95": 3.856110326736957,
+    "replicate_sha256": "f1f4a50a38b21d6b2b207d06c5da932e44d9d402c89d49cd5eec1863cea96a41",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 3.856110326736957
+  },
+  "mean_cross_expert_gain_B32": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 2.7834748015602857,
+    "lower_95": 2.7834748015602857,
+    "replicate_sha256": "97267a0c8e470670bcba406f0c2b2e0dec87fd223297f9a15ede587a97f78257",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 2.7834748015602857
+  },
+  "mean_total_gain_B32": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 80.14648414057662,
+    "lower_95": 80.14648414057662,
+    "replicate_sha256": "378782118b86f7c5de3d1e75773d4cbf7daf72e762e0c9396e83cd5d46712552",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 80.14648414057662
+  },
+  "mean_within_block_gain_B32": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 6.980093477182462,
+    "lower_95": 6.980093477182462,
+    "replicate_sha256": "c900c1ec21d71240f109f36903a3e6880b3f2d853385e6c4b985558e8f74d03f",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 6.980093477182462
+  },
+  "p50_layer_traffic_ratio_to_six_bit": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 1.009117033721581,
+    "lower_95": 1.009117033721581,
+    "replicate_sha256": "7441ded3224025e5afbab8cfe41fa941fc71ce01ba6502e05b52ad47d5056596",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 1.009117033721581
+  },
+  "p95_layer_traffic_ratio_to_six_bit": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 1.009117033721581,
+    "lower_95": 1.009117033721581,
+    "replicate_sha256": "7441ded3224025e5afbab8cfe41fa941fc71ce01ba6502e05b52ad47d5056596",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 1.009117033721581
+  },
+  "two_layer_total_exact_row_bytes": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 4194304.0,
+    "lower_95": 4194304.0,
+    "replicate_sha256": "4654fbdaae7f64642ef36507b9fefe629f8992337fb8f64acafbcedeb912b728",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 4194304.0
+  },
+  "two_layer_total_metadata_bytes": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 65696.0,
+    "lower_95": 65696.0,
+    "replicate_sha256": "3256d69baf57d08aa19436efaa83ad3336dd54163bcc2c01c14b5fe237732de6",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 65696.0
+  },
+  "two_layer_total_page_bytes": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 12705792.0,
+    "lower_95": 12705792.0,
+    "replicate_sha256": "fdf05907374a4aca3d0294e1ef677a005401c1d9427fffa7ebd22aa347cfa6c8",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 12705792.0
+  },
+  "zero_repair_layer_rate_after_D6": {
+    "cluster_count": 1,
+    "degenerate_one_cluster": true,
+    "estimate": 0.0,
+    "lower_95": 0.0,
+    "replicate_sha256": "f85f2c34eb2843d2aa5951ee6e8e76985655b2e3ae2cbdd76bdfd654ecf19997",
+    "replicates": 2000,
+    "seed": 20260802,
+    "upper_95": 0.0
+  }
+}

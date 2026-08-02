@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="plot-title plot-desc">
+<title id="plot-title">Ambiguity fraction versus available layer</title>
+<desc id="plot-desc">Only authenticated layers 38 and 39; no all-layer extrapolation.</desc>
+<rect x="0" y="0" width="1200" height="720" fill="#ffffff"/>
+<text x="60" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" fill="#172033">Ambiguity fraction versus available layer</text>
+<text x="60" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4d5b73">Evidence: GRADE B1 exact-activation local certificate | split=smoke | sequences/tokens=1/1 | layers=38,39 only</text>
+<text x="60" y="97" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4d5b73">block width=512 | target dtype=float32 | stage=R0,D4,D6,Q8 | heldout_opened=false</text>
+<line x1="100.0" y1="150.0" x2="100.0" y2="610.0" stroke="#526078" stroke-width="1"/>
+<line x1="100.0" y1="610.0" x2="1130.0" y2="610.0" stroke="#526078" stroke-width="1"/>
+<line x1="100.0" y1="610.00" x2="1130.0" y2="610.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="615.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">-0.1</text>
+<line x1="100.0" y1="518.00" x2="1130.0" y2="518.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="523.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">0.14</text>
+<line x1="100.0" y1="426.00" x2="1130.0" y2="426.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="431.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">0.38</text>
+<line x1="100.0" y1="334.00" x2="1130.0" y2="334.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="339.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">0.62</text>
+<line x1="100.0" y1="242.00" x2="1130.0" y2="242.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="247.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">0.86</text>
+<line x1="100.0" y1="150.00" x2="1130.0" y2="150.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="155.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">1.1</text>
+<text x="100.00" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">38</text>
+<text x="1130.00" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">39</text>
+<polyline points="100.00,188.33 1130.00,188.33" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="100.00" cy="188.33" r="5" fill="#2563eb"><title>R0: 1</title></circle>
+<circle cx="1130.00" cy="188.33" r="5" fill="#2563eb"><title>R0: 1</title></circle>
+<polyline points="100.00,188.33 1130.00,188.33" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="100.00" cy="188.33" r="5" fill="#dc2626"><title>D4: 1</title></circle>
+<circle cx="1130.00" cy="188.33" r="5" fill="#dc2626"><title>D4: 1</title></circle>
+<polyline points="100.00,188.33 1130.00,188.33" fill="none" stroke="#059669" stroke-width="3"/>
+<circle cx="100.00" cy="188.33" r="5" fill="#059669"><title>D6: 1</title></circle>
+<circle cx="1130.00" cy="188.33" r="5" fill="#059669"><title>D6: 1</title></circle>
+<polyline points="100.00,571.67 1130.00,571.67" fill="none" stroke="#7c3aed" stroke-width="3"/>
+<circle cx="100.00" cy="571.67" r="5" fill="#7c3aed"><title>Q8: 0</title></circle>
+<circle cx="1130.00" cy="571.67" r="5" fill="#7c3aed"><title>Q8: 0</title></circle>
+<line x1="105.0" y1="690.0" x2="129.0" y2="690.0" stroke="#2563eb" stroke-width="4"/>
+<text x="136.0" y="695.0" font-family="Segoe UI, Arial" font-size="13" fill="#344258">R0</text>
+<line x1="255.0" y1="690.0" x2="279.0" y2="690.0" stroke="#dc2626" stroke-width="4"/>
+<text x="286.0" y="695.0" font-family="Segoe UI, Arial" font-size="13" fill="#344258">D4</text>
+<line x1="405.0" y1="690.0" x2="429.0" y2="690.0" stroke="#059669" stroke-width="4"/>
+<text x="436.0" y="695.0" font-family="Segoe UI, Arial" font-size="13" fill="#344258">D6</text>
+<line x1="555.0" y1="690.0" x2="579.0" y2="690.0" stroke="#7c3aed" stroke-width="4"/>
+<text x="586.0" y="695.0" font-family="Segoe UI, Arial" font-size="13" fill="#344258">Q8</text>
+<text x="22" y="380.0" transform="rotate(-90 22 380.0)" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" fill="#344258">ambiguous coordinates / 2048</text>
+</svg>

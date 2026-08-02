@@ -1,0 +1,23 @@
+{
+  "schema": "rankbounds-final-analysis-config-v1",
+  "run_id": "final-analysis-20260802-01",
+  "smoke_run_id": "genuine-k2-all-widths-20260802-01",
+  "exact_block_run_id": "genuine-l39-b32-exact-block-full-20260802-01",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20260802,
+  "bootstrap_cluster_unit": "whole_sequence",
+  "available_sequences": 1,
+  "available_tokens": 1,
+  "available_layers": [38, 39],
+  "screening_operating_point": {
+    "block_width": 512,
+    "norm_encoding": "float16_upward"
+  },
+  "screening_is_validation_selection": false,
+  "target_dtype": "float32",
+  "plot_format": "svg",
+  "all_layer_trace_available": false,
+  "codebook_stage_authorized": false,
+  "heldout_opened": false,
+  "gpu_pilot_executed": false
+}

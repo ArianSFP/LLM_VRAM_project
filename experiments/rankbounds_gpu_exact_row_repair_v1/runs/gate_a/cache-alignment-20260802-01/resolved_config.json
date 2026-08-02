@@ -1,0 +1,12 @@
+{
+  "frozen_contract": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_gpu_exact_row_repair_v1\\artifacts\\gate_a_contract_frozen.json",
+  "heldout_opened": false,
+  "model": "Qwen3.6-35B-A3B-Q8_0.gguf",
+  "requested_output_rows_for_tape_factory": [
+    11,
+    1528
+  ],
+  "run_id": "cache-alignment-20260802-01",
+  "schema": "rankbounds-cache-forward-alignment-config-v1",
+  "trace_root": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_signed_directional_v1\\traces\\k2_smoke\\replay-inputs-20260802-01\\enabled"
+}

@@ -1,0 +1,23 @@
+{
+  "block_widths": [
+    512,
+    256,
+    128,
+    64,
+    32,
+    16,
+    8,
+    4,
+    2,
+    1
+  ],
+  "device": "cuda:0",
+  "input_manifest": "/workspace/projects/rankbounds_gpu_exact_row_repair_v1/artifacts/gpu_pilot/l38_l39_selected_q8.manifest.json",
+  "input_npz": "/workspace/projects/rankbounds_gpu_exact_row_repair_v1/artifacts/gpu_pilot/l38_l39_selected_q8.npz",
+  "run_id": "runpod-gpu-pilot-20260802-01",
+  "stages": {
+    "D4": 4,
+    "D6": 6,
+    "R0": 2
+  }
+}

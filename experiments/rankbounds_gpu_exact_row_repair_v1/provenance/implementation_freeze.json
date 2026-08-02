@@ -1,0 +1,8 @@
+{
+  "documented_earlier_freeze": "ae5a9b045c56b1c15688aa7bb64c6414aa2582fa",
+  "documented_earlier_freeze_matches": false,
+  "frozen_utc": "2026-08-02T11:45:50.319137+00:00",
+  "schema": "rankbounds-gpu-exact-row-implementation-freeze-v1",
+  "source_branch": "agent/rankbounds-k2-signed-directional-v1",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54"
+}

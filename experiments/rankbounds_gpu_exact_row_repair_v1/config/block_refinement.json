@@ -1,0 +1,17 @@
+{
+  "schema": "rankbounds-exact-block-refinement-v1",
+  "status": "policies_predeclared_not_evaluated",
+  "block_widths": [512, 256, 128, 64, 32, 16, 8, 4, 2, 1],
+  "centre_update": "sum over fetched (expert,input-block) of rho_e * R_e_i_b dot x_e_b",
+  "remaining_radius": "sum over unfetched (expert,input-block) of abs(rho_e) * norm(R_e_i_b) * norm(x_e_b)",
+  "policies": [
+    {"name": "largest_bound_contribution", "deployable": true},
+    {"name": "expert_major_contiguous_runs", "deployable": true},
+    {"name": "block_major_contiguous_runs", "deployable": true},
+    {"name": "byte_normalized_greedy", "deployable": true},
+    {"name": "oracle_next_block", "deployable": false, "evidence_role": "post-hoc diagnostic only"}
+  ],
+  "score": "abs(rho_e) * norm(R_e_i_b) * norm(x_e_b) / physical_bytes",
+  "row_stops_immediately_after_seal": true,
+  "survivor_sets_may_grow": false
+}

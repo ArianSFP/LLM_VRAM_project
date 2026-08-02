@@ -1,0 +1,254 @@
+{
+  "call_graph": [
+    {
+      "allowed_host_role": "offset selection",
+      "device": "CPU",
+      "expert_arithmetic": false,
+      "name": "select_offsets",
+      "operation": "translate compacted row IDs to immutable file offsets"
+    },
+    {
+      "allowed_host_role": "page/cache metadata",
+      "device": "CPU",
+      "expert_arithmetic": false,
+      "name": "page_cache",
+      "operation": "lookup/cache fixed residual pages and extents"
+    },
+    {
+      "allowed_host_role": "row packing",
+      "device": "CPU",
+      "expert_arithmetic": false,
+      "name": "pack_dma",
+      "operation": "gather opaque row bytes into pinned staging buffers"
+    },
+    {
+      "allowed_host_role": null,
+      "device": "DMA",
+      "expert_arithmetic": false,
+      "name": "async_h2d",
+      "operation": "copy packed residual symbols and descriptors"
+    },
+    {
+      "allowed_host_role": null,
+      "device": "GPU",
+      "expert_arithmetic": true,
+      "name": "lowbit_down",
+      "operation": "P2/base DOWN matrix-vector products for all eight experts"
+    },
+    {
+      "allowed_host_role": null,
+      "device": "GPU",
+      "expert_arithmetic": true,
+      "name": "interval_bound",
+      "operation": "blockwise residual radii and rounding-cell tests"
+    },
+    {
+      "allowed_host_role": null,
+      "device": "GPU",
+      "expert_arithmetic": false,
+      "name": "ambiguity_compaction",
+      "operation": "bit mask, prefix sum, and coordinate compaction"
+    },
+    {
+      "allowed_host_role": null,
+      "device": "GPU",
+      "expert_arithmetic": true,
+      "name": "d4_d6_refinement",
+      "operation": "signed sparse-row residual matrix-vector products"
+    },
+    {
+      "allowed_host_role": null,
+      "device": "GPU",
+      "expert_arithmetic": true,
+      "name": "q8_sparse_row",
+      "operation": "authoritative Q8_0 sparse-row matrix-vector products"
+    },
+    {
+      "allowed_host_role": null,
+      "device": "GPU",
+      "expert_arithmetic": true,
+      "name": "routed_aggregation",
+      "operation": "ordered routing reduction across eight experts"
+    },
+    {
+      "allowed_host_role": null,
+      "device": "GPU",
+      "expert_arithmetic": true,
+      "name": "residual_add_scatter",
+      "operation": "authoritative z addition and repaired-word scatter"
+    },
+    {
+      "allowed_host_role": null,
+      "device": "DMA",
+      "expert_arithmetic": false,
+      "name": "counter_return",
+      "operation": "return counters/masks/timing metadata only"
+    }
+  ],
+  "contract_valid": true,
+  "gpu_proof_of_concept_executed": false,
+  "kernels": [
+    {
+      "arithmetic": "pinned dynamic-Q8_0 activation quantization plus 8 * 2048 * 512 base coefficient products",
+      "fail_closed_condition": "missing resident block, nonfinite activation, or activation-quantizer contract mismatch blocks Grade C",
+      "inputs": [
+        "eight exact float32 down activations x[e,512]",
+        "resident P2 prefixes",
+        "resident Q8_0 binary16 weight scales"
+      ],
+      "kernel_id": "K1",
+      "launch_scope": "one cooperative launch per layer",
+      "name": "low_bit_down_matvec",
+      "outputs": [
+        "eight low-bit expert outputs [8,2048]",
+        "authoritative dynamic-Q8_0 activation codes/scales for K5"
+      ],
+      "resident_inputs": [
+        "P2 symbols",
+        "Q8_0 weight scale bits"
+      ],
+      "streamed_inputs": [],
+      "synchronization_after": "device event consumed by K2/K6; no host value synchronization"
+    },
+    {
+      "arithmetic": "8 * 2048 * (512/B) norm products/sums plus 2048 exact cell tests",
+      "fail_closed_condition": "metadata decode failure, underflow flag, or nonfinite endpoint leaves row ambiguous",
+      "inputs": [
+        "current centres",
+        "upward row-tail norms",
+        "activation block norms",
+        "routing weights",
+        "rounding-cell metadata"
+      ],
+      "kernel_id": "K2",
+      "launch_scope": "one launch per layer and refinement stage",
+      "name": "block_norm_bound_and_rounding_cell",
+      "outputs": [
+        "outward lower/upper endpoints",
+        "2048 seal predicates",
+        "slack diagnostics"
+      ],
+      "resident_inputs": [
+        "upward norm database",
+        "target dtype/cell rules"
+      ],
+      "streamed_inputs": [],
+      "synchronization_after": "device dependency into K3"
+    },
+    {
+      "arithmetic": "64 mask words plus bounded device scan/compaction",
+      "fail_closed_condition": "overflow or unstable ordering aborts the layer repair",
+      "inputs": [
+        "2048 seal predicates"
+      ],
+      "kernel_id": "K3",
+      "launch_scope": "one launch per layer and refinement stage, never per row",
+      "name": "ambiguity_mask_compaction",
+      "outputs": [
+        "2048-bit mask",
+        "stable authoritative-order row list",
+        "row count"
+      ],
+      "resident_inputs": [],
+      "streamed_inputs": [],
+      "synchronization_after": "copy only the count to the DMA scheduler when a host fetch decision is required"
+    },
+    {
+      "arithmetic": "survivors * 8 * 512 signed correction products, ordered routing reduction on GPU",
+      "fail_closed_condition": "missing expert row or failed band authentication leaves coordinate unresolved",
+      "inputs": [
+        "compacted rows",
+        "packed two-bit band for all eight experts",
+        "x",
+        "routing weights",
+        "tail norms"
+      ],
+      "kernel_id": "K4",
+      "launch_scope": "one cooperative launch per layer for D4 and one for D6 when survivors exist",
+      "name": "signed_d4_d6_sparse_row_refinement",
+      "outputs": [
+        "updated centres",
+        "reduced radii",
+        "stage containment flags"
+      ],
+      "resident_inputs": [
+        "P2/scales",
+        "x",
+        "routing weights",
+        "tail norm metadata"
+      ],
+      "streamed_inputs": [
+        "D4 or D6 packed row bands"
+      ],
+      "synchronization_after": "DMA-completion event then device dependency into K2"
+    },
+    {
+      "arithmetic": "survivors * 8 * 512 authoritative Q8_0 products in the pinned backend order",
+      "fail_closed_condition": "any absent/corrupt row aborts authoritative output; no approximate substitution",
+      "inputs": [
+        "D6 survivor rows",
+        "final two-bit band",
+        "resident P2",
+        "cached D4/D6",
+        "exact Q8 weight scales",
+        "authoritative dynamic-Q8_0 activation codes/scales from K1"
+      ],
+      "kernel_id": "K5",
+      "launch_scope": "one cooperative launch per layer when D6 survivors exist",
+      "name": "authoritative_q8_sparse_row_matvec",
+      "outputs": [
+        "eight authoritative expert row dots",
+        "backend-order audit flags"
+      ],
+      "resident_inputs": [
+        "P2/scales",
+        "x",
+        "D4/D6 bands retained for survivors"
+      ],
+      "streamed_inputs": [
+        "final two-bit residual band"
+      ],
+      "synchronization_after": "DMA-completion event then device dependency into K6"
+    },
+    {
+      "arithmetic": "ordered eight-expert reduction, pinned residual-add order, target-dtype store, repaired scatter",
+      "fail_closed_condition": "unaccounted coordinate, overlap, or missing repaired word aborts continuation",
+      "inputs": [
+        "expert outputs/corrections",
+        "routing weights in captured order",
+        "z[2048]",
+        "sealed/repaired masks"
+      ],
+      "kernel_id": "K6",
+      "launch_scope": "one cooperative launch per layer/stage; may be fused with K2 where proven equivalent",
+      "name": "routed_aggregation_residual_add_scatter",
+      "outputs": [
+        "complete authoritative hidden vector",
+        "mixed-vector equality audit digest"
+      ],
+      "resident_inputs": [
+        "z",
+        "routing weights",
+        "sealed centre words"
+      ],
+      "streamed_inputs": [],
+      "synchronization_after": "layer-completion event before the next layer consumes the hidden state"
+    }
+  ],
+  "launch_contract_violations": [],
+  "no_cpu_matmul_audit": {
+    "checked_nodes": 12,
+    "passed": true,
+    "rule": "all expert matrix/vector arithmetic, aggregation, and repair must execute on GPU",
+    "violations": []
+  },
+  "production_throughput_claimed": false,
+  "schema": "rankbounds-gpu-execution-model-v1",
+  "status": "contract_only_not_benchmarked",
+  "synchronization_policy": [
+    "GPU events chain arithmetic kernels without host materialization",
+    "host may receive compacted count/mask metadata only to schedule DMA",
+    "each DMA stage records an event consumed by its layer-scoped GPU kernel",
+    "next layer waits for complete mixed-vector merge, never an exact-state reset"
+  ]
+}

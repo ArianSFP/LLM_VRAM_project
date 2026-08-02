@@ -1,0 +1,44 @@
+{
+  "analysis_source_sha256": "24a3c8d88bbdefde7cb7243b0b093eba631fc977dfd8669b3604da7d7cbbce38",
+  "generated_utc": "2026-08-02T12:39:02.992019+00:00",
+  "heldout_opened": false,
+  "input_hashes_after": {
+    "ambiguity_by_layer_stage.csv": "e8b2da433227bfa73509d323365200f6c706bc9d76ba3608c6a686460e4f963c",
+    "ambiguity_by_token.csv": "970029cb216e7b39dc1da97a54ddcec1d9d21b9ef58373760feafddee3793aad",
+    "cancellation_by_layer.csv": "e722639c4a29fa30911bbb0a6104692206e1183d7025594017a7da9a0a034849",
+    "d4_refinement.csv": "766ee5126d012b9dac19f733fc61426410aca666b0eec7dbff3231c9436634b0",
+    "d6_refinement.csv": "40f19bbc394cd184a898d02141206c12aaa77461efe745c9fefb77ec50c7a115",
+    "exact_block_refinement.csv": "0eb36a76b265975d64269d929588677e7b908a563aa0c7a518af4e5022633f96",
+    "page_traffic.csv": "2ba54cfa5da53b9e09081cf14ded995575c01ae0bb40b3b4110768c9e1e037d3",
+    "per_expert_sealing.csv": "a1afa07c2ea281c99ccc64681ecf010f5a95c1478042d9b29394f4dd0feaf3c5",
+    "post_residual_sealing.csv": "88bdac8a2a95bc6488a2ced5e6ee66979383add27da228ed34f6b7f0b1091e0e",
+    "routed_aggregate_sealing.csv": "b22ed05aeee68d6ba03f5523448842b5c2a96cf9ac7000e0cb600ae6763c6b48",
+    "row_runs.csv": "f016bb2871c8470401478d8e39776bf5e7f09e411dc4280590876d6bf6b67d68",
+    "runtime_traffic.csv": "62dedc3db2c06faa83ea5c64994acce514521484625b154acca15e2fdc66c38c",
+    "sealing_slack.csv": "ad06497ba701950340055017463f538321c7c252415f53944ed8f3e207ae78a6"
+  },
+  "input_hashes_before": {
+    "ambiguity_by_layer_stage.csv": "e8b2da433227bfa73509d323365200f6c706bc9d76ba3608c6a686460e4f963c",
+    "ambiguity_by_token.csv": "61b15095e58489e07d0331cb10415f47def3b8d19dffc57bbf89771c2d3c3007",
+    "cancellation_by_layer.csv": "e722639c4a29fa30911bbb0a6104692206e1183d7025594017a7da9a0a034849",
+    "d4_refinement.csv": "766ee5126d012b9dac19f733fc61426410aca666b0eec7dbff3231c9436634b0",
+    "d6_refinement.csv": "40f19bbc394cd184a898d02141206c12aaa77461efe745c9fefb77ec50c7a115",
+    "exact_block_refinement.csv": "0eb36a76b265975d64269d929588677e7b908a563aa0c7a518af4e5022633f96",
+    "page_traffic.csv": "0d8cb49b2f63ed23f52cfdff6e4d43dfeb12206695032535b4692ca87e810cb2",
+    "per_expert_sealing.csv": "a1afa07c2ea281c99ccc64681ecf010f5a95c1478042d9b29394f4dd0feaf3c5",
+    "post_residual_sealing.csv": "88bdac8a2a95bc6488a2ced5e6ee66979383add27da228ed34f6b7f0b1091e0e",
+    "routed_aggregate_sealing.csv": "b22ed05aeee68d6ba03f5523448842b5c2a96cf9ac7000e0cb600ae6763c6b48",
+    "row_runs.csv": "f016bb2871c8470401478d8e39776bf5e7f09e411dc4280590876d6bf6b67d68",
+    "runtime_traffic.csv": "df93b055aa9ae81e839bc622b0d42fe87952470e8795700125a878bcc3a9fed1",
+    "sealing_slack.csv": "ad06497ba701950340055017463f538321c7c252415f53944ed8f3e207ae78a6"
+  },
+  "intentional_physical_accounting_changes": [
+    "ambiguity_by_token.csv",
+    "page_traffic.csv",
+    "runtime_traffic.csv"
+  ],
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-final-analysis-provenance-v1",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "trace_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+}

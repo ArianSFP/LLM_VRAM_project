@@ -1,0 +1,31 @@
+{
+  "cache_forward_alignment_sha256": "a4514f28ce29a2a1512425f33e2aa73d4152f925d0175d8a0dd29badf0ffe7e8",
+  "frozen_contract_sha256": "a3ed2ba4e4afbe56445fb2220b3099b18236d8491ed551d6a39a4d346fcfabb8",
+  "generated_utc": "2026-08-02T11:57:18.733503+00:00",
+  "heldout_opened": false,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_decision_is_evaluation_under_new_frozen_contract": true,
+  "run07_authentication": {
+    "file_sha256": {
+      "launch_provenance.json": "347d377d0e2ebd52af5080ceab0b852ea2386cda1ed4c4b190f11c842ac7146f",
+      "provenance.json": "f65eae0825bce555c2ddee202fb2d9f96dcc1e919be5a4f6802fc573aadccd03",
+      "resolved_config.json": "58c63e6ea1ad68bcce458365e31c846281d0e0b178227eb2312ad6c607079ed5",
+      "summary.json": "8d652f89d11524b35682a0b94e66b98f3b35f4cadc2ecdd86beaa2352012a089"
+    },
+    "new_contract_evaluates_existing_diagnostics": true,
+    "schema": "rankbounds-gate-a-run07-authentication-v1",
+    "source_blob_ids": {
+      "launch_provenance.json": "91ac1f6d92bbc83af19d65d585efc18b482bb670",
+      "provenance.json": "75027381912417e7141b9fef3137ecda2d8c3fa1",
+      "resolved_config.json": "46b0440ea66565ecf45d08d91793863d5a60ea15",
+      "summary.json": "c43d422511825058affbece78a59bf11901131e5"
+    },
+    "source_gate_a_value": false,
+    "source_labels_preserved": true,
+    "status": "pass"
+  },
+  "schema": "rankbounds-gpu-exact-row-gate-a-provenance-v1",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "source_result_silently_promoted": false,
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+}

@@ -1,0 +1,50 @@
+{
+  "array_count": 11,
+  "array_hashes_verified": 11,
+  "coefficient_values": 16777216,
+  "duration_assessment": "under_10_minutes_expected_on_last_observed_RTX_PRO_4500; bounded 2-layer 18-MB input and 30 logical stage passes; not a production throughput claim",
+  "evidence_grade": "operational package audit only; no GPU scientific result",
+  "exact_launch_command": "tmux new-session -d -s gpu-exact-row-pilot 'bash /workspace/projects/rankbounds_gpu_exact_row_repair_v1/scripts/run_runpod_gpu_pilot.sh runpod-gpu-pilot-20260802-01'",
+  "exact_status_command": "tmux has-session -t gpu-exact-row-pilot 2>/dev/null && tmux capture-pane -pt gpu-exact-row-pilot -S -100 || test -s /workspace/projects/rankbounds_gpu_exact_row_repair_v1/runs/gpu_pilot/runpod-gpu-pilot-20260802-01/summary.json",
+  "input_manifest_sha256": "a38bcfb721d3a73b12ae0a8d8aab7b08dcc536b280b8a2e4b483bf29f21d251e",
+  "last_observed_device_memory_bytes": 34207694848,
+  "logical_stage_passes": 30,
+  "maximum_device_working_set_estimate_bytes": 3000000000,
+  "network_commands_executed": false,
+  "npz_sha256": "5c3e2b036fa27640dd96060a7429fb0d0493dbbd9a22973228d61836075d2b82",
+  "remote_required_directories": [
+    "/workspace/projects/rankbounds_gpu_exact_row_repair_v1/src",
+    "/workspace/projects/rankbounds_gpu_exact_row_repair_v1/scripts",
+    "/workspace/projects/rankbounds_gpu_exact_row_repair_v1/artifacts/gpu_pilot",
+    "/workspace/projects/rankbounds_gpu_exact_row_repair_v1/runs/gpu_pilot",
+    "/workspace/projects/rankbounds_gpu_exact_row_repair_v1/tmp"
+  ],
+  "retrieval_script": "scripts/retrieve_runpod_gpu_pilot.ps1",
+  "schema": "rankbounds-runpod-gpu-pilot-local-audit-v1",
+  "selected_expert_source_hashes_verified": 16,
+  "selected_expert_sources": 16,
+  "staging_files": [
+    {
+      "bytes": 26999,
+      "path": "src/runpod_gpu_pilot.py",
+      "sha256": "bdc997cb481ee2d6bb4abbebfda53be431b70f1b77820a77ae650bbbfde9d262"
+    },
+    {
+      "bytes": 703,
+      "path": "scripts/run_runpod_gpu_pilot.sh",
+      "sha256": "b132bea4b7254425afbd0cc0a83f539aa32adf9565dc93b2077fa60161b526a9"
+    },
+    {
+      "bytes": 18058104,
+      "path": "artifacts/gpu_pilot/l38_l39_selected_q8.npz",
+      "sha256": "5c3e2b036fa27640dd96060a7429fb0d0493dbbd9a22973228d61836075d2b82"
+    },
+    {
+      "bytes": 9314,
+      "path": "artifacts/gpu_pilot/l38_l39_selected_q8.manifest.json",
+      "sha256": "a38bcfb721d3a73b12ae0a8d8aab7b08dcc536b280b8a2e4b483bf29f21d251e"
+    }
+  ],
+  "staging_manifest_sha256": "b80313548954b81bbd5c597961004d7ba901cd67949ef6c0a499ebe2b22ab0ae",
+  "status": "pass_non_network"
+}

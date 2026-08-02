@@ -1,0 +1,23 @@
+{
+  "schema": "rankbounds-gpu-poc-v1",
+  "enabled": false,
+  "status": "blocked_pending_offline_gates",
+  "required_preconditions": [
+    "Gate A explicit PASS",
+    "Gate B zero containment failures and exact mixed vector",
+    "all-layer offline traffic economically promising",
+    "authoritative backend Q8 row operation reproduced or soundly enveloped"
+  ],
+  "kernels": ["K1_low_bit_down", "K2_bound_and_cell", "K3_mask_compaction", "K4_D4_D6_refinement", "K5_authoritative_Q8_sparse_row", "K6_route_add_scatter"],
+  "launch_policy": "one launch per layer/stage, never one launch per row",
+  "cpu_expert_arithmetic_allowed": false,
+  "timing_claims_present": false,
+  "supplemental_pytorch_cuda_diagnostic": {
+    "status": "complete",
+    "run_id": "runpod-gpu-pilot-20260802-01",
+    "hardware": "NVIDIA A100-SXM4-80GB",
+    "production_timing_claim": false,
+    "directed_bound_validated": false
+  },
+  "paid_run_over_two_hours_requires_separate_user_approval": true
+}

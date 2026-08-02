@@ -1,0 +1,15 @@
+{
+  "schema": "rankbounds-gpu-pilot-input-crosscheck-v1",
+  "status": "pass",
+  "expert_payloads_checked": 16,
+  "layers": [38, 39],
+  "rows_per_expert": 2048,
+  "blocks_per_row": 16,
+  "block_bytes": 34,
+  "scale_bits_exact": true,
+  "int8_codes_exact": true,
+  "reference": "runs/backend_row_audit/backend-row-audit-20260802-01/checkpoints/native_io/*.q8_rows.bin",
+  "operation": "structured-byte decode and exact array comparison only",
+  "expert_matrix_arithmetic": false,
+  "heldout_opened": false
+}

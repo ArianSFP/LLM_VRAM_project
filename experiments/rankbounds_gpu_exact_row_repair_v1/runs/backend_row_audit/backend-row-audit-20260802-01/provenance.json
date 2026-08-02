@@ -1,0 +1,28 @@
+{
+  "aggregate_and_hidden_vectors": 6,
+  "aggregate_and_hidden_vectors_exact": 6,
+  "build_contract": "AVX2,FMA,F16C;AVX-VNNI=OFF;AVX512=OFF;GGML_CPU_REPACK=OFF;single-row nrc=1",
+  "evidence_boundary": "offline CPU reproduction of pinned backend arithmetic; not intended-runtime CPU matmul",
+  "expert_coordinates": 32768,
+  "expert_coordinates_exact": 32768,
+  "expert_row_vectors": 16,
+  "expert_row_vectors_exact": 16,
+  "failure_rows_recorded": 0,
+  "generated_utc": "2026-08-02T11:40:20.926256+00:00",
+  "heldout_opened": false,
+  "helper_sha256": "825ef84d9bd2a95f515e23383fed72cf5420a7c63565fc530dc9a6c9cc744cb2",
+  "helper_source_sha256": "51fdc464d918c6dae5a4ae61bb03636582e1f5429a28b819c3b7819229372f27",
+  "layers": [
+    38,
+    39
+  ],
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "llama_vendor_head": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "run_id": "backend-row-audit-20260802-01",
+  "schema": "rankbounds-gpu-exact-row-backend-audit-v1",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "status": "pass",
+  "target_dtype": "float32",
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+}

@@ -1,0 +1,84 @@
+{
+  "evidence_boundary": "offline CPU reproduction of captured elementwise FP32 nodes only",
+  "no_cpu_runtime_claim": true,
+  "rows": [
+    {
+      "cpu_reference_only": true,
+      "evidence_grade": "GRADE A \u2014 empirical_backend_diagnostic",
+      "hidden_coordinates": 2048,
+      "layer": 38,
+      "residual_add_exact": true,
+      "residual_add_order": "float32(moe_output + pre_moe_residual)",
+      "route_add_nodes_exact": 7,
+      "route_add_nodes_required": 7,
+      "route_multiply_exact": true,
+      "route_reduction_exact": true,
+      "route_reduction_order": "left_fold_selected_slots_0_through_7",
+      "routing_weights": [
+        0.20509926974773407,
+        0.1458270102739334,
+        0.1380632221698761,
+        0.13737110793590546,
+        0.11668463051319122,
+        0.08901377022266388,
+        0.08623754978179932,
+        0.08170337975025177
+      ],
+      "selected_expert_ids": [
+        209,
+        30,
+        9,
+        101,
+        234,
+        120,
+        0,
+        195
+      ],
+      "shared_add_exact": true,
+      "shared_add_order": "float32(routed_aggregate + shared_gated)",
+      "slot_views_exact": true,
+      "status": "pass",
+      "target_stored_dtype": "float32"
+    },
+    {
+      "cpu_reference_only": true,
+      "evidence_grade": "GRADE A \u2014 empirical_backend_diagnostic",
+      "hidden_coordinates": 2048,
+      "layer": 39,
+      "residual_add_exact": true,
+      "residual_add_order": "float32(moe_output + pre_moe_residual)",
+      "route_add_nodes_exact": 7,
+      "route_add_nodes_required": 7,
+      "route_multiply_exact": true,
+      "route_reduction_exact": true,
+      "route_reduction_order": "left_fold_selected_slots_0_through_7",
+      "routing_weights": [
+        0.15007467567920685,
+        0.1469566524028778,
+        0.14631770551204681,
+        0.13725876808166504,
+        0.13338454067707062,
+        0.11363346129655838,
+        0.10807160288095474,
+        0.06430259346961975
+      ],
+      "selected_expert_ids": [
+        250,
+        248,
+        9,
+        246,
+        1,
+        92,
+        75,
+        241
+      ],
+      "shared_add_exact": true,
+      "shared_add_order": "float32(routed_aggregate + shared_gated)",
+      "slot_views_exact": true,
+      "status": "pass",
+      "target_stored_dtype": "float32"
+    }
+  ],
+  "schema": "rankbounds-gpu-exact-row-backend-order-audit-v1",
+  "status": "pass"
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="plot-title plot-desc">
+<title id="plot-title">Fresh held-out evaluation</title>
+<desc id="plot-desc">UNAVAILABLE_NOT_RUN: operating point is not frozen and held-out data was not opened</desc>
+<rect x="0" y="0" width="1200" height="720" fill="#ffffff"/>
+<text x="60" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" fill="#172033">Fresh held-out evaluation</text>
+<text x="60" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4d5b73">Evidence: UNAVAILABLE_NOT_RUN | split=UNAVAILABLE_NOT_OPENED | sequences/tokens=0/0 | layers=unavailable</text>
+<text x="60" y="97" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4d5b73">block width=UNAVAILABLE | target dtype=UNAVAILABLE | stage=UNAVAILABLE_NOT_RUN | heldout_opened=false</text>
+<rect x="170" y="210" width="860" height="310" rx="16" fill="#f7f8fb" stroke="#c7cfdd" stroke-width="2"/>
+<text x="600" y="315" text-anchor="middle" font-family="Segoe UI, Arial" font-size="34" font-weight="600" fill="#8b1e2d">UNAVAILABLE_NOT_RUN</text>
+<text x="600" y="375" text-anchor="middle" font-family="Segoe UI, Arial" font-size="17" fill="#344258">operating point is not frozen and held-out data was not opened</text>
+</svg>

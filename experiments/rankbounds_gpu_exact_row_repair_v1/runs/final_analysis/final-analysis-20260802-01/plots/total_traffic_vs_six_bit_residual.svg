@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="plot-title plot-desc">
+<title id="plot-title">Total traffic versus complete six-bit residual</title>
+<desc id="plot-desc">Available two-layer screening traffic; all rows survive to Q8.</desc>
+<rect x="0" y="0" width="1200" height="720" fill="#ffffff"/>
+<text x="60" y="46" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" fill="#172033">Total traffic versus complete six-bit residual</text>
+<text x="60" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4d5b73">Evidence: traffic model from Grade-B1 masks | split=smoke | sequences/tokens=1/1 | layers=38,39 only</text>
+<text x="60" y="97" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4d5b73">block width=sweep 512..1 | target dtype=float32 | stage=cascade | heldout_opened=false</text>
+<line x1="100.0" y1="150.0" x2="100.0" y2="610.0" stroke="#526078" stroke-width="1"/>
+<line x1="100.0" y1="610.0" x2="1130.0" y2="610.0" stroke="#526078" stroke-width="1"/>
+<line x1="100.0" y1="610.00" x2="1130.0" y2="610.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="615.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">-1.168</text>
+<line x1="100.0" y1="518.00" x2="1130.0" y2="518.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="523.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">1.635</text>
+<line x1="100.0" y1="426.00" x2="1130.0" y2="426.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="431.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">4.437</text>
+<line x1="100.0" y1="334.00" x2="1130.0" y2="334.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="339.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">7.239</text>
+<line x1="100.0" y1="242.00" x2="1130.0" y2="242.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="247.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">10.04</text>
+<line x1="100.0" y1="150.00" x2="1130.0" y2="150.00" stroke="#e3e8f0" stroke-width="1"/>
+<text x="88.0" y="155.00" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#4d5b73">12.84</text>
+<text x="100.00" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">512</text>
+<text x="214.44" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">256</text>
+<text x="328.89" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">128</text>
+<text x="443.33" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">64</text>
+<text x="557.78" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">32</text>
+<text x="672.22" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">16</text>
+<text x="786.67" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">8</text>
+<text x="901.11" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">4</text>
+<text x="1015.56" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">2</text>
+<text x="1130.00" y="638.0" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" fill="#344258">1</text>
+<polyline points="100.00,538.02 214.44,537.34 328.89,535.97 443.33,533.23 557.78,527.76 672.22,516.81 786.67,494.91 901.11,451.11 1015.56,363.52 1130.00,188.33" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="100.00" cy="538.02" r="5" fill="#2563eb"><title>float64_reference: 1.0247495</title></circle>
+<circle cx="214.44" cy="537.34" r="5" fill="#2563eb"><title>float64_reference: 1.0455928</title></circle>
+<circle cx="328.89" cy="535.97" r="5" fill="#2563eb"><title>float64_reference: 1.0872794</title></circle>
+<circle cx="443.33" cy="533.23" r="5" fill="#2563eb"><title>float64_reference: 1.1706526</title></circle>
+<circle cx="557.78" cy="527.76" r="5" fill="#2563eb"><title>float64_reference: 1.3373989</title></circle>
+<circle cx="672.22" cy="516.81" r="5" fill="#2563eb"><title>float64_reference: 1.6708916</title></circle>
+<circle cx="786.67" cy="494.91" r="5" fill="#2563eb"><title>float64_reference: 2.337877</title></circle>
+<circle cx="901.11" cy="451.11" r="5" fill="#2563eb"><title>float64_reference: 3.6718478</title></circle>
+<circle cx="1015.56" cy="363.52" r="5" fill="#2563eb"><title>float64_reference: 6.3397894</title></circle>
+<circle cx="1130.00" cy="188.33" r="5" fill="#2563eb"><title>float64_reference: 11.675673</title></circle>
+<polyline points="100.00,538.36 214.44,538.02 328.89,537.34 443.33,535.97 557.78,533.23 672.22,527.76 786.67,516.81 901.11,494.91 1015.56,451.11 1130.00,363.52" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="100.00" cy="538.36" r="5" fill="#dc2626"><title>float32_upward: 1.0143279</title></circle>
+<circle cx="214.44" cy="538.02" r="5" fill="#dc2626"><title>float32_upward: 1.0247495</title></circle>
+<circle cx="328.89" cy="537.34" r="5" fill="#dc2626"><title>float32_upward: 1.0455928</title></circle>
+<circle cx="443.33" cy="535.97" r="5" fill="#dc2626"><title>float32_upward: 1.0872794</title></circle>
+<circle cx="557.78" cy="533.23" r="5" fill="#dc2626"><title>float32_upward: 1.1706526</title></circle>
+<circle cx="672.22" cy="527.76" r="5" fill="#dc2626"><title>float32_upward: 1.3373989</title></circle>
+<circle cx="786.67" cy="516.81" r="5" fill="#dc2626"><title>float32_upward: 1.6708916</title></circle>
+<circle cx="901.11" cy="494.91" r="5" fill="#dc2626"><title>float32_upward: 2.337877</title></circle>
+<circle cx="1015.56" cy="451.11" r="5" fill="#dc2626"><title>float32_upward: 3.6718478</title></circle>
+<circle cx="1130.00" cy="363.52" r="5" fill="#dc2626"><title>float32_upward: 6.3397894</title></circle>
+<polyline points="100.00,538.54 214.44,538.36 328.89,538.02 443.33,537.34 557.78,535.97 672.22,533.23 786.67,527.76 901.11,516.81 1015.56,494.91 1130.00,451.11" fill="none" stroke="#059669" stroke-width="3"/>
+<circle cx="100.00" cy="538.54" r="5" fill="#059669"><title>float16_upward: 1.009117</title></circle>
+<circle cx="214.44" cy="538.36" r="5" fill="#059669"><title>float16_upward: 1.0143279</title></circle>
+<circle cx="328.89" cy="538.02" r="5" fill="#059669"><title>float16_upward: 1.0247495</title></circle>
+<circle cx="443.33" cy="537.34" r="5" fill="#059669"><title>float16_upward: 1.0455928</title></circle>
+<circle cx="557.78" cy="535.97" r="5" fill="#059669"><title>float16_upward: 1.0872794</title></circle>
+<circle cx="672.22" cy="533.23" r="5" fill="#059669"><title>float16_upward: 1.1706526</title></circle>
+<circle cx="786.67" cy="527.76" r="5" fill="#059669"><title>float16_upward: 1.3373989</title></circle>
+<circle cx="901.11" cy="516.81" r="5" fill="#059669"><title>float16_upward: 1.6708916</title></circle>
+<circle cx="1015.56" cy="494.91" r="5" fill="#059669"><title>float16_upward: 2.337877</title></circle>
+<circle cx="1130.00" cy="451.11" r="5" fill="#059669"><title>float16_upward: 3.6718478</title></circle>
+<line x1="105.0" y1="690.0" x2="129.0" y2="690.0" stroke="#2563eb" stroke-width="4"/>
+<text x="136.0" y="695.0" font-family="Segoe UI, Arial" font-size="13" fill="#344258">float64_reference</text>
+<line x1="304.1" y1="690.0" x2="328.1" y2="690.0" stroke="#dc2626" stroke-width="4"/>
+<text x="335.1" y="695.0" font-family="Segoe UI, Arial" font-size="13" fill="#344258">float32_upward</text>
+<line x1="478.30000000000007" y1="690.0" x2="502.30000000000007" y2="690.0" stroke="#059669" stroke-width="4"/>
+<text x="509.30000000000007" y="695.0" font-family="Segoe UI, Arial" font-size="13" fill="#344258">float16_upward</text>
+<text x="22" y="380.0" transform="rotate(-90 22 380.0)" text-anchor="middle" font-family="Segoe UI, Arial" font-size="14" fill="#344258">logical traffic ratio</text>
+</svg>

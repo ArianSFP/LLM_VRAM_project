@@ -1,0 +1,111 @@
+{
+  "backend_mixed_exact_diagnostic": true,
+  "continuous_mixed_exact": true,
+  "directed_bound_subset_audit": {
+    "D4": {
+      "aggregate_radii_dominate": true,
+      "expert_radii_dominate": true,
+      "maximum_aggregate_ratio": 1.000000000000026,
+      "maximum_expert_ratio": 1.0000000000000213,
+      "sample_rows": [
+        0,
+        1,
+        127,
+        511,
+        1023,
+        1535,
+        2046,
+        2047
+      ]
+    },
+    "D6": {
+      "aggregate_radii_dominate": true,
+      "expert_radii_dominate": true,
+      "maximum_aggregate_ratio": 1.0000000000000258,
+      "maximum_expert_ratio": 1.0000000000000213,
+      "sample_rows": [
+        0,
+        1,
+        127,
+        511,
+        1023,
+        1535,
+        2046,
+        2047
+      ]
+    },
+    "R0": {
+      "aggregate_radii_dominate": true,
+      "expert_radii_dominate": true,
+      "maximum_aggregate_ratio": 1.000000000000026,
+      "maximum_expert_ratio": 1.000000000000021,
+      "sample_rows": [
+        0,
+        1,
+        127,
+        511,
+        1023,
+        1535,
+        2046,
+        2047
+      ]
+    }
+  },
+  "q8_fallback_rows": 2048,
+  "stages": {
+    "D4": {
+      "ambiguity_fraction": 1.0,
+      "ambiguous_count": 2048,
+      "backend_false_seals_diagnostic": 0,
+      "continuous_containment_failures": 0,
+      "continuous_false_seals": 0,
+      "newly_sealed": 0,
+      "slack": {
+        "p1": -0.27544356550601,
+        "p10": -0.19886674394684822,
+        "p50": -0.17454148225783708,
+        "p90": -0.15947253372682269,
+        "p95": -0.15494932232393938,
+        "p99": -0.14787019742798627
+      }
+    },
+    "D6": {
+      "ambiguity_fraction": 1.0,
+      "ambiguous_count": 2048,
+      "backend_false_seals_diagnostic": 0,
+      "continuous_containment_failures": 0,
+      "continuous_false_seals": 0,
+      "newly_sealed": 0,
+      "slack": {
+        "p1": -0.0651410596897036,
+        "p10": -0.04728811952220642,
+        "p50": -0.041517175253623445,
+        "p90": -0.037910832992346384,
+        "p95": -0.036718743774470215,
+        "p99": -0.035048455049439015
+      }
+    },
+    "R0": {
+      "ambiguity_fraction": 1.0,
+      "ambiguous_count": 2048,
+      "backend_false_seals_diagnostic": 0,
+      "continuous_containment_failures": 0,
+      "continuous_false_seals": 0,
+      "newly_sealed": 0,
+      "slack": {
+        "p1": -1.1280273301692558,
+        "p10": -0.8023666869835719,
+        "p50": -0.703734852074255,
+        "p90": -0.6421957785952711,
+        "p95": -0.6242901938280186,
+        "p99": -0.5972800867507858
+      }
+    }
+  },
+  "traffic": {
+    "logical_bytes": 6578368,
+    "page_bytes": 6557696,
+    "ratio_to_q8": 0.7380730124080882,
+    "ratio_to_six_bit": 1.0455927979248258
+  }
+}

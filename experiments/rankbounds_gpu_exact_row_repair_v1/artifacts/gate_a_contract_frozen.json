@@ -1,0 +1,240 @@
+{
+  "contract": {
+    "anchors": {
+      "capture_map_sha256": "2c91822a951bbc7d5f54a83e0d6b7257320724c64e061a7d2e1c9a819b43045b",
+      "graph_sha256": "0710daae69e4065fc41a54040b2e8bd79377b22af68b754272062941f2d0560d",
+      "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+      "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+      "source_branch": "agent/rankbounds-k2-signed-directional-v1",
+      "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+      "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+    },
+    "backend_contract": {
+      "backend": "llama.cpp CPU at pinned commit",
+      "cache_dtype": "float16",
+      "captured_tensor_dtype": "float32",
+      "denormals_are_zero": false,
+      "down_dot_kernel": "ggml_vec_dot_q8_0_q8_0 AVX2/FMA",
+      "down_operation": "MUL_MAT_ID",
+      "dynamic_activation_type": "Q8_0",
+      "flush_to_zero": false,
+      "moe_add_order": "float32(routed_aggregate + shared_gated)",
+      "requested_cpu_repack": false,
+      "residual_add_order": "float32(moe_output + pre_moe_residual)",
+      "rounding_mode": "round_to_nearest_ties_to_even",
+      "route_reduction": "left_fold_in_authenticated_selected_expert_slot_order_0_through_7",
+      "route_weight_dtype": "float32",
+      "target_stored_dtype": "float32",
+      "tensor_axis_contract": "GGML ne0-fastest physical layout; selected-expert slot is ne1 for routed outputs",
+      "threads": 1,
+      "weight_type": "Q8_0"
+    },
+    "cache_forward_alignment_thresholds": {
+      "attention_gated": {
+        "normalized_rms": 0.015625,
+        "relative_l2": 0.03125,
+        "scaled_max": 0.03125
+      },
+      "attention_logits": {
+        "normalized_rms": 0.03125,
+        "relative_l2": 0.03125,
+        "scaled_max": 0.0625
+      },
+      "attention_output": {
+        "normalized_rms": 0.03125,
+        "relative_l2": 0.03125,
+        "scaled_max": 0.0625
+      },
+      "attention_pregate": {
+        "normalized_rms": 0.015625,
+        "relative_l2": 0.03125,
+        "scaled_max": 0.03125
+      },
+      "attention_probabilities": {
+        "normalized_rms": 0.00390625,
+        "relative_l2": 0.015625,
+        "scaled_max": 0.015625
+      },
+      "current_key": {
+        "normalized_rms": 0.03125,
+        "relative_l2": 0.03125,
+        "scaled_max": 0.0625
+      },
+      "current_value": {
+        "normalized_rms": 0.03125,
+        "relative_l2": 0.03125,
+        "scaled_max": 0.0625
+      }
+    },
+    "contract_id": "gpu-exact-row-gate-a-local-down-20260802-v1",
+    "contract_status": "template_must_be_frozen_before_evaluation",
+    "decision": {
+      "allowed_values": [
+        "PASS",
+        "FAIL",
+        "BLOCKED"
+      ],
+      "authenticated_measurement_outside_threshold": "FAIL",
+      "missing_evidence": "BLOCKED",
+      "null_is_pass": false,
+      "unexpected_nonfinite": "FAIL"
+    },
+    "exact_requirements": {
+      "all_boundary_semantic_sentinels_pass": true,
+      "all_values_finite_where_operation_requires_finite": true,
+      "cache_forward_alignment_required": true,
+      "cache_store_matches_float16_rne": true,
+      "callback_payload_bytes": 21111260,
+      "callback_tensor_records": 174,
+      "dropped_records": 0,
+      "instrumentation_all_exact": true,
+      "instrumentation_comparisons": 15,
+      "instrumentation_max_absolute_error": 0.0,
+      "instrumentation_max_relative_error": 0.0,
+      "instrumentation_max_ulp": 0,
+      "local_residual_add_exact": true,
+      "local_route_multiply_exact": true,
+      "local_route_reduction_exact": true,
+      "local_shared_add_exact": true,
+      "minimum_boundary_audits": 67,
+      "model_hash_match": true,
+      "replay_input_payload_bytes": 5152,
+      "replay_input_records": 5,
+      "trace_authentication": true
+    },
+    "operation_thresholds": {
+      "ADD": {
+        "normalized_rms": 0.015625,
+        "relative_l2": 0.015625,
+        "scaled_max": 0.03125
+      },
+      "CONT": {
+        "normalized_rms": 0.015625,
+        "relative_l2": 0.015625,
+        "scaled_max": 0.03125
+      },
+      "DIV": {
+        "normalized_rms": 0.015625,
+        "relative_l2": 0.015625,
+        "scaled_max": 0.03125
+      },
+      "GLU": {
+        "normalized_rms": 0.015625,
+        "relative_l2": 0.03125,
+        "scaled_max": 0.03125
+      },
+      "L2_NORM": {
+        "normalized_rms": 0.015625,
+        "relative_l2": 0.015625,
+        "scaled_max": 0.03125
+      },
+      "MUL": {
+        "normalized_rms": 0.015625,
+        "relative_l2": 0.03125,
+        "scaled_max": 0.03125
+      },
+      "MUL_MAT": {
+        "normalized_rms": 0.03125,
+        "relative_l2": 0.03125,
+        "scaled_max": 0.0625
+      },
+      "MUL_MAT_ID": {
+        "normalized_rms": 0.03125,
+        "relative_l2": 0.03125,
+        "scaled_max": 0.0625
+      },
+      "ROPE": {
+        "normalized_rms": 0.015625,
+        "relative_l2": 0.015625,
+        "scaled_max": 0.03125
+      },
+      "SOFT_MAX": {
+        "normalized_rms": 0.00390625,
+        "relative_l2": 0.015625,
+        "scaled_max": 0.015625
+      },
+      "SSM_CONV": {
+        "normalized_rms": 0.03125,
+        "relative_l2": 0.03125,
+        "scaled_max": 0.0625
+      },
+      "UNARY": {
+        "normalized_rms": 0.015625,
+        "relative_l2": 0.015625,
+        "scaled_max": 0.03125
+      },
+      "VIEW": {
+        "normalized_rms": 0.015625,
+        "relative_l2": 0.015625,
+        "scaled_max": 0.03125
+      }
+    },
+    "required_local_boundary_roles": [
+      "l38_attention_residual",
+      "l38_moe_input",
+      "l38_router_logits",
+      "l38_route_weights",
+      "l38_routed_swiglu",
+      "l38_routed_down",
+      "l38_routed_aggregate",
+      "l38_shared_gated",
+      "l38_moe_output",
+      "l38_output",
+      "l39_attention_residual",
+      "l39_moe_input",
+      "l39_router_logits",
+      "l39_route_weights",
+      "l39_routed_swiglu",
+      "l39_routed_down",
+      "l39_routed_aggregate",
+      "l39_shared_gated",
+      "l39_moe_output",
+      "final_hidden"
+    ],
+    "schema": "rankbounds-gpu-exact-row-gate-a-contract-v1",
+    "scope": {
+      "authorizes": [
+        "authenticated materialized routed down inputs",
+        "authenticated selected expert IDs in captured order",
+        "authenticated routing weights",
+        "authenticated pre-routed-add residual and shared-expert components",
+        "authenticated routed DOWN aggregate",
+        "authenticated post-add FP32 hidden words",
+        "continuous replay quantities at the declared local boundaries"
+      ],
+      "complete_output_head_required": false,
+      "continuous_router_rank_order_required": false,
+      "continuous_router_selected_set_required": true,
+      "does_not_authorize": [
+        "complete vocabulary replay",
+        "downstream VJP correctness",
+        "authoritative sparse-Q8 row-kernel equality",
+        "Grade B2 row sealing",
+        "Grade C row sealing",
+        "held-out access"
+      ],
+      "fixed_captured_route_order": true,
+      "layers": [
+        38,
+        39
+      ],
+      "tokens": [
+        0
+      ]
+    },
+    "threshold_selection": {
+      "basis": "binary engineering acceptance levels fixed by operation class before this experiment evaluates genuine-20260802-07",
+      "forbidden_tuning_run": "genuine-20260802-07",
+      "observed_run_used_to_select_thresholds": false,
+      "post_failure_retuning_allowed": false
+    }
+  },
+  "frozen_utc": "2026-08-02T11:52:16.079150+00:00",
+  "run07_opened_by_freeze": false,
+  "schema": "rankbounds-gpu-exact-row-gate-a-frozen-v1",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "status": "frozen_before_gate_a_evaluation",
+  "template_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_gpu_exact_row_repair_v1\\config\\gate_a.json",
+  "template_sha256": "8147b770498e65ead2a4e01173181d4cd047ed78227a4281f2617e1aeaabbc60",
+  "thresholds_selected_from_run07": false
+}
