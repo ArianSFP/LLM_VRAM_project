@@ -1,0 +1,13 @@
+{
+  "repository": "unsloth/Qwen3.6-35B-A3B-GGUF",
+  "repository_url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF",
+  "revision": "10fcfcad3b0e6a9f34c382b1fe98195762dd1186",
+  "filename": "Qwen3.6-35B-A3B-Q8_0.gguf",
+  "resolved_url": "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-GGUF/resolve/10fcfcad3b0e6a9f34c382b1fe98195762dd1186/Qwen3.6-35B-A3B-Q8_0.gguf?download=true",
+  "published_size_bytes": 36903140320,
+  "published_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "local_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "remote_size_bytes": 36903140320,
+  "remote_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "remote_verification_status": "verified_exact"
+}

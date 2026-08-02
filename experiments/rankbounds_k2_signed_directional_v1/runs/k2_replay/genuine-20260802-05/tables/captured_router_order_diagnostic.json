@@ -1,0 +1,21 @@
+{
+  "captured_order_matches_descending_logits": true,
+  "captured_route": [250, 248, 9, 246, 1, 92, 75, 241],
+  "captured_route_weights": [
+    0.15007467567920685,
+    0.1469566524028778,
+    0.14631770551204681,
+    0.13725876808166504,
+    0.13338454067707062,
+    0.11363346129655838,
+    0.10807160288095474,
+    0.06430259346961975
+  ],
+  "descending_captured_logits_route": [250, 248, 9, 246, 1, 92, 75, 241],
+  "eighth_minus_ninth_logit": 0.3426055908203125,
+  "expert_248_minus_9_logit": 0.004357337951660156,
+  "expert_248_minus_9_probability": 0.00014363974332809448,
+  "replay_expert_248_minus_9_logit_sign": "negative",
+  "replay_exact_gap_available": false,
+  "schema": "rankbounds-run05-captured-route-diagnostic-v1"
+}

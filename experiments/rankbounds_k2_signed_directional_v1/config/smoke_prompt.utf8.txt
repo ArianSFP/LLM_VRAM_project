@@ -1,0 +1,1 @@
+Consider a real number x with x > 0. State one immediate mathematical consequence in one short sentence.

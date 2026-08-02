@@ -1,0 +1,23 @@
+{
+  "schema": "rankbounds-k2-down-oracle-config-v2",
+  "layers": [38, 39],
+  "uncertainty": "selected_routed_down_residuals",
+  "exact_components": ["suffix_entrance", "gate", "up", "routes", "shared_experts", "non_expert_weights"],
+  "precision_stages": ["base_only_unavailable", "D4", "D6", "exact_directional_row"],
+  "competitor_counts": [2, 8, 32, 128],
+  "evidence_grade": "B1",
+  "q_boundary_contract": "dm_d_routed_aggregate_before_selected_expert_route_weight",
+  "q_selected_down_contract": "q_selected_down_output_equals_route_weight_times_q_moe_aggregate_bit_exact",
+  "x_down_activation_contract": "captured_materialized_selected_routed_swiglu_down_input_not_recomputed",
+  "implementation_status": "controlled_fixture_ready_genuine_builder_and_factory_token_unavailable",
+  "base_only_clearance": "unavailable_unbounded_no_free_exact_local_radius",
+  "single_layer_traffic_dominance_evaluation": "not_evaluable_symmetric_joint_layer_refinement",
+  "gate": {
+    "candidate_agreement_min": 0.90,
+    "reconstruction_failures_max": 0,
+    "median_proof_to_six_bit_max": 0.75,
+    "p95_proof_to_q8_max": 1.00,
+    "d4_or_d6_correct_clearance_min": 0.80,
+    "max_unexplained_single_layer_traffic_fraction": 0.90
+  }
+}

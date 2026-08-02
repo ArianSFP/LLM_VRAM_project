@@ -1,0 +1,2103 @@
+{
+  "access": "read_only_full_file_hash_and_header_parse",
+  "bytes_expected": 36903140320,
+  "bytes_observed": 36903140320,
+  "failures": [],
+  "geometry": {
+    "expert_intermediate_width": 512,
+    "hidden_width": 2048,
+    "layer_numbering": "zero_based",
+    "projection_shapes": {
+      "down": [
+        2048,
+        512
+      ],
+      "gate": [
+        512,
+        2048
+      ],
+      "up": [
+        512,
+        2048
+      ]
+    },
+    "routed_experts_per_layer": 256,
+    "routed_tensor_count": 120,
+    "selected_experts_per_token": 8,
+    "transformer_moe_layers": 40,
+    "vocabulary_rows": 248320
+  },
+  "geometry_sha256": "6576ceaee4b1f0b2f612939b41b439b73f1aabb5d127a88151aefcf116924220",
+  "gguf_version": 3,
+  "metadata": {
+    "qwen35moe.block_count": 40,
+    "qwen35moe.embedding_length": 2048,
+    "qwen35moe.expert_count": 256,
+    "qwen35moe.expert_feed_forward_length": 512,
+    "qwen35moe.expert_used_count": 8
+  },
+  "output_tensor": {
+    "ggml_dimensions": [
+      2048,
+      248320
+    ],
+    "ggml_type": "Q8_0",
+    "logical_shape": [
+      248320,
+      2048
+    ],
+    "status": "pass",
+    "tensor": "output.weight"
+  },
+  "path": "Qwen3.6-35B-A3B-Q8_0.gguf",
+  "phase": "before",
+  "routed_tensors": [
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 0,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.0.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 0,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.0.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 0,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.0.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 1,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.1.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 1,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.1.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 1,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.1.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 2,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.2.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 2,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.2.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 2,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.2.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 3,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.3.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 3,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.3.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 3,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.3.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 4,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.4.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 4,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.4.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 4,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.4.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 5,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.5.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 5,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.5.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 5,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.5.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 6,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.6.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 6,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.6.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 6,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.6.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 7,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.7.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 7,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.7.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 7,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.7.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 8,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.8.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 8,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.8.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 8,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.8.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 9,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.9.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 9,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.9.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 9,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.9.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 10,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.10.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 10,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.10.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 10,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.10.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 11,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.11.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 11,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.11.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 11,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.11.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 12,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.12.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 12,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.12.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 12,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.12.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 13,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.13.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 13,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.13.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 13,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.13.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 14,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.14.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 14,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.14.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 14,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.14.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 15,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.15.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 15,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.15.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 15,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.15.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 16,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.16.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 16,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.16.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 16,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.16.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 17,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.17.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 17,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.17.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 17,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.17.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 18,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.18.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 18,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.18.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 18,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.18.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 19,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.19.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 19,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.19.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 19,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.19.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 20,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.20.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 20,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.20.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 20,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.20.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 21,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.21.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 21,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.21.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 21,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.21.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 22,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.22.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 22,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.22.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 22,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.22.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 23,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.23.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 23,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.23.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 23,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.23.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 24,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.24.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 24,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.24.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 24,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.24.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 25,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.25.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 25,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.25.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 25,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.25.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 26,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.26.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 26,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.26.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 26,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.26.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 27,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.27.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 27,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.27.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 27,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.27.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 28,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.28.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 28,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.28.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 28,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.28.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 29,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.29.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 29,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.29.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 29,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.29.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 30,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.30.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 30,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.30.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 30,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.30.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 31,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.31.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 31,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.31.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 31,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.31.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 32,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.32.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 32,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.32.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 32,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.32.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 33,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.33.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 33,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.33.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 33,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.33.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 34,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.34.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 34,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.34.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 34,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.34.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 35,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.35.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 35,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.35.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 35,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.35.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 36,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.36.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 36,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.36.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 36,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.36.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 37,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.37.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 37,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.37.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 37,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.37.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 38,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.38.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 38,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.38.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 38,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.38.ffn_down_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 39,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "gate",
+      "status": "pass",
+      "tensor": "blk.39.ffn_gate_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        2048,
+        512,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 39,
+      "logical_expert_shape": [
+        512,
+        2048
+      ],
+      "projection": "up",
+      "status": "pass",
+      "tensor": "blk.39.ffn_up_exps.weight"
+    },
+    {
+      "experts": 256,
+      "ggml_dimensions": [
+        512,
+        2048,
+        256
+      ],
+      "ggml_type": "Q8_0",
+      "layer": 39,
+      "logical_expert_shape": [
+        2048,
+        512
+      ],
+      "projection": "down",
+      "status": "pass",
+      "tensor": "blk.39.ffn_down_exps.weight"
+    }
+  ],
+  "schema": "rankbounds-k2-model-verification-v1",
+  "sha256_expected": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "sha256_full_file_hashed": true,
+  "sha256_observed": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "status": "verified",
+  "tensor_count": 733,
+  "verified_utc": "2026-08-02T02:18:41.336377+00:00"
+}

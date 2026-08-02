@@ -1,0 +1,9 @@
+{
+  "authenticated_shape": [1, 32, 1, 1],
+  "error": "l38_beta is not a GGML vector",
+  "exit_code": 1,
+  "failure_class": "ggml_axis_decoder_rejected_authenticated_shape",
+  "failure_role": "l38_beta",
+  "log_path": "logs/genuine-replay-20260802-02.log",
+  "schema": "rankbounds-failure-reproduction-v1"
+}

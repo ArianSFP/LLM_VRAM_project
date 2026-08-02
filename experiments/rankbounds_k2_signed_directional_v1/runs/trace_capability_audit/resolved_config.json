@@ -1,0 +1,88 @@
+{
+  "future_smoke_capture": {
+    "batch_size": 1,
+    "committed_positions": 1,
+    "identity": [
+      "token_position",
+      "callback_ask_ordinal",
+      "name",
+      "operation",
+      "dtype",
+      "shape",
+      "byte_strides",
+      "source_tensors"
+    ],
+    "independent_sequences": 1,
+    "max_tensor_bytes": 4194304,
+    "mlock": false,
+    "mode": "graph_enumeration_first",
+    "read_only_model_mmap": true,
+    "requires_callback_equivalence_before_scientific_use": true,
+    "requires_new_graph_enumeration": true,
+    "requires_zero_dropped_records": true,
+    "teacher_forced": true,
+    "ubatch_size": 1,
+    "used_for_timing": false
+  },
+  "inherited_corpus": {
+    "authenticated_graph_node_count": 3777,
+    "capture_map_relative_path": "experiments/rankbounds_token_certification_v1/config/token_certificate_final_block_capture_map_q8_contract_v1.json",
+    "closed_splits": [
+      "test"
+    ],
+    "expected_capture_map_sha256": "2eb969a5e5079bc89dc6bb23c15d81e01b47fcf68d788e686ef23161dd1d5b06",
+    "expected_capture_set_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+    "expected_llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+    "expected_model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "metadata_validation_splits": [
+      "train",
+      "validation"
+    ],
+    "notes": [
+      "The graph-node count authenticates only the inherited backend and must not be assumed for a new trace build.",
+      "Source test shard manifests, tensor metadata, targets, logits, and tensor payloads remain unopened by this audit.",
+      "The inherited corpus may support layer-39-local analysis but cannot be promoted to a genuine K=2 trace."
+    ],
+    "relative_path": "experiments/rankbounds_token_certification_v1/traces/pilot_128_q8_contract_20260730"
+  },
+  "inherited_corpus_promotion_allowed": false,
+  "layer_numbering": "zero_based",
+  "open_source_test_payloads": false,
+  "open_tensor_or_logit_payloads_during_capability_audit": false,
+  "output": {
+    "audit_json": "artifacts/trace_capability_audit.json",
+    "capability_matrix": "artifacts/trace_capability_matrix.csv",
+    "run_directory": "runs/trace_capability_audit"
+  },
+  "required_capabilities": [
+    "residual_stream_input",
+    "pre_attention_or_gdn_norm_input",
+    "attention_or_gdn_input",
+    "every_recurrent_or_ssm_state",
+    "attention_or_gdn_output",
+    "residual_additions",
+    "pre_moe_norm_input",
+    "normalized_moe_input",
+    "router_logits",
+    "selected_expert_ids",
+    "routing_weights",
+    "gate_up_input",
+    "gate_output",
+    "up_output",
+    "materialized_swiglu_down_input",
+    "individual_down_outputs",
+    "routed_aggregate",
+    "moe_output",
+    "layer_output",
+    "final_rmsnorm_input_output",
+    "final_logits",
+    "exact_target_token",
+    "complete_offline_replay_state",
+    "reverse_vjp_representation"
+  ],
+  "schema": "rankbounds-k2-trace-capture-config-v1",
+  "target_layers": [
+    38,
+    39
+  ]
+}

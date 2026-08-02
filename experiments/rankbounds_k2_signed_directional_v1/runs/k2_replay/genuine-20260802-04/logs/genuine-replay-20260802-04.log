@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 1980, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 1960, in main
+    result = replay_authenticated_suffix(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 1631, in replay_authenticated_suffix
+    auditor.rows.append(semantic_sentinel_boundary_audit(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 768, in semantic_sentinel_boundary_audit
+    raise UnsupportedOrdinalError(
+UnsupportedOrdinalError: unsupported replay operation at ordinal 3720 ('l39_attention_probs_exact_input_operation_check', SOFT_MAX): continuous/backend mismatch exceeded the frozen gross semantic sentinel (abs_max=0.000284238523, allowed=2e-05; exact-input SOFT_MAX scale/mask identity check; only float32 transcendental rounding remains)
+real 38.38
+user 30.23
+sys 10.60

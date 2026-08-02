@@ -1,0 +1,10 @@
+{
+  "allowed_absolute_error_max": 0.00002,
+  "error": "continuous/backend mismatch exceeded the frozen gross semantic sentinel",
+  "exit_code": 1,
+  "failure_class": "softmax_audit_conflated_qk_accumulation_contract",
+  "failure_ordinal": 3720,
+  "log_path": "logs/genuine-replay-20260802-04.log",
+  "observed_absolute_error_max": 0.000284238523,
+  "schema": "rankbounds-failure-reproduction-v1"
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "graph-enumeration-smoke-20260802-01",
+  "status": "complete_metadata_only",
+  "backend_records": 3777,
+  "backend_dropped_records": 0,
+  "graph_sha256": "0710daae69e4065fc41a54040b2e8bd79377b22af68b754272062941f2d0560d",
+  "scientific_capture_launched": false,
+  "scientific_use_authorized": false,
+  "heldout_opened": false
+}

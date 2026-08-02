@@ -1,0 +1,153 @@
+{
+  "schema": "rankbounds-k2-trace-capture-config-v1",
+  "layer_numbering": "zero_based",
+  "target_layers": [38, 39],
+  "inherited_corpus_promotion_allowed": false,
+  "open_source_test_payloads": false,
+  "open_tensor_or_logit_payloads_during_capability_audit": false,
+  "inherited_corpus": {
+    "relative_path": "experiments/rankbounds_token_certification_v1/traces/pilot_128_q8_contract_20260730",
+    "capture_map_relative_path": "experiments/rankbounds_token_certification_v1/config/token_certificate_final_block_capture_map_q8_contract_v1.json",
+    "expected_capture_set_sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+    "expected_capture_map_sha256": "2eb969a5e5079bc89dc6bb23c15d81e01b47fcf68d788e686ef23161dd1d5b06",
+    "expected_model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "expected_llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+    "authenticated_graph_node_count": 3777,
+    "metadata_validation_splits": ["train", "validation"],
+    "closed_splits": ["test"],
+    "notes": [
+      "The graph-node count authenticates only the inherited backend and must not be assumed for a new trace build.",
+      "Source test shard manifests, tensor metadata, targets, logits, and tensor payloads remain unopened by this audit.",
+      "The inherited corpus may support layer-39-local analysis but cannot be promoted to a genuine K=2 trace."
+    ]
+  },
+  "future_smoke_capture": {
+    "mode": "graph_enumeration_first",
+    "teacher_forced": true,
+    "committed_positions": 1,
+    "independent_sequences": 1,
+    "used_for_timing": false,
+    "batch_size": 1,
+    "ubatch_size": 1,
+    "mlock": false,
+    "read_only_model_mmap": true,
+    "max_tensor_bytes": 8388608,
+    "queue_bytes": 268435456,
+    "threads": 1,
+    "enforce_q8_avx2_contract": true,
+    "backend_platform": "linux_x86_64",
+    "capture_selection": "ordinal_name_op_dtype_shape_strides_sources",
+    "name_only_selection_allowed": false,
+    "identity": [
+      "token_position",
+      "callback_ask_ordinal",
+      "name",
+      "operation",
+      "dtype",
+      "shape",
+      "byte_strides",
+      "source_tensors"
+    ],
+    "requires_new_graph_enumeration": true,
+    "requires_callback_equivalence_before_scientific_use": true,
+    "requires_zero_dropped_records": true,
+    "callback_invisible_replay_input_contract": {
+      "schema": "rankbounds-k2-callback-invisible-input-requirements-v1",
+      "capture_map_metadata_schema": "rankbounds-k2-replay-input-capture-map-v1",
+      "status": "blocked_missing_backend_payloads",
+      "replay_authorized": false,
+      "do_not_infer_from_position_metadata_or_shapes": true,
+      "records_per_token": 5,
+      "payload_bytes_per_token": 5152,
+      "required_semantic_roles": [
+        "rope_position_input",
+        "k_cache_write_indices",
+        "v_cache_write_indices",
+        "attention_kq_mask",
+        "context_length"
+      ],
+      "required_sidecar_files": [
+        "replay_inputs.jsonl",
+        "replay_inputs.bin"
+      ],
+      "tensor_source_contract": {
+        "source_index": 1,
+        "expected_per_token": 1,
+        "encoding": "raw_tensor_bytes",
+        "consumer_binding": [
+          "local_graph_ordinal",
+          "graph_identity_sha256"
+        ],
+        "source_binding": [
+          "name",
+          "operation",
+          "dtype",
+          "shape",
+          "byte_strides",
+          "byte_count",
+          "singleton_source_identity_sha256"
+        ],
+        "rope_verifier_required": true
+      },
+      "context_length_contract": {
+        "dtype": "i64",
+        "shape": [1, 1, 1, 1],
+        "byte_strides": [8, 8, 8, 8],
+        "byte_count": 8,
+        "encoding": "little_endian_i64",
+        "definition": "one_past_text_rope_position_for_single_sequence_teacher_forced_batch1",
+        "attention_kv_extent": 256,
+        "attention_kv_extent_definition": "allocated_attention_mask_and_kv_cache_extent_not_logical_context_length",
+        "rope_context_cross_check": "rope_positions_equal_p_p_p_zero_and_context_length_equals_p_plus_one"
+      },
+      "sidecar_authentication": [
+        "manifest raw_files path, byte length, and SHA-256",
+        "per-record payload offset, length, and SHA-256",
+        "dtype, shape, and byte strides",
+        "token, exact source identity, and consumer ordinal"
+      ],
+      "notes": [
+        "The current cb_eval backend records operation outputs but not these leaf/decode-context inputs.",
+        "absolute_position and context_length metadata do not substitute for exact ROPE, SET_ROWS, mask, or context payloads.",
+        "The canonical capture map declares context_length as a signed little-endian i64 equal to one past the text ROPE position for the single-sequence teacher-forced batch-1 capture.",
+        "The logical context_length is distinct from the frozen graph's allocated attention/KV extent of 256."
+      ]
+    }
+  },
+  "required_capabilities": [
+    "residual_stream_input",
+    "pre_attention_or_gdn_norm_input",
+    "attention_or_gdn_input",
+    "every_recurrent_or_ssm_state",
+    "attention_or_gdn_output",
+    "residual_additions",
+    "pre_moe_norm_input",
+    "normalized_moe_input",
+    "router_logits",
+    "selected_expert_ids",
+    "routing_weights",
+    "gate_up_input",
+    "gate_output",
+    "up_output",
+    "materialized_swiglu_down_input",
+    "individual_down_outputs",
+    "routed_aggregate",
+    "moe_output",
+    "layer_output",
+    "final_rmsnorm_input_output",
+    "final_logits",
+    "exact_target_token",
+    "exact_rope_position_input",
+    "exact_k_cache_write_indices",
+    "exact_v_cache_write_indices",
+    "exact_attention_kq_mask",
+    "exact_attention_context_length",
+    "complete_offline_replay_state",
+    "reverse_vjp_representation"
+  ],
+  "output": {
+    "run_directory": "runs/trace_capability_audit",
+    "capability_matrix": "artifacts/trace_capability_matrix.csv",
+    "audit_json": "artifacts/trace_capability_audit.json"
+  }
+}

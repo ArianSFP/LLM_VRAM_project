@@ -1,0 +1,248 @@
+#schema	rankbounds-k2-backend-capture-map-v1
+#graph_node_count	3777
+#graph_sha256	0710daae69e4065fc41a54040b2e8bd79377b22af68b754272062941f2d0560d
+#model_sha256	d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59
+#llama_cpp_commit	0e4a0362239713ea95a6864a17a8de4b0ad90d62
+#replay_input_schema	rankbounds-k2-replay-input-capture-map-v1
+#replay_input_records_per_token	5
+#replay_input_payload_bytes_per_token	5152
+#replay_input_required_semantic_roles	rope_position_input,k_cache_write_indices,v_cache_write_indices,attention_kq_mask,context_length
+#replay_input_rope_position_input_consumer_ordinal	3699
+#replay_input_rope_position_input_consumer_identity_sha256	e4f56968a44e091cde61ab1acb81bddebabcc532002ea92ee1cd9a1c34f6c2e6
+#replay_input_rope_position_input_verifier_consumer_ordinal	3706
+#replay_input_rope_position_input_verifier_consumer_identity_sha256	dfa551959b5aebb7c2eb2522043ae39c8e76963471c61ee9f46e955392f7f8fb
+#replay_input_rope_position_input_source_index	1
+#replay_input_rope_position_input_source_name	leaf_70
+#replay_input_rope_position_input_source_operation	NONE
+#replay_input_rope_position_input_source_dtype	i32
+#replay_input_rope_position_input_source_shape	4,1,1,1
+#replay_input_rope_position_input_source_byte_strides	4,16,16,16
+#replay_input_rope_position_input_source_byte_count	16
+#replay_input_rope_position_input_source_identity_sha256	7aa719c0bb9e63d9f69100a6a90184fa55f4e048f21b677eafd40d31f69fab68
+#replay_input_rope_position_input_expected_per_token	1
+#replay_input_rope_position_input_encoding	raw_tensor_bytes
+#replay_input_k_cache_write_indices_consumer_ordinal	3708
+#replay_input_k_cache_write_indices_consumer_identity_sha256	f9e49574214d46de0a341dbac5f46f3cc019beb431b783123a941dc73313c079
+#replay_input_k_cache_write_indices_source_index	1
+#replay_input_k_cache_write_indices_source_name	leaf_74
+#replay_input_k_cache_write_indices_source_operation	NONE
+#replay_input_k_cache_write_indices_source_dtype	i64
+#replay_input_k_cache_write_indices_source_shape	1,1,1,1
+#replay_input_k_cache_write_indices_source_byte_strides	8,8,8,8
+#replay_input_k_cache_write_indices_source_byte_count	8
+#replay_input_k_cache_write_indices_source_identity_sha256	6940dc5355c3002b2833161e96b0d7b8ab423ca38e585bd99aee632c6261dd08
+#replay_input_k_cache_write_indices_expected_per_token	1
+#replay_input_k_cache_write_indices_encoding	raw_tensor_bytes
+#replay_input_v_cache_write_indices_consumer_ordinal	3712
+#replay_input_v_cache_write_indices_consumer_identity_sha256	b87c65e286422b56dfb9cf9b00dd78e95112f2601191e63f9b310d1a9045c459
+#replay_input_v_cache_write_indices_source_index	1
+#replay_input_v_cache_write_indices_source_name	leaf_76
+#replay_input_v_cache_write_indices_source_operation	NONE
+#replay_input_v_cache_write_indices_source_dtype	i64
+#replay_input_v_cache_write_indices_source_shape	512,1,1,1
+#replay_input_v_cache_write_indices_source_byte_strides	8,4096,4096,4096
+#replay_input_v_cache_write_indices_source_byte_count	4096
+#replay_input_v_cache_write_indices_source_identity_sha256	43aa6617b19e666af1c728c24a35f6ead78721f8ea06350028d60fa2548d7300
+#replay_input_v_cache_write_indices_expected_per_token	1
+#replay_input_v_cache_write_indices_encoding	raw_tensor_bytes
+#replay_input_attention_kq_mask_consumer_ordinal	3720
+#replay_input_attention_kq_mask_consumer_identity_sha256	7fcf1db72258ff9c3ab47466dc44885004a8022f52cedd6b031f99e7a1e7bc52
+#replay_input_attention_kq_mask_source_index	1
+#replay_input_attention_kq_mask_source_name	attn_inp_kq_mask
+#replay_input_attention_kq_mask_source_operation	NONE
+#replay_input_attention_kq_mask_source_dtype	f32
+#replay_input_attention_kq_mask_source_shape	256,1,1,1
+#replay_input_attention_kq_mask_source_byte_strides	4,1024,1024,1024
+#replay_input_attention_kq_mask_source_byte_count	1024
+#replay_input_attention_kq_mask_source_identity_sha256	9f3d8003c56985c6b6c0be282887b4fedab3403e493f4a4e552d80db31ef54d9
+#replay_input_attention_kq_mask_expected_per_token	1
+#replay_input_attention_kq_mask_encoding	raw_tensor_bytes
+#replay_input_context_length_consumer_ordinals	3708,3712,3720
+#replay_input_context_length_consumer_identities_sha256	3708:f9e49574214d46de0a341dbac5f46f3cc019beb431b783123a941dc73313c079,3712:b87c65e286422b56dfb9cf9b00dd78e95112f2601191e63f9b310d1a9045c459,3720:7fcf1db72258ff9c3ab47466dc44885004a8022f52cedd6b031f99e7a1e7bc52
+#replay_input_context_length_capture_anchor_ordinal	3720
+#replay_input_context_length_capture_anchor_identity_sha256	7fcf1db72258ff9c3ab47466dc44885004a8022f52cedd6b031f99e7a1e7bc52
+#replay_input_context_length_dtype	i64
+#replay_input_context_length_shape	1,1,1,1
+#replay_input_context_length_byte_strides	8,8,8,8
+#replay_input_context_length_byte_count	8
+#replay_input_context_length_encoding	little_endian_i64
+#replay_input_context_length_definition	one_past_text_rope_position_for_single_sequence_teacher_forced_batch1
+#replay_input_context_length_attention_kv_extent	256
+#replay_input_context_length_attention_kv_extent_definition	allocated_attention_mask_and_kv_cache_extent_not_logical_context_length
+#replay_input_context_length_expected_per_token	1
+#replay_input_rope_context_cross_check	rope_positions_equal_p_p_p_zero_and_context_length_equals_p_plus_one
+local_graph_ordinal	name	operation	dtype	shape	byte_strides	sources_identity_sha256	semantic_role	expected_per_token	expected_name_multiplicity
+3593	l_out-37	ADD	f32	2048,1,1,1	4,8192,8192,8192	4ba4a0ed9662c806ff0b68538b523eb8746fe3ff41b70cd342076e3ccc4061d2	raw	1	1
+3594	norm-38	RMS_NORM	f32	2048,1,1,1	4,8192,8192,8192	eb4569d4a713535624368147a64b725063ffac97e2a3af72593ce68b905bc982	raw	1	3
+3595	attn_norm-38	MUL	f32	2048,1,1,1	4,8192,8192,8192	41c2522f1b9d6baba7c3838f0d136ec0dbb5bec50eed7f6767429436a336711e	raw	1	1
+3596	cache_r_l38 (reshaped)	RESHAPE	f32	24576,1,1,1	4,98304,98304,98304	d404c6f3f7951e6617c70a844bab2eb9f03b2f1cdeacba78b63220749e2a378c	raw	1	1
+3599	conv_states-38	GET_ROWS	f32	24576,1,1,1	4,98304,98304,98304	19890367f7df4838ed461cb8a5e88e0e45352bf0d031a46c985181498a08cc51	raw	1	1
+3603	conv_states_reshaped-38	RESHAPE	f32	3,8192,1,1	4,12,98304,98304	5783a9839babd924b01b5ae9afb3fa52477ccd1121f1eb82895d67082a8dc6bc	raw	1	1
+3604	node_3604	MUL_MAT	f32	8192,1,1,1	4,32768,32768,32768	b686569b83b555693d1b4e08eff2883c4f6d6ef5c4c11ed40d1eb963a638ac03	raw	1	1
+3605	linear_attn_qkv_mixed-38	RESHAPE	f32	8192,1,1,1	4,32768,32768,32768	867ee4a342accc2ec5f3de55173214700550241a82a81323fb0adc62a1360836	raw	1	1
+3606	qkv_mixed_transposed-38	TRANSPOSE	f32	1,8192,1,1	32768,4,32768,32768	b7fff0a33b326f08a2697acf80591080ecc1341fe9871f7fff057a825c6a260d	raw	1	1
+3607	conv_input-38	CONCAT	f32	4,8192,1,1	4,16,131072,131072	5f121feb7a6f92ccde1c303a75d5424de032794c441cf27241fe43dfa832a069	raw	1	1
+3608	conv_state_last-38	VIEW	f32	3,8192,1,1	4,16,131072,131072	6d8b5dffedf66744070d250fe073f843f8f3e1fe5de684ecfd0a98d5e44844c4	raw	1	1
+3609	conv_state_update-38	VIEW	f32	24576,1,1,1	4,98304,98304,98304	d404c6f3f7951e6617c70a844bab2eb9f03b2f1cdeacba78b63220749e2a378c	raw	1	1
+3610	conv_state_update-38 (copy of conv_state_last-38)	CPY	f32	24576,1,1,1	4,98304,98304,98304	460706a0d47378b1667ff06e08854ecabb34219fc6283dae1dd39ec32e180205	raw	1	1
+3611	cache_s_l38 (reshaped)	RESHAPE	f32	524288,1,1,1	4,2097152,2097152,2097152	afc60280762c491a3385090ef082a66c75a9b9fdbcb40229cd380f926fcc78e6	raw	1	1
+3614	node_3614	GET_ROWS	f32	524288,1,1,1	4,2097152,2097152,2097152	2fbc5338c5a3d0f5cec807eff63e335166e214aafd9f94a5431d27df924144b7	raw	1	1
+3618	conv_output_raw-38	SSM_CONV	f32	8192,1,1,1	4,32768,32768,32768	14e8e0414ee24193866284fbb7cd10747268bc3551240bc1060c4866f31519b8	raw	1	1
+3619	conv_output_silu-38	UNARY	f32	8192,1,1,1	4,32768,32768,32768	0ff8d5e703a42a296ba678b6ca92742cf415764ae8896ebc64363075271a77b0	raw	1	1
+3620	q_conv-38	VIEW	f32	128,16,1,1	4,512,32768,32768	7e884cb098224f284ccb6764e88884856f04211ec6cf54843a77b86a6391fbe1	raw	1	1
+3621	q_conv_predelta-38	L2_NORM	f32	128,16,1,1	4,512,8192,8192	2cad49063a79ca877c5a6220d19993104e30079e026925e78acb5e176edb4aaf	raw	1	1
+3622	k_conv-38	VIEW	f32	128,16,1,1	4,512,32768,32768	7e884cb098224f284ccb6764e88884856f04211ec6cf54843a77b86a6391fbe1	raw	1	1
+3623	k_conv_predelta-38	L2_NORM	f32	128,16,1,1	4,512,8192,8192	1752a0af5793dca19dbb724d14f859b496dc34b9c474bb0febee710a27f4f620	raw	1	1
+3624	v_conv_predelta-38	VIEW	f32	128,32,1,1	4,512,32768,32768	7e884cb098224f284ccb6764e88884856f04211ec6cf54843a77b86a6391fbe1	raw	1	1
+3625	node_3625	MUL_MAT	f32	32,1,1,1	4,128,128,128	bd729fa9902315b5f88e3c371b48dcc5367fc7a897def6253f31a90f2b72ec4b	raw	1	1
+3626	alpha-38	RESHAPE	f32	32,1,1,1	4,128,128,128	aff8420b90d6c1d5ef4678266411b5583ed1003096aac3cbacd7ab7aec3b5dcd	raw	1	1
+3627	node_3627	ADD	f32	32,1,1,1	4,128,128,128	43655aeb8e089b755a440b5b27291c0a1ec35ac09fe3c0f35e568c8b7b74fae4	raw	1	1
+3628	a_softplus-38	UNARY	f32	32,1,1,1	4,128,128,128	fac48bb0d3eea97b4294185dbe100bbc90874f7245abf8ee82116468c8b3f1e9	raw	1	1
+3629	gate-38	MUL	f32	32,1,1,1	4,128,128,128	cabaab364a27d563edeb7ed64b48187a2e5f9aa97e9b1fd1a1a144c1aa024576	raw	1	1
+3630	gate-38 (reshaped)	RESHAPE	f32	1,32,1,1	4,4,128,128	68531facc3c45310aaa242d644c70c58c5f8d9d0ee8576522acfca8d6676b95a	raw	1	1
+3631	node_3631	MUL_MAT	f32	32,1,1,1	4,128,128,128	a6edf481815c0eb2e8ea56dbb709be3611163130538770d9fdecbd69593b08b2	raw	1	1
+3632	beta-38	RESHAPE	f32	1,32,1,1	4,4,128,128	dd9888bfad9eb990fb7c4777b8218d61036f95d61fe5910d351257c20e86804d	raw	1	1
+3633	beta_sigmoid-38	UNARY	f32	1,32,1,1	4,4,128,128	9e3a4411c35521db067ed4de7d7e6820d39375e6d745cae4f9af5b9a9d0742cb	raw	1	1
+3634	state_predelta-38	RESHAPE	f32	128,128,32,1	4,512,65536,2097152	c52cd113148adcfce5a783fbc8868bc24b6da50715809bceb255ed144f45f29b	layer38_recurrent_state_before	1	1
+3635	node_3635	GATED_DELTA_NET	f32	4096,129,1,1	4,16384,2113536,2113536	06e4e6cd8699ab5b1dfe10668dfc688d8b338d7291cc586af9eebce03f5a93ec	raw	1	1
+3636	new_state-38	VIEW	f32	128,128,32,1	4,512,65536,2097152	5b3a15613392ac6148cbd584bfeb75ab03b681fac32906fc1deec8594a262e2c	layer38_recurrent_state_after	1	1
+3637	cache_s_l38 (view)	VIEW	f32	524288,1,1,1	4,2097152,2097152,2097152	afc60280762c491a3385090ef082a66c75a9b9fdbcb40229cd380f926fcc78e6	raw	1	1
+3638	cache_s_l38 (view) (copy of new_state-38)	CPY	f32	524288,1,1,1	4,2097152,2097152,2097152	40d0609b892967a799f3c6b95b3f8247c63b40b7301db903d18c3fa1afb90a6c	raw	1	1
+3639	attn_output-38	VIEW	f32	128,32,1,1	4,512,16384,16384	5b3a15613392ac6148cbd584bfeb75ab03b681fac32906fc1deec8594a262e2c	raw	1	1
+3640	norm-38	RMS_NORM	f32	128,32,1,1	4,512,16384,16384	c3eaf54c51a8a03c305d501192bb40516497206980c60c0e06be21bec7c4a37c	raw	1	3
+3641	node_3641	MUL	f32	128,32,1,1	4,512,16384,16384	d378c3ad5766252c1cf0f60589a5004df74b13c029fbc042a4fcc90f2dcea4bd	raw	1	1
+3642	z-38	MUL_MAT	f32	4096,1,1,1	4,16384,16384,16384	eafc4366b4eac62b08835b755e4b2393024172a086a6063cd30946eb5e4e1741	raw	1	1
+3643	z-38 (reshaped)	RESHAPE	f32	128,32,1,1	4,512,16384,16384	07833380f78a1caad2643b25612bfe33521b6b77b24a69343805c9ef6787eacc	raw	1	1
+3644	node_3644	UNARY	f32	128,32,1,1	4,512,16384,16384	8ad95fe62634fed3ae7f22fda42e6f3215de058c838183505b96658ce1f6180d	raw	1	1
+3645	node_3645	MUL	f32	128,32,1,1	4,512,16384,16384	8b8d9e2ea88d7cb47811358ea20d7397fccc369287f6e01e01d883396c3f1eeb	raw	1	1
+3646	final_output-38	RESHAPE	f32	4096,1,1,1	4,16384,16384,16384	52fdb9a2ba8f377b4a09064130dce20d8c0d7d0ca97251991d9621f26664c580	raw	1	1
+3647	linear_attn_out-38	MUL_MAT	f32	2048,1,1,1	4,8192,8192,8192	851521a2a825f2021d8876741aca097831478bb44574d2c96d5d7ee7ad25e34e	raw	1	1
+3648	linear_attn_out-38 (reshaped)	RESHAPE	f32	2048,1,1,1	4,8192,8192,8192	3d0b127752fe9ee3b3389632d81380e3e6cb912e0d3782b3516aa33196a69aac	raw	1	1
+3649	attn_residual-38	ADD	f32	2048,1,1,1	4,8192,8192,8192	cd0794e09be10da4204ceeb6be32229368ed271611e74e4929c69785a12cb25a	raw	1	1
+3650	norm-38	RMS_NORM	f32	2048,1,1,1	4,8192,8192,8192	e4b5c1f2662c017053bfe92a80a4d6ec4beb5755400a484b0f753d960adbb7f4	raw	1	3
+3651	attn_post_norm-38	MUL	f32	2048,1,1,1	4,8192,8192,8192	d180e25f91a0700801a0f8cfde20a47a86e09e6ae3d290ade69de1cedace9a81	raw	1	1
+3652	ffn_moe_logits-38	MUL_MAT	f32	256,1,1,1	4,1024,1024,1024	e7509d442b9e67a35d973623cfac7074f1a6478c5db36fe886c59b59079c9705	raw	1	1
+3653	ffn_moe_probs-38	SOFT_MAX	f32	256,1,1,1	4,1024,1024,1024	13c66c113554e6e59712814ffeaac1cf8332521b0485c4286a2f0a63f70efd26	raw	1	1
+3654	ffn_moe_probs-38 (reshaped)	RESHAPE	f32	1,256,1,1	4,4,1024,1024	03a0dd0ef2ae53a56637bfb8179910e83c38128a383accf362b7c0a0cb3b36b3	raw	1	1
+3655	ffn_moe_argsort-38	ARGSORT	i32	256,1,1,1	4,1024,1024,1024	03a0dd0ef2ae53a56637bfb8179910e83c38128a383accf362b7c0a0cb3b36b3	raw	1	1
+3656	ffn_moe_topk-38	VIEW	i32	8,1,1,1	4,1024,1024,1024	bada30ea326b9c01fe52786b4fdeb022b25a97c351f5eba7f8647d45853bd8ba	raw	1	1
+3657	ffn_moe_weights-38	GET_ROWS	f32	1,8,1,1	4,4,32,32	4689385988b4516a1db3aee668eaadc13eafd622f407220fd0fa85b3d1bd5c8d	raw	1	1
+3658	ffn_moe_weights-38 (reshaped)	RESHAPE	f32	8,1,1,1	4,32,32,32	fdfc413744812e3d374f56975b731f2b74f040aaeb6596f3641a90ce68612315	raw	1	1
+3659	ffn_moe_weights_sum-38	SUM_ROWS	f32	1,1,1,1	4,4,4,4	66803d231259aa2f99957c3dd04e080f67562e7067b6e663415499d547d54ac1	raw	1	1
+3660	ffn_moe_weights_sum_clamped-38	CLAMP	f32	1,1,1,1	4,4,4,4	b59ea018240de87b9c6d786b7bca3692d040b5dbfcb4acbbc12efb87ed5ccca7	raw	1	1
+3661	ffn_moe_weights_norm-38	DIV	f32	8,1,1,1	4,32,32,32	d6c52e88770aaacd0c0b09e7f69bd5f501f753a8bcd95405812277d78a917346	raw	1	1
+3662	ffn_moe_weights_norm-38 (reshaped)	RESHAPE	f32	1,8,1,1	4,4,32,32	f4eef1a6e123738a17148fabfe1dc0f51477fd1bad136aff989002196307b9a7	raw	1	1
+3663	attn_post_norm-38 (reshaped)	RESHAPE	f32	2048,1,1,1	4,8192,8192,8192	091304305f38c19dc87c8a730a15b13f5f96e851e9762ae447d0ff6126460d7a	raw	1	1
+3664	ffn_moe_gate-38	MUL_MAT_ID	f32	512,8,1,1	4,2048,16384,16384	fb3663b9a41820847bb60bdbb0740a7b8f364b4e81a53f12f1b511546c38e4b8	raw	1	1
+3665	ffn_moe_up-38	MUL_MAT_ID	f32	512,8,1,1	4,2048,16384,16384	ba074e08fcf0f00e40a4a21f8f910e2f0cda2cad98dd39499f7310f13da1901f	raw	1	1
+3666	ffn_moe_swiglu-38	GLU	f32	512,8,1,1	4,2048,16384,16384	1b9aad6e47b806699fd739d9322d3df7bc623152a0d9cf500419eb18f3729933	raw	1	1
+3667	ffn_moe_down-38	MUL_MAT_ID	f32	2048,8,1,1	4,8192,65536,65536	08e2bef3818b2cbfb11f7645588980fbce2d71b65192a144963bc66a3c101178	raw	1	1
+3668	ffn_moe_weighted-38	MUL	f32	2048,8,1,1	4,8192,65536,65536	ca55c7a2b0908c2dead6aa9ac365aa13dbcc8e9950ce2fa20bdfd63097a88cda	raw	1	1
+3669	ffn_moe_weighted-38 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	dc4153f08aa1c534a2060bea0c2108a2d73c6bd8f0c37f3d7d4c7455e97b3e36	raw	1	8
+3670	ffn_moe_weighted-38 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	dc4153f08aa1c534a2060bea0c2108a2d73c6bd8f0c37f3d7d4c7455e97b3e36	raw	1	8
+3671	ffn_moe_weighted-38 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	dc4153f08aa1c534a2060bea0c2108a2d73c6bd8f0c37f3d7d4c7455e97b3e36	raw	1	8
+3672	ffn_moe_weighted-38 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	dc4153f08aa1c534a2060bea0c2108a2d73c6bd8f0c37f3d7d4c7455e97b3e36	raw	1	8
+3673	ffn_moe_weighted-38 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	dc4153f08aa1c534a2060bea0c2108a2d73c6bd8f0c37f3d7d4c7455e97b3e36	raw	1	8
+3674	ffn_moe_weighted-38 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	dc4153f08aa1c534a2060bea0c2108a2d73c6bd8f0c37f3d7d4c7455e97b3e36	raw	1	8
+3675	ffn_moe_weighted-38 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	dc4153f08aa1c534a2060bea0c2108a2d73c6bd8f0c37f3d7d4c7455e97b3e36	raw	1	8
+3676	ffn_moe_weighted-38 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	dc4153f08aa1c534a2060bea0c2108a2d73c6bd8f0c37f3d7d4c7455e97b3e36	raw	1	8
+3677	node_3677	ADD	f32	2048,1,1,1	4,8192,8192,8192	b72df30998e7d0435a862d68fa4598635d9bd3df97541cb89f818c8cb5c2358d	raw	1	1
+3678	node_3678	ADD	f32	2048,1,1,1	4,8192,8192,8192	ce35aa1c2432b18ea09cde516c1ba10500fa5398d8b15cac7a2a8dfc553d5e16	raw	1	1
+3679	node_3679	ADD	f32	2048,1,1,1	4,8192,8192,8192	549a9dd8d951b37c5b0ecb112509cedade07be8ca6dbfd6effa21140c2a8f7d0	raw	1	1
+3680	node_3680	ADD	f32	2048,1,1,1	4,8192,8192,8192	1e29059cfa953e7904b9bdb17198efa03848d7151c9b282ad81477e3bd3e68db	raw	1	1
+3681	node_3681	ADD	f32	2048,1,1,1	4,8192,8192,8192	61a9aef74151fe1a36e77fc3c83dc1d2d14928000d3a69f3e3a64e4d855aad0a	raw	1	1
+3682	node_3682	ADD	f32	2048,1,1,1	4,8192,8192,8192	c625830d06039d749b37c474dfb5febf98ee15c5453928a716c9fe7b3e8e0666	raw	1	1
+3683	ffn_moe_out-38	ADD	f32	2048,1,1,1	4,8192,8192,8192	8c844d93b9bee7d81f9b0af77bbb19f9362cb26cc6d597fd9c8bed88c9a06fd3	layer38_routed_aggregate	1	1
+3684	ffn_gate-38	MUL_MAT	f32	512,1,1,1	4,2048,2048,2048	7ec61e4793c5cbb5b5523e747c7367a06cc0cd54a4146585d2b86f0664e29ab7	raw	1	1
+3685	ffn_up-38	MUL_MAT	f32	512,1,1,1	4,2048,2048,2048	cb9e262d0a485365d6a2aef81061410f32763934f5cea1b8fda5bf6c7e47f3c9	raw	1	1
+3686	ffn_swiglu-38	GLU	f32	512,1,1,1	4,2048,2048,2048	838e6d729d6bcc293fa8791c1af3f6ffe0a6248adb904d82ba637c8a537ac143	raw	1	1
+3687	ffn_shexp-38	MUL_MAT	f32	2048,1,1,1	4,8192,8192,8192	8e93c2ebafa922c94fc71f11c937b1621e36c300e009989b73977907fb9ba54a	raw	1	1
+3688	shared_expert_gate-38	MUL_MAT	f32	1,1,1,1	4,4,4,4	37e6fb8eefac54c9b7d93eb6ac51dc61d6fd278b594e4e0281c434dbd1557bbe	raw	1	1
+3689	shared_expert_gate_sigmoid-38	UNARY	f32	1,1,1,1	4,4,4,4	a158da2b6c2ef3d8a3f2d427ce376e41c3441864276dee853f18eff7892b98e5	raw	1	1
+3690	ffn_shexp_gated-38	MUL	f32	2048,1,1,1	4,8192,8192,8192	a6d5797803155f8900abb5f8c4810a6b01c109a44c03c26f7c336a25aef0f1b7	raw	1	1
+3691	ffn_out-38	ADD	f32	2048,1,1,1	4,8192,8192,8192	2a94495df1684f0f6827d23d1bff490f04d80f41f8690c6e5fc0009350db5d22	raw	1	1
+3692	l_out-38	ADD	f32	2048,1,1,1	4,8192,8192,8192	290a1a9aabb4baadd58216f0a47604051e77ee25521cd36b5b41c889a6306b7a	raw	1	1
+3693	norm-39	RMS_NORM	f32	2048,1,1,1	4,8192,8192,8192	592bddf5e192b3fd017a13ff2c8b88f8a9fd9fb9397489a917d345368307121a	raw	1	4
+3694	attn_norm-39	MUL	f32	2048,1,1,1	4,8192,8192,8192	6c2bba020517539f62d8230980136a14cee13d7671e0809888093e4232c7850c	raw	1	1
+3695	Qcur_full-39	MUL_MAT	f32	8192,1,1,1	4,32768,32768,32768	a5445254b51770bf53ffeaa73dba56b58ee299060acbe52293872fefcc8b37f5	raw	1	1
+3696	Qcur_reshaped-39	VIEW	f32	256,16,1,1	4,2048,32768,32768	419da6d90924603935081f0e19b908f5992260607a043c2697108715defad386	raw	1	1
+3697	norm-39	RMS_NORM	f32	256,16,1,1	4,1024,16384,16384	79e59779e7a9ea33d0ce181132d41467cb6ecd0c26ef260c6545de85ba360c91	raw	1	4
+3698	Qcur_normed-39	MUL	f32	256,16,1,1	4,1024,16384,16384	602c7f7aa752aabbe4a7fd41029bc818b65ab9379726c7560c2c0fb3452319dc	raw	1	1
+3699	Qcur-39	ROPE	f32	256,16,1,1	4,1024,16384,16384	8cfe28d6daadf9049e3e531d2808fa91a3e5eb459dc7e223e23f2e77deed90ab	raw	1	1
+3700	Vcur-39	MUL_MAT	f32	512,1,1,1	4,2048,2048,2048	a2aeebeb4c113084a15787eaae56718c955ebd4f11cf348e024db03ddef7836e	raw	1	2
+3701	Vcur-39	RESHAPE	f32	256,2,1,1	4,1024,2048,2048	b20549c6df06b9d613aa76c440493d29d6200d5fc8426e755e036836330f1165	raw	1	2
+3702	Kcur-39	MUL_MAT	f32	512,1,1,1	4,2048,2048,2048	104fefa1e56776605edb7c470b979e4c06e8f1f8a07324b162e6e1ca4ecad88d	raw	1	2
+3703	Kcur-39 (reshaped)	RESHAPE	f32	256,2,1,1	4,1024,2048,2048	c8ae0fcd715105dd8761b4e2f9329d750a8fad1c0cd8603331871c0703e33d30	raw	1	1
+3704	norm-39	RMS_NORM	f32	256,2,1,1	4,1024,2048,2048	fb9cfa56e27d3ae2b4de5a1ff6311e7fe4ae6dff5884575a5280f8e0f2494643	raw	1	4
+3705	Kcur_normed-39	MUL	f32	256,2,1,1	4,1024,2048,2048	a458083c54d9088e3f7893eb65cfa6f701cd60090fd022846aff9f51af85bae6	raw	1	1
+3706	Kcur-39	ROPE	f32	256,2,1,1	4,1024,2048,2048	601ec92db45301ff364afd9f11c29a6a924a2891a6fe568b8606aa7fc97152b3	raw	1	2
+3707	Kcur-39 (view)	VIEW	f32	512,1,1,1	4,2048,2048,2048	aa27aedb9e6efe4d9b27a97a2c4d8aac4f080081a22254b19b72439170aaa1fd	raw	1	1
+3708	cache_k_l39 (view)	SET_ROWS	f16	512,512,1,1	2,1024,524288,524288	7725b4cfbacd6743cf170a3769ad6bdc719ff2fd592dfdc9350f6823899cd814	raw	1	2
+3709	Vcur-39 (reshaped)	RESHAPE	f32	512,1,1,1	4,2048,2048,2048	dda223b01f2e2c85c7f79ade33eaec317bd364b9a90cef58944e135d9dcdf9b0	raw	1	1
+3710	Vcur-39 (reshaped) (reshaped)	RESHAPE	f32	1,512,1,1	4,4,2048,2048	9bd944de380cad24010c63b609be80860aacbc1fdc8bae6086ef78f12ec03285	raw	1	1
+3711	cache_v_l39 (reshaped)	RESHAPE	f16	1,262144,1,1	2,2,524288,524288	cc1441248b37705dd1bc332f1ecee92233288b8b0f810c3bf518dfb1c9418ff3	raw	1	1
+3712	cache_v_l39 (reshaped) (view)	SET_ROWS	f16	1,262144,1,1	2,2,524288,524288	9dbe419576dcc59a5dbcd6ae4d093309e5ff8ae00723f49c84873e386b410462	raw	1	1
+3713	cache_v_l39 (view)	VIEW	f16	256,2,256,1	2,262144,1024,524288	cc1441248b37705dd1bc332f1ecee92233288b8b0f810c3bf518dfb1c9418ff3	raw	1	1
+3714	cache_v_l39 (view) (permuted)	PERMUTE	f16	256,256,2,1	2,1024,262144,524288	cb7ffd6a84dc2033fd2a672a07393691256cea6bab49ccd8d7bbdc607b7abd07	raw	1	1
+3715	cache_k_l39 (view)	VIEW	f16	256,2,256,1	2,512,1024,524288	0f8799835ee9cc08eca621a6c0fb322b9c4df369f00445df75d57455ff34712a	raw	1	2
+3716	cache_k_l39 (view) (permuted)	PERMUTE	f16	256,256,2,1	2,1024,512,524288	4b59a16da5a61ad5f53fa8b50e676379039b79a6652f3d38d6ef85d979413c34	raw	1	1
+3717	Qcur-39 (view)	VIEW	f32	256,16,1,1	4,1024,16384,16384	9e21f734e53f6a3bdc6f412da2dceb6cc454950f0ba8dc66fe335ffff6494077	raw	1	1
+3718	Qcur-39 (view) (permuted)	PERMUTE	f32	256,1,16,1	4,16384,1024,16384	dcf6376525434d99628046ec82b70a953b1decc75db77c11d0e3e7d1263596f6	raw	1	1
+3719	kq-39	MUL_MAT	f32	256,1,16,1	4,1024,1024,16384	e1b680cb074fd29cf352f47b43d7e3cb55e5af347ababb05deb264683088bab0	raw	1	1
+3720	kq_soft_max-39	SOFT_MAX	f32	256,1,16,1	4,1024,1024,16384	f7bf99be6739ac1d8e6338bfd5b296bfbcd32d550f49916752d4fe64c8d19a31	raw	1	1
+3721	kqv-39	MUL_MAT	f32	256,1,16,1	4,1024,1024,16384	ebe45d3ab8c7eb7ba110260e2cdc2b1763e4b347ad9735e82286c3184e0ee804	raw	1	1
+3722	kqv-39 (permuted)	PERMUTE	f32	256,16,1,1	4,1024,1024,16384	1aba9c07ef425a63b8366bd62d43005cc9e2a65e36003f82fd70b9b6cd75e6ba	raw	1	1
+3723	attn_pregate-39	CONT	f32	4096,1,1,1	4,16384,16384,16384	119f3cfa2cd795c9d3762ee7c0b71394115a63a47b75080f6c3b3f288b3af123	raw	1	1
+3724	Qcur_full-39 (view)	VIEW	f32	256,16,1,1	4,2048,32768,32768	419da6d90924603935081f0e19b908f5992260607a043c2697108715defad386	raw	1	1
+3725	gate_reshaped-39	CONT	f32	4096,1,1,1	4,16384,16384,16384	6bda6147206555e7be9120ebcea96fc5e6ee7072f8265e023a5f1748398ba921	raw	1	1
+3726	gate_sigmoid-39	UNARY	f32	4096,1,1,1	4,16384,16384,16384	21b058b19aa79eda3b5ad89589474bcea03b9079e4470cded9839552d9ef5347	raw	1	1
+3727	attn_gated-39	MUL	f32	4096,1,1,1	4,16384,16384,16384	0cc35e7bc7d955aceef99849dd0fe580e2a203760e247ecb042801ce409aa971	raw	1	1
+3728	attn_output-39	MUL_MAT	f32	2048,1,1,1	4,8192,8192,8192	804434c4af626a0353d827e8b584ba5d93fb9e0a1efa13954037e7c1db06b49c	raw	1	1
+3729	attn_residual-39	ADD	f32	2048,1,1,1	4,8192,8192,8192	5ebf38717a7b9d95370870eaa9f344fa231fac2b7cb44f44f51f4e6ff51b5d95	raw	1	1
+3730	norm-39	RMS_NORM	f32	2048,1,1,1	4,8192,8192,8192	5078fd49405a53d477e6a3d5cddc63be8cb78f9fa0f13d976268b703c8c30141	raw	1	4
+3731	attn_post_norm-39	MUL	f32	2048,1,1,1	4,8192,8192,8192	67b8e1cecb73475b4b29f54e27a29fef5aac7a2bed73085802474ff464dc3fa8	raw	1	1
+3732	ffn_moe_logits-39	MUL_MAT	f32	256,1,1,1	4,1024,1024,1024	aa0f2b9d3d6da0560833b3607eaae9fc961e9510cc4da1d3e2aa519dbf3de452	raw	1	1
+3733	ffn_moe_probs-39	SOFT_MAX	f32	256,1,1,1	4,1024,1024,1024	780ea503b6e1946c410ecd8d6dc1ac44120bb8a56758f8521720daca15316385	raw	1	1
+3734	ffn_moe_probs-39 (reshaped)	RESHAPE	f32	1,256,1,1	4,4,1024,1024	0e3ee04e19e9d376044df2889d5c841e3bc9e3384029f7e953691530565875f9	raw	1	1
+3735	ffn_moe_argsort-39	ARGSORT	i32	256,1,1,1	4,1024,1024,1024	0e3ee04e19e9d376044df2889d5c841e3bc9e3384029f7e953691530565875f9	raw	1	1
+3736	ffn_moe_topk-39	VIEW	i32	8,1,1,1	4,1024,1024,1024	99581d88b7428452c74d8e936f7b0259dc7db6a3025c5f6b5154b255a071b150	raw	1	1
+3737	ffn_moe_weights-39	GET_ROWS	f32	1,8,1,1	4,4,32,32	b99600167c4383ee08be9c379a7662689ce980f463210e0048ee9af7880db080	raw	1	1
+3738	ffn_moe_weights-39 (reshaped)	RESHAPE	f32	8,1,1,1	4,32,32,32	74b3bf72c389d707ccf0fcdc8f4628f9b40602a43f756fd587716615959d1a98	raw	1	1
+3739	ffn_moe_weights_sum-39	SUM_ROWS	f32	1,1,1,1	4,4,4,4	751aab9cadb94f0f03c7b578eda062ed698a07c57149f6c1829e7b648efd2b37	raw	1	1
+3740	ffn_moe_weights_sum_clamped-39	CLAMP	f32	1,1,1,1	4,4,4,4	00922ebc43a296a416b907fda554562ed102856e432bce39f47d239ff762648a	raw	1	1
+3741	ffn_moe_weights_norm-39	DIV	f32	8,1,1,1	4,32,32,32	5c8201bc38e018412f06aaea0fd145523b101d6ede737016dfefc73c58c12588	raw	1	1
+3742	ffn_moe_weights_norm-39 (reshaped)	RESHAPE	f32	1,8,1,1	4,4,32,32	c43ad935a0965257621a3960a26d2a1e8638c178e9a006900e1030852760ca29	raw	1	1
+3743	attn_post_norm-39 (reshaped)	RESHAPE	f32	2048,1,1,1	4,8192,8192,8192	2846f029d14c4e97e25d05464d379013fbe7692a2b205308c932bed76e41cf6c	raw	1	1
+3744	ffn_moe_gate-39	MUL_MAT_ID	f32	512,8,1,1	4,2048,16384,16384	70db89ad4ca01fae4cf7d107c2fa5c28fd196505175f5dffdb8d34e6a280d143	raw	1	1
+3745	ffn_moe_up-39	MUL_MAT_ID	f32	512,8,1,1	4,2048,16384,16384	e419bd929ab484b776a9b4d8db71058872d161fa00303c01c82d2750cd9dd550	raw	1	1
+3746	ffn_moe_swiglu-39	GLU	f32	512,8,1,1	4,2048,16384,16384	53d42db0929cde4238df47602505565ebce46c226d03b1641115ae4b99cdc205	raw	1	1
+3747	ffn_moe_down-39	MUL_MAT_ID	f32	2048,8,1,1	4,8192,65536,65536	ac6d6f7a75ceed34015a1a6e559792c14f3a172f541e6c0fac05b0a059ef7d6f	raw	1	1
+3748	ffn_moe_weighted-39	MUL	f32	2048,8,1,1	4,8192,65536,65536	756355da31ff22b9df78d4982e81cd69e3792b111b43a8d2e1e2237802657ebc	raw	1	1
+3749	ffn_moe_weighted-39 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	05ea07ba8ef7ba4292f4359cdf3a41301ceddc593a910d52fcf1c0e20cc7e546	raw	1	8
+3750	ffn_moe_weighted-39 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	05ea07ba8ef7ba4292f4359cdf3a41301ceddc593a910d52fcf1c0e20cc7e546	raw	1	8
+3751	ffn_moe_weighted-39 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	05ea07ba8ef7ba4292f4359cdf3a41301ceddc593a910d52fcf1c0e20cc7e546	raw	1	8
+3752	ffn_moe_weighted-39 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	05ea07ba8ef7ba4292f4359cdf3a41301ceddc593a910d52fcf1c0e20cc7e546	raw	1	8
+3753	ffn_moe_weighted-39 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	05ea07ba8ef7ba4292f4359cdf3a41301ceddc593a910d52fcf1c0e20cc7e546	raw	1	8
+3754	ffn_moe_weighted-39 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	05ea07ba8ef7ba4292f4359cdf3a41301ceddc593a910d52fcf1c0e20cc7e546	raw	1	8
+3755	ffn_moe_weighted-39 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	05ea07ba8ef7ba4292f4359cdf3a41301ceddc593a910d52fcf1c0e20cc7e546	raw	1	8
+3756	ffn_moe_weighted-39 (view)	VIEW	f32	2048,1,1,1	4,65536,65536,65536	05ea07ba8ef7ba4292f4359cdf3a41301ceddc593a910d52fcf1c0e20cc7e546	raw	1	8
+3757	node_3757	ADD	f32	2048,1,1,1	4,8192,8192,8192	d43e1c1f68b0ee18ed3dc0bb25d7c1d911b2df858e151e9a5bbc2b4bfe07b1a3	raw	1	1
+3758	node_3758	ADD	f32	2048,1,1,1	4,8192,8192,8192	dd4795b9b8d76e80f6e0f6b509319bf9ddfa3f94488ee3acc8dd875ba41119a2	raw	1	1
+3759	node_3759	ADD	f32	2048,1,1,1	4,8192,8192,8192	d2ccdf6e9eb4d5330e974a6c71af058f2d8287bcd14d4470d974ee844584a0ff	raw	1	1
+3760	node_3760	ADD	f32	2048,1,1,1	4,8192,8192,8192	3d372babbb8cecacd9af7c422f8f955b0f08d9821fde17f7f9488a42351197a1	raw	1	1
+3761	node_3761	ADD	f32	2048,1,1,1	4,8192,8192,8192	9f8355f9c4ba4809097dee2da7abaeaa435b2ab9dfefdb82aaa14df90d6146b6	raw	1	1
+3762	node_3762	ADD	f32	2048,1,1,1	4,8192,8192,8192	81469637ab451ca6eea2d86a00ade0d84ff6e2a65716f3d9c820607dcf5f15fd	raw	1	1
+3763	ffn_moe_out-39	ADD	f32	2048,1,1,1	4,8192,8192,8192	a3f2f66495a3678cac394419b8cfd1a419ac437e9af836562cf521c1058ab547	layer39_routed_aggregate	1	1
+3764	ffn_gate-39	MUL_MAT	f32	512,1,1,1	4,2048,2048,2048	583b5c15b469cfdce12d54415171550dd3e6a813a77eb496f09569170049902d	raw	1	1
+3765	ffn_up-39	MUL_MAT	f32	512,1,1,1	4,2048,2048,2048	bed2e12df9d2fd6914fda412618e92edb938eb85943ebd258830921cc629eb97	raw	1	1
+3766	ffn_swiglu-39	GLU	f32	512,1,1,1	4,2048,2048,2048	e369b87aac7f5e85d7c669421cbc9191d99c2210218101b7b994904e99664039	raw	1	1
+3767	ffn_shexp-39	MUL_MAT	f32	2048,1,1,1	4,8192,8192,8192	6c2444f4dd0706d383c444b6ceefa648b152e5f0df2cf7f39f125a10d1f06746	raw	1	1
+3768	shared_expert_gate-39	MUL_MAT	f32	1,1,1,1	4,4,4,4	4d9faf78c9d54d0eb5f61d99a69d2f9c8debadcf33e89faecf09ec6409b7367d	raw	1	1
+3769	shared_expert_gate_sigmoid-39	UNARY	f32	1,1,1,1	4,4,4,4	7154cbfead20a748618ffaed8aeadf5c5cba807d8b45b47b137ed06aa37a2f39	raw	1	1
+3770	ffn_shexp_gated-39	MUL	f32	2048,1,1,1	4,8192,8192,8192	328feab6d6ee5ca2c4838eca01d9e6efd160878d36599aaa24e1cce6fbbc8deb	raw	1	1
+3771	ffn_out-39	ADD	f32	2048,1,1,1	4,8192,8192,8192	0e21010e3d8ac30e0e6cb9304b8f561d569e70dd3b8a41fa59a82d3cc57d0c16	raw	1	1
+3772	l_out-39	ADD	f32	2048,1,1,1	4,8192,8192,8192	782f893cd6457f339354249515233e7c4f950b8ac2bf1e74432bf7e038c864bd	final_hidden_state	1	1
+3773	norm	RMS_NORM	f32	2048,1,1,1	4,8192,8192,8192	97aae2f0c06bf73fc3050e7deab8ce6a47a234e95db81503f993662fb2b9c385	raw	1	1
+3774	h_nextn	MUL	f32	2048,1,1,1	4,8192,8192,8192	cdfd163cf12951c88c6fc4c7be24395ca2bbfed4ed65e53c435f7de3d753b700	raw	1	1
+3775	result_norm	GET_ROWS	f32	2048,1,1,1	4,8192,8192,8192	33cfe845b8f0fb03d65e3a202b28f3a5566c61a6e2a07ade384842742e4a3886	raw	1	1
+3776	result_output	MUL_MAT	f32	248320,1,1,1	4,993280,993280,993280	e52d0e08de877f54a8ab3a4204e269356e34f7c6adc1c20a17d2127b926609d4	final_logits	1	1

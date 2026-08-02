@@ -1,0 +1,11 @@
+{
+  "run_id": "replay-inputs-20260802-01",
+  "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "capture_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+  "capture_tensor_records": 174,
+  "capture_tensor_bytes": 21111260,
+  "sidecar_records": 5,
+  "sidecar_bytes": 5152,
+  "scientific_use_authorized": false
+}

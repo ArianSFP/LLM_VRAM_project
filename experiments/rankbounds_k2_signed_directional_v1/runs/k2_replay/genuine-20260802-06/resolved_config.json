@@ -1,0 +1,20 @@
+{
+  "arithmetic_contracts": [
+    "continuous_dequantized_q8_float64",
+    "captured_empirical_backend_boundary"
+  ],
+  "complete_vocabulary": false,
+  "fixed_route": true,
+  "requested_output_rows": [
+    11,
+    1528,
+    2814,
+    3300,
+    2466,
+    3165,
+    2873,
+    10033
+  ],
+  "schema": "rankbounds-genuine-replay-resolved-config-v1",
+  "token_position": 0
+}

@@ -1,0 +1,13 @@
+/tmp/*
+!/tmp/.gitkeep
+/build/*
+!/build/.gitkeep
+/vendor/source_lfs_checkout/
+/traces/**/*.bin
+/databases/**/*.bin
+/databases/**/*.db
+/databases/**/*.sqlite*
+/runs/**/checkpoints/*.bin
+/runs/**/logs/*.bin
+__pycache__/
+*.pyc

@@ -1,0 +1,8 @@
+{
+  "error": "post-update value cache does not contain current V at authenticated write index",
+  "exit_code": 1,
+  "failure_class": "value_cache_axis_mapping_mismatch",
+  "failure_operation": "layer-39 post-update attention cache audit",
+  "log_path": "logs/genuine-replay-20260802-03.log",
+  "schema": "rankbounds-failure-reproduction-v1"
+}

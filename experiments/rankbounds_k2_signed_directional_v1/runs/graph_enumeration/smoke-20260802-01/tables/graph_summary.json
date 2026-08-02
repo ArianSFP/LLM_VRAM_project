@@ -1,0 +1,579 @@
+{
+  "duplicate_name_count": 141,
+  "duplicate_names": [
+    {
+      "multiplicity": 2,
+      "name": " (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Kcur-11"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Kcur-15"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Kcur-19"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Kcur-23"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Kcur-27"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Kcur-3"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Kcur-31"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Kcur-35"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Kcur-39"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Kcur-7"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Vcur-11"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Vcur-15"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Vcur-19"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Vcur-23"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Vcur-27"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Vcur-3"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Vcur-31"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Vcur-35"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Vcur-39"
+    },
+    {
+      "multiplicity": 2,
+      "name": "Vcur-7"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_k_l11 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_k_l15 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_k_l19 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_k_l23 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_k_l27 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_k_l3 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_k_l31 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_k_l35 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_k_l39 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_k_l7 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l0 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l1 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l10 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l12 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l13 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l14 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l16 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l17 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l18 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l2 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l20 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l21 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l22 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l24 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l25 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l26 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l28 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l29 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l30 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l32 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l33 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l34 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l36 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l37 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l38 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l4 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l5 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l6 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l8 (view)"
+    },
+    {
+      "multiplicity": 2,
+      "name": "cache_s_l9 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-0 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-1 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-10 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-11 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-12 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-13 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-14 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-15 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-16 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-17 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-18 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-19 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-2 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-20 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-21 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-22 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-23 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-24 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-25 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-26 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-27 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-28 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-29 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-3 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-30 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-31 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-32 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-33 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-34 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-35 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-36 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-37 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-38 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-39 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-4 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-5 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-6 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-7 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-8 (view)"
+    },
+    {
+      "multiplicity": 8,
+      "name": "ffn_moe_weighted-9 (view)"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-0"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-1"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-10"
+    },
+    {
+      "multiplicity": 4,
+      "name": "norm-11"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-12"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-13"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-14"
+    },
+    {
+      "multiplicity": 4,
+      "name": "norm-15"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-16"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-17"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-18"
+    },
+    {
+      "multiplicity": 4,
+      "name": "norm-19"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-2"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-20"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-21"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-22"
+    },
+    {
+      "multiplicity": 4,
+      "name": "norm-23"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-24"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-25"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-26"
+    },
+    {
+      "multiplicity": 4,
+      "name": "norm-27"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-28"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-29"
+    },
+    {
+      "multiplicity": 4,
+      "name": "norm-3"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-30"
+    },
+    {
+      "multiplicity": 4,
+      "name": "norm-31"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-32"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-33"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-34"
+    },
+    {
+      "multiplicity": 4,
+      "name": "norm-35"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-36"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-37"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-38"
+    },
+    {
+      "multiplicity": 4,
+      "name": "norm-39"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-4"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-5"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-6"
+    },
+    {
+      "multiplicity": 4,
+      "name": "norm-7"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-8"
+    },
+    {
+      "multiplicity": 3,
+      "name": "norm-9"
+    }
+  ],
+  "graph_node_count": 3777,
+  "graph_path": "/workspace/projects/rankbounds_k2_signed_directional_v1/traces/graph_enumeration/smoke-20260802-01/graph.jsonl",
+  "graph_sha256": "0710daae69e4065fc41a54040b2e8bd79377b22af68b754272062941f2d0560d",
+  "name_only_selection": false,
+  "payload_values_read": 0,
+  "schema": "rankbounds-k2-graph-enumeration-audit-v1",
+  "scientific_capture_launched": false,
+  "selection_policy": "ordinal_plus_full_identity_hash",
+  "status": "pass",
+  "unique_name_count": 3346
+}

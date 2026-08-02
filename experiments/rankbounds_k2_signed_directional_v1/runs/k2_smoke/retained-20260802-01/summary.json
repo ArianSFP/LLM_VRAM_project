@@ -1,0 +1,12 @@
+{
+  "run_id": "retained-20260802-01",
+  "status": "complete_instrumentation_equivalence",
+  "exact_comparisons": 15,
+  "required_comparisons": 15,
+  "maximum_absolute_error": 0.0,
+  "maximum_relative_error": 0.0,
+  "maximum_ulp_error": 0,
+  "dropped_records": 0,
+  "scientific_instrumentation_use_authorized": true,
+  "heldout_opened": false
+}

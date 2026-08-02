@@ -1,0 +1,9 @@
+{
+  "parent_source_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "current_source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "relationship": "current source experiment is one commit ahead of parent source",
+  "merge_base": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "ahead_by": 1,
+  "behind_by": 0,
+  "integrity_status": "expected parent-child relationship"
+}

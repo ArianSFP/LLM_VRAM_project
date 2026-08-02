@@ -1,0 +1,20 @@
+{
+  "schema": "rankbounds-final-moe-asymmetric-config-v1",
+  "layer": 39,
+  "precision_stages": ["P2", "P4", "P6", "P8", "exact"],
+  "nested_reconstruction_required": true,
+  "combinations": [
+    ["P2", "P2", "P2"],
+    ["P4", "P2", "P2"],
+    ["P6", "P2", "P2"],
+    ["P8", "P2", "P2"],
+    ["P8", "P2", "certified_D4_D6"],
+    ["P8", "P4", "certified_D4_D6"],
+    ["P8", "P6", "certified_D4_D6"],
+    ["P6", "P4", "certified_D4_D6"],
+    ["P4", "P4", "certified_D4_D6"],
+    ["exact", "P2", "certified_D4_D6"],
+    ["exact", "P4", "certified_D4_D6"]
+  ],
+  "candidate_agreement_gate": 0.90
+}

@@ -1,0 +1,9 @@
+{
+  "run_id": "retained-20260802-01",
+  "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "callback_disabled_manifest_sha256": "016232adb530ac2fba4cde3c5e1875d5ba548de69d091489a6e314ed7f65a29a",
+  "callback_enabled_manifest_sha256": "3e33949090f930a0d141331c32c1605aa7bfa7a73781d6514c83a1fd0c1ddd9f",
+  "scientific_instrumentation_use_authorized": true,
+  "heldout_opened": false
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "rankbounds-k2-postprocessing-recovery-v1",
+  "backend_status": "complete",
+  "backend_records": 3777,
+  "backend_dropped_records": 0,
+  "raw_graph_sha256": "0710daae69e4065fc41a54040b2e8bd79377b22af68b754272062941f2d0560d",
+  "original_wrapper_exit_code": 1,
+  "original_failure": "metadata validator rejected legitimate zero-extent and zero-stride cache views",
+  "repair": "enumeration inventory accepts authenticated empty views; capture-map validation rejects empty payload targets",
+  "focused_tests_passed": 12,
+  "reused_unchanged_raw_graph": true,
+  "repeated_model_execution": false,
+  "inventory_status_after_repair": "pass",
+  "scientific_capture_launched": false,
+  "scientific_use_authorized": false
+}

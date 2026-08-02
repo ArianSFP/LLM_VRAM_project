@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 1913, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 1893, in main
+    result = replay_authenticated_suffix(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 1544, in replay_authenticated_suffix
+    operation_reference = full_attention_post_update_kv_float64(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/two_layer_replay.py", line 1136, in full_attention_post_update_kv_float64
+    raise ReplayError(
+src.two_layer_replay.ReplayError: post-update value cache does not contain current V at authenticated write index
+real 55.12
+user 30.55
+sys 13.06

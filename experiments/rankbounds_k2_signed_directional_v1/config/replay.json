@@ -1,0 +1,10 @@
+{
+  "schema": "rankbounds-k2-replay-config-v1",
+  "layers": [38, 39],
+  "arithmetic_contracts": ["continuous_dequantized_q8_real", "empirical_backend"],
+  "required_graph_match": true,
+  "compare": ["exact_match_fraction", "absolute_error", "relative_error", "ulp"],
+  "unsupported_operation_policy": "fail_closed",
+  "batch_size": 1,
+  "ubatch_size": 1
+}

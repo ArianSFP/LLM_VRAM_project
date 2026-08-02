@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 1469, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 1450, in main
+    result = replay_authenticated_suffix(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 1073, in replay_authenticated_suffix
+    auditor.compare("l38_beta", prepared_gdn.beta.reshape(-1))
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 603, in compare
+    captured = decoder(self.captured(role), role=role)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 428, in ggml_vector
+    _require(array.ndim == 1, f"{role} is not a GGML vector")
+  File "/workspace/projects/rankbounds_k2_signed_directional_v1/src/genuine_two_layer_replay.py", line 154, in _require
+    raise GenuineReplayError(message)
+GenuineReplayError: l38_beta is not a GGML vector
+real 20.67
+user 22.57
+sys 2.87

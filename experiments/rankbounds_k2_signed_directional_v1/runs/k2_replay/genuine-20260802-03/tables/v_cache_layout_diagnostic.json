@@ -1,0 +1,19 @@
+{
+  "key_style_mapping": {
+    "absolute_error_max": 9.6640625,
+    "byte_exact": false,
+    "mismatch_count": 510,
+    "shape": [2, 256, 256]
+  },
+  "raw_byte_strides": [2, 262144, 1024, 524288],
+  "raw_shape": [256, 2, 256],
+  "schema": "rankbounds-v-cache-layout-diagnostic-v1",
+  "storage_stride": 512,
+  "value_style_mapping": {
+    "absolute_error_max": 0.0,
+    "byte_exact": true,
+    "mismatch_count": 0,
+    "shape": [2, 256, 256]
+  },
+  "write_index": 22
+}

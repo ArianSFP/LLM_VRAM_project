@@ -1,0 +1,12 @@
+{
+  "schema": "rankbounds-k2-fixed-route-config-v1",
+  "enabled_only_after": ["gate_A", "gate_B", "gate_D", "gate_E"],
+  "evidence_grade": "B2_FR",
+  "start_checkpoint": "exact_layer_38_input",
+  "uncertainty": "layer_38_and_39_selected_routed_down_residuals",
+  "route_condition": "fixed",
+  "representation": ["signed_centre", "explicit_affine_generators", "certified_block_l2_tail"],
+  "unsupported_operation_policy": "stop_and_report_first_operation",
+  "containment_failures_max": 0,
+  "false_certificates_max": 0
+}

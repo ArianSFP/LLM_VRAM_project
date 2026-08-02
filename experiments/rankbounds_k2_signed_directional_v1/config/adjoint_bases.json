@@ -1,0 +1,11 @@
+{
+  "schema": "rankbounds-dynamic-adjoint-bases-config-v1",
+  "enabled_after_gate_B": true,
+  "layers": [38, 39],
+  "projections": ["gate", "up", "down"],
+  "methods": ["adjoint_pca", "normalized_adjoint_pca", "residual_induced_pca", "joint_activation_adjoint_pca", "certificate_greedy", "minimax_reduced_basis", "mixture_of_subspaces", "candidate_family_specific"],
+  "ranks": [8, 16, 32, 64],
+  "rank_128_policy": "only_if_rank_64_materially_reduces_total_bytes",
+  "objective": "unresolved_token_margin_deficit_per_encoded_byte_per_mac",
+  "minimum_oracle_clearance_retention": 0.80
+}

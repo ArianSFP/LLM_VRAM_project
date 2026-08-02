@@ -1,0 +1,7 @@
+# Status
+
+status: partial_output_head_semantic_diagnostic
+scientific_use_authorized: false
+semantic_sentinel_passed: true
+gate_a_replay_agreement_passed: false
+complete_final_logits: false

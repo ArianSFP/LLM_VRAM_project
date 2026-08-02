@@ -1,0 +1,13 @@
+{
+  "captured_route": [250, 248, 9, 246, 1, 92, 75, 241],
+  "captured_route_set_equals_replay_route_set": true,
+  "exception": "UnsupportedOrdinalError",
+  "failure_ordinal": 3736,
+  "failure_operation": "VIEW",
+  "failure_tensor": "ffn_moe_topk-39",
+  "replay_route": [250, 9, 248, 246, 1, 92, 75, 241],
+  "scientific_result": false,
+  "scientific_use_authorized": false,
+  "stderr_message": "continuous router top-k differs from authenticated fixed route",
+  "tmux_exit_code": 1
+}

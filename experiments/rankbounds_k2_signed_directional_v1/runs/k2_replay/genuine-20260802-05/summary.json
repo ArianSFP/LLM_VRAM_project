@@ -1,0 +1,13 @@
+{
+  "failure_class": "continuous_router_internal_order_permutation",
+  "gate_a_replay_agreement_passed": false,
+  "heldout_opened": false,
+  "replay_output_created": false,
+  "run_id": "genuine-20260802-05",
+  "schema": "rankbounds-k2-failed-run-summary-v1",
+  "scientific_result": false,
+  "scientific_use_authorized": false,
+  "state": "failed_closed_at_sequence_sensitive_router_order_audit",
+  "tmux_exit_code": 1,
+  "wall_seconds": 36
+}

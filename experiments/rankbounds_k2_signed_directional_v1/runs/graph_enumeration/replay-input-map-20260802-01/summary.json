@@ -1,0 +1,12 @@
+{
+  "run_id": "graph-enumeration-replay-input-map-20260802-01",
+  "status": "complete_metadata_only",
+  "graph_node_count": 3777,
+  "capture_map_entries": 174,
+  "captured_payload_node_count": 174,
+  "excluded_zero_extent_node_count": 10,
+  "callback_invisible_input_status_at_map_freeze": "blocked",
+  "scientific_capture_launched": false,
+  "scientific_use_authorized": false,
+  "heldout_opened": false
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "rankbounds-k2-split-manifest-v1",
+  "split_unit": "whole_sequence",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20260730,
+  "inherited_trace_corpus": {
+    "training_sequences": 8,
+    "validation_sequences": 4,
+    "heldout_sequences": 4,
+    "positions_per_sequence": 8,
+    "heldout_payload_opened": false,
+    "usage": "layer_39_reproduction_and_asymmetric_screening_only"
+  },
+  "new_k2_corpus": {
+    "smoke_sequences": 1,
+    "calibration_sequences": 4,
+    "screening_sequences_target": 16,
+    "training_validation_positions_target": 64,
+    "heldout": "closed_until_operating_point_freeze"
+  }
+}

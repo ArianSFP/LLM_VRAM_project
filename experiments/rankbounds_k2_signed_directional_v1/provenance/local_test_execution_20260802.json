@@ -1,0 +1,59 @@
+{
+  "schema": "rankbounds-local-test-execution-v1",
+  "date": "2026-08-02",
+  "completed_at": "2026-08-02T08:42:53Z",
+  "python": "C:/Users/arian/LLM_VRAM_project/rankbounds_codex_pack_real_qwen_v2/.venv/Scripts/python.exe",
+  "python_version": "3.12.13",
+  "working_directory": "C:/Users/arian/LLM_VRAM_project",
+  "test_root": "experiments/rankbounds_k2_signed_directional_v1/tests",
+  "python_flags": ["-B"],
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPYCACHEPREFIX": "experiments/rankbounds_k2_signed_directional_v1/tmp/pycache-full3",
+    "pytest_basetemp": "experiments/rankbounds_k2_signed_directional_v1/tmp/pt3"
+  },
+  "audited_files": {
+    "src/k2_down_oracle.py": "942f63ac6f6117f9aaecd7e38dffd801a862390848820fe418114a7b3a384e26",
+    "tests/test_k2_down_oracle.py": "e097f8c403ee97514b4f1f45fd78ce4eca218268a2c7d5f2b0ec5d78db930136",
+    "src/genuine_suffix_vjp.py": "4e6d182af2d6e83874994ff319a4582bbc1a3fc0032ddf28685a72fdf7897dcf",
+    "tests/test_genuine_suffix_vjp.py": "e7f3df24a599e70c9cd7e1cf0bface0f9c2b85a615b2fc3813c4006380e3c043",
+    "src/adjoint_capture.py": "9357f8c6562f77f35bc79cb493a4b7a276a84473f1827de250e87734e670cf24",
+    "src/operation_bounds.py": "52d533fb8ca2e89b8492e9e5bd12bd996a21855aca7c3a1e2ba9c3137c4aa79d",
+    "src/k2_fixed_route.py": "2d16d706da775916b47c1fdb5c0a8f6e6669757c22f17cbe5194f4e7f216977d",
+    "src/router_certificate.py": "d991c8331c19d5ecfa6cc78771ba644e4447a5e84fc696c4cb0ad498df72dbc2",
+    "src/vocabulary_survivors.py": "14dc82939443b35562610b563f42d2097dcb74633ec90ceb1c85a2768bef993e",
+    "scripts/_stage_wrapper_common.ps1": "fedb2358971a999f0cb223bc044adf4b7f95cc2b4b4375c33832b377aabbc2e0",
+    "tests/test_required_stage_scripts.py": "615d7d6386740fc03a43ac5ddde94a7e9f891493f29ef7157afbdcadc84df6d2",
+    "src/finalize_blocked_report.py": "bb1a4880b92579a6d4eae21c7b944e1f67137256bb078b7811f9a35ea8422017",
+    "tests/test_finalize_blocked_report.py": "784b7bddc4d09f05f6f5b2be30ed20b1dece9ef57c08f5e889e15a8b5bf452fe",
+    "scripts/freeze_implementation.py": "d16e650ed61b79b9b5b6bf25e9f21bd2ab597893cb99462fd574d8a078e287b0",
+    "tests/test_freeze_implementation_entrypoint.py": "0eb31ddddff04db9582bbb554e8eb5abadce36d255aefc04012778c790a6d3ee",
+    "scripts/run_genuine_suffix_vjp_diagnostic.py": "04a952e50fc2700e7b1035f6a9c6eb37ad1d25e86f48dd32c33c3666bfabbc42",
+    "tests/test_genuine_suffix_vjp_diagnostic_entrypoint.py": "b9ccec31c2b80e5a11385fad25c8234ec956e3011e86aceb3fd119a97deb77c7",
+    "scripts/generate_report.ps1": "548d1eec0a9e496e7a1bacb0b0b418cdc8c2e99dc8734f8ff6dfed1ed95ac99c"
+  },
+  "result": {
+    "status": "pass_with_explicit_skips",
+    "passed": 294,
+    "skipped": 2,
+    "failed": 0,
+    "errors": 0,
+    "elapsed_seconds": 49.80
+  },
+  "skips": [
+    {
+      "test": "tests/test_genuine_suffix_vjp.py::test_manual_vjp_matches_suffix_only_torch_float64_autograd",
+      "reason": "PyTorch is required for independent autograd validation",
+      "scientific_blocker": false,
+      "resolution": "the identical hash-bound test passed independently on the approved RunPod with PyTorch 2.8.0; see provenance/remote_vjp_autograd_validation.json"
+    },
+    {
+      "test": "tests/test_raw_capture_assembler.py::test_symlink_capture_root_is_rejected",
+      "reason": "this Windows account cannot create a test symlink",
+      "scientific_blocker": false,
+      "coverage_note": "reparse/symlink rejection remains implemented; only fixture creation was unavailable"
+    }
+  ],
+  "gate_a_replay_agreement_passed": false,
+  "scientific_use_authorized": false
+}

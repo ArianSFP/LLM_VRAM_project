@@ -1,0 +1,7 @@
+{
+  "schema": "rankbounds-adjoint-landmarks-config-v1",
+  "enabled_after_gate_B": true,
+  "methods": ["nearest_medoid", "farthest_first_kcentre", "residual_induced_distance", "two_level", "mixture_of_subspaces"],
+  "counts": [16, 64, 256, 1024],
+  "failure_policy": "weaken_only_never_unsound"
+}

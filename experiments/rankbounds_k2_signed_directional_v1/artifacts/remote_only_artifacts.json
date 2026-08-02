@@ -1,0 +1,47 @@
+{
+  "access_state": "persistent_volume_present_but_compute_unavailable_until_account_is_funded",
+  "remote_only_artifacts": [],
+  "persistent_remote_mirrors": [
+    {
+      "bytes": 36903140320,
+      "kind": "authoritative_model",
+      "local_authoritative_copy_also_exists": true,
+      "remote_path": "/workspace/models/Qwen3.6-35B-A3B-Q8_0.gguf",
+      "sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+      "transfer_policy": "do_not_retrieve_duplicate",
+      "remote_only": false
+    },
+    {
+      "callback_tensor_bytes": 21111260,
+      "callback_tensor_records": 174,
+      "kind": "genuine_raw_two_layer_trace_payloads",
+      "local_copy_complete": true,
+      "local_transfer_note": "The initial local transfer omitted retained_reference/tensors.jsonl and tensors.bin. They were recovered solely from the six byte-identical authenticated callback slices using the pinned shared bounded_writer serialization contract; both recovered whole-file byte counts and SHA-256 values exactly match the immutable capture manifest.",
+      "manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+      "remote_path": "/workspace/projects/rankbounds_k2_signed_directional_v1/traces/k2_smoke/replay-inputs-20260802-01/enabled",
+      "replay_input_bytes": 5152,
+      "replay_input_records": 5,
+      "retained_reference_recovery_provenance": "provenance/retained_reference_recovery.json",
+      "transfer_policy": "retain persistent remote mirror; all manifest-declared files are now present locally and authenticate exactly",
+      "remote_only": false
+    }
+  ],
+  "compact_results_retrieved": [
+    "runs/k2_replay/genuine-20260802-01",
+    "runs/k2_replay/genuine-20260802-02",
+    "runs/k2_replay/genuine-20260802-03",
+    "runs/k2_replay/genuine-20260802-04",
+    "runs/k2_replay/genuine-20260802-05",
+    "runs/k2_replay/genuine-20260802-06"
+  ],
+  "network_volume": {
+    "data_center": "EU-RO-1",
+    "id": "cywrify8o4",
+    "mount_path": "/workspace",
+    "name": "overwhelming_copper_possum_volume",
+    "size_gb": 600,
+    "type": "STANDARD",
+    "verification_status": "present_after_transient_pod_disappeared"
+  },
+  "schema": "rankbounds-remote-only-artifact-manifest-v1"
+}

@@ -1,0 +1,13 @@
+{
+  "failure_class": "value_cache_axis_mapping_mismatch",
+  "gate_a_replay_agreement_passed": false,
+  "heldout_opened": false,
+  "replay_output_created": false,
+  "run_id": "genuine-20260802-03",
+  "schema": "rankbounds-k2-failed-run-summary-v1",
+  "scientific_result": false,
+  "scientific_use_authorized": false,
+  "state": "failed_closed_during_exact_attention_operation_audit",
+  "tmux_exit_code": 1,
+  "wall_seconds": 55
+}

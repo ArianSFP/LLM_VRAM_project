@@ -1,0 +1,12 @@
+{
+  "run_id": "graph-enumeration-replay-input-map-20260802-01",
+  "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "graph_sha256": "0710daae69e4065fc41a54040b2e8bd79377b22af68b754272062941f2d0560d",
+  "capture_map_json_sha256": "af586ef6fec38ae61bcac5599d07b26d6e6f04f56d801af6426c7cbd21353909",
+  "capture_map_tsv_sha256": "2c91822a951bbcd5f54a83e0d6b7257320724c64e061a7d2e1c9a819b43045b",
+  "heldout_opened": false,
+  "scientific_use_authorized": false
+}

@@ -1,0 +1,1175 @@
+{
+  "authenticated_input_count": 50,
+  "authenticated_inputs": [
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_completion_manifest",
+      "bytes": 103886,
+      "expected_sha256": "62d8919cb27da90ed33cf3ca841dd9799d31968838ede7beab88551cf07f3c27",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_report.summary",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_report/summary.json",
+      "sha256": "62d8919cb27da90ed33cf3ca841dd9799d31968838ede7beab88551cf07f3c27",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_git_clean_source",
+      "bytes": 1599,
+      "expected_sha256": "779317ce31df6d2687516707aebf66a26103f2d751c00191b1f792b6a3140e5f",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_report.provenance",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_report/provenance.json",
+      "sha256": "779317ce31df6d2687516707aebf66a26103f2d751c00191b1f792b6a3140e5f",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_git_clean_source",
+      "bytes": 227,
+      "expected_sha256": "be0ad8d7af20ff887fede607945a033519f6376d4af98c40180fcf0785e27646",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_report.completion",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_report/checkpoints/complete.json",
+      "sha256": "be0ad8d7af20ff887fede607945a033519f6376d4af98c40180fcf0785e27646",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_run_completion_and_table_hashes",
+      "bytes": 5308,
+      "expected_sha256": "37e7eaed253e2daedb1fcb6025d8aebe7d70573be147e974957513c07b703a99",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "float16_final_down.summary",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/summary.json",
+      "sha256": "37e7eaed253e2daedb1fcb6025d8aebe7d70573be147e974957513c07b703a99",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_run_completion",
+      "bytes": 491,
+      "expected_sha256": "e0a5a753f1ee234acf057030dae5b5c138d9b3fcf4a64bb0df27d1064a80f842",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "float16_final_down.provenance",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/provenance.json",
+      "sha256": "e0a5a753f1ee234acf057030dae5b5c138d9b3fcf4a64bb0df27d1064a80f842",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_run_completion",
+      "bytes": 144,
+      "expected_sha256": "0454caaf020fa67139e07d49420622489f84105fd6be971c25dda6ddc5e1c000",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "float16_final_down.completion",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/checkpoints/complete.json",
+      "sha256": "0454caaf020fa67139e07d49420622489f84105fd6be971c25dda6ddc5e1c000",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 7410978,
+      "expected_sha256": "290c9099f2e1648b2c3d7d152af166f6f9af4a356050c634ba2cc527244b9a18",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "float16_final_down.table.candidate_expert_build_progress.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/candidate_expert_build_progress.csv",
+      "sha256": "290c9099f2e1648b2c3d7d152af166f6f9af4a356050c634ba2cc527244b9a18",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 294967,
+      "expected_sha256": "d8afc533b7a900c1c1f1a8f131b311258c954aa750f4cd6d2dce78d2c29b5779",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "float16_final_down.table.compact_norm_audit.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/compact_norm_audit.csv",
+      "sha256": "d8afc533b7a900c1c1f1a8f131b311258c954aa750f4cd6d2dce78d2c29b5779",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 16072,
+      "expected_sha256": "c0595a58be4b778d7c22c45eb59585f3b4d4dcfc73dff12bdf492ade49eb025f",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "float16_final_down.table.direct_d_reuse.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/direct_d_reuse.csv",
+      "sha256": "c0595a58be4b778d7c22c45eb59585f3b4d4dcfc73dff12bdf492ade49eb025f",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 140452,
+      "expected_sha256": "27b08a61a43664bb083966a5e872cffc3f405f39aa87a4d22591d878483f6712",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "float16_final_down.table.final_down_survivors.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/final_down_survivors.csv",
+      "sha256": "27b08a61a43664bb083966a5e872cffc3f405f39aa87a4d22591d878483f6712",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 64089,
+      "expected_sha256": "46b4688d5572ee4ce991be0352c30dbf319a7f04e4ac37093caa40a33dd9d2b5",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "float16_final_down.table.float16_final_down.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/float16_final_down.csv",
+      "sha256": "46b4688d5572ee4ce991be0352c30dbf319a7f04e4ac37093caa40a33dd9d2b5",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 107756,
+      "expected_sha256": "501f7d057b5a003638053cf524734f774df730cf80ab60bb2483e29095f5e91c",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "float16_final_down.table.proof_cascade.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/proof_cascade.csv",
+      "sha256": "501f7d057b5a003638053cf524734f774df730cf80ab60bb2483e29095f5e91c",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 10684839,
+      "expected_sha256": "1588c66158823a7b6c46054b88788c2b5a1343d4f796a32c705f0b06fcaba10f",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "float16_final_down.table.soundness_audit.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/soundness_audit.csv",
+      "sha256": "1588c66158823a7b6c46054b88788c2b5a1343d4f796a32c705f0b06fcaba10f",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 722,
+      "expected_sha256": "94caf3626fe9ba1fff00834e0e415b7af3ac140b4ed2d03e458d0b249de2695a",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "float16_final_down.table.stage_a_summary.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/stage_a_summary.csv",
+      "sha256": "94caf3626fe9ba1fff00834e0e415b7af3ac140b4ed2d03e458d0b249de2695a",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_run_completion_and_table_hashes",
+      "bytes": 74049,
+      "expected_sha256": "31d6b7fcb17a1f4961288221f1848bf1db0f95898270e3a005d94785ff5e17dc",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.summary",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/summary.json",
+      "sha256": "31d6b7fcb17a1f4961288221f1848bf1db0f95898270e3a005d94785ff5e17dc",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_run_completion",
+      "bytes": 392,
+      "expected_sha256": "d782bd6da1054c45dc72eb0e8a6fb8da4a3f21d6d1e75cffe611c6b468cb5436",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.provenance",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/provenance.json",
+      "sha256": "d782bd6da1054c45dc72eb0e8a6fb8da4a3f21d6d1e75cffe611c6b468cb5436",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_run_completion",
+      "bytes": 119,
+      "expected_sha256": "72562e06acf095258eac5553d1c1210ce9e66cffbea94cb93aef17920070235b",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.completion",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/checkpoints/complete.json",
+      "sha256": "72562e06acf095258eac5553d1c1210ce9e66cffbea94cb93aef17920070235b",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 23908,
+      "expected_sha256": "7f427a54338c1d21f1726a8a6c232afd46f8f1ce32ccf6ebf13554db5cee9979",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_interval_comparison.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_interval_comparison.csv",
+      "sha256": "7f427a54338c1d21f1726a8a6c232afd46f8f1ce32ccf6ebf13554db5cee9979",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 2859,
+      "expected_sha256": "574917fd0aac360d1fd53e5e378ab11f3c7c372ad9509fd5ea8a5214c1f21844",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_nonlinear_bounds.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_nonlinear_bounds.csv",
+      "sha256": "574917fd0aac360d1fd53e5e378ab11f3c7c372ad9509fd5ea8a5214c1f21844",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 25335,
+      "expected_sha256": "68ab5b66970af699259a7fdc9ad7ded0e70e0b71b99cd0f6d523c7545e4071d3",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_scope_sweep.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_scope_sweep.csv",
+      "sha256": "68ab5b66970af699259a7fdc9ad7ded0e70e0b71b99cd0f6d523c7545e4071d3",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 25997,
+      "expected_sha256": "a7997ba4d9484f516e801eef7228fecf263fbed30d8fe3fe2bd3c1416de115e7",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_selected_survivors.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_selected_survivors.csv",
+      "sha256": "a7997ba4d9484f516e801eef7228fecf263fbed30d8fe3fe2bd3c1416de115e7",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 838200,
+      "expected_sha256": "a5964fce4768972730d5629936d887af42daa20ec9002743055addec0d608cee",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_soundness_audit.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_soundness_audit.csv",
+      "sha256": "a5964fce4768972730d5629936d887af42daa20ec9002743055addec0d608cee",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 167875,
+      "expected_sha256": "a55c27cfd0ceeeeca52bc3ff9870091312aed0d1d853627c07c995f897155005",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_static_metadata.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_static_metadata.csv",
+      "sha256": "a55c27cfd0ceeeeca52bc3ff9870091312aed0d1d853627c07c995f897155005",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 1020,
+      "expected_sha256": "4d12c1cce0e9e91d48a0a08ae008b6e3c02199b04c868f844ed599e5418e0821",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_survivor_direct_d_database.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_survivor_direct_d_database.csv",
+      "sha256": "4d12c1cce0e9e91d48a0a08ae008b6e3c02199b04c868f844ed599e5418e0821",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 1022,
+      "expected_sha256": "dcf5653c23dec5c8579dd18efae58887e9fc6fb4ec90d16cf0775d12c06cc1d4",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_survivor_direct_d_endpoints.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_survivor_direct_d_endpoints.csv",
+      "sha256": "dcf5653c23dec5c8579dd18efae58887e9fc6fb4ec90d16cf0775d12c06cc1d4",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 34831,
+      "expected_sha256": "b557a1d7a46843b5b36ee300b922618ad6bffa7721db3f6db1a3309717d9555c",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_survivor_direct_d_results.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_survivor_direct_d_results.csv",
+      "sha256": "b557a1d7a46843b5b36ee300b922618ad6bffa7721db3f6db1a3309717d9555c",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 37294,
+      "expected_sha256": "a122b197c4aff7b9623891c10c768bf6a198a3d3d40f700e0a9f2a1b4677d70c",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_survivor_direct_d_soundness.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_survivor_direct_d_soundness.csv",
+      "sha256": "a122b197c4aff7b9623891c10c768bf6a198a3d3d40f700e0a9f2a1b4677d70c",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 75062,
+      "expected_sha256": "dbf4114a3a447ada6af066e202717d02c0eb5c901150fe88d5a5722ac6cfca13",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_survivor_direct_d_stages.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_survivor_direct_d_stages.csv",
+      "sha256": "dbf4114a3a447ada6af066e202717d02c0eb5c901150fe88d5a5722ac6cfca13",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 831809,
+      "expected_sha256": "51f9b3743dce95b13356074693c43adb7099b28998608eca6bc4636b91399073",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_token_results.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_token_results.csv",
+      "sha256": "51f9b3743dce95b13356074693c43adb7099b28998608eca6bc4636b91399073",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 3903,
+      "expected_sha256": "22bf75454664c8322f807912dc531e232e0392aee49e06822a99ed307c203dbc",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_trace_access.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_trace_access.csv",
+      "sha256": "22bf75454664c8322f807912dc531e232e0392aee49e06822a99ed307c203dbc",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 831809,
+      "expected_sha256": "51f9b3743dce95b13356074693c43adb7099b28998608eca6bc4636b91399073",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "final_moe_scope_sweep.table.final_moe_traffic.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_traffic.csv",
+      "sha256": "51f9b3743dce95b13356074693c43adb7099b28998608eca6bc4636b91399073",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "final_report_run_hash_plus_recursive_input_hashes",
+      "bytes": 10539,
+      "expected_sha256": "8a38eb08c2b2b91829b2f09039abd7f90879c2f6b5fd17c2f8ec71a5105bcc75",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "source_baseline.summary",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/baseline_reproduction/summary.json",
+      "sha256": "8a38eb08c2b2b91829b2f09039abd7f90879c2f6b5fd17c2f8ec71a5105bcc75",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_git_clean_source",
+      "bytes": 3983,
+      "expected_sha256": "9821f075a19120616556ea4785de71941c8b8485b3daa2c58792e81c090b1e00",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "source_baseline.provenance",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/baseline_reproduction/provenance.json",
+      "sha256": "9821f075a19120616556ea4785de71941c8b8485b3daa2c58792e81c090b1e00",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "source_baseline_recursive_input_sha256",
+      "bytes": 544,
+      "expected_sha256": "db358b3ab4530509f75e1f2f11163dfe02ff30377ae481e398aab314f2e0d783",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "source_baseline.input.split_manifest",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/config/split_manifest.json",
+      "sha256": "db358b3ab4530509f75e1f2f11163dfe02ff30377ae481e398aab314f2e0d783",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "source_baseline_recursive_input_sha256",
+      "bytes": 15708,
+      "expected_sha256": "f0733548b25316c2b71c8bc94f4741efd40a72ad73fc8d4203662f48741f657a",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "source_baseline.input.validation_selection",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/final_report/validation_summary.json",
+      "sha256": "f0733548b25316c2b71c8bc94f4741efd40a72ad73fc8d4203662f48741f657a",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "source_baseline_recursive_input_sha256",
+      "bytes": 7893,
+      "expected_sha256": "6e7e7d5bbbc5060e705a5df878ee75db8563f540c0872cb7787202413287eff9",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "source_baseline.input.fixed_width_summary",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/fixed_widths/summary.json",
+      "sha256": "6e7e7d5bbbc5060e705a5df878ee75db8563f540c0872cb7787202413287eff9",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "source_baseline_recursive_input_sha256",
+      "bytes": 1350,
+      "expected_sha256": "b07f0537a3256c045cafad4753516b26e69447c4eab574ab6dd619d1a6604465",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "source_baseline.input.fixed_width_table",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/fixed_widths/tables/fixed_width_cascade.csv",
+      "sha256": "b07f0537a3256c045cafad4753516b26e69447c4eab574ab6dd619d1a6604465",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "source_baseline_recursive_input_sha256",
+      "bytes": 5147,
+      "expected_sha256": "c2e0b060e6507408c5e5cdd609fba84eb615e10328480398f3c2d90b38a180e8",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "source_baseline.input.repair_baselines",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/proof_byte_audit/tables/exact_repair_baselines.csv",
+      "sha256": "c2e0b060e6507408c5e5cdd609fba84eb615e10328480398f3c2d90b38a180e8",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "source_baseline_recursive_input_sha256",
+      "bytes": 9661,
+      "expected_sha256": "ba9d84fd209b4da9e4c8c5d9488c4a1f7ff198e44a67c576f5b78c2dbf52d691",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "source_baseline.input.compact_norm_summary",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/norm_encoding_pilot/summary.json",
+      "sha256": "ba9d84fd209b4da9e4c8c5d9488c4a1f7ff198e44a67c576f5b78c2dbf52d691",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "source_baseline_recursive_input_sha256",
+      "bytes": 3907,
+      "expected_sha256": "03c197daa454b8c4d089140f13bad277b4d348e5cc2b420e8ea31b7894d8bbec",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "source_baseline.input.compact_norm_table",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/norm_encoding_pilot/tables/norm_encoding_results.csv",
+      "sha256": "03c197daa454b8c4d089140f13bad277b4d348e5cc2b420e8ea31b7894d8bbec",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "source_baseline_recursive_input_sha256",
+      "bytes": 885,
+      "expected_sha256": "44982ee28c32df7e097d77beb3a8d034892f8659a8bbdb2dd2680a8fb8900e2b",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "source_baseline.input.frozen_test_summary",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/frozen_test/summary.json",
+      "sha256": "44982ee28c32df7e097d77beb3a8d034892f8659a8bbdb2dd2680a8fb8900e2b",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "source_baseline_recursive_input_sha256",
+      "bytes": 1007,
+      "expected_sha256": "bfcf1d1081c31e977d0cf2f4b8fa5a6c40e8192bc2601e0ae773e6f4ce5848dd",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "source_baseline.input.frozen_test_table",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/frozen_test/tables/test_results.csv",
+      "sha256": "bfcf1d1081c31e977d0cf2f4b8fa5a6c40e8192bc2601e0ae773e6f4ce5848dd",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "final_report_run_hash_plus_configured_sha",
+      "bytes": 2552,
+      "expected_sha256": "04a4a3fb6b1df6e0a6b42a3edf8d7f28fc77b4607799efe2894f941ddb610d66",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "trace_capability.summary",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/trace_capability_audit/summary.json",
+      "sha256": "04a4a3fb6b1df6e0a6b42a3edf8d7f28fc77b4607799efe2894f941ddb610d66",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_git_clean_source",
+      "bytes": 5649,
+      "expected_sha256": "a9571e474a959e4a5e0762d4e4516a941f276e53e9b1e9a975517373ddd01d13",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "trace_capability.provenance",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/trace_capability_audit/provenance.json",
+      "sha256": "a9571e474a959e4a5e0762d4e4516a941f276e53e9b1e9a975517373ddd01d13",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_git_clean_source",
+      "bytes": 22868,
+      "expected_sha256": "522848a6279cfcbe6d96dc49a482b0c146b7215492748502bc106925d71fa761",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "trace_capability.tables/trace_capability_matrix.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/trace_capability_audit/tables/trace_capability_matrix.csv",
+      "sha256": "522848a6279cfcbe6d96dc49a482b0c146b7215492748502bc106925d71fa761",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_git_clean_source",
+      "bytes": 2160,
+      "expected_sha256": "95a0dd05c6a8caee636d5ab17e332ca70f2e06b64d74f1973007385fac178940",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "trace_capability.tables/trace_sequence_inventory.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/trace_capability_audit/tables/trace_sequence_inventory.csv",
+      "sha256": "95a0dd05c6a8caee636d5ab17e332ca70f2e06b64d74f1973007385fac178940",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "final_report_run_hash_plus_table_hash",
+      "bytes": 1060,
+      "expected_sha256": "5c7fdf2c862c6596c8b7885e4685fa07f3b919d001cba31cea41a8ad4c179e96",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "heldout_preflight.summary",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/heldout_preflight/summary.json",
+      "sha256": "5c7fdf2c862c6596c8b7885e4685fa07f3b919d001cba31cea41a8ad4c179e96",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_git_clean_source",
+      "bytes": 2931,
+      "expected_sha256": "0d437d3becee4ce1b38387688a71be931c704e461b63f9053a5b0d5555e3e6be",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "heldout_preflight.provenance",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/heldout_preflight/provenance.json",
+      "sha256": "0d437d3becee4ce1b38387688a71be931c704e461b63f9053a5b0d5555e3e6be",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "summary_declared_table_sha256",
+      "bytes": 4823,
+      "expected_sha256": "5ec3604e692f3a90cbfb7451d688927de7e76b46c1c5a15b7894e45979354cf4",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "heldout_preflight.tables/heldout_preflight.csv",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/heldout_preflight/tables/heldout_preflight.csv",
+      "sha256": "5ec3604e692f3a90cbfb7451d688927de7e76b46c1c5a15b7894e45979354cf4",
+      "status": "pass",
+      "trace_payload_opened": false
+    },
+    {
+      "access": "aggregate_metadata_or_table_only",
+      "authentication_chain": "configured_sha_plus_git_clean_source",
+      "bytes": 773,
+      "expected_sha256": "7b427d8c655e4666e2d271600d868bc6f976a141fbfc37f2d1797a88c6e1396a",
+      "heldout_payload_opened": false,
+      "model_payload_opened": false,
+      "name": "heldout_authorization",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1/config/fresh_heldout_authorization.json",
+      "sha256": "7b427d8c655e4666e2d271600d868bc6f976a141fbfc37f2d1797a88c6e1396a",
+      "status": "pass",
+      "trace_payload_opened": false
+    }
+  ],
+  "authentication_kind": "content_addressed_completed_source_artifact_authentication",
+  "detail": {
+    "complete_final_moe": {
+      "affine_generator_directional": {
+        "reason": "row-L2 residual metadata has no shared signed generator identity; the first-order-plus-remainder scenario is a coordinate-box method, not genuine affine-generator propagation",
+        "status": "unavailable_not_executed"
+      },
+      "candidate_agreements": {
+        "down_only": 0.96875,
+        "gate_only": 0.03125,
+        "gate_up": 0.0,
+        "gate_up_down": 0.0,
+        "up_only": 0.9375
+      },
+      "correct_candidates": {
+        "down_only": 31,
+        "gate_only": 1,
+        "gate_up": 0,
+        "gate_up_down": 0,
+        "up_only": 30
+      },
+      "folded_g_interval_pass_bytes": 4068474880,
+      "positions": 32,
+      "selected_sound_method": "coordinate_interval",
+      "validation_gate_passed": false
+    },
+    "float16_final_down": {
+      "conditional_certification": 1.0,
+      "containment_failures": 0,
+      "correct_candidates": 31,
+      "exact_D_fallback_positions": 1,
+      "false_certificates": 0,
+      "first_certified_D4": 27,
+      "first_certified_D6": 2,
+      "median_logical_bytes": 3992880.0,
+      "p95_logical_bytes": 4546435.2,
+      "positions": 32
+    },
+    "heldout": {
+      "authorization_state": "NOT_AUTHORIZED",
+      "positions_evaluated": 0,
+      "preflight_status": "PASS",
+      "source_ledger": {
+        "operational_payload_read_claims": 1,
+        "runner_exit_code": 1,
+        "scientific_test_payload_materializations": 0,
+        "status": "blocked_pre_payload_import",
+        "test_positions_evaluated": 0
+      }
+    },
+    "trace_capability": {
+      "K2_support": {
+        "reason": "no routed-MoE activation coverage exists for layers 0 through 38",
+        "trace_support": "blocked_missing_multilayer_activations"
+      },
+      "captured_operator_layers": [
+        39
+      ],
+      "dynamic_adjoint_support": {
+        "reason": "the corpus contains forward final-layer captures only",
+        "trace_support": "blocked_missing_adjoints_and_multilayer_graph_state"
+      },
+      "train": {
+        "positions": 64,
+        "sequences": 8
+      },
+      "validation": {
+        "positions": 32,
+        "sequences": 4
+      }
+    },
+    "transfer_baselines": {
+      "complete_q8_bytes": 8912896,
+      "complete_six_bit_residual_bytes": 6291520
+    }
+  },
+  "evidence_grade": "AUTHENTICATED_SOURCE_AGGREGATE_NOT_NUMERICAL_RERUN",
+  "facts": [
+    {
+      "complete_vocabulary_status": "source_declared_where_applicable",
+      "expected": {
+        "ahead_by": 1,
+        "behind_by": 0,
+        "head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+        "parent": "f957a5f78faa1cf66cfbec487daf4590e0b1956b"
+      },
+      "layer": "aggregate",
+      "method": "git_object_and_content_hash_authentication",
+      "metric": "source_parent_head_relationship",
+      "observed": {
+        "ahead_by": 1,
+        "behind_by": 0,
+        "head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+        "parent": "f957a5f78faa1cf66cfbec487daf4590e0b1956b"
+      },
+      "precision": "source_declared",
+      "projection": "baseline_authentication",
+      "source": "git commit graph + config/experiment.json",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "source_declared_where_applicable",
+      "expected": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+      "layer": "aggregate",
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "model_sha_chain",
+      "observed": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+      "precision": "source_declared",
+      "projection": "baseline_authentication",
+      "source": "runs/final_report/summary.json",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "complete_0_through_248319",
+      "expected": {
+        "correct": 31,
+        "positions": 32,
+        "rate": 0.96875
+      },
+      "layer": 39,
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "float16_validation_candidate_agreement",
+      "observed": {
+        "correct": 31,
+        "positions": 32,
+        "rate": 0.96875
+      },
+      "precision": "FLOAT16_UPWARD_then_D4_D6_exact",
+      "projection": "down",
+      "source": "runs/float16_final_down/summary.json + declared tables",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "complete_0_through_248319",
+      "expected": 1.0,
+      "layer": 39,
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "float16_conditional_certification",
+      "observed": 1.0,
+      "precision": "FLOAT16_UPWARD_then_D4_D6_exact",
+      "projection": "down",
+      "source": "runs/float16_final_down/summary.json",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "complete_0_through_248319",
+      "expected": {
+        "p50": 3992880.0,
+        "p95": 4546435.2
+      },
+      "layer": 39,
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "float16_logical_proof_bytes",
+      "observed": {
+        "p50": 3992880.0,
+        "p95": 4546435.2
+      },
+      "precision": "FLOAT16_UPWARD_then_D4_D6_exact",
+      "projection": "down",
+      "source": "runs/float16_final_down/summary.json",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "source_declared_where_applicable",
+      "expected": {
+        "complete_q8_bytes": 8912896,
+        "complete_six_bit_residual_bytes": 6291520
+      },
+      "layer": 39,
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "final_down_transfer_baselines",
+      "observed": {
+        "complete_q8_bytes": 8912896,
+        "complete_six_bit_residual_bytes": 6291520
+      },
+      "precision": "source_declared",
+      "projection": "down",
+      "source": "authenticated source baseline recursive proof-byte audit",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "complete_0_through_248319",
+      "expected": {
+        "containment_failures": 0,
+        "false_certificates": 0
+      },
+      "layer": 39,
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "float16_soundness",
+      "observed": {
+        "containment_failures": 0,
+        "false_certificates": 0
+      },
+      "precision": "source_declared",
+      "projection": "down",
+      "source": "runs/float16_final_down/summary.json + soundness_audit.csv",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "complete_0_through_248319",
+      "expected": {
+        "down_only": 31,
+        "gate_only": 1,
+        "gate_up": 0,
+        "gate_up_down": 0,
+        "up_only": 30
+      },
+      "layer": 39,
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "complete_final_moe_candidate_agreement",
+      "observed": {
+        "down_only": 31,
+        "gate_only": 1,
+        "gate_up": 0,
+        "gate_up_down": 0,
+        "up_only": 30
+      },
+      "precision": "Q8FP2_base_scope_sweep",
+      "projection": "gate_up_down_asymmetric_scopes",
+      "source": "runs/final_moe_scope_sweep/summary.json + declared tables",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "complete_0_through_248319",
+      "expected": false,
+      "layer": 39,
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "complete_final_moe_validation_gate",
+      "observed": false,
+      "precision": "Q8FP2_base_plus_coordinate_intervals",
+      "projection": "gate+up+down",
+      "source": "runs/final_moe_scope_sweep/summary.json",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "complete_0_through_248319",
+      "expected": {
+        "bytes": 4068474880,
+        "contract": "low_memory_actual_full_folded_G_interval_pass",
+        "dominates_selected_median": true
+      },
+      "layer": 39,
+      "method": "binary64_folded_G_interval_pass",
+      "metric": "complete_final_moe_folded_g_traffic",
+      "observed": {
+        "bytes": 4068474880,
+        "contract": "low_memory_actual_full_folded_G_interval_pass",
+        "dominates_selected_median": true
+      },
+      "precision": "source_declared",
+      "projection": "output_head_contraction",
+      "source": "final report traffic contract + final-MoE selected B5",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "source_declared_where_applicable",
+      "expected": "coordinate_interval",
+      "layer": 39,
+      "method": "coordinate_interval",
+      "metric": "complete_final_moe_selected_sound_method",
+      "observed": "coordinate_interval",
+      "precision": "source_declared",
+      "projection": "gate+up+down",
+      "source": "runs/final_moe_scope_sweep/summary.json",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "source_declared_where_applicable",
+      "expected": "unavailable_not_executed",
+      "layer": 39,
+      "method": "affine_generator_directional",
+      "metric": "signed_gate_up_affine_generator_proof",
+      "observed": "unavailable_not_executed",
+      "precision": "source_declared",
+      "projection": "gate+up",
+      "source": "runs/final_moe_scope_sweep/summary.json",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "not_applicable",
+      "expected": {
+        "training_positions": 64,
+        "training_sequences": 8,
+        "validation_positions": 32,
+        "validation_sequences": 4
+      },
+      "layer": 39,
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "existing_trace_counts",
+      "observed": {
+        "training_positions": 64,
+        "training_sequences": 8,
+        "validation_positions": 32,
+        "validation_sequences": 4
+      },
+      "precision": "source_declared",
+      "projection": "trace_capability",
+      "source": "runs/trace_capability_audit/summary.json + metadata-only tables",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "not_applicable",
+      "expected": {
+        "available": [
+          39
+        ],
+        "unavailable": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ]
+      },
+      "layer": "0-39",
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "existing_trace_layer_coverage",
+      "observed": {
+        "available": [
+          39
+        ],
+        "unavailable": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ]
+      },
+      "precision": "source_declared",
+      "projection": "trace_capability",
+      "source": "runs/trace_capability_audit/summary.json",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "not_applicable",
+      "expected": "blocked_missing_multilayer_activations",
+      "layer": "38-39",
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "existing_trace_k2_support",
+      "observed": "blocked_missing_multilayer_activations",
+      "precision": "source_declared",
+      "projection": "trace_capability",
+      "source": "runs/trace_capability_audit/summary.json",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "not_applicable",
+      "expected": "blocked_missing_adjoints_and_multilayer_graph_state",
+      "layer": "38-39",
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "existing_downstream_vjp_support",
+      "observed": "blocked_missing_adjoints_and_multilayer_graph_state",
+      "precision": "source_declared",
+      "projection": "VJP",
+      "source": "runs/trace_capability_audit/summary.json",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "not_evaluated",
+      "expected": {
+        "materializations": 0,
+        "positions": 0,
+        "status": "blocked_pre_payload_import"
+      },
+      "layer": "not_applicable",
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "source_heldout_scientific_statistic",
+      "observed": {
+        "materializations": 0,
+        "positions": 0,
+        "status": "blocked_pre_payload_import"
+      },
+      "precision": "source_declared",
+      "projection": "heldout_protocol",
+      "source": "authenticated source baseline held-out ledger",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "not_evaluated",
+      "expected": {
+        "authorization_state": "NOT_AUTHORIZED",
+        "payload_materialized": false,
+        "positions_evaluated": 0,
+        "test_opened": false
+      },
+      "layer": "not_applicable",
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "fresh_heldout_authorization",
+      "observed": {
+        "authorization_state": "NOT_AUTHORIZED",
+        "payload_materialized": false,
+        "positions_evaluated": 0,
+        "test_opened": false
+      },
+      "precision": "source_declared",
+      "projection": "heldout_protocol",
+      "source": "config/fresh_heldout_authorization.json + heldout preflight",
+      "status": "pass"
+    },
+    {
+      "complete_vocabulary_status": "not_applicable",
+      "expected": {
+        "heldout": 0,
+        "model": 0,
+        "trace": 0
+      },
+      "layer": "not_applicable",
+      "method": "content_addressed_aggregate_authentication",
+      "metric": "baseline_authenticator_payload_access",
+      "observed": {
+        "heldout": 0,
+        "model": 0,
+        "trace": 0
+      },
+      "precision": "source_declared",
+      "projection": "authentication_boundary",
+      "source": "baseline_loader access contract",
+      "status": "pass"
+    }
+  ],
+  "facts_failed": 0,
+  "facts_passed": 19,
+  "generated_utc": "2026-08-02T02:20:17.515408+00:00",
+  "heldout_opened": false,
+  "heldout_payload_files_opened": 0,
+  "independent_numerical_rerun": false,
+  "long_baselines_recomputed": false,
+  "model_payload_files_opened": 0,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-k2-baseline-authentication-v1",
+  "source_branch": "agent/rankbounds-multilayer-dynamic-adjoint-v1",
+  "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "source_relationship": {
+    "ahead_by": 1,
+    "behind_by": 0,
+    "merge_base": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+    "resolved_source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+    "source_branch": "agent/rankbounds-multilayer-dynamic-adjoint-v1",
+    "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+    "tracked_source_clean": true,
+    "untracked_source_entries_recorded": []
+  },
+  "status": "pass",
+  "table_hashes": {
+    "baseline_metrics.csv": "fee9f7572fa53adf26a53e26bd32c67aa9f04a24f18c9717a0c4f81b445fc548",
+    "baseline_reproduction.csv": "fee9f7572fa53adf26a53e26bd32c67aa9f04a24f18c9717a0c4f81b445fc548",
+    "soundness_audit.csv": "72ea1b43ebedff5164bbd8d296826aec9b41e483b34cb4e3bea16f558aa607d1"
+  },
+  "trace_payload_files_opened": 0,
+  "trace_sha256": "2b84945c9246b6baef6e83f657399f643ea70abb687abf1841320be22e7b37fa"
+}

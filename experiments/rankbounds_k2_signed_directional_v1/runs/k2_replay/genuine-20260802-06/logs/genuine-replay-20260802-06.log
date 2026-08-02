@@ -1,0 +1,4 @@
+{"boundaries": 67, "output_directory": "/workspace/projects/rankbounds_k2_signed_directional_v1/runs/k2_replay/genuine-20260802-06", "scientific_use_authorized": false, "status": "partial_output_head_semantic_diagnostic"}
+real 56.15
+user 51.63
+sys 11.56

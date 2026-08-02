@@ -1,0 +1,31 @@
+{
+  "schema": "rankbounds-remote-vjp-autograd-validation-v1",
+  "completed_at": "2026-08-02T07:49:58.2491303+00:00",
+  "pod_id": "ybg590yz3srvx5",
+  "pod_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "pod_gpu_memory_mib": 97887,
+  "pod_hourly_price_usd": 1.99,
+  "network_volume_id": "cywrify8o4",
+  "network_volume_mount_path": "/workspace",
+  "remote_project": "/workspace/projects/rankbounds_k2_signed_directional_v1",
+  "python": ".venv/bin/python",
+  "torch_version": "2.8.0+cu128",
+  "torch_cuda_version": "12.8",
+  "pytest_version": "9.1.1",
+  "cuda_visible_devices": "",
+  "implementation_sha256": "4e6d182af2d6e83874994ff319a4582bbc1a3fc0032ddf28685a72fdf7897dcf",
+  "test_sha256": "e7f3df24a599e70c9cd7e1cf0bface0f9c2b85a615b2fc3813c4006380e3c043",
+  "test": "tests/test_genuine_suffix_vjp.py::test_manual_vjp_matches_suffix_only_torch_float64_autograd",
+  "result": {
+    "status": "pass",
+    "passed": 1,
+    "failed": 0,
+    "warnings": 0,
+    "elapsed_seconds": 3.15
+  },
+  "evidence_boundary": "independent PyTorch float64 autograd validation on a deterministic controlled suffix fixture",
+  "genuine_captured_activation_used": false,
+  "gate_a_replay_agreement_passed": false,
+  "scientific_use_authorized": false,
+  "heldout_opened": false
+}

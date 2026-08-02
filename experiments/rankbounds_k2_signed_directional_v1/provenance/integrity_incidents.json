@@ -1,0 +1,23 @@
+{
+  "schema": "rankbounds-k2-integrity-incidents-v1",
+  "incidents": [
+    {
+      "incident_id": "remote_model_resume_hash_mismatch_20260802",
+      "detected_utc": "2026-08-02T02:33:24.1796069Z",
+      "scope": "remote_staging_transport",
+      "expected_size_bytes": 36903140320,
+      "observed_size_bytes": 36900682720,
+      "expected_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+      "observed_sha256": "5645db0388efc04b03a5bb190d985066130c7c02da91e24d5eedfc473ac04325",
+      "scientific_payload_opened": false,
+      "scientific_use": "blocked",
+      "cause_status": "resume_from_interrupted_scp_prefix_not_trusted",
+      "action": "moved intact to persistent quarantine; restarted pinned upstream download at byte zero into a separate path",
+      "quarantine_path": "/workspace/results/rankbounds_k2_signed_directional_v1/quarantine/Qwen3.6-35B-A3B-Q8_0.gguf.size36900682720.sha5645db0388efc04b03a5bb190d985066130c7c02da91e24d5eedfc473ac04325",
+      "resolution_status": "resolved_clean_download_exact_size_and_sha_verified",
+      "verified_replacement_path": "/workspace/models/Qwen3.6-35B-A3B-Q8_0.gguf",
+      "verified_replacement_size_bytes": 36903140320,
+      "verified_replacement_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59"
+    }
+  ]
+}

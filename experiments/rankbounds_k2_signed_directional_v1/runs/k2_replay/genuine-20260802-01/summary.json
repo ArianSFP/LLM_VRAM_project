@@ -1,0 +1,11 @@
+{
+  "failure_class": "launcher_dependency_missing",
+  "heldout_opened": false,
+  "replay_output_created": false,
+  "run_id": "genuine-20260802-01",
+  "schema": "rankbounds-k2-failed-run-summary-v1",
+  "scientific_result": false,
+  "scientific_use_authorized": false,
+  "state": "failed_before_replay",
+  "tmux_exit_code": 127
+}

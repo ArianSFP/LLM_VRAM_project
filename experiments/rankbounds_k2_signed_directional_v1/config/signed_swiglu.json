@@ -1,0 +1,11 @@
+{
+  "schema": "rankbounds-signed-swiglu-config-v1",
+  "layer": 39,
+  "methods": ["M0", "M1", "M2", "M3", "M4", "M5"],
+  "derivative_interval_subdivisions": 32,
+  "block_sizes": [16, 32, 64, 128],
+  "intersect_valid_enclosures": ["taylor", "coordinate_interval", "affine"],
+  "required_median_radius_improvement": 2.0,
+  "independent_tail_symbol_policy": "never_share",
+  "evidence_grade_initial": "B"
+}

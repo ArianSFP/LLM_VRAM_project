@@ -1,0 +1,12 @@
+{
+  "capture_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+  "diagnostic_scope": "partial_output_head_pre_gate_a",
+  "expected_hours": 0.5,
+  "gate_a_replay_agreement_enabled": false,
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "output_rows": [11, 1528, 2814, 3300, 2466, 3165, 2873, 10033],
+  "run_id": "genuine-20260802-03",
+  "schema": "rankbounds-k2-replay-launch-config-v1",
+  "token_position": 0,
+  "tmux_session": "k2-replay-genuine-20260802-03"
+}

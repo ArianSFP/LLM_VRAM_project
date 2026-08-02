@@ -1,0 +1,785 @@
+{
+  "failures": [],
+  "file_count": 129,
+  "files": [
+    {
+      "bytes": 16297,
+      "relative_path": "capture_set.json",
+      "sha256": "f154c1ff0f640d6e57559cb1445bd75b7b386d1ccfc24b562b97dac9be2400d0",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "code_test_01__offset_000/final_logits.f32",
+      "sha256": "09baabb64474eccd714d27fc5a2f119c5e0dfa3d3c208312bffe8336392db6e2",
+      "status": "pass"
+    },
+    {
+      "bytes": 2790,
+      "relative_path": "code_test_01__offset_000/final_logits.jsonl",
+      "sha256": "81c980b8edd071b50c965f5fd62c19f574571f5eed2fc68f5757169ae50732e1",
+      "status": "pass"
+    },
+    {
+      "bytes": 5627,
+      "relative_path": "code_test_01__offset_000/greedy_targets.jsonl",
+      "sha256": "020d8ce62bec6e812763307bb289130a20f86971d4a8c2ae253abf14999d672d",
+      "status": "pass"
+    },
+    {
+      "bytes": 2510,
+      "relative_path": "code_test_01__offset_000/level0_validation.json",
+      "sha256": "81d64b48f60b1fde4b6b51ca6092439bf5e4e77465d38f5d0f130d33b59206fe",
+      "status": "pass"
+    },
+    {
+      "bytes": 11899,
+      "relative_path": "code_test_01__offset_000/manifest.json",
+      "sha256": "a75fa01bdab27ad71b1be45f2c9f445132955cf45a127de025ec30f6378259d3",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "code_test_01__offset_000/tensors.bin",
+      "sha256": "54ada341d122e17aa096516940a339c0bf3b3b58f210dee3840417a264bdf5e1",
+      "status": "pass"
+    },
+    {
+      "bytes": 239374,
+      "relative_path": "code_test_01__offset_000/tensors.jsonl",
+      "sha256": "d66ade6c730380fe9d237e211e2017afc3df991fd6de7f545caf115564785104",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "code_test_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "code_train_01__offset_000/final_logits.f32",
+      "sha256": "fd8704c780dd1d4bac83232fa2eb727dded699639a05fb68d407eda57652c63c",
+      "status": "pass"
+    },
+    {
+      "bytes": 2806,
+      "relative_path": "code_train_01__offset_000/final_logits.jsonl",
+      "sha256": "c8df34c48b4ac66ac3879c5f3acd0ff928bc7ef1d52907d52fcf5e476fde3402",
+      "status": "pass"
+    },
+    {
+      "bytes": 5642,
+      "relative_path": "code_train_01__offset_000/greedy_targets.jsonl",
+      "sha256": "af1cd0ce9961551c7bea42490c5fdccb59984ba8c3a93e518e8eb673179b8920",
+      "status": "pass"
+    },
+    {
+      "bytes": 2512,
+      "relative_path": "code_train_01__offset_000/level0_validation.json",
+      "sha256": "d4aae4ac14beb6968c71cee16a7ea5c10c6ad1041acad2edd0828ab7fca9cbc9",
+      "status": "pass"
+    },
+    {
+      "bytes": 11909,
+      "relative_path": "code_train_01__offset_000/manifest.json",
+      "sha256": "2b566cbb0717b7c834982460e8922031ae1f3435f240f848567a0eb43875708b",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "code_train_01__offset_000/tensors.bin",
+      "sha256": "1a31ef34fc04636362971f3555b292fc6e95823a64c7f781a844b0be96244675",
+      "status": "pass"
+    },
+    {
+      "bytes": 239822,
+      "relative_path": "code_train_01__offset_000/tensors.jsonl",
+      "sha256": "08531e201614ae6cb8a1ec3aa4c6af46893b353a9a0a9cd119bb87d2bf77168a",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "code_train_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "dialogue_test_01__offset_000/final_logits.f32",
+      "sha256": "d47d0f4aba5e77d30d305ca1257535aae4ed4d4d55030232323473129269853a",
+      "status": "pass"
+    },
+    {
+      "bytes": 2854,
+      "relative_path": "dialogue_test_01__offset_000/final_logits.jsonl",
+      "sha256": "312b2c8e069fb6b186e4e0616308b7fec81b768b094680c3c6129da84d382f35",
+      "status": "pass"
+    },
+    {
+      "bytes": 5696,
+      "relative_path": "dialogue_test_01__offset_000/greedy_targets.jsonl",
+      "sha256": "dafbb8053fdf30f656dd349d1d01bbb37f9816e7137751c0e08d2c896a596674",
+      "status": "pass"
+    },
+    {
+      "bytes": 2522,
+      "relative_path": "dialogue_test_01__offset_000/level0_validation.json",
+      "sha256": "12d44044e41f206aaff79e12b97045458aa9e8661cbf67d40ab52aefe2d618a3",
+      "status": "pass"
+    },
+    {
+      "bytes": 11882,
+      "relative_path": "dialogue_test_01__offset_000/manifest.json",
+      "sha256": "17f849b874bf403ee4463a3a53b3b9b313379a4876f1a90a9e129b50084d8e9d",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "dialogue_test_01__offset_000/tensors.bin",
+      "sha256": "40bffd8c93f50ece38f61a42e5b865dab4def0d7782bd4060f873596031b10ff",
+      "status": "pass"
+    },
+    {
+      "bytes": 242062,
+      "relative_path": "dialogue_test_01__offset_000/tensors.jsonl",
+      "sha256": "f01e6954e462fe0e09997354c618a831da7bd40789816b13c72bbacce283fe38",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "dialogue_test_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "dialogue_train_01__offset_000/final_logits.f32",
+      "sha256": "bfec9ddbc3b8aa886b06bc300995a461a173b23465007f6f2c2e12d76342ff14",
+      "status": "pass"
+    },
+    {
+      "bytes": 2871,
+      "relative_path": "dialogue_train_01__offset_000/final_logits.jsonl",
+      "sha256": "2d43cec5bad80b784b79da2a7e83f7ece6af5efb74195a98ed2ed507408c4b5d",
+      "status": "pass"
+    },
+    {
+      "bytes": 5711,
+      "relative_path": "dialogue_train_01__offset_000/greedy_targets.jsonl",
+      "sha256": "effeb8ca7006b889338701d1aaefb6827029d425a4f8b67fcaa91584eaa4891c",
+      "status": "pass"
+    },
+    {
+      "bytes": 2524,
+      "relative_path": "dialogue_train_01__offset_000/level0_validation.json",
+      "sha256": "51412a84a8e0b30a0ccb8c076a063bcd36d6f25c87eaecf60e234806f7de088b",
+      "status": "pass"
+    },
+    {
+      "bytes": 11904,
+      "relative_path": "dialogue_train_01__offset_000/manifest.json",
+      "sha256": "e5d46aa7731dfa94f8a1b3058a5aeeb98a18789f89648be69b81fe4e9117043f",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "dialogue_train_01__offset_000/tensors.bin",
+      "sha256": "da3227da0569dca1c01cb6d74233788bc04bf0f438915945b6d501ecc75103ec",
+      "status": "pass"
+    },
+    {
+      "bytes": 242538,
+      "relative_path": "dialogue_train_01__offset_000/tensors.jsonl",
+      "sha256": "e02dfe353ed944594156787d65a589e155c1c1e3fc96f2215dd45a6c78c00db3",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "dialogue_train_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "instruction_train_01__offset_000/final_logits.f32",
+      "sha256": "8015c396ed58e038edb7fad7526f020ced893d7d8aee73034440abbaaeb24cce",
+      "status": "pass"
+    },
+    {
+      "bytes": 2920,
+      "relative_path": "instruction_train_01__offset_000/final_logits.jsonl",
+      "sha256": "55172e2eb7904df12f7977a2727658bb5c62e22d12ba063786163126d1578918",
+      "status": "pass"
+    },
+    {
+      "bytes": 5847,
+      "relative_path": "instruction_train_01__offset_000/greedy_targets.jsonl",
+      "sha256": "0eb4a506444f1530cae22e11935d61bac188622bc96f12335aeb2ae3905dd0d6",
+      "status": "pass"
+    },
+    {
+      "bytes": 2543,
+      "relative_path": "instruction_train_01__offset_000/level0_validation.json",
+      "sha256": "0e450ce0a49a5c5c622b337d6e9519b346394265cc0acc441b704cfe74168bfa",
+      "status": "pass"
+    },
+    {
+      "bytes": 11839,
+      "relative_path": "instruction_train_01__offset_000/manifest.json",
+      "sha256": "17c9572877a6252021ec09ef9119d754727cf2af5bc3b4279a70f8adc462f1e4",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "instruction_train_01__offset_000/tensors.bin",
+      "sha256": "8090985ecc9f0338bbb5c768426865435a54a694f98e4eb73f8ad00737c6dd81",
+      "status": "pass"
+    },
+    {
+      "bytes": 246822,
+      "relative_path": "instruction_train_01__offset_000/tensors.jsonl",
+      "sha256": "df3916e11402fc0d68d9984f6922628b59f3fe7a26d4d81ee1fc3ebe7351b477",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "instruction_train_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "instruction_val_01__offset_000/final_logits.f32",
+      "sha256": "261b4fde1d5bdeefc81c33566bb463302778d39fd50449192942f611c45addbc",
+      "status": "pass"
+    },
+    {
+      "bytes": 2888,
+      "relative_path": "instruction_val_01__offset_000/final_logits.jsonl",
+      "sha256": "f4d02a8b11dc49bcb985fcabaf313af1c91c3e97a7049e3479f19579d891d085",
+      "status": "pass"
+    },
+    {
+      "bytes": 5822,
+      "relative_path": "instruction_val_01__offset_000/greedy_targets.jsonl",
+      "sha256": "ed668a568ca90ec48cbca92a0cc11f6bf6a3f5bd882aa72fe984d3ac86e16da3",
+      "status": "pass"
+    },
+    {
+      "bytes": 2539,
+      "relative_path": "instruction_val_01__offset_000/level0_validation.json",
+      "sha256": "21c115106a7c2f61ea11333fa46de56c4184967150398522b5c69c34a07b1667",
+      "status": "pass"
+    },
+    {
+      "bytes": 11902,
+      "relative_path": "instruction_val_01__offset_000/manifest.json",
+      "sha256": "4062eeaad80eba104cb8c8482d194fd78de7237e28c616be9b6526cee8910844",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "instruction_val_01__offset_000/tensors.bin",
+      "sha256": "32dd11b4e564c2e596a91d9282edad54a059b80b85bad1928c93a246cf4b7b27",
+      "status": "pass"
+    },
+    {
+      "bytes": 245926,
+      "relative_path": "instruction_val_01__offset_000/tensors.jsonl",
+      "sha256": "ad7594e9bf62cfa30e502d3f27df486767ed56d26489076f3f6eecd02c5f6f87",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "instruction_val_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "long_context_test_01__offset_000/final_logits.f32",
+      "sha256": "41dd130c83d0bc254dd54df0fbdf6ea53f6171d11e71f37a3e916855bbb82e87",
+      "status": "pass"
+    },
+    {
+      "bytes": 2929,
+      "relative_path": "long_context_test_01__offset_000/final_logits.jsonl",
+      "sha256": "3ccb7cda3cb138a84c3294e6f38877da9a02101a4bac683987f63e42cedf66d8",
+      "status": "pass"
+    },
+    {
+      "bytes": 5877,
+      "relative_path": "long_context_test_01__offset_000/greedy_targets.jsonl",
+      "sha256": "9f1cd705f6a0c412a7041186629ad2c22f16fa74141ca37b603b1d5ceee0deda",
+      "status": "pass"
+    },
+    {
+      "bytes": 2547,
+      "relative_path": "long_context_test_01__offset_000/level0_validation.json",
+      "sha256": "aaed40e678e3913889988c097755733ffc78b0d484eaf69a77d45f397bbc7758",
+      "status": "pass"
+    },
+    {
+      "bytes": 12450,
+      "relative_path": "long_context_test_01__offset_000/manifest.json",
+      "sha256": "c7f18b82cf103d3cfe6b9eb76a358c4ad5c5f7045926662e3cf2b369212788b8",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "long_context_test_01__offset_000/tensors.bin",
+      "sha256": "5e6f3304a303baacb4812641cc5480bc3774385b7cc91ccd76e9974a5ed23f01",
+      "status": "pass"
+    },
+    {
+      "bytes": 248194,
+      "relative_path": "long_context_test_01__offset_000/tensors.jsonl",
+      "sha256": "3d4986e3014bbb84b4ba5a94f019b03d364daa6c538e9ada2a05b43141ee673e",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "long_context_test_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "long_context_train_01__offset_000/final_logits.f32",
+      "sha256": "25fc8e6923e5d0a48a4714b1d8efa975a27066190fc3148d1d9b3bddfe45130d",
+      "status": "pass"
+    },
+    {
+      "bytes": 2941,
+      "relative_path": "long_context_train_01__offset_000/final_logits.jsonl",
+      "sha256": "03e75732d03d5a757ce0d74179324319ae121d4103df1596c2eb8ba218df3719",
+      "status": "pass"
+    },
+    {
+      "bytes": 5878,
+      "relative_path": "long_context_train_01__offset_000/greedy_targets.jsonl",
+      "sha256": "e1eb384a8858a3df35f56ba90526d20fd436ccdc8ed36d91b93cbce3a0165990",
+      "status": "pass"
+    },
+    {
+      "bytes": 2549,
+      "relative_path": "long_context_train_01__offset_000/level0_validation.json",
+      "sha256": "9cd936a04c58d384255fb7069a9ace7e3eff2ba8fe7de4ed70143f65b30c9d6c",
+      "status": "pass"
+    },
+    {
+      "bytes": 12598,
+      "relative_path": "long_context_train_01__offset_000/manifest.json",
+      "sha256": "dd261cd66a73a5deb0be6cf44457072b19ef3277440e410a06c10905792724b2",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "long_context_train_01__offset_000/tensors.bin",
+      "sha256": "0ce2c85f2299b4098f3e512c82358ae41f3b762c5d8507ca4f1c339f1e953567",
+      "status": "pass"
+    },
+    {
+      "bytes": 248530,
+      "relative_path": "long_context_train_01__offset_000/tensors.jsonl",
+      "sha256": "a5742c1ce25e7a20da4b44612707e5635cf34c313935b2e7f46c3630b88783de",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "long_context_train_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "math_train_01__offset_000/final_logits.f32",
+      "sha256": "45cf46e13833f100a216dc4cb3683f88011f039be4ef5421cdbaf7b2994eaaa8",
+      "status": "pass"
+    },
+    {
+      "bytes": 2807,
+      "relative_path": "math_train_01__offset_000/final_logits.jsonl",
+      "sha256": "b33f4bdf1878b78f581dfd01920ff492a9039fa9ae6690ab89e0eed5a4cd4a85",
+      "status": "pass"
+    },
+    {
+      "bytes": 5776,
+      "relative_path": "math_train_01__offset_000/greedy_targets.jsonl",
+      "sha256": "9298148a6471047f3b595cf6148a4662e065206bf5cf4e6948e848c2f0d0a39b",
+      "status": "pass"
+    },
+    {
+      "bytes": 2530,
+      "relative_path": "math_train_01__offset_000/level0_validation.json",
+      "sha256": "101eff5d484e286c007947a3c609db46192b6a9f5d601b6a4d857be35b92b7f2",
+      "status": "pass"
+    },
+    {
+      "bytes": 11857,
+      "relative_path": "math_train_01__offset_000/manifest.json",
+      "sha256": "c313a8605699f52bacf441495b7436ebda8e77183371d55e5ed0af001089cbde",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "math_train_01__offset_000/tensors.bin",
+      "sha256": "687d7af977651838fb3764d14a1d043caae7d664fbd63820252813f627da8b26",
+      "status": "pass"
+    },
+    {
+      "bytes": 243882,
+      "relative_path": "math_train_01__offset_000/tensors.jsonl",
+      "sha256": "f5f519c0cf0a5fc2c8dd5e9e9de372e3ffb209312864554450c8c419180c572f",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "math_train_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "math_val_01__offset_000/final_logits.f32",
+      "sha256": "e90b8edf9d53361105ad6cd670517e84a31d2ed7c81142abaa3db050e91d26f3",
+      "status": "pass"
+    },
+    {
+      "bytes": 2776,
+      "relative_path": "math_val_01__offset_000/final_logits.jsonl",
+      "sha256": "476c35f56bd958be0650bf82dbf065b568ec861212117c7f28605d1d74dbb029",
+      "status": "pass"
+    },
+    {
+      "bytes": 5771,
+      "relative_path": "math_val_01__offset_000/greedy_targets.jsonl",
+      "sha256": "2b553d10a9ad9331398ba53f6a54f775d2f2341f9a81fdea28b9209bbd5eae61",
+      "status": "pass"
+    },
+    {
+      "bytes": 2526,
+      "relative_path": "math_val_01__offset_000/level0_validation.json",
+      "sha256": "e97c91b454a0dca368ca7d3991d49a445786dc589279fda34b489124de1fb443",
+      "status": "pass"
+    },
+    {
+      "bytes": 11914,
+      "relative_path": "math_val_01__offset_000/manifest.json",
+      "sha256": "46a3fb5979c4e628e1934b9209ade21c04ceb7073c021c34f1da29f902c3bb9f",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "math_val_01__offset_000/tensors.bin",
+      "sha256": "5d271a0625dfca69940c1d30a25b7d62b604c39434ed813a65006ead1bfd469d",
+      "status": "pass"
+    },
+    {
+      "bytes": 243014,
+      "relative_path": "math_val_01__offset_000/tensors.jsonl",
+      "sha256": "d7f4468919a83c22cec08ca44564b2cc2500c22bd139c4affaf34f6d687c928f",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "math_val_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "prose_train_01__offset_000/final_logits.f32",
+      "sha256": "5e0a701803f89f9ced395960c0c020fb165fa3050abb4f0c13223888c001cd1e",
+      "status": "pass"
+    },
+    {
+      "bytes": 2821,
+      "relative_path": "prose_train_01__offset_000/final_logits.jsonl",
+      "sha256": "e48f695e1703660849d9ab91c70a96cddc49c699105709f9dbcda83431786003",
+      "status": "pass"
+    },
+    {
+      "bytes": 5724,
+      "relative_path": "prose_train_01__offset_000/greedy_targets.jsonl",
+      "sha256": "8feab959b0d86de1dd3f4a3c0f50d220f6ac02e8d04feb1a0c3d47e2c2fba2e5",
+      "status": "pass"
+    },
+    {
+      "bytes": 2523,
+      "relative_path": "prose_train_01__offset_000/level0_validation.json",
+      "sha256": "76af6096875fd5146e168efe8f3610a4f62e600fae474139377fa332f2e8c7a2",
+      "status": "pass"
+    },
+    {
+      "bytes": 11842,
+      "relative_path": "prose_train_01__offset_000/manifest.json",
+      "sha256": "58c62578b9843a6817df9e08929cb8b3ef985ba7cc008f299efa361ca312992b",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "prose_train_01__offset_000/tensors.bin",
+      "sha256": "f68b18fa70f3e9db83c5d70b97c22aff4ef688a1344f8411429e7e62db3e652e",
+      "status": "pass"
+    },
+    {
+      "bytes": 242258,
+      "relative_path": "prose_train_01__offset_000/tensors.jsonl",
+      "sha256": "504559242ff44f1ecfb164316470bf3fc0acc1d48646b993b9d34337bc16289b",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "prose_train_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "prose_val_01__offset_000/final_logits.f32",
+      "sha256": "98bfc98c1093ceca66a9274db4ab4bba66555c74072c854dc5c52a81d03014ff",
+      "status": "pass"
+    },
+    {
+      "bytes": 2791,
+      "relative_path": "prose_val_01__offset_000/final_logits.jsonl",
+      "sha256": "cea40bbdc1cf4c29134165b313d0ec6213996d5e0dfffd4ab11aba3f26e62cac",
+      "status": "pass"
+    },
+    {
+      "bytes": 5707,
+      "relative_path": "prose_val_01__offset_000/greedy_targets.jsonl",
+      "sha256": "da3b936506505c44179c3726d5d24fb92c69de682259acc79f4cf8df33f3b6cf",
+      "status": "pass"
+    },
+    {
+      "bytes": 2519,
+      "relative_path": "prose_val_01__offset_000/level0_validation.json",
+      "sha256": "101759f3ec24c33ec4806d10fbadc328ecc005d8093f7b817f435fd55afb8196",
+      "status": "pass"
+    },
+    {
+      "bytes": 11791,
+      "relative_path": "prose_val_01__offset_000/manifest.json",
+      "sha256": "b0b63ca877fb89d525325783dce94442d760d6d6fa9ef33d2a01fcbe69c6c35f",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "prose_val_01__offset_000/tensors.bin",
+      "sha256": "ca2724d1cc1f3c4b6d453ff081371cdb5d3f4a4dabfe4dde4246a015fa6685f5",
+      "status": "pass"
+    },
+    {
+      "bytes": 241418,
+      "relative_path": "prose_val_01__offset_000/tensors.jsonl",
+      "sha256": "fbe5dc7466f35148c87d2aa8f1529b712503fc3836b89ec109ec31f6887e8477",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "prose_val_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "structured_train_01__offset_000/final_logits.f32",
+      "sha256": "c399c9f85f463ae0f93332c9718e7121e4498c894cd18cf95d4c1e30e4cbe3c5",
+      "status": "pass"
+    },
+    {
+      "bytes": 2906,
+      "relative_path": "structured_train_01__offset_000/final_logits.jsonl",
+      "sha256": "93f0a15678cb11640f922fff799bd79dbb583bd3bd41fc1d5535dacde849fd27",
+      "status": "pass"
+    },
+    {
+      "bytes": 5796,
+      "relative_path": "structured_train_01__offset_000/greedy_targets.jsonl",
+      "sha256": "cd7f1bd55c48aa6989bfaa867dccc5e5125f868aed27792740c9ef928f509a83",
+      "status": "pass"
+    },
+    {
+      "bytes": 2535,
+      "relative_path": "structured_train_01__offset_000/level0_validation.json",
+      "sha256": "b27ab07348ab8210918f2bf4eff81ac2d16d8a5160bd93cb827e6f0d359d1509",
+      "status": "pass"
+    },
+    {
+      "bytes": 11898,
+      "relative_path": "structured_train_01__offset_000/manifest.json",
+      "sha256": "e3135d22fc109cd4ccfda2d1814c5fffc4a9de4947b6e6d121b040fb7994ea00",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "structured_train_01__offset_000/tensors.bin",
+      "sha256": "598cd416078b3ef9f0a8837afaa91236ef462a2c34ee15e99675f2eae1d72591",
+      "status": "pass"
+    },
+    {
+      "bytes": 245086,
+      "relative_path": "structured_train_01__offset_000/tensors.jsonl",
+      "sha256": "d8d1e5b77fae97b2186f3c0a1c5e1d416d1663d309df1ad51c204bff5b260361",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "structured_train_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "structured_val_01__offset_000/final_logits.f32",
+      "sha256": "42597b93b33f24560db5527434aa03bd9d32d16f7ee5f707d063354dcd34d1bf",
+      "status": "pass"
+    },
+    {
+      "bytes": 2866,
+      "relative_path": "structured_val_01__offset_000/final_logits.jsonl",
+      "sha256": "34f897b6d9f65bdef4817d197824c40308fec241fdd0f17fd9bb7476ec6a820f",
+      "status": "pass"
+    },
+    {
+      "bytes": 5740,
+      "relative_path": "structured_val_01__offset_000/greedy_targets.jsonl",
+      "sha256": "43ecf1d70b1acaf6ada3e93d659d34cc7e7b0bad81170d1123c4b842f64e0443",
+      "status": "pass"
+    },
+    {
+      "bytes": 2531,
+      "relative_path": "structured_val_01__offset_000/level0_validation.json",
+      "sha256": "ae827678ae22f92befb23c68c77871026e3bea9528ac727f6f929df93419facc",
+      "status": "pass"
+    },
+    {
+      "bytes": 11825,
+      "relative_path": "structured_val_01__offset_000/manifest.json",
+      "sha256": "d1413b7d023b18003fe068d50f7d998546d31bba9834fe72ad8058aab9af7807",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "structured_val_01__offset_000/tensors.bin",
+      "sha256": "e72e8c07bf80e658fb6c4143359f82161cae2d1a48a5855abb964c0dc4e47e40",
+      "status": "pass"
+    },
+    {
+      "bytes": 243966,
+      "relative_path": "structured_val_01__offset_000/tensors.jsonl",
+      "sha256": "ac2359beb26bdaa3b1bf26ec03de56136cf920507fea3bea7d7e040a14c8c6ed",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "structured_val_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "technical_test_01__offset_000/final_logits.f32",
+      "sha256": "bab764258fb3180cc7de6e4ff9eef0960cb8a733c2fae93f8b0c25eabcc8514c",
+      "status": "pass"
+    },
+    {
+      "bytes": 2873,
+      "relative_path": "technical_test_01__offset_000/final_logits.jsonl",
+      "sha256": "200e384f186b4a932bc9e55847d08ce90b16bbf0526cb76cb698b1d35171be7d",
+      "status": "pass"
+    },
+    {
+      "bytes": 5821,
+      "relative_path": "technical_test_01__offset_000/greedy_targets.jsonl",
+      "sha256": "e2b4ad23ba82f95e3c8ccdb38b0d6943ecfd9638d282a191a667d7810926c09f",
+      "status": "pass"
+    },
+    {
+      "bytes": 2537,
+      "relative_path": "technical_test_01__offset_000/level0_validation.json",
+      "sha256": "6592ae0d2031ef1e62a5992249887e4358a36e39baafd3e86eef190afad12ca1",
+      "status": "pass"
+    },
+    {
+      "bytes": 11867,
+      "relative_path": "technical_test_01__offset_000/manifest.json",
+      "sha256": "2d890957554698e20eaa9cc87c8b1609b7b0072ff60e371f76216a03b060b337",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "technical_test_01__offset_000/tensors.bin",
+      "sha256": "423438fbb274bafb250b2bacd6abc7f866c6562761c33a9e17bbc5083bdc5f37",
+      "status": "pass"
+    },
+    {
+      "bytes": 245506,
+      "relative_path": "technical_test_01__offset_000/tensors.jsonl",
+      "sha256": "4cb89aae77a90a1ad37af9eb6f30e6497ce906975f9bb9e1aec6db9e1e739d5a",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "technical_test_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    },
+    {
+      "bytes": 7946240,
+      "relative_path": "technical_train_01__offset_000/final_logits.f32",
+      "sha256": "4763931da41cccce0b8a2c11f0b0993e989806fe4cc3035ace933fec09f98eab",
+      "status": "pass"
+    },
+    {
+      "bytes": 2890,
+      "relative_path": "technical_train_01__offset_000/final_logits.jsonl",
+      "sha256": "d30d2af0ebd7f825f220eef207b749c3521cbdab0c73bdf92f2c9d1f572a6858",
+      "status": "pass"
+    },
+    {
+      "bytes": 5832,
+      "relative_path": "technical_train_01__offset_000/greedy_targets.jsonl",
+      "sha256": "1f62a4167127de5aaf8ad1ed22bb681b182ece5dae1d591c2f8a18abd75d21bf",
+      "status": "pass"
+    },
+    {
+      "bytes": 2539,
+      "relative_path": "technical_train_01__offset_000/level0_validation.json",
+      "sha256": "5b29edd2ca69d7b91ca8eafd058171cda80dcccf084b3e2b06dd36bfa565e0e0",
+      "status": "pass"
+    },
+    {
+      "bytes": 11870,
+      "relative_path": "technical_train_01__offset_000/manifest.json",
+      "sha256": "91160989c5dc8ae03e119e889a54412a61fd6d39e7191edc79287dc497667d70",
+      "status": "pass"
+    },
+    {
+      "bytes": 10240832,
+      "relative_path": "technical_train_01__offset_000/tensors.bin",
+      "sha256": "6cecba634c1e4a2659413e096a03a4d407664c7670ebfc8622a80bc27d4ecc2a",
+      "status": "pass"
+    },
+    {
+      "bytes": 245982,
+      "relative_path": "technical_train_01__offset_000/tensors.jsonl",
+      "sha256": "79fb9255fe1229ea63d08985d2d9df5ff7dd3fe4c1424effa831e8c168d7d6e4",
+      "status": "pass"
+    },
+    {
+      "bytes": 2465,
+      "relative_path": "technical_train_01__offset_000/trace_coverage.csv",
+      "sha256": "03538ab5571fa5a4d210d1378bdb3ac030f21b36589a9c6a2dd7b9453fe918b6",
+      "status": "pass"
+    }
+  ],
+  "observed_rows_aggregate_sha256": "b8fce6c44682e3d4f881b123d261f1b4377f6858bfcd774f03492c0fae5c26e7",
+  "root": "/workspace/traces/pilot_128_q8_contract_20260730",
+  "schema": "rankbounds-k2-remote-tree-verification-v1",
+  "status": "pass",
+  "total_bytes": 295322998
+}

@@ -1,0 +1,157 @@
+{
+  "access_allowlist": [
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_report/summary.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_report/provenance.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_report/checkpoints/complete.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/summary.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/provenance.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/checkpoints/complete.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/candidate_expert_build_progress.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/compact_norm_audit.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/direct_d_reuse.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/final_down_survivors.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/float16_final_down.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/proof_cascade.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/soundness_audit.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/float16_final_down/tables/stage_a_summary.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/summary.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/provenance.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/checkpoints/complete.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_interval_comparison.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_nonlinear_bounds.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_scope_sweep.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_selected_survivors.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_soundness_audit.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_static_metadata.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_survivor_direct_d_database.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_survivor_direct_d_endpoints.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_survivor_direct_d_results.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_survivor_direct_d_soundness.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_survivor_direct_d_stages.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_token_results.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_trace_access.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/final_moe_scope_sweep/tables/final_moe_traffic.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/baseline_reproduction/summary.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/baseline_reproduction/provenance.json",
+    "experiments/rankbounds_adaptive_survivor_refinement_v1/config/split_manifest.json",
+    "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/final_report/validation_summary.json",
+    "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/fixed_widths/summary.json",
+    "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/fixed_widths/tables/fixed_width_cascade.csv",
+    "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/proof_byte_audit/tables/exact_repair_baselines.csv",
+    "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/norm_encoding_pilot/summary.json",
+    "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/norm_encoding_pilot/tables/norm_encoding_results.csv",
+    "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/frozen_test/summary.json",
+    "experiments/rankbounds_adaptive_survivor_refinement_v1/runs/frozen_test/tables/test_results.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/trace_capability_audit/summary.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/trace_capability_audit/provenance.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/trace_capability_audit/tables/trace_capability_matrix.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/trace_capability_audit/tables/trace_sequence_inventory.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/heldout_preflight/summary.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/heldout_preflight/provenance.json",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/runs/heldout_preflight/tables/heldout_preflight.csv",
+    "experiments/rankbounds_multilayer_dynamic_adjoint_v1/config/fresh_heldout_authorization.json"
+  ],
+  "configuration": {
+    "artifacts": {
+      "final_moe_scope_sweep": {
+        "completion": "runs/final_moe_scope_sweep/checkpoints/complete.json",
+        "completion_sha256": "72562e06acf095258eac5553d1c1210ce9e66cffbea94cb93aef17920070235b",
+        "provenance": "runs/final_moe_scope_sweep/provenance.json",
+        "provenance_sha256": "d782bd6da1054c45dc72eb0e8a6fb8da4a3f21d6d1e75cffe611c6b468cb5436",
+        "summary": "runs/final_moe_scope_sweep/summary.json",
+        "summary_sha256": "31d6b7fcb17a1f4961288221f1848bf1db0f95898270e3a005d94785ff5e17dc"
+      },
+      "final_report": {
+        "completion": "runs/final_report/checkpoints/complete.json",
+        "completion_sha256": "be0ad8d7af20ff887fede607945a033519f6376d4af98c40180fcf0785e27646",
+        "provenance": "runs/final_report/provenance.json",
+        "provenance_sha256": "779317ce31df6d2687516707aebf66a26103f2d751c00191b1f792b6a3140e5f",
+        "summary": "runs/final_report/summary.json",
+        "summary_sha256": "62d8919cb27da90ed33cf3ca841dd9799d31968838ede7beab88551cf07f3c27"
+      },
+      "float16_final_down": {
+        "completion": "runs/float16_final_down/checkpoints/complete.json",
+        "completion_sha256": "0454caaf020fa67139e07d49420622489f84105fd6be971c25dda6ddc5e1c000",
+        "provenance": "runs/float16_final_down/provenance.json",
+        "provenance_sha256": "e0a5a753f1ee234acf057030dae5b5c138d9b3fcf4a64bb0df27d1064a80f842",
+        "summary": "runs/float16_final_down/summary.json",
+        "summary_sha256": "37e7eaed253e2daedb1fcb6025d8aebe7d70573be147e974957513c07b703a99"
+      },
+      "heldout_authorization": {
+        "path": "config/fresh_heldout_authorization.json",
+        "sha256": "7b427d8c655e4666e2d271600d868bc6f976a141fbfc37f2d1797a88c6e1396a"
+      },
+      "heldout_preflight": {
+        "files": {
+          "tables/heldout_preflight.csv": "5ec3604e692f3a90cbfb7451d688927de7e76b46c1c5a15b7894e45979354cf4"
+        },
+        "provenance": "runs/heldout_preflight/provenance.json",
+        "provenance_sha256": "0d437d3becee4ce1b38387688a71be931c704e461b63f9053a5b0d5555e3e6be",
+        "summary": "runs/heldout_preflight/summary.json",
+        "summary_sha256": "5c7fdf2c862c6596c8b7885e4685fa07f3b919d001cba31cea41a8ad4c179e96"
+      },
+      "source_baseline": {
+        "provenance": "runs/baseline_reproduction/provenance.json",
+        "provenance_sha256": "9821f075a19120616556ea4785de71941c8b8485b3daa2c58792e81c090b1e00",
+        "summary": "runs/baseline_reproduction/summary.json",
+        "summary_sha256": "8a38eb08c2b2b91829b2f09039abd7f90879c2f6b5fd17c2f8ec71a5105bcc75"
+      },
+      "trace_capability": {
+        "files": {
+          "tables/trace_capability_matrix.csv": "522848a6279cfcbe6d96dc49a482b0c146b7215492748502bc106925d71fa761",
+          "tables/trace_sequence_inventory.csv": "95a0dd05c6a8caee636d5ab17e332ca70f2e06b64d74f1973007385fac178940"
+        },
+        "provenance": "runs/trace_capability_audit/provenance.json",
+        "provenance_sha256": "a9571e474a959e4a5e0762d4e4516a941f276e53e9b1e9a975517373ddd01d13",
+        "summary": "runs/trace_capability_audit/summary.json",
+        "summary_sha256": "04a4a3fb6b1df6e0a6b42a3edf8d7f28fc77b4607799efe2894f941ddb610d66"
+      }
+    },
+    "authentication_only": true,
+    "expected": {
+      "containment_failures": 0,
+      "false_certificates": 0,
+      "final_moe_correct_candidates": {
+        "down_only": 31,
+        "gate_only": 1,
+        "gate_up": 0,
+        "gate_up_down": 0,
+        "up_only": 30
+      },
+      "final_moe_positions": 32,
+      "float16_conditional_certification": 1.0,
+      "float16_correct_candidates": 31,
+      "float16_median_logical_bytes": 3992880.0,
+      "float16_p95_logical_bytes": 4546435.2,
+      "float16_positions": 32,
+      "folded_g_interval_pass_bytes": 4068474880,
+      "q8_final_down_bytes": 8912896,
+      "six_bit_final_down_bytes": 6291520,
+      "trace_training_positions": 64,
+      "trace_training_sequences": 8,
+      "trace_validation_positions": 32,
+      "trace_validation_sequences": 4
+    },
+    "independent_numerical_rerun": false,
+    "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "schema": "rankbounds-k2-baseline-reproduction-config-v1",
+    "source_branch": "agent/rankbounds-multilayer-dynamic-adjoint-v1",
+    "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+    "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+    "source_relative": "experiments/rankbounds_multilayer_dynamic_adjoint_v1"
+  },
+  "payload_access_permitted": false,
+  "resolved_utc": "2026-08-02T02:20:17.515408+00:00",
+  "schema": "rankbounds-k2-baseline-resolved-config-v1",
+  "source_directory": "C:/Users/arian/LLM_VRAM_project/experiments/rankbounds_multilayer_dynamic_adjoint_v1",
+  "source_relationship": {
+    "ahead_by": 1,
+    "behind_by": 0,
+    "merge_base": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+    "resolved_source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+    "source_branch": "agent/rankbounds-multilayer-dynamic-adjoint-v1",
+    "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+    "tracked_source_clean": true,
+    "untracked_source_entries_recorded": []
+  }
+}

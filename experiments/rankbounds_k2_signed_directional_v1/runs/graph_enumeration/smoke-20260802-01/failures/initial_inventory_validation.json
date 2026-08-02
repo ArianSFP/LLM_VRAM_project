@@ -1,0 +1,13 @@
+{
+  "schema": "rankbounds-k2-failure-record-v1",
+  "stage": "graph_inventory_postprocessing",
+  "backend_completed": true,
+  "raw_records": 3777,
+  "dropped_records": 0,
+  "error": "shape[0] must be an integer >= 1",
+  "classification": "metadata_validator_portability_defect",
+  "scientific_input_integrity_failure": false,
+  "scientific_capture_launched": false,
+  "resolution": "validator repaired and unchanged raw graph reprocessed successfully",
+  "regression_test": "test_zero_extent_graph_view_is_inventoried_but_cannot_be_captured"
+}

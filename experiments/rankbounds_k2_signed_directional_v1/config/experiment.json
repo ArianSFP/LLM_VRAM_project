@@ -1,0 +1,18 @@
+{
+  "experiment_id": "rankbounds_k2_signed_directional_v1",
+  "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "branch": "agent/rankbounds-k2-signed-directional-v1",
+  "layer_numbering": "zero-based",
+  "uncertain_layers": [38, 39],
+  "initial_uncertainty_scope": "selected routed down residuals only",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "heldout_opened": false,
+  "python_flags": ["-B"],
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "remote_root": "/workspace/projects/rankbounds_k2_signed_directional_v1",
+  "remote_model": "/workspace/models/Qwen3.6-35B-A3B-Q8_0.gguf",
+  "remote_trace_source": "/workspace/traces/pilot_128_q8_contract_20260730"
+}

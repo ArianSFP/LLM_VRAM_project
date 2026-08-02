@@ -1,0 +1,8 @@
+{
+  "error": "/usr/bin/time: No such file or directory",
+  "exit_code": 127,
+  "failure_class": "launcher_dependency_missing",
+  "log_path": "logs/genuine-replay-20260802-01.log",
+  "replay_started": false,
+  "schema": "rankbounds-failure-reproduction-v1"
+}

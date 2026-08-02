@@ -1,0 +1,10 @@
+{
+  "entries": [],
+  "graph_sha256": "0710daae69e4065fc41a54040b2e8bd79377b22af68b754272062941f2d0560d",
+  "instructions": [
+    "Inspect graph_inventory.csv and authenticated operation/source context.",
+    "For each selected operator copy local_graph_ordinal and graph_identity_sha256 exactly.",
+    "Assign a lowercase semantic_role. Never select by tensor name alone."
+  ],
+  "schema": "rankbounds-k2-capture-selection-v1"
+}

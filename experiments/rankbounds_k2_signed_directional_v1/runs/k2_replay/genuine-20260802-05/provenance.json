@@ -1,0 +1,11 @@
+{
+  "capture_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+  "failure_log_sha256": "5176755a1f13d8e9d8350b1b2b4b15c6629d2709b29f66555624ce91ac68f166",
+  "launcher_sha256": "7951a5baf6c486bd5934893e8b42ed1fced8793fa241b1c0889c6f74f69ffac0",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_experiment_branch": "agent/rankbounds-k2-signed-directional-v1",
+  "replay_source_sha256": "3b819c02e086104dffb9ad67bce1463bd8abaa0f5b4a8ac4016ce9e1478a0f49",
+  "schema": "rankbounds-k2-failed-run-provenance-v1",
+  "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b"
+}

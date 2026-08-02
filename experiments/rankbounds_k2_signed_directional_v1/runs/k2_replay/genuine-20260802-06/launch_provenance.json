@@ -1,0 +1,15 @@
+{
+  "capture_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+  "failure_or_completion_log_sha256": "e15bcf363d70582d4cba42d9b200fb9db1abf2a40791f95d6cb48329ec323dca",
+  "launcher_sha256": "339d601d65da4b58429944ee3dfd051a9f8f3892de91cb202554ff3a2885e82e",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_experiment_branch": "agent/rankbounds-k2-signed-directional-v1",
+  "replay_source_sha256": "fa41dbd1757aa0ddc51b73c288e6ea4e3517be817bbead296c86e7ce2b8ee3fa",
+  "replay_test_sha256": "e32ec28c5d72361597d27ccfcb7886c86aa8986fc0e5afdb428e29ec9800a8ca",
+  "run_id": "genuine-20260802-06",
+  "schema": "rankbounds-k2-run-launch-provenance-v1",
+  "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "tmux_session": "k2-replay-genuine-20260802-06",
+  "wall_seconds": 56
+}

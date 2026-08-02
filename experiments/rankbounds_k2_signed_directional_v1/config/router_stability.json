@@ -1,0 +1,10 @@
+{
+  "schema": "rankbounds-router-stability-config-v1",
+  "layer": 39,
+  "selected_experts": 8,
+  "total_experts": 256,
+  "criterion": "min_selected_lower_strictly_greater_than_max_unselected_upper",
+  "tie_policy": "ambiguous",
+  "failed_route_policy": "do_not_retain_or_branch_by_default",
+  "success_evidence_grade": "B2"
+}

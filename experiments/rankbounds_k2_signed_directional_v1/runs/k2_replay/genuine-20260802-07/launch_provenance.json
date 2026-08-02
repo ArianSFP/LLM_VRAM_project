@@ -1,0 +1,31 @@
+{
+  "schema": "rankbounds-local-genuine-replay-launch-v1",
+  "run_id": "genuine-20260802-07",
+  "execution_host": "local_windows_x64",
+  "runpod_used": false,
+  "used_for_timing": false,
+  "observed_wall_seconds_including_launcher_and_model_reverification": 98,
+  "python_version": "3.12.13",
+  "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "new_experiment_head_at_launch": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "branch": "agent/rankbounds-k2-signed-directional-v1",
+  "manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "retained_reference_recovery": {
+    "provenance": "provenance/retained_reference_recovery.json",
+    "jsonl_sha256": "ade44b1957dbc8425edc9ae36db4d499ba4aef49192fd88938b6cd48d65a462d",
+    "payload_sha256": "77a5e48c8a468381979c1c6ea89b70adf0ea25f45c2524355e75e71c18603f36"
+  },
+  "implementation_sha256": {
+    "src/genuine_two_layer_replay.py": "c688d27fb53484ba072dc162bea94738a5c37bde4259392bbe9d46e053efe354",
+    "src/two_layer_replay.py": "ddb5d3c7ac8c8bea500db253d8adac47107785566c18ce335489a221087c44d6",
+    "scripts/replay_k2_trace.ps1": "ab095c1241277e0a2d30f323432b71f937f818a9c6e36c3c2dcab805284c3347",
+    "scripts/recover_retained_reference.py": "9ec7ea510975b40b2950739adde5c32a36c8069151bedee9d6cfd38a70440abb",
+    "tests/test_genuine_two_layer_replay.py": "71aedc0d5c9f6cfd0c1664231576c500c3029a891c34531a6bac5c16fc9a0df4",
+    "tests/test_replay_semantic_contracts.py": "1576717271a5d65c72213c46dc07926be7b2340349ee378932991e8206f56143"
+  },
+  "output_scope": "eight requested output-head rows only",
+  "scientific_use_authorized": false,
+  "gate_a_replay_agreement_passed": false
+}

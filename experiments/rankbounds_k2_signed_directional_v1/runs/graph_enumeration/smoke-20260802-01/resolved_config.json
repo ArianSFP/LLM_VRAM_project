@@ -1,0 +1,7 @@
+{
+  "run_id": "graph-enumeration-smoke-20260802-01",
+  "mode": "graph_enumeration_only",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "heldout_opened": false
+}

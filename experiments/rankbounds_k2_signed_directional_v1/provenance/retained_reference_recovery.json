@@ -1,0 +1,83 @@
+{
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+  "method": "authenticated callback payload slice concatenation using the pinned shared bounded_writer serialization contract",
+  "outputs": {
+    "retained_reference/tensors.bin": {
+      "bytes": 5212160,
+      "sha256": "77a5e48c8a468381979c1c6ea89b70adf0ea25f45c2524355e75e71c18603f36"
+    },
+    "retained_reference/tensors.jsonl": {
+      "bytes": 6480,
+      "sha256": "ade44b1957dbc8425edc9ae36db4d499ba4aef49192fd88938b6cd48d65a462d"
+    }
+  },
+  "records": [
+    {
+      "payload_length": 2097152,
+      "payload_sha256": "5e1e50b00e22c169c6600e6f57a97a35cd58bc82c7f3176589ebdf8abcb94f0f",
+      "retained_payload_offset": 0,
+      "semantic_role": "layer38_recurrent_state_before",
+      "source_payload_offset": 5186684
+    },
+    {
+      "payload_length": 2097152,
+      "payload_sha256": "b9f0276590dfc0efb53890b4f8199b101e49dd789aeb4569e27e8fb8864dc93e",
+      "retained_payload_offset": 2097152,
+      "semantic_role": "layer38_recurrent_state_after",
+      "source_payload_offset": 9397372
+    },
+    {
+      "payload_length": 8192,
+      "payload_sha256": "c9b811a3c55be8579821564545971d9e9623fe92156bc4a5784ffc1b439b9150",
+      "retained_payload_offset": 4194304,
+      "semantic_role": "layer38_routed_aggregate",
+      "source_payload_offset": 16168228
+    },
+    {
+      "payload_length": 8192,
+      "payload_sha256": "b054b5c693f84d7f7474e2044106217b7748e8e71375bca15d86f2fab74c2b87",
+      "retained_payload_offset": 4202496,
+      "semantic_role": "layer39_routed_aggregate",
+      "source_payload_offset": 20046292
+    },
+    {
+      "payload_length": 8192,
+      "payload_sha256": "d621be7abbd4b7098b38332752d9f5ffdf3aed1c9dc4457bb736766935e0bef9",
+      "retained_payload_offset": 4210688,
+      "semantic_role": "final_hidden_state",
+      "source_payload_offset": 20085212
+    },
+    {
+      "payload_length": 993280,
+      "payload_sha256": "5f42b25b7a77259553e95640ce5b973fda8ef20163c0a2c96adf46587876458c",
+      "retained_payload_offset": 4218880,
+      "semantic_role": "final_logits",
+      "source_payload_offset": 20117980
+    }
+  ],
+  "recovery_script_sha256": "ba21fc6008bac1df285733cca4fc9810803079b8d06b8b5a05142295665d4384",
+  "retained_role_order": [
+    "layer38_recurrent_state_before",
+    "layer38_recurrent_state_after",
+    "layer38_routed_aggregate",
+    "layer39_routed_aggregate",
+    "final_hidden_state",
+    "final_logits"
+  ],
+  "schema": "rankbounds-retained-reference-recovery-v1",
+  "scientific_values_invented": false,
+  "source_raw_files": {
+    "tensors.bin": {
+      "bytes": 21111260,
+      "sha256": "7cdc5f7e769769f5732753bb4b8bd1ef14b2dc00860055c894c4994de927f3e1"
+    },
+    "tensors.jsonl": {
+      "bytes": 182861,
+      "sha256": "790edb73bca299a725de710fe8b13325674e93023f62fc8f3c78fab29bbd2257"
+    }
+  },
+  "status": "pass",
+  "writer_source": "src/llama_ranktrace_k2/trace-writer.cpp::bounded_writer::write_one",
+  "writer_source_sha256": "3ef7567467be4ae29ac890208cdca2c4c2694c5de3ffdb9280a6ca8c51ca3ef0"
+}

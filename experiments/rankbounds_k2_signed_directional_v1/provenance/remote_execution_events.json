@@ -1,0 +1,115 @@
+{
+  "events": [
+    {
+      "event": "transient_compute_pod_absent_from_account_after_run_06",
+      "pod_id": "jmtyat94iayasj",
+      "scientific_data_loss": false,
+      "compact_run_06_retrieved_before_event": true,
+      "persistent_volume_verified_after_event": true
+    },
+    {
+      "approved_cost_per_hour_usd": 1.39,
+      "event": "approved_persistent_pod_restart_rejected",
+      "network_volume_id": "cywrify8o4",
+      "pod_id": "5y4hhtvqb4srcg",
+      "reason": "RunPod HTTP 402 account balance too low",
+      "remote_mutation_performed": false,
+      "resolution": "user must add RunPod funds before restart can succeed"
+    },
+    {
+      "approved_cost_per_hour_usd": 1.39,
+      "event": "approved_persistent_pod_started_after_user_funded_account",
+      "network_volume_id": "cywrify8o4",
+      "network_volume_mount_path": "/workspace",
+      "pod_id": "5y4hhtvqb4srcg",
+      "started_at": "2026-08-02T07:18:42.459Z",
+      "status": "started"
+    },
+    {
+      "event": "ssh_authentication_blocked_before_bootstrap",
+      "pod_id": "5y4hhtvqb4srcg",
+      "dedicated_key_result": "permission_denied_publickey_password",
+      "preexisting_default_key_result": "permission_denied_publickey_password",
+      "private_key_displayed_or_copied": false,
+      "scientific_command_executed": false,
+      "resolution": "register id_ed25519_runpod.pub in RunPod account settings while Pod is stopped, then restart for automatic injection"
+    },
+    {
+      "event": "pod_stopped_to_avoid_idle_gpu_billing_during_ssh_key_blocker",
+      "pod_id": "5y4hhtvqb4srcg",
+      "reported_uptime_seconds_at_stop": 235,
+      "estimated_gpu_charge_upper_bound_usd": 0.0908,
+      "estimate_is_authoritative_billing": false,
+      "gpu_billing_active_after_event": false,
+      "persistent_volume_retained": true
+    },
+    {
+      "event": "dedicated_public_key_registered_by_user",
+      "private_key_displayed_or_copied": false,
+      "public_key_registration_scope": "RunPod account settings",
+      "pod_id": "5y4hhtvqb4srcg"
+    },
+    {
+      "event": "approved_persistent_pod_restart_rejected_after_key_registration",
+      "pod_id": "5y4hhtvqb4srcg",
+      "attempt_count": 3,
+      "reason": "There are not enough free GPUs on the host machine to start this pod",
+      "gpu_billing_resumed": false,
+      "persistent_volume_retained": true,
+      "replacement_created": false
+    },
+    {
+      "event": "user_approved_rtx_fallback",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "gpu_memory_mib": 97887,
+      "cloud": "SECURE",
+      "data_center_id": "EU-RO-1",
+      "approved_cost_per_hour_usd": 1.99,
+      "template": "runpod-torch-v280",
+      "image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+      "container_disk_gb": 30,
+      "network_volume_id": "cywrify8o4",
+      "network_volume_mount_path": "/workspace"
+    },
+    {
+      "event": "approved_rtx_fallback_deployed_by_user",
+      "pod_id": "ybg590yz3srvx5",
+      "name": "agreeable_bronze_silkworm",
+      "started_at": "2026-08-02T07:43:21.268Z",
+      "status": "running",
+      "approved_cost_per_hour_usd": 1.99,
+      "persistent_volume_retained": true,
+      "configuration_variance": "global networking and 22/udp were enabled by the console in addition to the approved 22/tcp and 8888/http ports"
+    },
+    {
+      "event": "dedicated_ssh_key_and_remote_bootstrap_verified",
+      "pod_id": "ybg590yz3srvx5",
+      "ssh_alias": "runpod-llm-vram",
+      "private_key_displayed_or_copied": false,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+      "gpu_memory_mib": 97887,
+      "workspace_network_volume_mounted": true,
+      "tmux_available": true,
+      "rsync_available_remote": true
+    },
+    {
+      "event": "remote_model_hash_verified",
+      "pod_id": "ybg590yz3srvx5",
+      "sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+      "status": "pass",
+      "tmux_session": "k2-model-sha-20260802",
+      "tmux_session_removed_after_capture": true
+    },
+    {
+      "event": "remote_controlled_vjp_autograd_validation",
+      "pod_id": "ybg590yz3srvx5",
+      "result": "pass",
+      "passed": 1,
+      "failed": 0,
+      "warnings": 0,
+      "scientific_use_authorized": false,
+      "reason": "controlled fixture validation only; external Gate-A replay agreement remains false"
+    }
+  ],
+  "schema": "rankbounds-remote-execution-events-v1"
+}

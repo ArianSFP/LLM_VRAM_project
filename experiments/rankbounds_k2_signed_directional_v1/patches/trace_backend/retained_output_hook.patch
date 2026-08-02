@@ -1,0 +1,216 @@
+diff --git a/include/llama.h b/include/llama.h
+--- a/include/llama.h
++++ b/include/llama.h
+@@ -344,6 +344,23 @@ extern "C" {
+         bool no_alloc;        // only load metadata and simulate memory allocations
+     };
+ 
++    // Experimental independent post-graph observation hook. Unlike cb_eval,
++    // this hook never segments graph execution. SELECT/RESERVE may return 1 to
++    // retain a tensor, 0 to skip it, or -1 on a fatal identity error. COPY is
++    // invoked only after a full scheduler synchronization and must return 0.
++    enum llama_retained_output_phase {
++        LLAMA_RETAINED_OUTPUT_PHASE_RESERVE = 0,
++        LLAMA_RETAINED_OUTPUT_PHASE_SELECT  = 1,
++        LLAMA_RETAINED_OUTPUT_PHASE_COPY    = 2,
++    };
++
++    typedef int32_t (*llama_retained_output_callback)(
++              struct ggml_tensor * tensor,
++        enum llama_retained_output_phase phase,
++                            int32_t graph_ordinal,
++                            int32_t graph_node_count,
++                              void * user_data);
++
+     struct llama_sampler_seq_config {
+         llama_seq_id           seq_id;
+         struct llama_sampler * sampler;
+@@ -375,6 +392,9 @@ extern "C" {
+         ggml_backend_sched_eval_callback cb_eval;
+         void * cb_eval_user_data;
+ 
++        llama_retained_output_callback cb_retained_output;
++        void * cb_retained_output_user_data;
++
+         enum ggml_type type_k; // data type for K cache [EXPERIMENTAL]
+         enum ggml_type type_v; // data type for V cache [EXPERIMENTAL]
+ 
+diff --git a/src/llama-cparams.h b/src/llama-cparams.h
+--- a/src/llama-cparams.h
++++ b/src/llama-cparams.h
+@@ -61,5 +61,8 @@ struct llama_cparams {
+     ggml_backend_sched_eval_callback cb_eval;
+     void * cb_eval_user_data;
+ 
++    llama_retained_output_callback cb_retained_output;
++    void * cb_retained_output_user_data;
++
+     llama_context * ctx_other;
+ };
+diff --git a/src/llama-context.h b/src/llama-context.h
+--- a/src/llama-context.h
++++ b/src/llama-context.h
+@@ -260,6 +260,13 @@ private:
+             const llama_memory_context_i * mctx,
+                           llm_graph_type   gtype) const;
+ 
++    bool prepare_retained_outputs(
++            ggml_cgraph * gf,
++            enum llama_retained_output_phase phase,
++            std::vector<int32_t> * retained_indices);
++
++    bool copy_retained_outputs(ggml_cgraph * gf);
++
+     llm_graph_cb graph_get_cb() const;
+ 
+     // disable auto fused ops (Flash Attention, Gated Delta Net) whose op lands on a device
+@@ -366,6 +373,8 @@ private:
+ 
+     llm_graph_result_ptr gf_res_prev;
+     llm_graph_result_ptr gf_res_reserve;
++
++    std::vector<int32_t> retained_output_indices;
+ 
+     // host buffer for the model output (logits and embeddings)
+     ggml_backend_buffer_ptr buf_output;
+diff --git a/src/llama-context.cpp b/src/llama-context.cpp
+--- a/src/llama-context.cpp
++++ b/src/llama-context.cpp
+@@ -136,6 +136,8 @@ llama_context::llama_context(
+ 
+     cparams.cb_eval           = params.cb_eval;
+     cparams.cb_eval_user_data = params.cb_eval_user_data;
++    cparams.cb_retained_output           = params.cb_retained_output;
++    cparams.cb_retained_output_user_data = params.cb_retained_output_user_data;
+ 
+     cparams.ctx_other = nullptr;
+ 
+@@ -1314,6 +1316,79 @@ bool llama_context::set_adapter_cvec(
+     return res;
+ }
+ 
++bool llama_context::prepare_retained_outputs(
++        ggml_cgraph * gf,
++        enum llama_retained_output_phase phase,
++        std::vector<int32_t> * retained_indices) {
++    if (cparams.cb_retained_output == nullptr) {
++        if (retained_indices != nullptr) {
++            retained_indices->clear();
++        }
++        return true;
++    }
++
++    if (phase == LLAMA_RETAINED_OUTPUT_PHASE_COPY) {
++        LLAMA_LOG_ERROR("%s: COPY is not a graph-allocation phase\n", __func__);
++        return false;
++    }
++    if (retained_indices != nullptr) {
++        retained_indices->clear();
++    }
++
++    const int32_t n_nodes = ggml_graph_n_nodes(gf);
++    for (int32_t i = 0; i < n_nodes; ++i) {
++        ggml_tensor * tensor = ggml_graph_node(gf, i);
++        const int32_t selected = cparams.cb_retained_output(
++            tensor, phase, i, n_nodes, cparams.cb_retained_output_user_data);
++        if (selected < 0 || selected > 1) {
++            LLAMA_LOG_ERROR("%s: retained-output selector failed at graph ordinal %d\n", __func__, i);
++            return false;
++        }
++        if (selected == 0) {
++            continue;
++        }
++
++        if (retained_indices != nullptr) {
++            retained_indices->push_back(i);
++        }
++        // A selected tensor can be a view. Mark every view root as an output
++        // before graph allocation so gallocr cannot recycle the backing bytes.
++        for (ggml_tensor * retained = tensor; retained != nullptr; retained = retained->view_src) {
++            ggml_set_output(retained);
++        }
++    }
++    return true;
++}
++
++bool llama_context::copy_retained_outputs(ggml_cgraph * gf) {
++    if (cparams.cb_retained_output == nullptr) {
++        return true;
++    }
++
++    // The callback copies to owned host buffers. Synchronize the complete
++    // graph first; no scheduler eval callback or subgraph segmentation occurs.
++    ggml_backend_sched_synchronize(sched.get());
++    const int32_t n_nodes = ggml_graph_n_nodes(gf);
++    for (const int32_t ordinal : retained_output_indices) {
++        if (ordinal < 0 || ordinal >= n_nodes) {
++            LLAMA_LOG_ERROR("%s: retained-output ordinal is outside the current graph\n", __func__);
++            return false;
++        }
++        ggml_tensor * tensor = ggml_graph_node(gf, ordinal);
++        const int32_t copied = cparams.cb_retained_output(
++            tensor,
++            LLAMA_RETAINED_OUTPUT_PHASE_COPY,
++            ordinal,
++            n_nodes,
++            cparams.cb_retained_output_user_data);
++        if (copied != 0) {
++            LLAMA_LOG_ERROR("%s: retained-output copy failed at graph ordinal %d\n", __func__, ordinal);
++            return false;
++        }
++    }
++    return true;
++}
++
+ llm_graph_result * llama_context::process_ubatch(const llama_ubatch & ubatch, llm_graph_type gtype, llama_memory_context_i * mctx, ggml_status & ret) {
+     if (mctx && !mctx->apply()) {
+         LLAMA_LOG_ERROR("%s: failed to apply memory context\n", __func__);
+@@ -1349,6 +1424,14 @@ llm_graph_result * llama_context::process_ubatch(const llama_ubatch & ubatch, l
+ 
+         gf = model.build_graph(gparams);
+ 
++        retained_output_indices.clear();
++        if (gf != nullptr && !prepare_retained_outputs(
++                gf,
++                LLAMA_RETAINED_OUTPUT_PHASE_SELECT,
++                &retained_output_indices)) {
++            gf = nullptr;
++        }
++
+         //LLAMA_LOG_INFO("graph build time: %.3f ms\n", (ggml_time_us() - t_start_us)/1000.0);
+ 
+         if (!gf) {
+@@ -1381,6 +1461,12 @@ llm_graph_result * llama_context::process_ubatch(const llama_ubatch & ubatch, l
+         return nullptr;
+     }
+ 
++    if (!copy_retained_outputs(res->get_gf())) {
++        LLAMA_LOG_ERROR("%s: failed to copy retained graph outputs\n", __func__);
++        ret = GGML_STATUS_FAILED;
++        return nullptr;
++    }
++
+     ret = GGML_STATUS_SUCCESS;
+ 
+     return res;
+@@ -2394,6 +2474,11 @@ ggml_cgraph * llama_context::graph_reserve(
+ 
+     auto * gf = model.build_graph(gparams);
+ 
++    if (gf != nullptr && !prepare_retained_outputs(
++            gf, LLAMA_RETAINED_OUTPUT_PHASE_RESERVE, nullptr)) {
++        gf = nullptr;
++    }
++
+     this->n_outputs = save_n_outputs;
+ 
+     // initialize scheduler with the specified graph
+@@ -3489,6 +3574,8 @@ struct llama_context_params llama_context_default_params() {
+         /*.defrag_thold                =*/ -1.0f,
+         /*.cb_eval                     =*/ nullptr,
+         /*.cb_eval_user_data           =*/ nullptr,
++        /*.cb_retained_output          =*/ nullptr,
++        /*.cb_retained_output_user_data=*/ nullptr,
+         /*.type_k                      =*/ GGML_TYPE_F16,
+         /*.type_v                      =*/ GGML_TYPE_F16,
+         /*.abort_callback              =*/ nullptr,

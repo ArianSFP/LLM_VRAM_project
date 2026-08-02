@@ -1,0 +1,13 @@
+{
+  "schema": "rankbounds-k2-smoke-sequence-v1",
+  "sample_id": "k2-graph-smoke-0001",
+  "sequence_id": "k2-graph-smoke",
+  "split": "smoke_not_training_validation_or_heldout",
+  "prompt_domain": "mathematical_smoke",
+  "prompt_file": "smoke_prompt.utf8.txt",
+  "teacher_file": "smoke_teacher.utf8.txt",
+  "max_committed_tokens": 1,
+  "teacher_forced": true,
+  "heldout_opened": false,
+  "used_for_timing": false
+}

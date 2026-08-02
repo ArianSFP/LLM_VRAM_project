@@ -1,0 +1,16 @@
+{
+  "captured_probabilities_ordinal": 3720,
+  "captured_scores_ordinal": 3719,
+  "float32_softmax_from_captured_scores": {
+    "absolute_error_max": 8.940696716308594e-08,
+    "absolute_error_p99": 7.450580596923828e-09,
+    "exact_match_fraction_float32": 0.933837890625
+  },
+  "float64_softmax_from_captured_scores": {
+    "absolute_error_max": 5.651503243164768e-08,
+    "absolute_error_p99": 4.98062913238674e-09,
+    "exact_match_fraction_float32": 0.94482421875
+  },
+  "scale": 0.0625,
+  "schema": "rankbounds-softmax-boundary-diagnostic-v1"
+}

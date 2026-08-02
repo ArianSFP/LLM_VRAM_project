@@ -1,0 +1,10 @@
+{
+  "run_id": "replay-inputs-20260802-01",
+  "status": "complete_authenticated_replay_input_trace",
+  "instrumentation_equivalence": "pass",
+  "replay_readiness_after_external_assembly": "ready",
+  "capture_tensor_records": 174,
+  "sidecar_records": 5,
+  "scientific_use_authorized": false,
+  "heldout_opened": false
+}
