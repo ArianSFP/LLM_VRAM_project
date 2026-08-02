@@ -491,7 +491,10 @@ def _create_run_tree(output: Path) -> None:
 
 def _write_audit_csv(path: Path, audit: Mapping[str, Any], context: Mapping[str, Any]) -> None:
     records = audit.get("step_records")
-    _require(isinstance(records, list) and bool(records), "audit has no finite-difference records")
+    _require(
+        isinstance(records, (list, tuple)) and bool(records),
+        "audit has no finite-difference records",
+    )
     fields = (
         "run_id", "token_position", "candidate", "competitor", "evidence_grade",
         "scientific_use_authorized", "gate_a_replay_agreement_passed", "thresholds_enabled",

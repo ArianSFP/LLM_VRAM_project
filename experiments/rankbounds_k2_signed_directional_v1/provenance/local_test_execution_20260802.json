@@ -1,7 +1,7 @@
 {
   "schema": "rankbounds-local-test-execution-v1",
   "date": "2026-08-02",
-  "completed_at": "2026-08-02T08:42:53Z",
+  "completed_at": "2026-08-02T09:01:24Z",
   "python": "C:/Users/arian/LLM_VRAM_project/rankbounds_codex_pack_real_qwen_v2/.venv/Scripts/python.exe",
   "python_version": "3.12.13",
   "working_directory": "C:/Users/arian/LLM_VRAM_project",
@@ -9,8 +9,8 @@
   "python_flags": ["-B"],
   "environment": {
     "PYTHONDONTWRITEBYTECODE": "1",
-    "PYTHONPYCACHEPREFIX": "experiments/rankbounds_k2_signed_directional_v1/tmp/pycache-full3",
-    "pytest_basetemp": "experiments/rankbounds_k2_signed_directional_v1/tmp/pt3"
+    "PYTHONPYCACHEPREFIX": "experiments/rankbounds_k2_signed_directional_v1/tmp/pycache-full4",
+    "pytest_basetemp": "experiments/rankbounds_k2_signed_directional_v1/tmp/pt4"
   },
   "audited_files": {
     "src/k2_down_oracle.py": "942f63ac6f6117f9aaecd7e38dffd801a862390848820fe418114a7b3a384e26",
@@ -28,8 +28,8 @@
     "tests/test_finalize_blocked_report.py": "784b7bddc4d09f05f6f5b2be30ed20b1dece9ef57c08f5e889e15a8b5bf452fe",
     "scripts/freeze_implementation.py": "d16e650ed61b79b9b5b6bf25e9f21bd2ab597893cb99462fd574d8a078e287b0",
     "tests/test_freeze_implementation_entrypoint.py": "0eb31ddddff04db9582bbb554e8eb5abadce36d255aefc04012778c790a6d3ee",
-    "scripts/run_genuine_suffix_vjp_diagnostic.py": "04a952e50fc2700e7b1035f6a9c6eb37ad1d25e86f48dd32c33c3666bfabbc42",
-    "tests/test_genuine_suffix_vjp_diagnostic_entrypoint.py": "b9ccec31c2b80e5a11385fad25c8234ec956e3011e86aceb3fd119a97deb77c7",
+    "scripts/run_genuine_suffix_vjp_diagnostic.py": "a219e1f160a4053f5ebd57bab2b6fec9d4972935b9a252ecfb9c9efcdb7085df",
+    "tests/test_genuine_suffix_vjp_diagnostic_entrypoint.py": "81edfc3e33a1818df54a9447c10bb0ea4917aea907f4be3fd5c6a4c173145fa2",
     "scripts/generate_report.ps1": "548d1eec0a9e496e7a1bacb0b0b418cdc8c2e99dc8734f8ff6dfed1ed95ac99c"
   },
   "result": {
@@ -38,7 +38,7 @@
     "skipped": 2,
     "failed": 0,
     "errors": 0,
-    "elapsed_seconds": 49.80
+    "elapsed_seconds": 50.45
   },
   "skips": [
     {

@@ -154,7 +154,9 @@ def _api(module, work: Path, dependency_sha: str, *, authorize_science=False, re
             "gate_a_replay_agreement_passed": False,
             "thresholds_enabled": False,
             "pass_status": "not_evaluated_thresholds_disabled",
-            "step_records": [
+            # The genuine dataclass serializes this field as a tuple.  Keep the
+            # fixture faithful so the CSV writer cannot regress to list-only.
+            "step_records": (
                 {
                     "operation": "suffix_l38_output_to_margin",
                     "check_kind": "random_direction",
@@ -169,8 +171,8 @@ def _api(module, work: Path, dependency_sha: str, *, authorize_science=False, re
                     "selected_best_step": True,
                     "selected_worst_step": True,
                     "step_sensitivity_absolute": 0.0,
-                }
-            ],
+                },
+            ),
         }
     )
 
