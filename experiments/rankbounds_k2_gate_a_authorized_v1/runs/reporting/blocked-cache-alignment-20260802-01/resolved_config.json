@@ -1,0 +1,33 @@
+{
+  "held_out_status": "closed",
+  "placeholder_reason": "blocked after pre-frozen cache-forward F1-to-F2 current-K/V envelopes failed; Gate A2 and Grade B1 were not authorized",
+  "required_tables": [
+    "baseline_reproduction.csv",
+    "gate_a0_structural_checks.csv",
+    "gate_a1_threshold_contract.csv",
+    "gate_a1_controlled_fixtures.csv",
+    "gate_a1_negative_controls.csv",
+    "replay_boundary_agreement.csv",
+    "cache_forward_alignment.csv",
+    "cache_forward_margin_effect.csv",
+    "vjp_authorization_summary.csv",
+    "vjp_finite_difference_audit.csv",
+    "vjp_inventory.csv",
+    "pre_gate_a_k2_diagnostic.csv",
+    "pre_gate_a_k2_layer_contributions.csv",
+    "genuine_oracle_factory_audit.csv",
+    "genuine_k2_oracle_records.csv",
+    "k2_precision_progression.csv",
+    "k2_layer_contributions.csv",
+    "k2_cancellation.csv",
+    "k2_action_paths.csv",
+    "k2_oracle_traffic.csv",
+    "four_position_capture_inventory.csv",
+    "four_position_k2_results.csv",
+    "resource_usage.csv",
+    "soundness_audit.csv",
+    "failure_reproductions.csv"
+  ],
+  "run_id": "blocked-cache-alignment-20260802-01",
+  "schema": "rankbounds-k2-reporting-config-v1"
+}

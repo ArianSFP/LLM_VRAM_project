@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="382" viewBox="0 0 1080 382">
+<rect width="100%" height="100%" fill="#0b1220"/>
+<text x="44" y="52" fill="#f8fafc" font-family="Segoe UI,Arial" font-size="28" font-weight="700">Minimum-byte action path</text>
+<text x="44" y="84" fill="#94a3b8" font-family="Segoe UI,Arial" font-size="16">Oracle diagnostic only; policy/proof decision not authorized.</text>
+<text x="44" y="116" fill="#67e8f9" font-family="Consolas,monospace" font-size="13">Evidence: PRE_GATE_A_DIAGNOSTIC | sequences/positions: 1 | candidate/competitor count: 32 | Gate A: not authorized at diagnostic time | complete vocabulary: no | held-out: closed</text>
+<text x="60" y="164" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="18">Path</text>
+<text x="520" y="164" fill="#fbbf24" font-family="Consolas,monospace" font-size="18">L38_D4_to_L39_D4</text>
+<text x="60" y="202" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="18">Bytes</text>
+<text x="520" y="202" fill="#fbbf24" font-family="Consolas,monospace" font-size="18">135168</text>
+<text x="60" y="240" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="18">MACs</text>
+<text x="520" y="240" fill="#fbbf24" font-family="Consolas,monospace" font-size="18">262144</text>
+<text x="60" y="278" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="18">Proof decision</text>
+<text x="520" y="278" fill="#fbbf24" font-family="Consolas,monospace" font-size="18">null / unauthorized</text>
+</svg>

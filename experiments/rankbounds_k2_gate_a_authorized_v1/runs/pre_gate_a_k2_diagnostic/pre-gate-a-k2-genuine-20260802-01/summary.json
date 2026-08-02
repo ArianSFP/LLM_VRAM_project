@@ -1,0 +1,149 @@
+{
+  "authentication_failures": 0,
+  "base_only_clearance": "unavailable_no_sound_base_interval",
+  "candidate": 11,
+  "capture_map_sha256": "2c91822a951bbc7d5f54a83e0d6b7257320724c64e061a7d2e1c9a819b43045b",
+  "certificate_authorized": false,
+  "cheapest_diagnostic_action_path": {
+    "all_nominally_clear": true,
+    "competitor_count": 32,
+    "nominally_cleared_count": 32,
+    "path_name": "L38_D4_to_L39_D4",
+    "proof_decision": null,
+    "proof_decision_authorized": false,
+    "selection_status": "minimum_bytes_all_nominally_clear",
+    "total_bytes": 135168,
+    "total_macs": 262144
+  },
+  "competitor_count": 32,
+  "complete_vocabulary_status": "incomplete_top_k_diagnostic",
+  "count_summaries": [
+    {
+      "competitor_count": 2,
+      "nominal_clearance_fraction": 1.0,
+      "nominally_clear": 2,
+      "precision_stage": "D4",
+      "proof_bytes": 8448,
+      "proof_to_q8_ratio": 0.0004739200367647059,
+      "proof_to_six_bit_ratio": 0.000671379889120594
+    },
+    {
+      "competitor_count": 2,
+      "nominal_clearance_fraction": 1.0,
+      "nominally_clear": 2,
+      "precision_stage": "D6",
+      "proof_bytes": 12544,
+      "proof_to_q8_ratio": 0.0007036994485294118,
+      "proof_to_six_bit_ratio": 0.000996897411118458
+    },
+    {
+      "competitor_count": 2,
+      "nominal_clearance_fraction": 1.0,
+      "nominally_clear": 2,
+      "precision_stage": "exact_directional_row",
+      "proof_bytes": 262144,
+      "proof_to_q8_ratio": 0.014705882352941176,
+      "proof_to_six_bit_ratio": 0.02083312140786328
+    },
+    {
+      "competitor_count": 8,
+      "nominal_clearance_fraction": 1.0,
+      "nominally_clear": 8,
+      "precision_stage": "D4",
+      "proof_bytes": 33792,
+      "proof_to_q8_ratio": 0.0018956801470588235,
+      "proof_to_six_bit_ratio": 0.002685519556482376
+    },
+    {
+      "competitor_count": 8,
+      "nominal_clearance_fraction": 1.0,
+      "nominally_clear": 8,
+      "precision_stage": "D6",
+      "proof_bytes": 50176,
+      "proof_to_q8_ratio": 0.002814797794117647,
+      "proof_to_six_bit_ratio": 0.003987589644473832
+    },
+    {
+      "competitor_count": 8,
+      "nominal_clearance_fraction": 1.0,
+      "nominally_clear": 8,
+      "precision_stage": "exact_directional_row",
+      "proof_bytes": 1048576,
+      "proof_to_q8_ratio": 0.058823529411764705,
+      "proof_to_six_bit_ratio": 0.08333248563145312
+    },
+    {
+      "competitor_count": 32,
+      "nominal_clearance_fraction": 1.0,
+      "nominally_clear": 32,
+      "precision_stage": "D4",
+      "proof_bytes": 135168,
+      "proof_to_q8_ratio": 0.007582720588235294,
+      "proof_to_six_bit_ratio": 0.010742078225929505
+    },
+    {
+      "competitor_count": 32,
+      "nominal_clearance_fraction": 1.0,
+      "nominally_clear": 32,
+      "precision_stage": "D6",
+      "proof_bytes": 200704,
+      "proof_to_q8_ratio": 0.011259191176470588,
+      "proof_to_six_bit_ratio": 0.015950358577895327
+    },
+    {
+      "competitor_count": 32,
+      "nominal_clearance_fraction": 1.0,
+      "nominally_clear": 32,
+      "precision_stage": "exact_directional_row",
+      "proof_bytes": 4194304,
+      "proof_to_q8_ratio": 0.23529411764705882,
+      "proof_to_six_bit_ratio": 0.3333299425258125
+    }
+  ],
+  "deployable": false,
+  "evidence_grade": "PRE_GATE_A_DIAGNOSTIC",
+  "gate_a1_decision_was_not_used_by_geometry": true,
+  "gate_a1_freeze_path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_gate_a_authorized_v1\\provenance\\gate_a1_freeze_corrected_bookkeeping.json",
+  "gate_a1_freeze_sha256": "5ddd42c77f9a54c7f8425250c0eed4a3f1c7176375cc08f1ac1b55b2bfb5018b",
+  "gate_a1_threshold_table_sha256": "bcc0e8b06d6227224561950ce9b75f6dd5afdca756b1a7af1cc2ce2e37e8e944",
+  "gate_a2_status": "not_authorized",
+  "generated_utc": "2026-08-02T12:40:19.624152+00:00",
+  "graph_sha256": "0710daae69e4065fc41a54040b2e8bd79377b22af68b754272062941f2d0560d",
+  "held_out_opened": false,
+  "implementation_commit": "d1c36f0b4d0a25b0af73f91b07a4dc0f4ac321ba",
+  "layer38_exact_contribution": -0.030147880530825764,
+  "layer39_exact_contribution": -0.05781904039421715,
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "nominal_margin_candidate_vs_pinned_competitor": 2.0349301567682083,
+  "nonfinite_count": 0,
+  "pinned_competitor": 1528,
+  "pinned_competitor_interaction": {
+    "absolute_sum": 0.08796692092504291,
+    "cancellation_ratio": 1.0,
+    "competitor_index": 0,
+    "interaction": "reinforcement",
+    "layer38_contribution": -0.030147880530825764,
+    "layer39_contribution": -0.05781904039421715,
+    "perfect_cancellation": false,
+    "signed_sum": -0.08796692092504291
+  },
+  "reconstruction_failures": 0,
+  "run_id": "pre-gate-a-k2-genuine-20260802-01",
+  "schema": "rankbounds-k2-pre-gate-a-diagnostic-summary-v1",
+  "scientific_use_authorized": false,
+  "signed_exact_sum": -0.08796692092504291,
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "status": "completed_diagnostic_only",
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+  "vjp_source_contract": {
+    "binding_sha256": "d6bbde8e45cc75a35705e211ba577413d8dda8cd0358f42a0fd62ec7427fef19",
+    "factory_kind": "sealed_authenticated_factory",
+    "implementation_sha256": "4e6d182af2d6e83874994ff319a4582bbc1a3fc0032ddf28685a72fdf7897dcf",
+    "model_reverified_after_extraction": true,
+    "post_extraction_model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "source_vjp_evidence_grade": "not_applicable_pre_gate_a_nominal_vjp_diagnostic",
+    "source_vjp_scientific_use_authorized": false,
+    "source_vjp_thresholds_enabled": false
+  }
+}

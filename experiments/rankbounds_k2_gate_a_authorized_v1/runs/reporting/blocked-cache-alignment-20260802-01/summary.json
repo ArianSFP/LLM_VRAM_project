@@ -1,0 +1,92 @@
+{
+  "held_out_opened": false,
+  "held_out_status": "closed",
+  "missing_results_reported_as_zero": false,
+  "placeholder_tables_created": [
+    "vjp_authorization_summary.csv",
+    "vjp_finite_difference_audit.csv",
+    "vjp_inventory.csv",
+    "genuine_oracle_factory_audit.csv",
+    "genuine_k2_oracle_records.csv",
+    "k2_precision_progression.csv",
+    "k2_layer_contributions.csv",
+    "k2_cancellation.csv",
+    "k2_action_paths.csv",
+    "k2_oracle_traffic.csv",
+    "four_position_capture_inventory.csv",
+    "four_position_k2_results.csv",
+    "resource_usage.csv",
+    "soundness_audit.csv",
+    "failure_reproductions.csv"
+  ],
+  "required_table_count": 25,
+  "run_id": "blocked-cache-alignment-20260802-01",
+  "run_summary_inventory": [
+    {
+      "evidence_grade": "unavailable",
+      "path": "runs/baseline_reproduction/summary.json",
+      "schema": "rankbounds-k2-gate-a-baseline-reproduction-v1",
+      "sha256": "72db720db43254f8c1e566fbaf02a3918a6a46d2c027b10b582845dcda3af2e5",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "unavailable",
+      "path": "runs/cache_forward_alignment/cache-forward-alignment-genuine-20260802-02/summary.json",
+      "schema": "rankbounds-k2-cache-forward-vjp-authorization-decision-v1",
+      "sha256": "a3a44693382d247efb1985ef5a7f2cd5db7360221a7b7658c55cdf1d6d514307",
+      "status": "fail"
+    },
+    {
+      "evidence_grade": "not_applicable_gate_only",
+      "path": "runs/gate_a0/genuine-20260802-01/summary.json",
+      "schema": "rankbounds-k2-gate-a0-v1",
+      "sha256": "697eea65b291d7a6da9f10cecda24078787369760ad72eb30659257cebe8d362",
+      "status": "unavailable"
+    },
+    {
+      "evidence_grade": "unavailable",
+      "path": "runs/gate_a1_freeze/summary.json",
+      "schema": "unavailable",
+      "sha256": "f509370ae1bd164966181a248baa91a771e21c8fcdf2a705e27500e8bf381b71",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "unavailable",
+      "path": "runs/gate_a1_freeze_corrected_bookkeeping/summary.json",
+      "schema": "unavailable",
+      "sha256": "97ae2656a4788a9072e64278247db79a5a3283d0ee73b7a4151bdc95e78467f0",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "GRADE A",
+      "path": "runs/gate_a1_genuine/summary.json",
+      "schema": "rankbounds-gate-a1-genuine-decision-v1",
+      "sha256": "0963225128f685c914994e752b0416fe912ec83ffea36fa930b7d755d975916f",
+      "status": "fail"
+    },
+    {
+      "evidence_grade": "GRADE A",
+      "path": "runs/gate_a1_genuine_corrected_bookkeeping/summary.json",
+      "schema": "rankbounds-gate-a1-genuine-decision-v1",
+      "sha256": "b99d28465c5b0e3445e4e0ca775c5b092e989a2dd03a5d2630c4c5f3aed28857",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "GRADE A",
+      "path": "runs/gate_a1_genuine_post_diagnostic/summary.json",
+      "schema": "rankbounds-gate-a1-genuine-decision-v1",
+      "sha256": "9ecb1c7640a3e3293d9154c6c2d7c37e822ef2e5db9ae61882a047806109a210",
+      "status": "pass"
+    },
+    {
+      "evidence_grade": "PRE_GATE_A_DIAGNOSTIC",
+      "path": "runs/pre_gate_a_k2_diagnostic/pre-gate-a-k2-genuine-20260802-01/summary.json",
+      "schema": "rankbounds-k2-pre-gate-a-diagnostic-summary-v1",
+      "sha256": "5deeaa13695c35a29a2cb5ea96269342efa733de65fa5644d7c337b39779d459",
+      "status": "completed_diagnostic_only"
+    }
+  ],
+  "schema": "rankbounds-k2-reporting-snapshot-v1",
+  "scientific_promotion_performed": false,
+  "status": "incomplete_where_explicitly_unavailable"
+}

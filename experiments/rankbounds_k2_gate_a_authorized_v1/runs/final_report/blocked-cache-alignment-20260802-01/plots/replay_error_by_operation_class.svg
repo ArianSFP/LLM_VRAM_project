@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="344" viewBox="0 0 1080 344">
+<rect width="100%" height="100%" fill="#0b1220"/>
+<text x="44" y="52" fill="#f8fafc" font-family="Segoe UI,Arial" font-size="28" font-weight="700">Replay error by operation class</text>
+<text x="44" y="84" fill="#94a3b8" font-family="Segoe UI,Arial" font-size="16">Genuine replay passed its pre-frozen Gate A1 decision.</text>
+<text x="44" y="116" fill="#67e8f9" font-family="Consolas,monospace" font-size="13">Evidence: GRADE A | sequences/positions: 1 | candidate/competitor count: 1 | Gate A: A0 pass; A1 pass | complete vocabulary: no | held-out: closed</text>
+<text x="60" y="164" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="18">Boundary inventory</text>
+<text x="520" y="164" fill="#fbbf24" font-family="Consolas,monospace" font-size="18">67/67 pass</text>
+<text x="60" y="202" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="18">Negative controls</text>
+<text x="520" y="202" fill="#fbbf24" font-family="Consolas,monospace" font-size="18">all rejected</text>
+<text x="60" y="240" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="18">Failed replay boundaries</text>
+<text x="520" y="240" fill="#fbbf24" font-family="Consolas,monospace" font-size="18">0</text>
+</svg>

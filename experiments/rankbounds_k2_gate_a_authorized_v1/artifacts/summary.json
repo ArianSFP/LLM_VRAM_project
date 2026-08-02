@@ -1,0 +1,47 @@
+{
+  "cache_failed_boundaries": [
+    "current_k_cache_row:F1_minus_F2",
+    "current_v_cache_row:F1_minus_F2"
+  ],
+  "cache_forward_alignment": "fail",
+  "four_position_capture": "not_run",
+  "gate_a0": "pass",
+  "gate_a1": "pass",
+  "gate_a2": "not_run_blocked",
+  "genuine_oracle_factory": "not_authorized",
+  "grade_b1": "unavailable",
+  "held_out_status": "closed",
+  "implementation_commit": "d0306f47f59d28eed14b5f1f265c88a66007f87d",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "pre_gate_a_diagnostic": {
+    "cheapest_path": {
+      "all_nominally_clear": true,
+      "competitor_count": 32,
+      "nominally_cleared_count": 32,
+      "path_name": "L38_D4_to_L39_D4",
+      "proof_decision": null,
+      "proof_decision_authorized": false,
+      "selection_status": "minimum_bytes_all_nominally_clear",
+      "total_bytes": 135168,
+      "total_macs": 262144
+    },
+    "evidence_grade": "PRE_GATE_A_DIAGNOSTIC",
+    "interaction": "reinforcement",
+    "layer38_contribution": -0.030147880530825764,
+    "layer39_contribution": -0.05781904039421715,
+    "scientific": false,
+    "signed_sum": -0.08796692092504291,
+    "top32_d4_clearance_fraction": 1.0,
+    "top32_d4_proof_to_q8_ratio": 0.007582720588235294,
+    "top32_d4_proof_to_six_bit_ratio": 0.010742078225929505,
+    "top32_d6_clearance_fraction": 1.0
+  },
+  "primary_verdict": "scientific K=2 question unanswered; favourable pre-gate geometry cannot be promoted because the pre-frozen cache-forward gate failed",
+  "run_id": "blocked-cache-alignment-20260802-01",
+  "runpod_billable_compute_started": false,
+  "schema": "rankbounds-k2-gate-a-authorized-final-summary-v1",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "status": "blocked_fail_closed_cache_forward_alignment",
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+  "work_dir": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_k2_gate_a_authorized_v1"
+}

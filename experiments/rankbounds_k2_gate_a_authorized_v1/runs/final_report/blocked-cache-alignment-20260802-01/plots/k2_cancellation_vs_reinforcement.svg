@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="306" viewBox="0 0 1080 306">
+<rect width="100%" height="100%" fill="#0b1220"/>
+<text x="44" y="52" fill="#f8fafc" font-family="Segoe UI,Arial" font-size="28" font-weight="700">K=2 cancellation vs reinforcement</text>
+<text x="44" y="84" fill="#94a3b8" font-family="Segoe UI,Arial" font-size="16">Diagnostic-only signed interaction.</text>
+<text x="44" y="116" fill="#67e8f9" font-family="Consolas,monospace" font-size="13">Evidence: PRE_GATE_A_DIAGNOSTIC | sequences/positions: 1 | candidate/competitor count: 1 pinned pair | Gate A: not authorized at diagnostic time | complete vocabulary: no | held-out: closed</text>
+<text x="60" y="164" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="18">Interaction</text>
+<text x="520" y="164" fill="#fbbf24" font-family="Consolas,monospace" font-size="18">reinforcement</text>
+<text x="60" y="202" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="18">Absolute/signed cancellation ratio</text>
+<text x="520" y="202" fill="#fbbf24" font-family="Consolas,monospace" font-size="18">1.0</text>
+</svg>

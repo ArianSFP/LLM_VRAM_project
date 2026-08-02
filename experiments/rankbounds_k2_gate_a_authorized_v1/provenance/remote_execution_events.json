@@ -1,5 +1,20 @@
 {
   "schema": "rankbounds-k2-remote-execution-events-v1",
-  "events": [],
+  "events": [
+    {
+      "event": "read_only_preflight_no_launch",
+      "pod_id": "ybg590yz3srvx5",
+      "pod_status": "EXITED",
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition 96GB",
+      "hourly_rate_usd": 1.99,
+      "container_image": "runpod/pytorch:1.0.2-cu1281-torch280-ubuntu2404",
+      "network_volume_id": "cywrify8o4",
+      "volume_mount": "/workspace",
+      "billable_compute_started": false,
+      "launch_approval_requested": false,
+      "reason_not_launched": "local pre-frozen cache-forward alignment failed before Gate A2; remote execution could not satisfy the stop rule",
+      "network_volume_deleted_or_resized": false
+    }
+  ],
   "billable_compute_started": false
 }

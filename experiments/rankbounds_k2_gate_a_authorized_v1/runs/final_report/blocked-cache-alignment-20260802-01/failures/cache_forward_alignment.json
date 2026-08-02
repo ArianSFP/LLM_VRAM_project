@@ -1,0 +1,10 @@
+{
+  "comparison": "F1_minus_F2",
+  "failed_boundaries": [
+    "current_k_cache_row",
+    "current_v_cache_row"
+  ],
+  "held_out_status": "closed",
+  "schema": "rankbounds-k2-cache-failure-reproduction-v1",
+  "thresholds_changed_after_observation": false
+}

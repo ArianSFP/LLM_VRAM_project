@@ -1,0 +1,6 @@
+{
+  "held_out_status": "closed",
+  "placeholder_policy": "explicit_unavailable_never_numeric_zero",
+  "schema": "rankbounds-k2-reporting-provenance-v1",
+  "summary_inventory_sha256": "a9e429d18d23d7371fb63a5ce1683ceef386af198e053a9e1efc1da8f1d3a4de"
+}

@@ -1,0 +1,11 @@
+{
+  "core_file_sha256": {
+    "REPORT.md": "ce74b1e982e27c2e3891b0ad114ef168f27f79797e33a4c13b3163d482489af8",
+    "STATUS.md": "4006a14ea9c3c1742dbcc55d116bca33985a24fa8de2107491f9020c8737c681",
+    "provenance.json": "f6471f1c32a14d55011c52bf8e266832ef67863bd5df47afd928c13eeddf3d28",
+    "resolved_config.json": "c5e5aee3be72e626fa155cf1211d1982732cac7f52ce187cf05d5a299c438593",
+    "summary.json": "d087f43187b5c9a4a70b812023dd7c8ba88a4524a819a4e92299974c72baf9e1"
+  },
+  "held_out_status": "closed",
+  "schema": "rankbounds-k2-run-scaffold-manifest-v1"
+}

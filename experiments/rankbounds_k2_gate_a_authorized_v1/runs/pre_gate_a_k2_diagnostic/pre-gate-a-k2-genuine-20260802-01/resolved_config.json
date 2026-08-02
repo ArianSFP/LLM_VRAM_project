@@ -1,0 +1,19 @@
+{
+  "base_codec": "high2_centered",
+  "candidate": 11,
+  "competitor_counts": [
+    2,
+    8,
+    32
+  ],
+  "competitor_limit": 32,
+  "evidence_grade": "PRE_GATE_A_DIAGNOSTIC",
+  "gate_a1_freeze_sha256": "5ddd42c77f9a54c7f8425250c0eed4a3f1c7176375cc08f1ac1b55b2bfb5018b",
+  "held_out": "closed",
+  "layers": [
+    38,
+    39
+  ],
+  "run_id": "pre-gate-a-k2-genuine-20260802-01",
+  "schema": "rankbounds-k2-pre-gate-a-diagnostic-config-v1"
+}

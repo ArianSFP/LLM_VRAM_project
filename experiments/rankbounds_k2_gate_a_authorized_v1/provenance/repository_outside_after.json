@@ -1,0 +1,9 @@
+{
+  "generated_utc": "2026-08-02T13:14:43.893428+00:00",
+  "outside_work_dir_tracked_status": [],
+  "phase": "after",
+  "resolved_source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "schema": "rankbounds-k2-repository-outside-snapshot-v1",
+  "source_experiment_status": [],
+  "status": "pass"
+}

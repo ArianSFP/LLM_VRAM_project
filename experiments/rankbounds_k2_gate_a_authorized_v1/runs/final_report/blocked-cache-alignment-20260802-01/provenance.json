@@ -1,0 +1,8 @@
+{
+  "cache_alignment_sha256": "156a2c998bd4a5562276fa9d79f575a3381bfd3d46f9fce31bbd8bed9b070f51",
+  "cache_decision_sha256": "a3a44693382d247efb1985ef5a7f2cd5db7360221a7b7658c55cdf1d6d514307",
+  "held_out_status": "closed",
+  "repository_outside_after_sha256": "7022aad2ee22d64ad9b71301eda20431a5976f2a78e37d243839ec1f7c4d2ce3",
+  "schema": "rankbounds-k2-final-report-provenance-v1",
+  "source_after_sha256": "8e10e3f4859b3cdcf4be2538b6707bd44762d8c5bf3f83eea8a54f6cdaae1b7d"
+}

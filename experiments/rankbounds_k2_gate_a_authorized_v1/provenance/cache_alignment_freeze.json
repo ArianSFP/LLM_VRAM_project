@@ -1,0 +1,42 @@
+{
+  "backend_certificate_authorized": false,
+  "boundary_operation_classes": {
+    "attention_output": "output_projection",
+    "current_k_cache_row": "cache_write_read_conversion",
+    "current_v_cache_row": "cache_write_read_conversion",
+    "final_hidden": "residual_addition",
+    "layer39_moe_input": "rmsnorm",
+    "layer39_residual_output": "residual_addition",
+    "masked_scaled_scores": "q_dot_k",
+    "probability_times_v": "probability_times_v",
+    "q_dot_k_scores": "q_dot_k",
+    "selected_output_head_margin": "selected_output_head_rows",
+    "softmax_probabilities": "softmax_propagated"
+  },
+  "decision_rule": {
+    "F0_minus_F1": "each boundary satisfies its frozen Gate-A1 operation envelope; current K/V rows equal exact binary16 RNE; selected margin sign is preserved; selected-margin absolute effect <= 0.01*max(1,abs(F1_margin))",
+    "F1_minus_F2": "each boundary satisfies its frozen Gate-A1 operation envelope",
+    "authorization_scope": "nominal continuous-surrogate VJP geometry only",
+    "decomposition": "all eleven (F0-F1)+(F1-F2)=F0-F2 closure checks pass",
+    "derivative": "F0 only; no cast derivative; no STE",
+    "nonfinite": "zero"
+  },
+  "decision_rule_frozen_before_genuine_alignment_access": true,
+  "decision_rule_selected_from_genuine_observations": false,
+  "freeze_content_sha256": "a950e61fef6908bafea23e0d401f8e244bcf7cbc1b27adecab0484087d82afea",
+  "gate_a1_freeze_content_sha256": "6a2bd6825727d64ec05f5d89d0f1450d0f2469f516169db98f138614231fa67c",
+  "gate_a1_freeze_file_sha256": "5ddd42c77f9a54c7f8425250c0eed4a3f1c7176375cc08f1ac1b55b2bfb5018b",
+  "gate_a1_threshold_table_sha256": "bcc0e8b06d6227224561950ce9b75f6dd5afdca756b1a7af1cc2ce2e37e8e944",
+  "generated_utc": "2026-08-02T13:08:16.516979+00:00",
+  "graph_sha256": "0710daae69e4065fc41a54040b2e8bd79377b22af68b754272062941f2d0560d",
+  "heldout_opened": false,
+  "historical_run_07_metrics_used": false,
+  "implementation_commit": "d0306f47f59d28eed14b5f1f265c88a66007f87d",
+  "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-k2-cache-forward-decision-freeze-v1",
+  "selected_margin_f0_f1_fraction_of_max_one_f1": 0.01,
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "status": "frozen",
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+}

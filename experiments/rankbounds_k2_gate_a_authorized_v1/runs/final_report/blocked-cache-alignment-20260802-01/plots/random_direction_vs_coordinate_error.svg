@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="306" viewBox="0 0 1080 306">
+<rect width="100%" height="100%" fill="#0b1220"/>
+<text x="44" y="52" fill="#f8fafc" font-family="Segoe UI,Arial" font-size="28" font-weight="700">Random-direction vs coordinate VJP error</text>
+<text x="44" y="84" fill="#94a3b8" font-family="Segoe UI,Arial" font-size="16">Unavailable: thresholds were never enabled on genuine A2.</text>
+<text x="44" y="116" fill="#67e8f9" font-family="Consolas,monospace" font-size="13">Evidence: unavailable | sequences/positions: 1 | candidate/competitor count: 1 | Gate A: cache fail; A2 not run | complete vocabulary: no | held-out: closed</text>
+<text x="60" y="164" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="18">Random-direction result</text>
+<text x="520" y="164" fill="#fbbf24" font-family="Consolas,monospace" font-size="18">unavailable</text>
+<text x="60" y="202" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="18">Coordinate result</text>
+<text x="520" y="202" fill="#fbbf24" font-family="Consolas,monospace" font-size="18">unavailable</text>
+</svg>
