@@ -1,0 +1,7 @@
+{
+  "gate_a_observed": false,
+  "gate_a_required": true,
+  "heldout_opened": false,
+  "schema": "rankbounds-k2-final-report-config-v1",
+  "unavailable_values_encoded_as_null": true
+}

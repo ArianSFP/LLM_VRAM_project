@@ -1,0 +1,10 @@
+{
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "new_experiment_head": "ae5a9b045c56b1c15688aa7bb64c6414aa2582fa",
+  "report_input_head": "af3d82f8ff14f7d84f2d7d56274396073a5b38e2",
+  "schema": "rankbounds-k2-final-report-provenance-v1",
+  "source_experiment_head": "39206f5afaf96474f6edb5bbb7c2bc831c4e88ac",
+  "source_parent_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "source_replay_summary": "runs/k2_replay/genuine-20260802-07/summary.json",
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+}

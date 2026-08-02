@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#f7f7f5"/>
+  <text x="70" y="95" font-family="Arial, sans-serif" font-size="34" fill="#202124">Curvature and cross-term distributions</text>
+  <text x="70" y="155" font-family="Arial, sans-serif" font-size="24" fill="#8a3b12">NOT EVALUATED -- GATE A BLOCKED</text>
+  <foreignObject x="70" y="200" width="1060" height="180"><div xmlns="http://www.w3.org/1999/xhtml" style="font:22px Arial,sans-serif;color:#333;line-height:1.45">Gate A did not pass: the authenticated one-token replay completed only gross semantic sentinels, no a-priori replay-agreement threshold was selected, and the output head covered 8 of 248320 rows.</div></foreignObject>
+  <text x="70" y="455" font-family="Arial, sans-serif" font-size="18" fill="#555">evidence grade: not_applicable_pre_gate_a_semantic_diagnostic</text>
+  <text x="70" y="490" font-family="Arial, sans-serif" font-size="18" fill="#555">split: smoke; sequences: 1; positions: 1; suffix depth: 2; layers: 38-39</text>
+  <text x="70" y="525" font-family="Arial, sans-serif" font-size="18" fill="#555">uncertainty scope: not entered; precision: continuous dequantized Q8 diagnostic</text>
+  <text x="70" y="560" font-family="Arial, sans-serif" font-size="18" fill="#555">basis/rank: not evaluated; complete vocabulary: false; heldout opened: false</text>
+</svg>
