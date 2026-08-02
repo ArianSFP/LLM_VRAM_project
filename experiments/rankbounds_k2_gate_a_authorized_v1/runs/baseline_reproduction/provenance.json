@@ -1,0 +1,17 @@
+{
+  "generated_utc": "2026-08-02T11:05:43.943168+00:00",
+  "heldout_opened": false,
+  "input_hashes": {
+    "artifacts/instrumentation_equivalence.json": "bf7d60fed1a6c02c0625afc4158a5a575cc79aafd6c70d11bcb5579dc1219f73",
+    "runs/k2_replay/genuine-20260802-07/summary.json": "8d652f89d11524b35682a0b94e66b98f3b35f4cadc2ecdd86beaa2352012a089",
+    "runs/k2_vjp/genuine-pre-gate-a-20260802-02/audit.json": "61d76ce3a4d8952354e0c67e5e1f1204b52a719268c9125c91db3c040e7b5a57",
+    "runs/k2_vjp/genuine-pre-gate-a-20260802-02/margin_vjp.json": "48492bfd190d10fab7fcae5c8d9e297b96ccdb1ed7a7d10ed5586b2a308a0777",
+    "runs/k2_vjp/genuine-pre-gate-a-20260802-02/summary.json": "2cb68acc956b19e4bc0251f02eac7949dc17624121d0d914638f0ccf5afbfe44",
+    "runs/k2_vjp/genuine-pre-gate-a-20260802-02/tables/vjp_finite_difference_audit.csv": "3a7f49ba6d669a24470e5519a099b8c15a460097bdec1c4352f14f478bb4a1ac",
+    "traces/k2_smoke/replay-inputs-20260802-01/enabled/manifest.json": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+  },
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "schema": "rankbounds-k2-baseline-run-provenance-v1",
+  "source_access": "read_only",
+  "trace_manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+}

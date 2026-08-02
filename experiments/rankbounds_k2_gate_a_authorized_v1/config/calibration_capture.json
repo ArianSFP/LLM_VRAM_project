@@ -1,0 +1,8 @@
+{
+  "schema": "rankbounds-k2-four-position-calibration-config-v1",
+  "minimum_distinct_sequences": 4,
+  "teacher_forced": true,
+  "heldout_allowed": false,
+  "requires_favorable_one_token_grade_b1": true,
+  "confidence_intervals_allowed": false
+}

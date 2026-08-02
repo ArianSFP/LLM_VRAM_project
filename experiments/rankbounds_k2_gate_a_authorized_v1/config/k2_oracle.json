@@ -1,0 +1,10 @@
+{
+  "schema": "rankbounds-genuine-k2-down-oracle-config-v1",
+  "evidence_grade": "GRADE B1",
+  "layers": [38, 39],
+  "uncertain_operators": "selected_routed_expert_down_residuals",
+  "exact_activation_reset_at_each_uncertain_site": true,
+  "competitor_counts": [2, 8, 32, 128],
+  "precision_stages": ["base_only_unavailable", "D4", "D6", "exact_directional_row"],
+  "outcome_name": "nominal oracle clearance"
+}

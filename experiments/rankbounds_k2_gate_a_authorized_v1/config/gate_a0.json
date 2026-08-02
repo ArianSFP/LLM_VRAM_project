@@ -1,0 +1,6 @@
+{
+  "schema": "rankbounds-gate-a0-config-v1",
+  "decision": "all_required_exact_checks_pass_and_all_negative_controls_fail",
+  "route_canonicalization": "sort_complete_expert_weight_x_down_down_output_tuples_by_expert_id",
+  "semantic_ambiguity_policy": "fail_closed"
+}

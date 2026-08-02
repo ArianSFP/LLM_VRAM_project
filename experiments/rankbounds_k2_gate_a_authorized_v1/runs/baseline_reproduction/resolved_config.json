@@ -1,0 +1,6 @@
+{
+  "heldout_opened": false,
+  "mode": "authenticate_existing_genuine_baseline_without_reexecuting_gate_decision",
+  "schema": "rankbounds-k2-baseline-config-v1",
+  "source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54"
+}

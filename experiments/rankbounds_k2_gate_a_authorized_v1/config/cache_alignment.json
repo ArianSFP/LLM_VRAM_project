@@ -1,0 +1,9 @@
+{
+  "schema": "rankbounds-cache-forward-alignment-config-v1",
+  "forwards": {
+    "F0": "authenticated_prior_fp16_cache_current_kv_continuous_float64",
+    "F1": "authenticated_prior_fp16_cache_current_kv_rounded_fp16_offline_replay",
+    "F2": "captured_empirical_backend"
+  },
+  "vjp_derivative_contract": "F0_only_no_cast_derivative_no_straight_through_estimator"
+}

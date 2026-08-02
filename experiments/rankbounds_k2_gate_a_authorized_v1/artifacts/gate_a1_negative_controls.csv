@@ -1,0 +1,12 @@
+control,operation_class,absolute_error_max,max_error_over_max_one_captured_absolute_max,normalized_root_mean_square_error,relative_l2_error,captured_absolute_max,nonfinite_count,allowed_absolute_error_max,maximum_scaled_error,normalized_rms_error,expected,observed,status
+wrong_k_cache_mapping,cache_write_read_conversion,False,1.8385416666666667,0.8403783152850448,False,3.0,True,0.0129765625,False,False,reject,reject,pass
+wrong_v_cache_mapping,cache_write_read_conversion,False,1.88203125,0.8989044142094791,False,3.0,True,0.0129765625,False,False,reject,reject,pass
+duplicated_current_kv_row,q_dot_k,False,1.9255208333333336,0.958184938274007,False,3.0,True,0.3600038146972656,False,False,reject,reject,pass
+omitted_current_kv_row,q_dot_k,False,1.9690104166666664,1.0180641908012744,False,3.0,True,0.3600038146972656,False,False,reject,reject,pass
+zero_attention_mask,softmax_propagated,False,2.0124999999999997,1.0784198632704514,False,3.0,True,0.2400019073486328,False,False,reject,reject,pass
+wrong_active_cache_length,probability_times_v,False,2.0559895833333335,1.139154855271783,False,3.0,True,0.30000381469726567,False,False,reject,reject,pass
+wrong_rope_position,rope,False,2.099479166666667,1.2001912925079083,False,3.0,True,0.15000095367431643,False,False,reject,reject,pass
+swapped_expert_ids_without_associated_arrays,routed_moe_aggregation,False,2.14296875,1.261466114528939,False,3.0,True,0.24000381469726562,False,False,reject,reject,pass
+transposed_gdn_state,gated_delta_net_update,False,2.186458333333333,1.322927789567132,False,3.0,True,0.24000381469726562,False,False,reject,reject,pass
+route_weight_applied_twice,routed_moe_aggregation,False,2.2299479166666667,1.3845338447164879,False,3.0,True,0.24000381469726562,False,False,reject,reject,pass
+wrong_attention_scale,q_dot_k,False,2.2734375,1.446248991016057,False,3.0,True,0.3600038146972656,False,False,reject,reject,pass

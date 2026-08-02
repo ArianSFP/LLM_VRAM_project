@@ -1,0 +1,247 @@
+{
+  "active_head": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "declared_scientific_inputs": {
+    "aggregate_sha256": "e22bec40b244062fdce1b69207eb1eeac69fc4906d5f20231a2227246d94d2ab",
+    "held_out_inputs_declared": false,
+    "records": [
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 12285,
+        "name": "instrumentation_equivalence",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/artifacts/instrumentation_equivalence.json",
+        "sha256": "bf7d60fed1a6c02c0625afc4158a5a575cc79aafd6c70d11bcb5579dc1219f73"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 49187,
+        "name": "source_baseline_summary",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/runs/baseline_reproduction/summary.json",
+        "sha256": "f145c9495e0eb8c7b5f0226639e14b144b35aa3ed59efe0e88e96352d6a5d48f"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 156530,
+        "name": "genuine_replay_07_summary",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/runs/k2_replay/genuine-20260802-07/summary.json",
+        "sha256": "8d652f89d11524b35682a0b94e66b98f3b35f4cadc2ecdd86beaa2352012a089"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 1311,
+        "name": "sealed_vjp_summary",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/runs/k2_vjp/genuine-pre-gate-a-20260802-02/summary.json",
+        "sha256": "2cb68acc956b19e4bc0251f02eac7949dc17624121d0d914638f0ccf5afbfe44"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 8166,
+        "name": "sealed_vjp_audit",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/runs/k2_vjp/genuine-pre-gate-a-20260802-02/audit.json",
+        "sha256": "61d76ce3a4d8952354e0c67e5e1f1204b52a719268c9125c91db3c040e7b5a57"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 100511,
+        "name": "sealed_vjp_harness",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/runs/k2_vjp/genuine-pre-gate-a-20260802-02/harness.json",
+        "sha256": "1df937d45aaae7ec848bb0397a8e61c7a0544d9f1b9f85687a55627f3383c536"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 2826,
+        "name": "sealed_margin_vjp",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/runs/k2_vjp/genuine-pre-gate-a-20260802-02/margin_vjp.json",
+        "sha256": "48492bfd190d10fab7fcae5c8d9e297b96ccdb1ed7a7d10ed5586b2a308a0777"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 4282,
+        "name": "sealed_vjp_fd_csv",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/runs/k2_vjp/genuine-pre-gate-a-20260802-02/tables/vjp_finite_difference_audit.csv",
+        "sha256": "3a7f49ba6d669a24470e5519a099b8c15a460097bdec1c4352f14f478bb4a1ac"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 77442,
+        "name": "trace_manifest.json",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/traces/k2_smoke/replay-inputs-20260802-01/enabled/manifest.json",
+        "sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 21111260,
+        "name": "trace_tensors.bin",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/traces/k2_smoke/replay-inputs-20260802-01/enabled/tensors.bin",
+        "sha256": "7cdc5f7e769769f5732753bb4b8bd1ef14b2dc00860055c894c4994de927f3e1"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 182861,
+        "name": "trace_tensors.jsonl",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/traces/k2_smoke/replay-inputs-20260802-01/enabled/tensors.jsonl",
+        "sha256": "790edb73bca299a725de710fe8b13325674e93023f62fc8f3c78fab29bbd2257"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 5152,
+        "name": "trace_replay_inputs.bin",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/traces/k2_smoke/replay-inputs-20260802-01/enabled/replay_inputs.bin",
+        "sha256": "d8a2b4179c1f0242c50a6eb9e48807632c99df495d5af7faa84c73737412cefe"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 6425,
+        "name": "trace_replay_inputs.jsonl",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/traces/k2_smoke/replay-inputs-20260802-01/enabled/replay_inputs.jsonl",
+        "sha256": "fd04e19f1578f9bc7f9cfe94a6276c7f97aab191281bf35e7eda9cb48bf3757c"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 993280,
+        "name": "trace_final_logits.f32",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/traces/k2_smoke/replay-inputs-20260802-01/enabled/final_logits.f32",
+        "sha256": "5f42b25b7a77259553e95640ce5b973fda8ef20163c0a2c96adf46587876458c"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 372,
+        "name": "trace_final_logits.jsonl",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/traces/k2_smoke/replay-inputs-20260802-01/enabled/final_logits.jsonl",
+        "sha256": "c8e28b9051752edfa50ccc21e9f74962caa29ce2c6b398c555218e2381545ce6"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 5212160,
+        "name": "trace_retained_reference_tensors.bin",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/traces/k2_smoke/replay-inputs-20260802-01/enabled/retained_reference/tensors.bin",
+        "sha256": "77a5e48c8a468381979c1c6ea89b70adf0ea25f45c2524355e75e71c18603f36"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 6480,
+        "name": "trace_retained_reference_tensors.jsonl",
+        "relative_path": "experiments/rankbounds_k2_signed_directional_v1/traces/k2_smoke/replay-inputs-20260802-01/enabled/retained_reference/tensors.jsonl",
+        "sha256": "ade44b1957dbc8425edc9ae36db4d499ba4aef49192fd88938b6cd48d65a462d"
+      },
+      {
+        "access": "read_only_full_file_hash",
+        "bytes": 36903140320,
+        "name": "authoritative_model",
+        "relative_path": "Qwen3.6-35B-A3B-Q8_0.gguf",
+        "sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59"
+      }
+    ]
+  },
+  "expected_tested_implementation_commit": "ae5a9b045c56b1c15688aa7bb64c6414aa2582fa",
+  "expected_tested_is_ancestor": true,
+  "failures": [],
+  "generated_utc": "2026-08-02T11:05:13.098294+00:00",
+  "heldout_opened": false,
+  "model": {
+    "expected_bytes": 36903140320,
+    "expected_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "full_file_hashed": true,
+    "observed_bytes": 36903140320,
+    "observed_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf"
+  },
+  "outside_work_dir_tracked_status": [],
+  "phase": "before",
+  "resolved_source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "schema": "rankbounds-k2-gate-a-input-verification-v1",
+  "source_experiment_status": [],
+  "source_trees": {
+    "final_down_source": {
+      "git_tree": "943a5eac10022903316972beb83900fa2550f497",
+      "relative_path": "experiments/rankbounds_adaptive_survivor_refinement_v1"
+    },
+    "multilayer_source": {
+      "git_tree": "be0b6b7b3f04832257ef90e7645e5c796ffd75e2",
+      "relative_path": "experiments/rankbounds_multilayer_dynamic_adjoint_v1"
+    },
+    "source": {
+      "git_tree": "74dc5f89b1d76358e9833d372ab395c379595d03",
+      "relative_path": "experiments/rankbounds_k2_signed_directional_v1"
+    }
+  },
+  "status": "pass",
+  "trace": {
+    "aggregate_sha256": "bdcecb90396c2cb39b4a1c176b7dc56ab819e16b31da63dbcde980338c0fe52a",
+    "callback_payload_bytes": 21111260,
+    "callback_records": 174,
+    "capture_id": "replay-inputs-20260802-01",
+    "capture_map_sha256_expected": "2c91822a951bbc7d5f54a83e0d6b7257320724c64e061a7d2e1c9a819b43045b",
+    "files": [
+      {
+        "bytes": 77442,
+        "expected_bytes": 77442,
+        "expected_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+        "relative_path": "manifest.json",
+        "sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee"
+      },
+      {
+        "bytes": 21111260,
+        "expected_bytes": 21111260,
+        "expected_sha256": "7cdc5f7e769769f5732753bb4b8bd1ef14b2dc00860055c894c4994de927f3e1",
+        "relative_path": "tensors.bin",
+        "sha256": "7cdc5f7e769769f5732753bb4b8bd1ef14b2dc00860055c894c4994de927f3e1"
+      },
+      {
+        "bytes": 182861,
+        "expected_bytes": 182861,
+        "expected_sha256": "790edb73bca299a725de710fe8b13325674e93023f62fc8f3c78fab29bbd2257",
+        "relative_path": "tensors.jsonl",
+        "sha256": "790edb73bca299a725de710fe8b13325674e93023f62fc8f3c78fab29bbd2257"
+      },
+      {
+        "bytes": 5152,
+        "expected_bytes": 5152,
+        "expected_sha256": "d8a2b4179c1f0242c50a6eb9e48807632c99df495d5af7faa84c73737412cefe",
+        "relative_path": "replay_inputs.bin",
+        "sha256": "d8a2b4179c1f0242c50a6eb9e48807632c99df495d5af7faa84c73737412cefe"
+      },
+      {
+        "bytes": 6425,
+        "expected_bytes": 6425,
+        "expected_sha256": "fd04e19f1578f9bc7f9cfe94a6276c7f97aab191281bf35e7eda9cb48bf3757c",
+        "relative_path": "replay_inputs.jsonl",
+        "sha256": "fd04e19f1578f9bc7f9cfe94a6276c7f97aab191281bf35e7eda9cb48bf3757c"
+      },
+      {
+        "bytes": 993280,
+        "expected_bytes": 993280,
+        "expected_sha256": "5f42b25b7a77259553e95640ce5b973fda8ef20163c0a2c96adf46587876458c",
+        "relative_path": "final_logits.f32",
+        "sha256": "5f42b25b7a77259553e95640ce5b973fda8ef20163c0a2c96adf46587876458c"
+      },
+      {
+        "bytes": 372,
+        "expected_bytes": 372,
+        "expected_sha256": "c8e28b9051752edfa50ccc21e9f74962caa29ce2c6b398c555218e2381545ce6",
+        "relative_path": "final_logits.jsonl",
+        "sha256": "c8e28b9051752edfa50ccc21e9f74962caa29ce2c6b398c555218e2381545ce6"
+      },
+      {
+        "bytes": 5212160,
+        "expected_bytes": 5212160,
+        "expected_sha256": "77a5e48c8a468381979c1c6ea89b70adf0ea25f45c2524355e75e71c18603f36",
+        "relative_path": "retained_reference/tensors.bin",
+        "sha256": "77a5e48c8a468381979c1c6ea89b70adf0ea25f45c2524355e75e71c18603f36"
+      },
+      {
+        "bytes": 6480,
+        "expected_bytes": 6480,
+        "expected_sha256": "ade44b1957dbc8425edc9ae36db4d499ba4aef49192fd88938b6cd48d65a462d",
+        "relative_path": "retained_reference/tensors.jsonl",
+        "sha256": "ade44b1957dbc8425edc9ae36db4d499ba4aef49192fd88938b6cd48d65a462d"
+      }
+    ],
+    "graph_sha256_expected": "0710daae69e4065fc41a54040b2e8bd79377b22af68b754272062941f2d0560d",
+    "llama_cpp_commit": "0e4a0362239713ea95a6864a17a8de4b0ad90d62",
+    "manifest_sha256": "915e187e0cea5f5dd6db4384dd0061acbd4d70cb491c5eab47df03ca9488aeee",
+    "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+    "replay_input_payload_bytes": 5152,
+    "replay_input_records": 5
+  },
+  "tracked_status": []
+}

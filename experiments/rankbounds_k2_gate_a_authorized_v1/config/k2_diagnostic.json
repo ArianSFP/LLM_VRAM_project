@@ -1,0 +1,10 @@
+{
+  "schema": "rankbounds-pre-gate-a-k2-diagnostic-config-v1",
+  "evidence_grade": "PRE_GATE_A_DIAGNOSTIC",
+  "layers": [38, 39],
+  "candidate": 11,
+  "competitor": 1528,
+  "shadow_counts": [2, 8, 32],
+  "precision_stages": ["D4", "D6", "exact_directional_row"],
+  "scientific_use_authorized": false
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "rankbounds-k2-gate-a-authorized-experiment-v1",
+  "source_branch": "agent/rankbounds-k2-signed-directional-v1",
+  "resolved_source_commit": "fcf0b706247e6b8937b57bd8d117ddf7c4916a54",
+  "expected_tested_implementation_commit": "ae5a9b045c56b1c15688aa7bb64c6414aa2582fa",
+  "branch": "agent/rankbounds-k2-gate-a-authorized-v1",
+  "layers": [38, 39],
+  "candidate": 11,
+  "competitor": 1528,
+  "heldout_opened": false,
+  "unsupported_operation_policy": "fail_closed"
+}

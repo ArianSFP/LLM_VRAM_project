@@ -1,0 +1,7 @@
+{
+  "schema": "rankbounds-gate-a1-config-v1",
+  "freeze_required_before_genuine_decision_access": true,
+  "historical_metrics_may_select_thresholds": false,
+  "decision": "every_required_boundary_within_prefrozen_operation_specific_envelope",
+  "negative_control_rule": "every_predeclared_semantic_negative_control_must_fail"
+}

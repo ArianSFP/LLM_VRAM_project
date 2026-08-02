@@ -1,0 +1,14 @@
+{
+  "schema": "rankbounds-k2-vjp-authorization-config-v1",
+  "layers": [38, 39],
+  "thresholds": {
+    "manual_vs_pytorch_max_absolute_error": 5e-10,
+    "random_direction_max_relative_error": 5e-7,
+    "sampled_coordinate_max_relative_error": 5e-6
+  },
+  "directions_per_boundary": 16,
+  "coordinates_per_boundary": 16,
+  "finite_difference_steps": [0.01, 0.003, 0.001, 0.0003, 0.0001, 0.00003, 0.00001, 0.000003],
+  "best_step_rule": "minimum_true_relative_error_then_absolute_error_then_larger_step_within_roundoff_plateau",
+  "threshold_loosening_after_genuine_access": false
+}
