@@ -1,0 +1,14 @@
+{
+  "controlled_implementations": [
+    "pca",
+    "normalized_pca",
+    "certificate_greedy",
+    "R_transpose_B",
+    "residual_radius"
+  ],
+  "genuine_training_samples": "unavailable",
+  "numeric_validation_results": false,
+  "schema": "rankbounds-adjoint-basis-capability-v1",
+  "status": "blocked_missing_genuine_adjoint_samples",
+  "test_opened": false
+}

@@ -1,0 +1,20 @@
+{
+  "families": [
+    "pca",
+    "normalized_pca",
+    "residual_induced_pca",
+    "joint_activation_adjoint_pca",
+    "certificate_greedy",
+    "minimax_deficit",
+    "mixture_of_subspaces"
+  ],
+  "ranks": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "training_split_only": true
+}

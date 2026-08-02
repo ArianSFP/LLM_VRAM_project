@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="48" y="48" font-family="Segoe UI, sans-serif" font-size="24" font-weight="600" fill="#17202a">Final-MoE certification by uncertainty scope</text>
+<text x="48" y="76" font-family="Consolas, monospace" font-size="11" fill="#52606d">evidence=GRADE_B2 | split=validation | sequences=4 | positions=32 | suffix_depth=1 | scope=complete_final_MoE | storage_budget=as-labelled | basis/rank=as-labelled | complete_vocabulary=complete | test_opened=false</text>
+<line x1="90" y1="425" x2="910" y2="425" stroke="#37474f"/>
+<line x1="90" y1="95" x2="90" y2="425" stroke="#37474f"/>
+<text x="22" y="260.0" transform="rotate(-90 22 260.0)" font-family="Segoe UI, sans-serif" font-size="13" fill="#455a64">conditional certificate rate</text>
+<rect x="109.47" y="95.00" width="63.55" height="330.00" fill="#1976d2" opacity="0.82"/>
+<text x="141.25" y="447" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#263238">B0:exact_gate_up_materialized_x_down</text>
+<text x="141.25" y="109.00" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#263238">1</text>
+<rect x="211.97" y="425.00" width="63.55" height="0.00" fill="#1976d2" opacity="0.82"/>
+<text x="243.75" y="447" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#263238">B1:coordinate_interval</text>
+<text x="243.75" y="419.00" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#263238">0</text>
+<rect x="314.48" y="425.00" width="63.55" height="0.00" fill="#1976d2" opacity="0.82"/>
+<text x="346.25" y="447" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#263238">B1:coordinate_interval</text>
+<text x="346.25" y="419.00" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#263238">0</text>
+<rect x="416.98" y="425.00" width="63.55" height="0.00" fill="#1976d2" opacity="0.82"/>
+<text x="448.75" y="447" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#263238">B1:coordinate_interval</text>
+<text x="448.75" y="419.00" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#263238">0</text>
+<rect x="519.48" y="425.00" width="63.55" height="0.00" fill="#1976d2" opacity="0.82"/>
+<text x="551.25" y="447" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#263238">B2:coordinate_interval</text>
+<text x="551.25" y="419.00" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#263238">0</text>
+<rect x="621.98" y="425.00" width="63.55" height="0.00" fill="#1976d2" opacity="0.82"/>
+<text x="653.75" y="447" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#263238">B2:coordinate_interval</text>
+<text x="653.75" y="419.00" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#263238">0</text>
+<rect x="724.48" y="425.00" width="63.55" height="0.00" fill="#1976d2" opacity="0.82"/>
+<text x="756.25" y="447" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#263238">B2:coordinate_interval</text>
+<text x="756.25" y="419.00" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#263238">0</text>
+<rect x="826.98" y="95.00" width="63.55" height="330.00" fill="#1976d2" opacity="0.82"/>
+<text x="858.75" y="447" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#263238">B4:exact_gate_up_materialized_x_down</text>
+<text x="858.75" y="109.00" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#263238">1</text>
+<text x="48" y="525" font-family="Segoe UI, sans-serif" font-size="11" fill="#607d8b">Generated from authenticated completed-run tables; unavailable stages are not plotted as zero.</text>
+</svg>

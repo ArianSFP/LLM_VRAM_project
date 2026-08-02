@@ -1,0 +1,63 @@
+{
+  "K1_metrics": {
+    "candidate_agreement": 0.96875,
+    "certificates": 31,
+    "coarse_survivor_max": 3538,
+    "coarse_survivor_p50": 9.0,
+    "coarse_survivor_p95": 271.09999999999997,
+    "conditional_certification": 1.0,
+    "containment_failures": 0,
+    "correct_candidates": 31,
+    "false_certificates": 0,
+    "first_clear_summary": {
+      "D0": 2,
+      "D4": 27,
+      "D6": 2,
+      "DEXACT": 0
+    },
+    "median_proof_bytes": 3992880.0,
+    "p95_proof_bytes": 4546435.2,
+    "p95_proof_six_bit_ratio": 0.7226290626112609,
+    "positions": 32,
+    "proof_six_bit_ratio": 0.634644728142007,
+    "refinement_not_executed_projected": 0,
+    "source_gate_traffic_contract": "stage_A_candidate_major_stream_contract",
+    "source_margin_bound_mode": "not_recorded",
+    "source_precision_stage": "stage_specific",
+    "source_stage_gate_passed": true,
+    "stage_gate_passed": true,
+    "unconditional_certification": 0.96875
+  },
+  "K1_source_stage_gate_passed": true,
+  "K1_stage_gate_passed": true,
+  "K1_status": "complete_gate_passed",
+  "K1_suffix_progression_gate": {
+    "checks": {
+      "conditional_certification_threshold": true,
+      "containment_failures_zero": true,
+      "false_certificates_zero": true,
+      "logical_payload_only": true,
+      "median_logical_proof_ratio_threshold": false,
+      "p95_logical_proof_ratio_threshold": false
+    },
+    "conditional_threshold": 0.9,
+    "median_ratio_threshold": 0.4,
+    "p95_ratio_threshold": 0.7,
+    "passed": false
+  },
+  "K1_suffix_progression_gate_passed": false,
+  "K2_plus_status": "blocked_missing_multilayer_bound_audit_activations",
+  "authenticated_completed_K1_result": true,
+  "authenticated_source_stage": "float16_final_down",
+  "authenticated_source_stage_summary_sha256": "37e7eaed253e2daedb1fcb6025d8aebe7d70573be147e974957513c07b703a99",
+  "conditional_rate_available": true,
+  "generated_utc": "2026-08-01T23:58:57.812585+00:00",
+  "note": "K=1 is copied only from an authenticated genuine completed stage; K>=2 remains unavailable and is never encoded as zero",
+  "numeric_results": true,
+  "partial_numeric_metrics_available": true,
+  "progression_traffic_basis": "logical_proof_payload_bytes_only",
+  "schema": "rankbounds-rigorous-suffix-capability-v1",
+  "scope": "down_only",
+  "status": "complete_gate_passed_K2_plus_blocked",
+  "test_opened": false
+}

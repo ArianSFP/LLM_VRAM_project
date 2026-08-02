@@ -1,0 +1,6 @@
+{
+  "uncertainty": "signed_centre_plus_affine_generators_plus_certified_tail",
+  "reset_exact_activations_between_layers": false,
+  "fixed_exact_routes_initially": true,
+  "unsupported_operation_policy": "block"
+}

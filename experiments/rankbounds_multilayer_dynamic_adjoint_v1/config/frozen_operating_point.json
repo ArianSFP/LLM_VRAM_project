@@ -1,0 +1,16 @@
+{
+  "authorized": false,
+  "frozen": false,
+  "gate_checks": {
+    "deployable_suffix_depth_at_least_4": false,
+    "fresh_heldout_payload_frozen": false,
+    "stage_A_complete_and_passed": true,
+    "stage_B_complete_and_passed": false
+  },
+  "generated_utc": "2026-08-01T23:59:44.621370+00:00",
+  "reason": "No genuine multilayer operating point passed every applicable gate.",
+  "schema": "rankbounds-multilayer-frozen-operating-point-v1",
+  "stage_A_summary_sha256": "37e7eaed253e2daedb1fcb6025d8aebe7d70573be147e974957513c07b703a99",
+  "stage_B_summary_sha256": "31d6b7fcb17a1f4961288221f1848bf1db0f95898270e3a005d94785ff5e17dc",
+  "test_opened": false
+}

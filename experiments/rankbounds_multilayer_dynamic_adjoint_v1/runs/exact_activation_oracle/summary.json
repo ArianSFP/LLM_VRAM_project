@@ -1,0 +1,14 @@
+{
+  "K1_local_activation_support": true,
+  "K1_nominal_adjoint_support": true,
+  "K2_plus_support": false,
+  "blocker": "K1 blocked_stage_B_gate_failed; K2+ also lacks downstream adjoints and layers 0-38 activations",
+  "generated_utc": "2026-08-01T23:53:16.681137+00:00",
+  "numeric_K1_reference_results": false,
+  "numeric_oracle_signed_effect_results": false,
+  "schema": "rankbounds-exact-activation-oracle-capability-v1",
+  "stage_C_authorized": false,
+  "stage_C_gate_state": "blocked_stage_B_gate_failed",
+  "status": "blocked_stage_B_gate_failed_K2_plus_blocked",
+  "test_opened": false
+}

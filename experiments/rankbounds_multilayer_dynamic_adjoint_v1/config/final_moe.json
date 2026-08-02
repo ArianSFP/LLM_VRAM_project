@@ -1,0 +1,20 @@
+{
+  "scopes": ["B0_down_residual", "B1_gate_residual", "B2_up_residual", "B3_gate_up_exact_down", "B4_exact_gate_up_down_residual", "B5_gate_up_down_residual"],
+  "swiglu_bounds": ["coordinate_interval", "affine_generators", "first_order_certified_remainder"],
+  "survivor_direct_d": {
+    "stages": ["D4", "D6", "DEXACT"],
+    "activation_contract": "gate_up_derived_interval_not_exact_x",
+    "candidate_major_scope": "selected_complete_scan_survivors_only",
+    "max_survivors": 2048,
+    "page_budget_bytes": 18874560,
+    "comparison_q8_bytes": 26738688,
+    "implemented_record_encoding": "binary64_lower_upper_endpoints_each_stage",
+    "logical_bytes_per_expert_stage": 8192,
+    "conservative_pages_per_expert_stage": 4,
+    "compact_d4_d6_status": "not_implemented_not_charged",
+    "page_layout": "expert_specific_separate_endpoint_arrays",
+    "selection_inputs": "runtime_survivor_counts_only"
+  },
+  "stage_B_gate_traffic_contract": "one_cache_cold_binary64_folded_G_interval_pass_plus_metadata_and_survivor_refinement",
+  "fused_resident_folded_G": "hypothetical_projection_not_gate_eligible"
+}

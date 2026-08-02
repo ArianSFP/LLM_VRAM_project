@@ -1,0 +1,9 @@
+{
+  "encoding": "BLOCK_SCALE_UINT16_G128",
+  "radius_sha256": "aa0d42a52e1d7fc28923e516d194242ef9a8bccfc4adfb0b285ada60ac46977c",
+  "sequence": "structured_val_01",
+  "status": "complete",
+  "test_opened": false,
+  "token_index": 29,
+  "token_position": 5
+}

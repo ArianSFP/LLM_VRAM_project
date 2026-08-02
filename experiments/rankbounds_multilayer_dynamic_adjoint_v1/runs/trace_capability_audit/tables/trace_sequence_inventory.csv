@@ -1,0 +1,13 @@
+sequence,split,positions,prompt_domain,format,scientific_trace_format,conversion_required,semantic_tensor_kinds,operator_layers_covered,target_file_present_not_opened,payload_files_present_not_opened,payload_deserialised,test_payload_deserialised
+code_train_01,train,8,code,llama-ranktrace-raw-v1,False,rankbounds-qwen-trace-v2 assembler and semantic validator,28,39,True,True,False,False
+dialogue_train_01,train,8,dialogue,llama-ranktrace-raw-v1,False,rankbounds-qwen-trace-v2 assembler and semantic validator,28,39,True,True,False,False
+instruction_train_01,train,8,instruction_following,llama-ranktrace-raw-v1,False,rankbounds-qwen-trace-v2 assembler and semantic validator,28,39,True,True,False,False
+instruction_val_01,validation,8,instruction_following,llama-ranktrace-raw-v1,False,rankbounds-qwen-trace-v2 assembler and semantic validator,28,39,True,True,False,False
+long_context_train_01,train,8,long_context_continuation,llama-ranktrace-raw-v1,False,rankbounds-qwen-trace-v2 assembler and semantic validator,28,39,True,True,False,False
+math_train_01,train,8,mathematical_reasoning,llama-ranktrace-raw-v1,False,rankbounds-qwen-trace-v2 assembler and semantic validator,28,39,True,True,False,False
+math_val_01,validation,8,mathematical_reasoning,llama-ranktrace-raw-v1,False,rankbounds-qwen-trace-v2 assembler and semantic validator,28,39,True,True,False,False
+prose_train_01,train,8,natural_prose,llama-ranktrace-raw-v1,False,rankbounds-qwen-trace-v2 assembler and semantic validator,28,39,True,True,False,False
+prose_val_01,validation,8,natural_prose,llama-ranktrace-raw-v1,False,rankbounds-qwen-trace-v2 assembler and semantic validator,28,39,True,True,False,False
+structured_train_01,train,8,structured_data,llama-ranktrace-raw-v1,False,rankbounds-qwen-trace-v2 assembler and semantic validator,28,39,True,True,False,False
+structured_val_01,validation,8,structured_data,llama-ranktrace-raw-v1,False,rankbounds-qwen-trace-v2 assembler and semantic validator,28,39,True,True,False,False
+technical_train_01,train,8,technical_explanation,llama-ranktrace-raw-v1,False,rankbounds-qwen-trace-v2 assembler and semantic validator,28,39,True,True,False,False

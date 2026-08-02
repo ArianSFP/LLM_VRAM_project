@@ -1,0 +1,67 @@
+{
+  "after_D4": 2,
+  "after_D6": 1,
+  "after_DEXACT": 0,
+  "audit_attached_after_decision": true,
+  "authorization_state": "NOT_AUTHORIZED",
+  "certified": true,
+  "completed_utc": "2026-08-01T23:59:43.986987+00:00",
+  "containment_failures": 0,
+  "decoded_underestimates": 0,
+  "dependency_manifest": [
+    {
+      "module_name": "rbm_multilayer_dynamic_adjoint_v1__compact_final_down",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_multilayer_dynamic_adjoint_v1\\src\\compact_final_down.py",
+      "role": "compact_final_down",
+      "sha256": "d8ada0f363deaa0d11921b8b4ae3aa9abae17c82ae3ed04d7eb19e6d088ce768"
+    },
+    {
+      "module_name": "rbm_multilayer_dynamic_adjoint_v1__compact_norms",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\src\\compact_norms.py",
+      "role": "compact_norms",
+      "sha256": "04e41feb6587ed8a9c2d780943656b27baea1ea575d7ec3f6fe65d38bdc6bdf5"
+    },
+    {
+      "module_name": "rbm_multilayer_dynamic_adjoint_v1__progressive_direct_d",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_adaptive_survivor_refinement_v1\\src\\progressive_direct_d.py",
+      "role": "progressive_direct_d",
+      "sha256": "b10777d359072e7cdbe52187e45d1557c2a529f2455c767f0cdc63c4a320723c"
+    },
+    {
+      "module_name": "rbm_multilayer_dynamic_adjoint_v1__candidate_major_builder",
+      "path": "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_candidate_major_direct_pair_v1\\src\\candidate_major_builder.py",
+      "role": "candidate_major_builder",
+      "sha256": "51dcbd0a641e75556c5e4b8c7ebf853d879875e9989ca6a6064c072069abf68f"
+    }
+  ],
+  "dependency_manifest_sha256": "adf4c452b4eed4c7f8a53da9d94556296d9ee1a55c170389c73ed794e1ee3320",
+  "empty_sparse_schedule": true,
+  "false_certificates": 0,
+  "forbidden_trace_roots": [
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_token_certification_v1\\traces",
+    "C:\\Users\\arian\\LLM_VRAM_project\\experiments\\rankbounds_multilayer_dynamic_adjoint_v1\\traces"
+  ],
+  "heldout_payload_materialized": false,
+  "heldout_positions_evaluated": 0,
+  "proof_decision_digest": "582015e149ee524a4383e675ca49b496343f4eac9596359fff9e516d58ec49a6",
+  "provenance_sha256": "04ef2ecf42c612039bbc6deb3bb7904ccfcbfb96567de2d8f9aedd65066e1c27",
+  "schema": "rankbounds-multilayer-heldout-preflight-v1",
+  "scientific_payload_reads": [],
+  "stages_executed": [
+    "DEPENDENCIES",
+    "WIDTH512",
+    "D4",
+    "EMPTY_SPARSE_SCHEDULE",
+    "D6",
+    "DEXACT",
+    "POST_DECISION_AUDIT",
+    "AUTHORIZATION"
+  ],
+  "status": "PASS",
+  "summary_sha256": "5c7fdf2c862c6596c8b7885e4685fa07f3b919d001cba31cea41a8ad4c179e96",
+  "table_sha256": "5ec3604e692f3a90cbfb7451d688927de7e76b46c1c5a15b7894e45979354cf4",
+  "test_opened": false,
+  "trace_discovery_attempts": 0,
+  "trace_payload_reads": 0,
+  "width512_survivors": 3
+}

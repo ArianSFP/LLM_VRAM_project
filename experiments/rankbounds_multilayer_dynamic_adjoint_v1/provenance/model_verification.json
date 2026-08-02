@@ -1,0 +1,16 @@
+{
+  "bytes": 36903140320,
+  "expected_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "final_file_hashed": true,
+  "final_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "final_verification_elapsed_seconds": 58.6983157,
+  "final_verification_passed": true,
+  "final_verified_utc": "2026-08-02T00:02:45.6184293Z",
+  "full_file_hashed": true,
+  "generated_utc": "2026-08-01T16:32:08.303414+00:00",
+  "passed": true,
+  "path": "C:\\Users\\arian\\LLM_VRAM_project\\Qwen3.6-35B-A3B-Q8_0.gguf",
+  "schema": "rankbounds-multilayer-model-verification-v1",
+  "scientific_input_unchanged": true,
+  "sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59"
+}

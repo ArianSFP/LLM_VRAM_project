@@ -1,0 +1,35 @@
+{
+  "authenticated_model_bytes": 36903140320,
+  "blocker": "dynamic-adjoint training is blocked by absent genuine adjoints and multilayer traces",
+  "budgets": [
+    1,
+    3,
+    10,
+    30,
+    100
+  ],
+  "generated_utc": "2026-08-01T23:53:38.112879+00:00",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "rank256_fits_one_model_extra_budget": true,
+  "rank_storage_bytes": {
+    "128": 12114506880,
+    "16": 1517335680,
+    "256": 24225559680,
+    "32": 3031217280,
+    "64": 6058980480,
+    "8": 760394880
+  },
+  "ranks": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "runtime_pareto_available": false,
+  "schema": "rankbounds-multilayer-storage-capacity-v1",
+  "source_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "status": "complete_static_capacity_only",
+  "test_opened": false
+}

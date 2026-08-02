@@ -1,0 +1,17 @@
+{
+  "block_width": 512,
+  "cascade": [
+    "D4",
+    "D6",
+    "DEXACT"
+  ],
+  "chunk_rows": 8192,
+  "encodings": [
+    "FLOAT32_UPWARD",
+    "FLOAT16_UPWARD",
+    "BLOCK_SCALE_UINT16_G128"
+  ],
+  "schema": "rankbounds-multilayer-compact-final-down-config-v1",
+  "source_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "test_opened": false
+}

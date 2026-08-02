@@ -1,0 +1,16 @@
+databases/
+tmp/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+artifacts/generated/
+traces/generated/
+*.npy
+*.npz
+*.bin
+*.mmap
+*.dat
+*.tmp
+

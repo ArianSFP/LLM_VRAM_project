@@ -1,0 +1,12 @@
+{
+  "executable": "C:\\Users\\arian\\LLM_VRAM_project\\rankbounds_codex_pack_real_qwen_v2\\.venv\\Scripts\\python.exe",
+  "generated_utc": "2026-08-01T16:32:09.791623+00:00",
+  "git": "git version 2.53.0.windows.3",
+  "machine": "AMD64",
+  "numpy": "2.5.1",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 23 Model 8 Stepping 2, AuthenticAMD",
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "schema": "rankbounds-multilayer-environment-v1",
+  "scipy": null
+}

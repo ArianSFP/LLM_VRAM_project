@@ -1,0 +1,6 @@
+{
+  "oracle_depths": [1, 2, 4, 8, 16, 40],
+  "down_rigorous_depths": [1, 2, 4, 8, 16],
+  "full_moe_rigorous_depths": [1, 2, 4, 8],
+  "proceed_only_on_gate": true
+}

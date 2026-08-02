@@ -1,0 +1,15 @@
+{
+  "experiment_id": "rankbounds_multilayer_dynamic_adjoint_v1",
+  "source_branch": "agent/rankbounds-adaptive-survivor-refinement-v1",
+  "source_commit": "f957a5f78faa1cf66cfbec487daf4590e0b1956b",
+  "model_sha256": "d1a395809f65a43a13ad119eb4e7acdef1ac6d68120f39902c8ab96e72794a59",
+  "layers": 40,
+  "experts_per_layer": 256,
+  "selected_experts": 8,
+  "residual_width": 2048,
+  "intermediate_width": 512,
+  "vocabulary_rows": 248320,
+  "seed": 20260730,
+  "bootstrap_replicates": 2000,
+  "test_opened": false
+}

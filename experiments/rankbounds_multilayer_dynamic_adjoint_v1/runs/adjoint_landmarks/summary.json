@@ -1,0 +1,12 @@
+{
+  "controlled_implementations": [
+    "farthest_first",
+    "nearest_landmark",
+    "residual_induced_distance",
+    "signed_landmark_interval"
+  ],
+  "numeric_validation_results": false,
+  "schema": "rankbounds-adjoint-landmark-capability-v1",
+  "status": "blocked_missing_genuine_adjoint_samples",
+  "test_opened": false
+}

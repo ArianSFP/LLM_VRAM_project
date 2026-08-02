@@ -1,0 +1,15 @@
+{
+  "authorization_nonce": null,
+  "authorization_state": "NOT_AUTHORIZED",
+  "authorized_payload_id": null,
+  "dependency_manifest_sha256": "adf4c452b4eed4c7f8a53da9d94556296d9ee1a55c170389c73ed794e1ee3320",
+  "heldout_payload_materialized": false,
+  "heldout_positions_evaluated": 0,
+  "preflight_decision_digest": "582015e149ee524a4383e675ca49b496343f4eac9596359fff9e516d58ec49a6",
+  "preflight_provenance_sha256": "04ef2ecf42c612039bbc6deb3bb7904ccfcbfb96567de2d8f9aedd65066e1c27",
+  "preflight_status": "PASSED",
+  "preflight_summary_sha256": "5c7fdf2c862c6596c8b7885e4685fa07f3b919d001cba31cea41a8ad4c179e96",
+  "protocol_id": "fresh_heldout_multilayer_dynamic_adjoint_v1",
+  "schema": "rankbounds-multilayer-fresh-heldout-authorization-v1",
+  "test_opened": false
+}

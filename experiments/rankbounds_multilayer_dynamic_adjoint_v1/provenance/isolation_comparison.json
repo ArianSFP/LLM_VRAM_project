@@ -1,0 +1,23 @@
+{
+  "checked_utc": "2026-08-02T00:01:19.233560+00:00",
+  "checks": [
+    {
+      "name": "source",
+      "passed": true
+    },
+    {
+      "name": "direct_pair_source",
+      "passed": true
+    },
+    {
+      "name": "trace_source",
+      "passed": true
+    },
+    {
+      "name": "repository_outside",
+      "passed": false
+    }
+  ],
+  "passed": false,
+  "schema": "rankbounds-multilayer-isolation-comparison-v1"
+}

@@ -1,0 +1,14 @@
+{
+  "allowed_files_per_sequence": [
+    "manifest.json",
+    "trace_coverage.csv"
+  ],
+  "allowed_splits": [
+    "train",
+    "validation"
+  ],
+  "payload_deserialisation_permitted": false,
+  "schema": "rankbounds-multilayer-trace-capability-config-v1",
+  "test_access_permitted": false,
+  "trace_root": "experiments/rankbounds_token_certification_v1/traces/pilot_128_q8_contract_20260730"
+}
